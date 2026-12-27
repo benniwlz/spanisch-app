@@ -1,0 +1,422 @@
+{
+ "id": "b2-13",
+ "level": "B2",
+ "n": 13,
+ "title": "Verben mit fester Präposition und unabsichtliches se",
+ "short": "se me olvidó",
+ "rule": [
+  "Viele Verben verlangen eine feste Präposition, oft eine andere als im Deutschen. Lern sie zusammen: *pensar en* denken an, *soñar con* träumen von, *enamorarse de* sich verlieben in.",
+  "Weitere wichtige: *depender de* abhängen von, *acordarse de* sich erinnern an, *darse cuenta de* bemerken, *confiar en* vertrauen, *insistir en* bestehen auf, *quejarse de* sich beklagen über, *contar con* rechnen mit, *acostumbrarse a* sich gewöhnen an, *atreverse a* sich trauen.",
+  "Die Präposition bleibt auch vor *que* und vor dem Infinitiv: *Me acuerdo de que llovía*, *No me atrevo a preguntar*.",
+  "Passiert dir etwas ohne Absicht, sagst du es mit *se* und *me, te, le, nos, os, les*: *Se me ha caído el vaso*, mir ist das Glas heruntergefallen. *Se nos olvidó la llave*, wir haben den Schlüssel vergessen.",
+  "Das Verb richtet sich nach der Sache: *Se me ha roto un plato*, *Se me han roto dos platos*. So klingt es weniger nach Schuld als *He roto un plato*."
+ ],
+ "hero": {
+  "es": "Se [me] cay[ó] el móvil y se [me] romp[ió] la pantalla.",
+  "de": "Mir fiel das Handy runter, und der Bildschirm ging kaputt."
+ },
+ "tables": [
+  {
+   "title": "Unabsichtlich",
+   "head": [
+    "Wem?",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "mir",
+     "*se [me] ha roto el vaso*"
+    ],
+    [
+     "dir",
+     "*se [te] ha olvidado la cita*"
+    ],
+    [
+     "ihm, ihr",
+     "*se [le] cayeron las llaves*"
+    ],
+    [
+     "uns",
+     "*se [nos] acabó el pan*"
+    ],
+    [
+     "euch",
+     "*se [os] ha hecho tarde*"
+    ],
+    [
+     "ihnen",
+     "*se [les] quemó la comida*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Denken an“ heißt *pensar en*, nicht *pensar a*.",
+  "wrong": "Pienso mucho a mi abuela.",
+  "right": "Pienso mucho [en] mi abuela."
+ },
+ "examples": [
+  {
+   "es": "Todo depende [de] ti.",
+   "de": "Alles hängt von dir ab."
+  },
+  {
+   "es": "No me di cuenta [de] que era tarde.",
+   "de": "Ich merkte nicht, dass es spät war."
+  },
+  {
+   "es": "Anoche soñé [con] el mar.",
+   "de": "Heute Nacht habe ich vom Meer geträumt."
+  },
+  {
+   "es": "Se [me] ha olvidado tu nombre.",
+   "de": "Ich habe deinen Namen vergessen."
+  },
+  {
+   "es": "A Luis se [le] perdieron las llaves.",
+   "de": "Luis hat die Schlüssel verloren."
+  },
+  {
+   "es": "Se [nos] ha acabado la leche.",
+   "de": "Uns ist die Milch ausgegangen."
+  },
+  {
+   "es": "Los vecinos se quejan [del] ruido.",
+   "de": "Die Nachbarn beklagen sich über den Lärm."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-13-01",
+   "t": "choice",
+   "q": "Mi hermana se ha enamorado ___ un italiano.",
+   "de": "Meine Schwester hat sich in einen Italiener verliebt.",
+   "options": [
+    "de",
+    "en",
+    "con"
+   ],
+   "answer": 0,
+   "why": "*Enamorarse* verbindet sich mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-02",
+   "t": "choice",
+   "q": "¿En qué ___?",
+   "de": "Woran denkst du?",
+   "options": [
+    "piensas",
+    "sueñas",
+    "dependes"
+   ],
+   "answer": 0,
+   "why": "*Pensar* verbindet sich mit *en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-03",
+   "t": "choice",
+   "q": "Perdón, se me ___ los vasos.",
+   "de": "Entschuldigung, mir sind die Gläser runtergefallen.",
+   "options": [
+    "han caído",
+    "ha caído",
+    "he caído"
+   ],
+   "answer": 0,
+   "why": "Das Verb richtet sich nach *los vasos*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-04",
+   "t": "choice",
+   "q": "A mi padre se ___ olvidan los nombres.",
+   "de": "Mein Vater vergisst Namen.",
+   "options": [
+    "le",
+    "lo",
+    "les"
+   ],
+   "answer": 0,
+   "why": "Wem es passiert, steht mit *le*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-05",
+   "t": "choice",
+   "q": "No me atrevo ___ saltar.",
+   "de": "Ich traue mich nicht zu springen.",
+   "options": [
+    "a",
+    "de",
+    "en"
+   ],
+   "answer": 0,
+   "why": "*Atreverse* verbindet sich mit *a*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-06",
+   "t": "choice",
+   "q": "Podéis contar ___ nosotros.",
+   "de": "Ihr könnt auf uns zählen.",
+   "options": [
+    "con",
+    "en",
+    "a"
+   ],
+   "answer": 0,
+   "why": "*Contar* heißt mit *con* „zählen auf“.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-07",
+   "t": "gap",
+   "q": "¿Te acuerdas ___ nuestro primer viaje?",
+   "de": "Erinnerst du dich an unsere erste Reise?",
+   "answers": [
+    "de"
+   ],
+   "why": "*Acordarse* verbindet sich mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-08",
+   "t": "gap",
+   "q": "Ayer se me ___ el autobús. (escapar)",
+   "de": "Gestern ist mir der Bus weggefahren.",
+   "answers": [
+    "escapó"
+   ],
+   "why": "Das Verb richtet sich nach *el autobús*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-09",
+   "t": "gap",
+   "q": "No nos acostumbramos ___ este calor.",
+   "de": "Wir gewöhnen uns nicht an diese Hitze.",
+   "answers": [
+    "a"
+   ],
+   "why": "*Acostumbrarse* verbindet sich mit *a*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-10",
+   "t": "gap",
+   "q": "Lo siento, se ___ ha roto tu taza. (mir)",
+   "de": "Tut mir leid, mir ist deine Tasse kaputtgegangen.",
+   "answers": [
+    "me"
+   ],
+   "why": "Wem es passiert, steht mit *me*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-11",
+   "t": "gap",
+   "q": "Mi jefe insiste ___ que trabajemos el sábado.",
+   "de": "Mein Chef besteht darauf, dass wir am Samstag arbeiten.",
+   "answers": [
+    "en"
+   ],
+   "why": "*Insistir* verbindet sich mit *en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-12",
+   "t": "gap",
+   "q": "A los niños se les ___ los deberes en casa. (olvidar, Indefinido)",
+   "de": "Die Kinder haben die Hausaufgaben zu Hause vergessen.",
+   "answers": [
+    "olvidaron"
+   ],
+   "why": "Das Verb richtet sich nach *los deberes*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-13",
+   "t": "order",
+   "de": "Das hängt vom Wetter ab.",
+   "answers": [
+    "Eso depende del tiempo."
+   ],
+   "extra": [
+    "al"
+   ],
+   "why": "*Depender* verbindet sich mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-14",
+   "t": "order",
+   "de": "Mir ist das Essen angebrannt.",
+   "answers": [
+    "Se me ha quemado la comida.",
+    "La comida se me ha quemado."
+   ],
+   "extra": [
+    "he"
+   ],
+   "why": "Wem es passiert, steht mit *me*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-15",
+   "t": "order",
+   "de": "Vertraust du deinen Freunden?",
+   "answers": [
+    "¿Confías en tus amigos?"
+   ],
+   "extra": [
+    "a"
+   ],
+   "why": "*Confiar* verbindet sich mit *en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-16",
+   "t": "order",
+   "de": "Uns ist die Zeit ausgegangen.",
+   "answers": [
+    "Se nos ha acabado el tiempo.",
+    "El tiempo se nos ha acabado."
+   ],
+   "extra": [
+    "hemos"
+   ],
+   "why": "Das Verb richtet sich nach *el tiempo*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-17",
+   "t": "order",
+   "de": "Ich träume davon, am Meer zu wohnen.",
+   "answers": [
+    "Sueño con vivir junto al mar."
+   ],
+   "extra": [
+    "de"
+   ],
+   "why": "*Soñar* verbindet sich mit *con*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-18",
+   "t": "translate",
+   "de": "Ich denke an dich.",
+   "answers": [
+    "Pienso en ti.",
+    "Yo pienso en ti.",
+    "Estoy pensando en ti.",
+    "Yo estoy pensando en ti."
+   ],
+   "why": "*Pensar* verbindet sich mit *en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-19",
+   "t": "translate",
+   "de": "Mir ist das Glas runtergefallen. (mit caer)",
+   "answers": [
+    "Se me ha caído el vaso.",
+    "Se me cayó el vaso.",
+    "El vaso se me ha caído.",
+    "El vaso se me cayó."
+   ],
+   "why": "Unabsichtliches steht mit *se me*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-20",
+   "t": "translate",
+   "de": "Das hängt von dir ab.",
+   "answers": [
+    "Eso depende de ti.",
+    "Esto depende de ti.",
+    "Depende de ti."
+   ],
+   "why": "*Depender* verbindet sich mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-21",
+   "t": "translate",
+   "de": "Wir haben die Schlüssel vergessen. (ohne Absicht, mit se nos)",
+   "answers": [
+    "Se nos han olvidado las llaves.",
+    "Se nos olvidaron las llaves.",
+    "Las llaves se nos han olvidado.",
+    "Las llaves se nos olvidaron.",
+    "A nosotros se nos han olvidado las llaves.",
+    "A nosotros se nos olvidaron las llaves."
+   ],
+   "why": "Das Verb richtet sich nach *las llaves*.",
+   "checked": true
+  },
+  {
+   "id": "b2-13-22",
+   "t": "translate",
+   "de": "Ich habe nicht gemerkt, dass du da warst. (mit darse cuenta)",
+   "answers": [
+    "No me he dado cuenta de que estabas allí.",
+    "No me he dado cuenta de que tú estabas allí.",
+    "Yo no me he dado cuenta de que estabas allí.",
+    "Yo no me he dado cuenta de que tú estabas allí.",
+    "No me he dado cuenta de que estabas ahí.",
+    "No me he dado cuenta de que tú estabas ahí.",
+    "Yo no me he dado cuenta de que estabas ahí.",
+    "Yo no me he dado cuenta de que tú estabas ahí.",
+    "No me he dado cuenta de que estabas aquí.",
+    "No me he dado cuenta de que tú estabas aquí.",
+    "Yo no me he dado cuenta de que estabas aquí.",
+    "Yo no me he dado cuenta de que tú estabas aquí.",
+    "No me di cuenta de que estabas allí.",
+    "No me di cuenta de que tú estabas allí.",
+    "Yo no me di cuenta de que estabas allí.",
+    "Yo no me di cuenta de que tú estabas allí.",
+    "No me di cuenta de que estabas ahí.",
+    "No me di cuenta de que tú estabas ahí.",
+    "Yo no me di cuenta de que estabas ahí.",
+    "Yo no me di cuenta de que tú estabas ahí.",
+    "No me di cuenta de que estabas aquí.",
+    "No me di cuenta de que tú estabas aquí.",
+    "Yo no me di cuenta de que estabas aquí.",
+    "Yo no me di cuenta de que tú estabas aquí.",
+    "No me he dado cuenta de que habías venido.",
+    "Yo no me he dado cuenta de que habías venido.",
+    "No me di cuenta de que habías venido.",
+    "Yo no me di cuenta de que habías venido.",
+    "No me había dado cuenta de que estabas aquí.",
+    "No me había dado cuenta de que estabas ahí.",
+    "No me había dado cuenta de que estabas allí."
+   ],
+   "why": "Vor *que* bleibt das *de*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "He roto la lámpara.",
+   "task": "Sag, dass es ohne Absicht passiert ist.",
+   "to": "Se me ha roto la lámpara."
+  },
+  {
+   "from": "He perdido las entradas.",
+   "task": "Sag, dass es ohne Absicht passiert ist.",
+   "to": "Se me han perdido las entradas."
+  }
+ ],
+ "speak": {
+  "pattern": "Una vez se me … No me di cuenta de que … Desde entonces …",
+  "de": "Erzähl von einem Missgeschick.",
+  "examples": [
+   "Una vez se me cayó el móvil al agua. No me di cuenta de que lo tenía en el bolsillo. Desde entonces lo dejo siempre en la mochila.",
+   "Una vez se me olvidó el cumpleaños de mi madre. No me di cuenta de que era ese día. Desde entonces lo apunto todo.",
+   "Una vez se me quemó la cena para diez personas. No me di cuenta de que el horno estaba tan caliente. Desde entonces pedimos pizza."
+  ]
+ },
+ "checked": true
+}

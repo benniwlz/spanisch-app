@@ -1,0 +1,362 @@
+{
+ "id": "entrevista",
+ "title": "Bewerbung und Vorstellungsgespräch",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B1",
+ "order": 7,
+ "version": 1,
+ "speak": {
+  "q": "¿Por qué quiere trabajar con nosotros?",
+  "de": "Stell dich in einem Vorstellungsgespräch vor.",
+  "words": [
+   "la formación",
+   "el requisito",
+   "aportar"
+  ],
+  "model": "He trabajado cinco años en un hotel y me gusta tratar con la gente. Cumplo todos los requisitos y hablo tres idiomas. Creo que puedo aportar mucha experiencia a su equipo.",
+  "modelDe": "Ich habe fünf Jahre in einem Hotel gearbeitet und habe gern mit Menschen zu tun. Ich erfülle alle Anforderungen und spreche drei Sprachen. Ich glaube, dass ich Ihrem Team viel Erfahrung bringen kann."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "entrevista-001",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el currículum",
+   "mark": "el",
+   "de": "der Lebenslauf",
+   "hint": "Kurz: el CV",
+   "forms": null,
+   "example": {
+    "es": "Envié mi currículum ayer.",
+    "de": "Ich habe gestern meinen Lebenslauf geschickt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-002",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "la carta de presentación",
+   "mark": "la",
+   "de": "das Anschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La carta de presentación es muy corta.",
+    "de": "Das Anschreiben ist sehr kurz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-003",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "la oferta de empleo",
+   "mark": "la",
+   "de": "das Stellenangebot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vi la oferta de empleo en internet.",
+    "de": "Ich sah das Stellenangebot im Internet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-004",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el empleo",
+   "mark": "el",
+   "de": "die Arbeit, die Beschäftigung",
+   "hint": "Förmlicher als: el trabajo",
+   "forms": null,
+   "example": {
+    "es": "Busca empleo desde abril.",
+    "de": "Er sucht seit April Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-005",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el candidato",
+   "mark": "el",
+   "de": "der Bewerber, der Kandidat",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay veinte candidatos para el puesto.",
+    "de": "Es gibt zwanzig Bewerber für die Stelle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-006",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el requisito",
+   "mark": "el",
+   "de": "die Voraussetzung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hablar inglés es un requisito.",
+    "de": "Englisch zu sprechen ist eine Voraussetzung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-007",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "verb",
+   "es": "cumplir",
+   "mark": "ir",
+   "de": "erfüllen, einhalten",
+   "hint": "Alter: cumplir años",
+   "forms": null,
+   "example": {
+    "es": "Cumple todos los requisitos.",
+    "de": "Sie erfüllt alle Voraussetzungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-008",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "la habilidad",
+   "mark": "la",
+   "de": "die Fähigkeit, das Geschick",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene mucha habilidad con las manos.",
+    "de": "Sie ist handwerklich sehr geschickt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-009",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el conocimiento",
+   "mark": "el",
+   "de": "die Kenntnis, das Wissen",
+   "hint": "Meist Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "Tengo conocimientos de informática.",
+    "de": "Ich habe Computerkenntnisse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-010",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "verb",
+   "es": "contratar",
+   "mark": "ar",
+   "de": "einstellen, anstellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me han contratado para el verano.",
+    "de": "Sie haben mich für den Sommer eingestellt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-011",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "verb",
+   "es": "despedir",
+   "mark": "ir",
+   "de": "entlassen",
+   "hint": "Sich verabschieden: despedirse. Unregelmäßig: despido",
+   "forms": null,
+   "example": {
+    "es": "Han despedido a diez trabajadores.",
+    "de": "Zehn Arbeiter wurden entlassen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-012",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "verb",
+   "es": "renunciar a",
+   "mark": null,
+   "de": "verzichten auf, kündigen",
+   "hint": "Kündigen auch: dejar el trabajo",
+   "forms": null,
+   "example": {
+    "es": "Renunció a su puesto.",
+    "de": "Er gab seine Stelle auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-013",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "las prácticas",
+   "mark": "las",
+   "de": "das Praktikum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hago las prácticas en un banco.",
+    "de": "Ich mache mein Praktikum in einer Bank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-014",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el período de prueba",
+   "mark": "el",
+   "de": "die Probezeit",
+   "hint": "Auch: periodo",
+   "forms": null,
+   "example": {
+    "es": "El período de prueba dura tres meses.",
+    "de": "Die Probezeit dauert drei Monate."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-015",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ascenso",
+   "mark": "el",
+   "de": "die Beförderung, der Aufstieg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por fin ha conseguido el ascenso.",
+    "de": "Endlich hat er die Beförderung bekommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-016",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "el salario",
+   "mark": "el",
+   "de": "der Lohn, das Gehalt",
+   "hint": "Auch: el sueldo",
+   "forms": null,
+   "example": {
+    "es": "El salario depende de la experiencia.",
+    "de": "Das Gehalt hängt von der Erfahrung ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-017",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "noun",
+   "es": "la jornada",
+   "mark": "la",
+   "de": "der Arbeitstag",
+   "hint": "Vollzeit: jornada completa",
+   "forms": null,
+   "example": {
+    "es": "La jornada es de ocho horas.",
+    "de": "Der Arbeitstag hat acht Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-018",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "adj",
+   "es": "flexible",
+   "mark": null,
+   "de": "flexibel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tenemos un horario flexible.",
+    "de": "Wir haben flexible Arbeitszeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-019",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "adj",
+   "es": "responsable",
+   "mark": null,
+   "de": "verantwortlich, verantwortungsbewusst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una persona muy responsable.",
+    "de": "Er ist ein sehr verantwortungsbewusster Mensch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "entrevista-020",
+   "pack": "entrevista",
+   "level": "B1",
+   "type": "verb",
+   "es": "aportar",
+   "mark": "ar",
+   "de": "beitragen, einbringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero aportar mis ideas.",
+    "de": "Ich möchte meine Ideen einbringen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

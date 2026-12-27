@@ -1,0 +1,401 @@
+{
+ "id": "b1-15",
+ "level": "B1",
+ "n": 15,
+ "title": "Unpersönliches und passivisches se",
+ "short": "Se habla español",
+ "rule": [
+  "*Se* mit der Er-Form sagt „man“: *Aquí se vive bien*, hier lebt man gut. Wer handelt, ist unwichtig.",
+  "Steht eine Sache dabei, richtet sich das Verb nach ihr: *Se vende piso*, *Se venden pisos*. Auf Deutsch heißt das „wird verkauft“ oder „man verkauft“.",
+  "Sind es bestimmte Personen mit *a*, bleibt das Verb in der Einzahl: *Se busca a los testigos*, man sucht die Zeugen.",
+  "Typisch für Schilder, Rezepte und Regeln: *Se alquila*, *Se pela la cebolla*, *No se puede fumar*.",
+  "Bei Verben, die schon *se* haben, geht das nicht doppelt. Dann hilft *uno* oder *la gente*: *Uno se acostumbra a todo*, man gewöhnt sich an alles.",
+  "Wer genau etwas tut, steht hier nicht mit *por* dabei. Dafür nimmst du einen normalen Satz."
+ ],
+ "hero": {
+  "es": "En esta tienda [se] vend[en] libros usados.",
+  "de": "In diesem Laden werden gebrauchte Bücher verkauft."
+ },
+ "tables": [
+  {
+   "title": "Einzahl oder Mehrzahl",
+   "head": [
+    "Ohne Sache",
+    "Einzahl",
+    "Mehrzahl"
+   ],
+   "rows": [
+    [
+     "*[Se] come bien*",
+     "*[Se] alquil[a] casa*",
+     "*[Se] alquil[an] casas*"
+    ],
+    [
+     "*[Se] duerme poco*",
+     "*[Se] habl[a] inglés*",
+     "*[Se] habl[an] dos idiomas*"
+    ],
+    [
+     "*[Se] trabaja mucho*",
+     "*[Se] necesit[a] cocinero*",
+     "*[Se] necesit[an] cocineros*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Bei mehreren Dingen steht das Verb in der Mehrzahl.",
+  "wrong": "Aquí se vende coches.",
+  "right": "Aquí se vend[en] coches."
+ },
+ "examples": [
+  {
+   "es": "En España [se] cena tarde.",
+   "de": "In Spanien isst man spät zu Abend."
+  },
+  {
+   "es": "¿Cómo [se] escribe tu nombre?",
+   "de": "Wie schreibt man deinen Namen?"
+  },
+  {
+   "es": "[Se] necesit[an] camareros.",
+   "de": "Kellner gesucht."
+  },
+  {
+   "es": "No [se] puede aparcar aquí.",
+   "de": "Hier darf man nicht parken."
+  },
+  {
+   "es": "El vino [se] sirve frío.",
+   "de": "Der Wein wird kalt serviert."
+  },
+  {
+   "es": "[Se] dice que va a llover mucho.",
+   "de": "Man sagt, dass es viel regnen wird."
+  },
+  {
+   "es": "Desde aquí [se] v[en] las montañas.",
+   "de": "Von hier sieht man die Berge."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-15-01",
+   "t": "choice",
+   "q": "En Suiza ___ cuatro idiomas.",
+   "de": "In der Schweiz spricht man vier Sprachen.",
+   "options": [
+    "se hablan",
+    "se habla",
+    "hablan se"
+   ],
+   "answer": 0,
+   "why": "Das Verb richtet sich nach *cuatro idiomas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-02",
+   "t": "choice",
+   "q": "¿Cómo ___ esto en español?",
+   "de": "Wie sagt man das auf Spanisch?",
+   "options": [
+    "se dice",
+    "dice",
+    "se dicen"
+   ],
+   "answer": 0,
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-03",
+   "t": "choice",
+   "q": "___ apartamento cerca del mar.",
+   "de": "Apartment in Meeresnähe zu vermieten.",
+   "options": [
+    "Se alquila",
+    "Se alquilan",
+    "Es alquilado"
+   ],
+   "answer": 0,
+   "why": "Eine Wohnung: Einzahl.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-04",
+   "t": "choice",
+   "q": "En este restaurante ___ muy bien.",
+   "de": "In diesem Restaurant isst man sehr gut.",
+   "options": [
+    "se come",
+    "se comen",
+    "come"
+   ],
+   "answer": 0,
+   "why": "Ohne Sache steht das Verb in der Einzahl.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-05",
+   "t": "choice",
+   "q": "Las patatas ___ en aceite.",
+   "de": "Die Kartoffeln werden in Öl gebraten.",
+   "options": [
+    "se fríen",
+    "se fríe",
+    "fríen"
+   ],
+   "answer": 0,
+   "why": "Das Verb richtet sich nach *las patatas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-06",
+   "t": "choice",
+   "q": "Con el tiempo ___ a todo.",
+   "de": "Mit der Zeit gewöhnt man sich an alles.",
+   "options": [
+    "uno se acostumbra",
+    "se acostumbra uno se",
+    "se se acostumbra"
+   ],
+   "answer": 0,
+   "why": "Ist *se* schon da, hilft *uno*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-07",
+   "t": "gap",
+   "q": "Aquí no ___ fumar. (poder, mit se)",
+   "de": "Hier darf man nicht rauchen.",
+   "answers": [
+    "se puede"
+   ],
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-08",
+   "t": "gap",
+   "q": "Las puertas del museo ___ a las ocho. (cerrar, Präsens mit se)",
+   "de": "Die Türen des Museums werden um acht geschlossen.",
+   "answers": [
+    "se cierran"
+   ],
+   "why": "Das Verb richtet sich nach *las puertas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-09",
+   "t": "gap",
+   "q": "La tortilla española ___ con huevos y patatas. (hacer, Präsens mit se)",
+   "de": "Die spanische Tortilla macht man mit Eiern und Kartoffeln.",
+   "answers": [
+    "se hace"
+   ],
+   "why": "Das Verb richtet sich nach *la tortilla*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-10",
+   "t": "gap",
+   "q": "El año pasado ___ dos hospitales. (construir, Indefinido mit se)",
+   "de": "Letztes Jahr wurden zwei Krankenhäuser gebaut.",
+   "answers": [
+    "se construyeron"
+   ],
+   "why": "Mehrzahl, weil es zwei sind.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-11",
+   "t": "gap",
+   "q": "En mi pueblo ___ muy tranquilo. (vivir, Präsens mit se)",
+   "de": "In meinem Dorf lebt man sehr ruhig.",
+   "answers": [
+    "se vive"
+   ],
+   "why": "Ohne Sache steht das Verb in der Einzahl.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-12",
+   "t": "gap",
+   "q": "___ dependientes con experiencia. (buscar, Präsens mit se)",
+   "de": "Verkäufer mit Erfahrung gesucht.",
+   "answers": [
+    "se buscan"
+   ],
+   "why": "Unbestimmte Personen ohne *a*: Mehrzahl.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-13",
+   "t": "order",
+   "de": "Wie schreibt man dieses Wort?",
+   "answers": [
+    "¿Cómo se escribe esta palabra?"
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-14",
+   "t": "order",
+   "de": "Hier werden Sprachen unterrichtet.",
+   "answers": [
+    "Aquí se enseñan idiomas.",
+    "Se enseñan idiomas aquí.",
+    "Se enseñan aquí idiomas."
+   ],
+   "extra": [
+    "son"
+   ],
+   "why": "Das Verb richtet sich nach *idiomas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-15",
+   "t": "order",
+   "de": "Man kann nicht alles haben.",
+   "answers": [
+    "No se puede tener todo.",
+    "Todo no se puede tener.",
+    "No todo se puede tener."
+   ],
+   "extra": [
+    "pueden"
+   ],
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-16",
+   "t": "order",
+   "de": "Vom Balkon sieht man das Meer.",
+   "answers": [
+    "Desde el balcón se ve el mar.",
+    "Se ve el mar desde el balcón.",
+    "El mar se ve desde el balcón."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Das Verb richtet sich nach *el mar*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-17",
+   "t": "order",
+   "de": "Diese Häuser wurden 1990 gebaut.",
+   "answers": [
+    "Estas casas se construyeron en 1990.",
+    "Se construyeron estas casas en 1990.",
+    "En 1990 se construyeron estas casas."
+   ],
+   "extra": [
+    "son"
+   ],
+   "why": "Mehrzahl, weil es mehrere Häuser sind.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-18",
+   "t": "translate",
+   "de": "Hier spricht man Deutsch. (mit se)",
+   "answers": [
+    "Aquí se habla alemán.",
+    "Se habla alemán aquí.",
+    "Se habla aquí alemán."
+   ],
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-19",
+   "t": "translate",
+   "de": "In Spanien isst man spät zu Mittag. (mit se)",
+   "answers": [
+    "En España se come tarde.",
+    "En España se almuerza tarde.",
+    "Se come tarde en España.",
+    "Se almuerza tarde en España."
+   ],
+   "why": "Ohne Sache steht das Verb in der Einzahl.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-20",
+   "t": "translate",
+   "de": "Wohnungen zu verkaufen. (Schild, mit se)",
+   "answers": [
+    "Se venden pisos.",
+    "Se venden apartamentos.",
+    "Se venden viviendas."
+   ],
+   "why": "Mehrzahl, weil es mehrere sind.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-21",
+   "t": "translate",
+   "de": "Darf man hier fotografieren? (mit poder und se)",
+   "answers": [
+    "¿Se puede fotografiar aquí?",
+    "¿Aquí se puede fotografiar?",
+    "¿Se puede hacer fotos aquí?",
+    "¿Se puede sacar fotos aquí?",
+    "¿Se puede tomar fotos aquí?",
+    "¿Se pueden hacer fotos aquí?",
+    "¿Se pueden sacar fotos aquí?",
+    "¿Se pueden tomar fotos aquí?",
+    "¿Aquí se puede hacer fotos?",
+    "¿Aquí se puede sacar fotos?",
+    "¿Aquí se puede tomar fotos?",
+    "¿Aquí se pueden hacer fotos?",
+    "¿Aquí se pueden sacar fotos?",
+    "¿Aquí se pueden tomar fotos?"
+   ],
+   "why": "„Darf man“ heißt *se puede*.",
+   "checked": true
+  },
+  {
+   "id": "b1-15-22",
+   "t": "translate",
+   "de": "Wie sagt man „Hund“ auf Spanisch?",
+   "answers": [
+    "¿Cómo se dice «Hund» en español?",
+    "¿Cómo se dice Hund en español?",
+    "¿Cómo se dice en español «Hund»?",
+    "¿Cómo se dice en español Hund?"
+   ],
+   "why": "„Man“ heißt *se* mit der Er-Form.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "La gente bebe mucho café en Italia.",
+   "task": "Sag es mit se.",
+   "to": "En Italia se bebe mucho café."
+  },
+  {
+   "from": "Venden bicicletas.",
+   "task": "Mach daraus ein Schild mit se.",
+   "to": "Se venden bicicletas."
+  }
+ ],
+ "speak": {
+  "pattern": "En mi país se … No se … Lo que más se … es …",
+  "de": "Erklär jemandem aus Spanien, was man in deinem Land isst, macht und lieber nicht macht.",
+  "examples": [
+   "En mi país se cena temprano, a las seis o las siete. No se llega tarde a una cita. Lo que más se come es pan.",
+   "En mi país se bebe mucho café. No se habla de dinero. Lo que más se celebra es la Navidad.",
+   "En mi país se separa la basura. No se cruza la calle en rojo. Lo que más se practica es el fútbol."
+  ]
+ },
+ "checked": true
+}

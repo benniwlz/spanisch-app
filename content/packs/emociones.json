@@ -1,0 +1,362 @@
+{
+ "id": "emociones",
+ "title": "Gefühle",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B1",
+ "order": 3,
+ "version": 1,
+ "speak": {
+  "q": "¿Cuándo fue la última vez que te sorprendiste?",
+  "de": "Erzähl von einem Moment mit starken Gefühlen.",
+  "words": [
+   "la sorpresa",
+   "emocionarse",
+   "sentir"
+  ],
+  "model": "El día de mi cumpleaños abrí la puerta y allí estaba mi hermana, que vive en Chile. Fue una sorpresa enorme. Me emocioné tanto que empecé a llorar de alegría.",
+  "modelDe": "An meinem Geburtstag machte ich die Tür auf, und da stand meine Schwester, die in Chile lebt. Es war eine riesige Überraschung. Ich war so gerührt, dass ich vor Freude anfing zu weinen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "emociones-001",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sentimiento",
+   "mark": "el",
+   "de": "das Gefühl",
+   "hint": "Seelisch. Körperlich oder als Ahnung: la sensación",
+   "forms": null,
+   "example": {
+    "es": "No quiero herir sus sentimientos.",
+    "de": "Ich will seine Gefühle nicht verletzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-002",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la alegría",
+   "mark": "la",
+   "de": "die Freude",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lloraba de alegría.",
+    "de": "Sie weinte vor Freude."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-003",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tristeza",
+   "mark": "la",
+   "de": "die Traurigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sentí una gran tristeza.",
+    "de": "Ich spürte eine große Traurigkeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-004",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el miedo",
+   "mark": "el",
+   "de": "die Angst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me da miedo volar.",
+    "de": "Fliegen macht mir Angst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-005",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rabia",
+   "mark": "la",
+   "de": "die Wut",
+   "hint": "Heißt auch: die Tollwut",
+   "forms": null,
+   "example": {
+    "es": "Me da rabia perder el tiempo.",
+    "de": "Es macht mich wütend, Zeit zu verlieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-006",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vergüenza",
+   "mark": "la",
+   "de": "die Scham",
+   "hint": "Mir ist es peinlich: me da vergüenza",
+   "forms": null,
+   "example": {
+    "es": "Me da vergüenza cantar en público.",
+    "de": "Es ist mir peinlich, öffentlich zu singen."
+   },
+   "region": "In Lateinamerika oft: *la pena*",
+   "checked": true
+  },
+  {
+   "id": "emociones-007",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sorpresa",
+   "mark": "la",
+   "de": "die Überraschung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una sorpresa para ti.",
+    "de": "Ich habe eine Überraschung für dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-008",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la envidia",
+   "mark": "la",
+   "de": "der Neid",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Qué envidia me das!",
+    "de": "Da werde ich ganz neidisch auf dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-009",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "los celos",
+   "mark": "los",
+   "de": "die Eifersucht",
+   "hint": "Immer Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "Tiene celos de su hermano pequeño.",
+    "de": "Er ist eifersüchtig auf seinen kleinen Bruder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-010",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el orgullo",
+   "mark": "el",
+   "de": "der Stolz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Habla de su hija con orgullo.",
+    "de": "Er spricht mit Stolz von seiner Tochter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-011",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "adj",
+   "es": "orgulloso",
+   "mark": "o",
+   "de": "stolz",
+   "hint": "Stolz auf: orgulloso de",
+   "forms": null,
+   "example": {
+    "es": "Estoy orgulloso de ti.",
+    "de": "Ich bin stolz auf dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-012",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "adj",
+   "es": "decepcionado",
+   "mark": "o",
+   "de": "enttäuscht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy decepcionada con el resultado.",
+    "de": "Ich bin vom Ergebnis enttäuscht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-013",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "adj",
+   "es": "sorprendido",
+   "mark": "o",
+   "de": "überrascht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se quedó muy sorprendido.",
+    "de": "Er war sehr überrascht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-014",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "adj",
+   "es": "emocionado",
+   "mark": "o",
+   "de": "gerührt, aufgeregt",
+   "hint": "Aufgeregt vor Freude. Nervös: nervioso",
+   "forms": null,
+   "example": {
+    "es": "Estoy muy emocionada con el viaje.",
+    "de": "Ich bin wegen der Reise sehr aufgeregt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-015",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "emocionarse",
+   "mark": "arse",
+   "de": "gerührt sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me emocioné al ver la foto.",
+    "de": "Ich war gerührt, als ich das Foto sah."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-016",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "alegrarse",
+   "mark": "arse",
+   "de": "sich freuen",
+   "hint": "Über etwas: alegrarse de",
+   "forms": null,
+   "example": {
+    "es": "Me alegro mucho de verte.",
+    "de": "Ich freue mich sehr, dich zu sehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-017",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "preocuparse",
+   "mark": "arse",
+   "de": "sich Sorgen machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No te preocupes por mí.",
+    "de": "Mach dir keine Sorgen um mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-018",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "asustarse",
+   "mark": "arse",
+   "de": "sich erschrecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me asusté con el ruido.",
+    "de": "Ich erschrak wegen des Lärms."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-019",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "llorar",
+   "mark": "ar",
+   "de": "weinen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bebé ha llorado toda la noche.",
+    "de": "Das Baby hat die ganze Nacht geweint."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "emociones-020",
+   "pack": "emociones",
+   "level": "B1",
+   "type": "verb",
+   "es": "reírse",
+   "mark": "írse",
+   "de": "lachen",
+   "hint": "Lachen über: reírse de. Unregelmäßig: me río",
+   "forms": null,
+   "example": {
+    "es": "Nos reímos mucho con esa película.",
+    "de": "Wir haben bei dem Film viel gelacht."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

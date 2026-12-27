@@ -1,0 +1,462 @@
+{
+ "id": "b2-09",
+ "level": "B2",
+ "n": 9,
+ "title": "Konnektoren und Textaufbau",
+ "short": "Konnektoren",
+ "rule": [
+  "Konnektoren zeigen, wie deine Gedanken zusammenhängen. Mit ihnen wird aus einzelnen Sätzen ein Text.",
+  "Ordnen: *en primer lugar* erstens, *además* außerdem, *por un lado … por otro lado* einerseits … andererseits, *por último* zuletzt.",
+  "Grund: *porque* steht in der Mitte, *como* (da, weil) am Satzanfang: *Como llovía, nos quedamos en casa*. Vor einem Substantiv: *debido a, a causa de*.",
+  "Folge: *por eso, por lo tanto, así que, de modo que* heißen „deshalb, also“. In dieser Bedeutung stehen sie mit Indikativ. Mit Subjuntivo heißt *de modo que* „so, dass“ und nennt eine Absicht: *Habla de modo que te entiendan*.",
+  "Gegensatz: *sin embargo* jedoch, *en cambio* dagegen, *mientras que* während. *Sino* heißt „sondern“ und steht nach einer Verneinung: *No es médico, sino enfermero*. Vor einem gebeugten Verb heißt es *sino que*: *No gritó, sino que se fue*. Vor einem Infinitiv bleibt es bei *sino*: *No quiero dormir, sino comer*.",
+  "Schluss: *en resumen* kurz gesagt, *en conclusión* als Fazit, *es decir* das heißt, *o sea* also, im Gespräch."
+ ],
+ "hero": {
+  "es": "No quiero ir en coche, [sino] en tren.",
+  "de": "Ich will nicht mit dem Auto fahren, sondern mit dem Zug."
+ },
+ "tables": [
+  {
+   "title": "Funktion und Wort",
+   "head": [
+    "Funktion",
+    "Mündlich",
+    "Schriftlich"
+   ],
+   "rows": [
+    [
+     "Folge",
+     "*así que*",
+     "*por lo tanto*"
+    ],
+    [
+     "Gegensatz",
+     "*pero*",
+     "*sin embargo*"
+    ],
+    [
+     "Grund",
+     "*porque, como*",
+     "*debido a*"
+    ],
+    [
+     "Ergänzung",
+     "*y también*",
+     "*además*"
+    ],
+    [
+     "Schluss",
+     "*o sea*",
+     "*en conclusión*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach einer Verneinung heißt „sondern“ *sino*, nicht *pero*.",
+  "wrong": "No es español, pero argentino.",
+  "right": "No es español, [sino] argentino."
+ },
+ "examples": [
+  {
+   "es": "[Como] no contestabas, me fui.",
+   "de": "Da du nicht geantwortet hast, bin ich gegangen."
+  },
+  {
+   "es": "El tren llevaba retraso, [así que] llegamos tarde.",
+   "de": "Der Zug hatte Verspätung, also kamen wir zu spät."
+  },
+  {
+   "es": "Es barato y, [además], está cerca.",
+   "de": "Es ist billig und außerdem in der Nähe."
+  },
+  {
+   "es": "Mi hermana es muy ordenada. Yo, [en cambio], soy un desastre.",
+   "de": "Meine Schwester ist sehr ordentlich. Ich dagegen bin eine Katastrophe."
+  },
+  {
+   "es": "No solo canta, [sino que] también compone.",
+   "de": "Sie singt nicht nur, sondern komponiert auch."
+  },
+  {
+   "es": "Cerraron el parque [debido a] la tormenta.",
+   "de": "Der Park wurde wegen des Sturms geschlossen."
+  },
+  {
+   "es": "Llega el lunes, [es decir], pasado mañana.",
+   "de": "Er kommt am Montag, das heißt übermorgen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-09-01",
+   "t": "choice",
+   "q": "___ estaba cansado, me acosté temprano.",
+   "de": "Da ich müde war, ging ich früh ins Bett.",
+   "options": [
+    "Como",
+    "Porque",
+    "Por eso"
+   ],
+   "answer": 0,
+   "why": "Am Satzanfang steht für „da“ *como*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-02",
+   "t": "choice",
+   "q": "No bebo café, ___ té.",
+   "de": "Ich trinke keinen Kaffee, sondern Tee.",
+   "options": [
+    "sino",
+    "pero",
+    "sin embargo"
+   ],
+   "answer": 0,
+   "why": "Nach einer Verneinung heißt „sondern“ *sino*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-03",
+   "t": "choice",
+   "q": "Se me olvidó el paraguas, ___ me mojé.",
+   "de": "Ich vergaß den Schirm, also wurde ich nass.",
+   "options": [
+    "así que",
+    "porque",
+    "sino que"
+   ],
+   "answer": 0,
+   "why": "Eine Folge beginnt mit *así que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-04",
+   "t": "choice",
+   "q": "El vuelo se canceló ___ mal tiempo.",
+   "de": "Der Flug wurde wegen des schlechten Wetters gestrichen.",
+   "options": [
+    "debido al",
+    "porque",
+    "como el"
+   ],
+   "answer": 0,
+   "why": "Vor einem Substantiv steht *debido a*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-05",
+   "t": "choice",
+   "q": "A Juan le gusta el campo. A su mujer, ___, le encanta la ciudad.",
+   "de": "Juan mag das Land. Seine Frau dagegen liebt die Stadt.",
+   "options": [
+    "en cambio",
+    "además",
+    "por lo tanto"
+   ],
+   "answer": 0,
+   "why": "Ein Gegensatz zwischen zwei Personen: *en cambio*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-06",
+   "t": "choice",
+   "q": "No gritó, ___ se fue en silencio.",
+   "de": "Er schrie nicht, sondern ging schweigend weg.",
+   "options": [
+    "sino que",
+    "sino",
+    "pero que"
+   ],
+   "answer": 0,
+   "why": "Vor einem gebeugten Verb steht *sino que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-07",
+   "t": "gap",
+   "q": "___ un lado, me apetece ir; por otro, estoy muy cansada.",
+   "de": "Einerseits habe ich Lust hinzugehen, andererseits bin ich sehr müde.",
+   "answers": [
+    "por"
+   ],
+   "why": "Das Paar heißt *por un lado … por otro (lado)*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-08",
+   "t": "gap",
+   "q": "No solo es guapo, sino que ___ es simpático. (auch)",
+   "de": "Er sieht nicht nur gut aus, sondern ist auch nett.",
+   "answers": [
+    "también",
+    "además"
+   ],
+   "why": "Das Paar heißt *no solo … sino que también*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-09",
+   "t": "gap",
+   "q": "Se casan el día 30, es ___, el sábado que viene.",
+   "de": "Sie heiraten am 30., das heißt nächsten Samstag.",
+   "answers": [
+    "decir"
+   ],
+   "why": "„Das heißt“ heißt *es decir*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-10",
+   "t": "gap",
+   "q": "En primer ___, quiero dar las gracias a todos.",
+   "de": "Zuerst möchte ich allen danken.",
+   "answers": [
+    "lugar"
+   ],
+   "why": "„Erstens“ heißt *en primer lugar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-11",
+   "t": "gap",
+   "q": "La carretera está cortada. Por lo ___, hay que dar la vuelta.",
+   "de": "Die Straße ist gesperrt. Deshalb muss man umkehren.",
+   "answers": [
+    "tanto"
+   ],
+   "why": "„Deshalb“ heißt hier *por lo tanto*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-12",
+   "t": "gap",
+   "q": "Yo cocino, mientras ___ él pone la mesa.",
+   "de": "Ich koche, während er den Tisch deckt.",
+   "answers": [
+    "que"
+   ],
+   "why": "Ein Gegensatz mit „während“ heißt *mientras que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-13",
+   "t": "order",
+   "de": "Da es spät war, nahmen wir ein Taxi.",
+   "answers": [
+    "Como era tarde, tomamos un taxi."
+   ],
+   "extra": [
+    "debido"
+   ],
+   "why": "Am Satzanfang steht für „da“ *como*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-14",
+   "t": "order",
+   "de": "Er ist nicht mein Bruder, sondern mein Cousin.",
+   "answers": [
+    "No es mi hermano, sino mi primo."
+   ],
+   "extra": [
+    "pero"
+   ],
+   "why": "Nach einer Verneinung heißt „sondern“ *sino*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-15",
+   "t": "order",
+   "de": "Es regnete, also blieben wir zu Hause.",
+   "answers": [
+    "Llovía, así que nos quedamos en casa."
+   ],
+   "extra": [
+    "sino"
+   ],
+   "why": "Eine Folge beginnt mit *así que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-16",
+   "t": "order",
+   "de": "Die Wohnung ist klein, aber sehr hell.",
+   "answers": [
+    "El piso es pequeño, pero muy luminoso."
+   ],
+   "extra": [
+    "sino"
+   ],
+   "why": "Ohne Verneinung heißt es *pero*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-17",
+   "t": "order",
+   "de": "Kurz gesagt, es war ein gutes Jahr.",
+   "answers": [
+    "En resumen, fue un buen año.",
+    "Fue un buen año, en resumen.",
+    "Fue, en resumen, un buen año."
+   ],
+   "extra": [
+    "así"
+   ],
+   "why": "„Kurz gesagt“ heißt *en resumen*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-18",
+   "t": "translate",
+   "de": "Ich will nicht schlafen, sondern essen.",
+   "answers": [
+    "No quiero dormir, sino comer.",
+    "Yo no quiero dormir, sino comer."
+   ],
+   "why": "Nach einer Verneinung heißt „sondern“ *sino*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-19",
+   "t": "translate",
+   "de": "Da ich kein Geld hatte, blieb ich zu Hause.",
+   "answers": [
+    "Como no tenía dinero, me quedé en casa.",
+    "Como yo no tenía dinero, me quedé en casa.",
+    "Me quedé en casa porque no tenía dinero.",
+    "Ya que no tenía dinero, me quedé en casa.",
+    "Puesto que no tenía dinero, me quedé en casa.",
+    "Dado que no tenía dinero, me quedé en casa.",
+    "Yo me quedé en casa porque no tenía dinero."
+   ],
+   "why": "Am Satzanfang steht für „da“ *como*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-20",
+   "t": "translate",
+   "de": "Das Hotel ist schön und außerdem billig.",
+   "answers": [
+    "El hotel es bonito y, además, barato.",
+    "El hotel es bonito y, además, es barato.",
+    "El hotel es precioso y, además, barato.",
+    "El hotel es precioso y, además, es barato.",
+    "El hotel está bien y además es barato.",
+    "El hotel es bonito y, además, económico.",
+    "El hotel es bonito y, además, es económico."
+   ],
+   "why": "„Außerdem“ heißt *además*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-21",
+   "t": "translate",
+   "de": "Sie ist krank, deshalb kommt sie nicht.",
+   "answers": [
+    "Está enferma, por eso no viene.",
+    "Ella está enferma, por eso no viene.",
+    "Está enferma, por eso no vendrá.",
+    "Ella está enferma, por eso no vendrá.",
+    "Está enferma, así que no viene.",
+    "Ella está enferma, así que no viene.",
+    "Está enferma, así que no vendrá.",
+    "Ella está enferma, así que no vendrá.",
+    "Está enferma, por lo tanto no viene.",
+    "Ella está enferma, por lo tanto no viene.",
+    "Está enferma, por lo tanto no vendrá.",
+    "Ella está enferma, por lo tanto no vendrá.",
+    "Está mala, por eso no viene.",
+    "Ella está mala, por eso no viene.",
+    "Está mala, por eso no vendrá.",
+    "Ella está mala, por eso no vendrá.",
+    "Está mala, así que no viene.",
+    "Ella está mala, así que no viene.",
+    "Está mala, así que no vendrá.",
+    "Ella está mala, así que no vendrá.",
+    "Está mala, por lo tanto no viene.",
+    "Ella está mala, por lo tanto no viene.",
+    "Está mala, por lo tanto no vendrá.",
+    "Ella está mala, por lo tanto no vendrá.",
+    "Está enferma y por eso no viene.",
+    "Ella está enferma y por eso no viene.",
+    "Está enferma y por eso no vendrá.",
+    "Ella está enferma y por eso no vendrá.",
+    "Está mala y por eso no viene.",
+    "Ella está mala y por eso no viene.",
+    "Está mala y por eso no vendrá.",
+    "Ella está mala y por eso no vendrá.",
+    "Está enferma, por eso no va a venir.",
+    "Está enferma, así que no va a venir.",
+    "Está enferma, por tanto no viene.",
+    "Está enferma, por tanto no vendrá.",
+    "Está enferma y por lo tanto no viene.",
+    "Está enferma, de modo que no viene."
+   ],
+   "why": "Eine Folge beginnt mit *por eso* oder *así que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-09-22",
+   "t": "translate",
+   "de": "Wegen des Sturms gab es keinen Strom.",
+   "answers": [
+    "Debido a la tormenta, no había luz.",
+    "Debido a la tormenta, no había electricidad.",
+    "Debido a la tormenta, no hubo luz.",
+    "Debido a la tormenta, no hubo electricidad.",
+    "A causa de la tormenta, no había luz.",
+    "A causa de la tormenta, no había electricidad.",
+    "A causa de la tormenta, no hubo luz.",
+    "A causa de la tormenta, no hubo electricidad.",
+    "Por la tormenta, no había luz.",
+    "Por la tormenta, no había electricidad.",
+    "Por la tormenta, no hubo luz.",
+    "Por la tormenta, no hubo electricidad.",
+    "No había luz debido a la tormenta.",
+    "No había luz a causa de la tormenta.",
+    "No había luz por la tormenta.",
+    "No había electricidad debido a la tormenta.",
+    "No había electricidad a causa de la tormenta.",
+    "No había electricidad por la tormenta.",
+    "No hubo luz debido a la tormenta.",
+    "No hubo luz a causa de la tormenta.",
+    "No hubo luz por la tormenta.",
+    "No hubo electricidad debido a la tormenta.",
+    "No hubo electricidad a causa de la tormenta.",
+    "No hubo electricidad por la tormenta.",
+    "Por culpa de la tormenta, no había luz.",
+    "No había luz por culpa de la tormenta.",
+    "Por culpa de la tormenta, no hubo luz.",
+    "Debido al temporal, no había luz.",
+    "A causa del temporal, no había luz.",
+    "Debido a la tormenta, no había corriente."
+   ],
+   "why": "Vor einem Substantiv steht *debido a* oder *a causa de*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Nos quedamos en casa porque llovía.",
+   "task": "Beginne mit: Como …",
+   "to": "Como llovía, nos quedamos en casa."
+  },
+  {
+   "from": "Habla francés y también habla ruso.",
+   "task": "Sag es mit no solo … sino que también.",
+   "to": "No solo habla francés, sino que también habla ruso."
+  }
+ ],
+ "speak": {
+  "pattern": "En primer lugar, … Además, … Sin embargo, … En resumen, …",
+  "de": "Soll man in der Stadt aufs Auto verzichten? Halte eine kurze Rede mit klarem Aufbau.",
+  "examples": [
+   "En primer lugar, el aire sería más limpio. Además, habría menos ruido. Sin embargo, no todos pueden ir en bici. En resumen, hace falta un buen transporte público.",
+   "En primer lugar, los coches ocupan mucho espacio. Además, aparcar es muy caro. Sin embargo, algunas personas necesitan el coche para trabajar. En resumen, estoy a favor, pero con excepciones.",
+   "En primer lugar, yo no podría vivir sin coche. Además, el autobús pasa solo cada hora. Sin embargo, entiendo el problema. En resumen, cada barrio necesita su solución."
+  ]
+ },
+ "checked": true
+}

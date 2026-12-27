@@ -1,0 +1,362 @@
+{
+ "id": "averias",
+ "title": "Technik im Haus",
+ "topic": "Alltag und Zuhause",
+ "level": "B1",
+ "order": 12,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué se ha estropeado últimamente en tu casa?",
+  "de": "Erzähl von einer Panne zu Hause und wie du sie gelöst hast.",
+  "words": [
+   "estropearse",
+   "la herramienta",
+   "reparar"
+  ],
+  "model": "El mes pasado se estropeó la lavadora con toda la ropa dentro. Busqué un vídeo en internet, cogí las herramientas y conseguí abrirla. Al final tuve que llamar a un técnico.",
+  "modelDe": "Letzten Monat ging die Waschmaschine kaputt, mit der ganzen Wäsche drin. Ich suchte ein Video im Internet, nahm das Werkzeug und schaffte es, sie zu öffnen. Am Ende musste ich einen Techniker rufen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "averias-001",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "estropearse",
+   "mark": "arse",
+   "de": "kaputtgehen",
+   "hint": "Bei Geräten. Zerbrechen: romperse",
+   "forms": null,
+   "example": {
+    "es": "Se ha estropeado la nevera.",
+    "de": "Der Kühlschrank ist kaputtgegangen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-002",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "reparar",
+   "mark": "ar",
+   "de": "reparieren",
+   "hint": "Auch: arreglar",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana repara bicicletas.",
+    "de": "Meine Schwester repariert Fahrräder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-003",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la herramienta",
+   "mark": "la",
+   "de": "das Werkzeug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tengo las herramientas necesarias.",
+    "de": "Ich habe nicht das nötige Werkzeug."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-004",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el martillo",
+   "mark": "el",
+   "de": "der Hammer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me pasas el martillo?",
+    "de": "Gibst du mir den Hammer?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-005",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el clavo",
+   "mark": "el",
+   "de": "der Nagel",
+   "hint": "Am Finger: la uña",
+   "forms": null,
+   "example": {
+    "es": "Necesito un clavo para el cuadro.",
+    "de": "Ich brauche einen Nagel für das Bild."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-006",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tornillo",
+   "mark": "el",
+   "de": "die Schraube",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta un tornillo.",
+    "de": "Es fehlt eine Schraube."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-007",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el destornillador",
+   "mark": "el",
+   "de": "der Schraubenzieher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El destornillador está en la caja.",
+    "de": "Der Schraubenzieher ist im Kasten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-008",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el taladro",
+   "mark": "el",
+   "de": "die Bohrmaschine",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El vecino usa el taladro los domingos.",
+    "de": "Der Nachbar benutzt sonntags die Bohrmaschine."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-009",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la escalera de mano",
+   "mark": "la",
+   "de": "die Leiter",
+   "hint": "Kurz auch: la escalera",
+   "forms": null,
+   "example": {
+    "es": "Necesito una escalera de mano para pintar.",
+    "de": "Ich brauche eine Leiter zum Streichen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-010",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la bombilla",
+   "mark": "la",
+   "de": "die Glühbirne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que cambiar la bombilla.",
+    "de": "Man muss die Glühbirne wechseln."
+   },
+   "region": "In Lateinamerika je nach Land: *el foco*, *la bombita*",
+   "checked": true
+  },
+  {
+   "id": "averias-011",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el interruptor",
+   "mark": "el",
+   "de": "der Lichtschalter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El interruptor está detrás de la puerta.",
+    "de": "Der Lichtschalter ist hinter der Tür."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-012",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cable",
+   "mark": "el",
+   "de": "das Kabel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cable es demasiado corto.",
+    "de": "Das Kabel ist zu kurz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-013",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la electricidad",
+   "mark": "la",
+   "de": "der Strom, die Elektrizität",
+   "hint": "Im Alltag oft: la luz",
+   "forms": null,
+   "example": {
+    "es": "Se ha cortado la electricidad.",
+    "de": "Der Strom ist ausgefallen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-014",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "el grifo",
+   "mark": "el",
+   "de": "der Wasserhahn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cierra bien el grifo.",
+    "de": "Dreh den Wasserhahn richtig zu."
+   },
+   "region": "In Lateinamerika je nach Land: *la llave*, *la canilla*",
+   "checked": true
+  },
+  {
+   "id": "averias-015",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pintura",
+   "mark": "la",
+   "de": "die Farbe zum Streichen, die Malerei",
+   "hint": "Farbton: el color",
+   "forms": null,
+   "example": {
+    "es": "La pintura todavía está fresca.",
+    "de": "Die Farbe ist noch frisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-016",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "pintar",
+   "mark": "ar",
+   "de": "streichen, malen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pintamos la cocina de amarillo.",
+    "de": "Wir strichen die Küche gelb."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-017",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "colocar",
+   "mark": "ar",
+   "de": "hinstellen, anbringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Coloca la lámpara encima de la mesa.",
+    "de": "Stell die Lampe auf den Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-018",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "pegar",
+   "mark": "ar",
+   "de": "kleben, schlagen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He pegado la taza rota.",
+    "de": "Ich habe die kaputte Tasse geklebt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-019",
+   "pack": "averias",
+   "level": "B1",
+   "type": "verb",
+   "es": "atascarse",
+   "mark": "arse",
+   "de": "verstopfen, stecken bleiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se ha atascado el lavabo.",
+    "de": "Das Waschbecken ist verstopft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "averias-020",
+   "pack": "averias",
+   "level": "B1",
+   "type": "noun",
+   "es": "la reforma",
+   "mark": "la",
+   "de": "die Renovierung, die Reform",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La reforma del baño costó mucho.",
+    "de": "Die Badrenovierung war teuer."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

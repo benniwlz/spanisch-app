@@ -1,0 +1,392 @@
+{
+ "id": "b1-09",
+ "level": "B1",
+ "n": 9,
+ "title": "Verneinter Imperativ und Stellung der Pronomen",
+ "short": "No lo hagas",
+ "rule": [
+  "„Tu das nicht“ heißt im Spanischen immer *no* mit Subjuntivo: *no hables*, *no comas*, *no vayas*. Bei *tú* ist die bejahte Form eine andere: *habla*, aber *no hables*.",
+  "Für *vosotros*: *hablad*, aber *no habléis*. Für *usted* und *ustedes* ist die Form in beiden Fällen gleich: *hable*, *no hable*.",
+  "Pronomen hängen bei der bejahten Aufforderung hinten an: *Dímelo*, *Siéntate*. Bei der verneinten stehen sie davor und getrennt: *No me lo digas*, *No te sientes*.",
+  "Beim Anhängen bleibt die Betonung, wo sie war. Deshalb kommt oft ein Akzent dazu: *compra* wird *cómpralo*.",
+  "Zwei Pronomen: erst die Person, dann die Sache. Aus *le* und *les* wird vor *lo, la, los, las* immer *se*: *Dáselo*, *No se lo des*."
+ ],
+ "hero": {
+  "es": "Dí[melo] ahora, no [me lo] digas mañana.",
+  "de": "Sag es mir jetzt, sag es mir nicht morgen."
+ },
+ "tables": [
+  {
+   "title": "Ja und nein",
+   "head": [
+    "Person",
+    "ja",
+    "nein"
+   ],
+   "rows": [
+    [
+     "tú",
+     "*habl[a]*",
+     "*no habl[es]*"
+    ],
+    [
+     "vosotros",
+     "*habl[ad]*",
+     "*no habl[éis]*"
+    ],
+    [
+     "usted",
+     "*habl[e]*",
+     "*no habl[e]*"
+    ],
+    [
+     "tú (comer)",
+     "*com[e]*",
+     "*no com[as]*"
+    ],
+    [
+     "tú (ir)",
+     "*v[e]*",
+     "*no v[ayas]*"
+    ],
+    [
+     "tú (hacer)",
+     "*h[az]*",
+     "*no h[agas]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Bei *tú* und *vosotros* lässt sich die bejahte Form nicht einfach verneinen.",
+  "wrong": "No habla tan alto, por favor.",
+  "right": "No habl[es] tan alto, por favor."
+ },
+ "examples": [
+  {
+   "es": "No te preocup[es].",
+   "de": "Mach dir keine Sorgen."
+  },
+  {
+   "es": "No me lo cuent[es], todavía no he visto la película.",
+   "de": "Erzähl es mir nicht, ich habe den Film noch nicht gesehen."
+  },
+  {
+   "es": "Niños, no corr[áis] en casa.",
+   "de": "Kinder, rennt nicht im Haus."
+  },
+  {
+   "es": "No toqu[e] eso, por favor.",
+   "de": "Fassen Sie das bitte nicht an."
+  },
+  {
+   "es": "Pónte[lo], hace frío.",
+   "de": "Zieh ihn an, es ist kalt."
+  },
+  {
+   "es": "No se lo dig[as] a nadie.",
+   "de": "Sag es niemandem."
+  },
+  {
+   "es": "No abr[as] la ventana.",
+   "de": "Mach das Fenster nicht auf."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-09-01",
+   "t": "choice",
+   "q": "No ___ la puerta. (tú)",
+   "de": "Mach die Tür nicht zu.",
+   "options": [
+    "cierres",
+    "cierras",
+    "cierra"
+   ],
+   "answer": 0,
+   "why": "Verneint heißt immer *no* mit Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-02",
+   "t": "choice",
+   "q": "Wie heißt das Gegenteil von *Dímelo*?",
+   "options": [
+    "No me lo digas",
+    "No dímelo",
+    "No me lo di"
+   ],
+   "answer": 0,
+   "why": "Verneint stehen die Pronomen davor.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-03",
+   "t": "choice",
+   "q": "Chicos, no ___ tan tarde.",
+   "de": "Leute, kommt nicht so spät.",
+   "options": [
+    "vengáis",
+    "venid",
+    "venís"
+   ],
+   "answer": 0,
+   "why": "Verneinte Form für *vosotros*: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-04",
+   "t": "choice",
+   "q": "La sopa está fría. ___, por favor. (tú)",
+   "de": "Die Suppe ist kalt. Mach sie bitte warm.",
+   "options": [
+    "Caliéntala",
+    "La calienta",
+    "Calienta la"
+   ],
+   "answer": 0,
+   "why": "Bejaht hängt das Pronomen hinten an.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-05",
+   "t": "choice",
+   "q": "¿El regalo? No ___ todavía a Marta. (dar, tú)",
+   "de": "Das Geschenk? Gib es Marta noch nicht.",
+   "options": [
+    "se lo des",
+    "le lo des",
+    "des se lo"
+   ],
+   "answer": 0,
+   "why": "Aus *le* wird vor *lo* immer *se*.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-06",
+   "t": "choice",
+   "q": "Señora, no ___ aquí, por favor.",
+   "de": "Bitte rauchen Sie hier nicht.",
+   "options": [
+    "fume",
+    "fuma",
+    "fumes"
+   ],
+   "answer": 0,
+   "why": "Die Form für *usted* endet hier auf e.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-07",
+   "t": "gap",
+   "q": "No ___ miedo. (tener, tú)",
+   "de": "Hab keine Angst.",
+   "answers": [
+    "tengas"
+   ],
+   "why": "Verneint heißt immer *no* mit Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-08",
+   "t": "gap",
+   "q": "No ___ tonterías. (decir, vosotros)",
+   "de": "Redet keinen Unsinn.",
+   "answers": [
+    "digáis"
+   ],
+   "why": "Verneinte Form für *vosotros*: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-09",
+   "t": "gap",
+   "q": "No ___ tarde. (llegar, tú)",
+   "de": "Komm nicht zu spät.",
+   "answers": [
+    "llegues"
+   ],
+   "why": "Vor e wird g zu gu.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-10",
+   "t": "gap",
+   "q": "No ___ a la playa hoy, hay medusas. (ir, tú)",
+   "de": "Geh heute nicht an den Strand, es gibt Quallen.",
+   "answers": [
+    "vayas"
+   ],
+   "why": "*ir* bildet *no vayas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-11",
+   "t": "gap",
+   "q": "No te ___ tan pronto. (levantar)",
+   "de": "Steh nicht so früh auf.",
+   "answers": [
+    "levantes"
+   ],
+   "why": "Verben auf *-ar* bekommen e.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-12",
+   "t": "gap",
+   "q": "No me ___ más. (esperar, usted)",
+   "de": "Warten Sie nicht länger auf mich.",
+   "answers": [
+    "espere"
+   ],
+   "why": "Die Form für *usted* endet hier auf e.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-13",
+   "t": "order",
+   "de": "Sag es mir nicht.",
+   "answers": [
+    "No me lo digas."
+   ],
+   "extra": [
+    "di"
+   ],
+   "why": "Verneint stehen die Pronomen davor.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-14",
+   "t": "order",
+   "de": "Kauf ihr das Kleid nicht.",
+   "answers": [
+    "No le compres el vestido."
+   ],
+   "extra": [
+    "compra"
+   ],
+   "why": "Verneint heißt *no* mit Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-15",
+   "t": "order",
+   "de": "Setzt euch nicht hierher.",
+   "answers": [
+    "No os sentéis aquí.",
+    "Aquí no os sentéis."
+   ],
+   "extra": [
+    "sentaos"
+   ],
+   "why": "Verneint steht *os* davor.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-16",
+   "t": "order",
+   "de": "Vergiss deine Schlüssel nicht.",
+   "answers": [
+    "No olvides tus llaves."
+   ],
+   "extra": [
+    "olvidas"
+   ],
+   "why": "Verneint heißt *no* mit Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-17",
+   "t": "order",
+   "de": "Gib es ihm morgen nicht.",
+   "answers": [
+    "No se lo des mañana.",
+    "Mañana no se lo des."
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "Aus *le* wird vor *lo* immer *se*.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-18",
+   "t": "translate",
+   "de": "Mach das nicht. (zu einem Freund)",
+   "answers": [
+    "No hagas eso.",
+    "No hagas esto.",
+    "No lo hagas.",
+    "Eso no lo hagas.",
+    "Esto no lo hagas."
+   ],
+   "why": "*hacer* bildet *no hagas*.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-19",
+   "t": "translate",
+   "de": "Kauf es mir. (das Buch, zu einer Freundin)",
+   "answers": [
+    "Cómpramelo."
+   ],
+   "why": "Bejaht hängen beide Pronomen hinten an.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-20",
+   "t": "translate",
+   "de": "Kauf es mir nicht. (das Buch, zu einer Freundin)",
+   "answers": [
+    "No me lo compres."
+   ],
+   "why": "Verneint stehen beide Pronomen davor.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-21",
+   "t": "translate",
+   "de": "Kommt nicht morgen. (zu Freunden)",
+   "answers": [
+    "No vengáis mañana.",
+    "Mañana no vengáis."
+   ],
+   "why": "Verneinte Form für *vosotros*: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-09-22",
+   "t": "translate",
+   "de": "Machen Sie sich keine Sorgen. (zu einer Person)",
+   "answers": [
+    "No se preocupe.",
+    "No se preocupe usted.",
+    "Usted no se preocupe."
+   ],
+   "why": "Die Form für *usted* endet hier auf e.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Ciérrala.",
+   "task": "Verneine es.",
+   "to": "No la cierres."
+  },
+  {
+   "from": "No me los traigas.",
+   "task": "Sag es bejaht.",
+   "to": "Tráemelos."
+  }
+ ],
+ "speak": {
+  "pattern": "No … y no … Mejor …",
+  "de": "Ein Freund will bei Hitze eine lange Wanderung machen. Sag ihm, was er lassen und was er besser tun soll.",
+  "examples": [
+   "No salgas a mediodía y no vayas solo. Mejor empieza temprano y lleva mucha agua.",
+   "No te olvides del sombrero y no bebas alcohol. Mejor descansa a la sombra.",
+   "No lleves tantas cosas y no camines tan rápido. Mejor espera a la tarde."
+  ]
+ },
+ "checked": true
+}

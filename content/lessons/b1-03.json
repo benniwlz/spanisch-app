@@ -6,8 +6,8 @@
  "short": "Pluscuamperfecto",
  "rule": [
   "Das Pluscuamperfecto nennt, was vor einem anderen Moment der Vergangenheit schon passiert war: *Cuando llegué, el tren ya había salido*.",
-  "Du bildest es mit dem Imperfecto von *haber* und dem Partizip: *había comido*, ich hatte gegessen. Das Partizip ändert sich nie.",
-  "Es entspricht dem deutschen Plusquamperfekt. Auch hier ist *haber* immer das Hilfsverb: *Había ido* heißt „Ich war gegangen“.",
+  "Du bildest es mit dem Imperfecto von *haber* und dem Partizip: *había comido*, ich hatte gegessen. Nach *haber* ändert sich das Partizip nie.",
+  "Es entspricht dem deutschen Plusquamperfekt. Aber auch wo im Deutschen „war“ steht, ist *haber* das Hilfsverb: *Había llegado* heißt „Ich war angekommen“.",
   "Typische Begleiter sind *ya*, *todavía no*, *nunca*, *antes* und *cuando*. *Nunca había visto el mar* heißt „Ich hatte noch nie das Meer gesehen“.",
   "Nichts steht zwischen *haber* und Partizip. Pronomen und *no* kommen davor: *No lo había visto*."
  ],
@@ -59,8 +59,8 @@
  ],
  "error": {
   "text": "Bei Bewegung steht im Deutschen „war“. Im Spanischen bleibt es *había*.",
-  "wrong": "Ana ya era ido a casa.",
-  "right": "Ana ya [había] ido a casa."
+  "wrong": "Ana ya se era ido a casa.",
+  "right": "Ana ya se [había] ido a casa."
  },
  "examples": [
   {
@@ -84,7 +84,7 @@
    "de": "Warst du vorher schon einmal in Lugo gewesen?"
   },
   {
-   "es": "La casa estaba vacía. Todos se habían i[do].",
+   "es": "La casa estaba vacía. Todos se habían [ido].",
    "de": "Das Haus war leer. Alle waren gegangen."
   },
   {
@@ -105,7 +105,7 @@
    ],
    "answer": 0,
    "why": "Der Film fing vor unserer Ankunft an.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-02",
@@ -119,7 +119,7 @@
    ],
    "answer": 0,
    "why": "Hilfsverb ist *haber*, das Partizip ändert sich nie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-03",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "Es geht um die Zeit vor einem vergangenen Moment.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-04",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "Pronomen stehen direkt vor *haber*, *no* davor.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-05",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "Der Schnee war vorher gefallen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-06",
@@ -172,7 +172,7 @@
     "había salido"
    ],
    "why": "Es passierte vor dem Anruf.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-07",
@@ -183,7 +183,7 @@
     "habíamos comido"
    ],
    "why": "Wir-Form von *había* und Partizip.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-08",
@@ -194,7 +194,7 @@
     "habías visto"
    ],
    "why": "*ver* hat das Partizip *visto*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-09",
@@ -205,7 +205,7 @@
     "habían encontrado"
    ],
    "why": "Das Finden war vor dem Erzählen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-10",
@@ -216,7 +216,7 @@
     "había visto"
    ],
    "why": "*ver* hat das Partizip *visto*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-11",
@@ -227,7 +227,7 @@
     "había escapado"
    ],
    "why": "Das Pronomen steht vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-12",
@@ -242,7 +242,7 @@
     "he"
    ],
    "why": "*ya* steht oft vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-13",
@@ -256,7 +256,7 @@
     "eran"
    ],
    "why": "Hilfsverb ist immer *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-14",
@@ -271,21 +271,23 @@
     "hemos"
    ],
    "why": "Das Pronomen steht vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-15",
    "t": "order",
    "de": "Als ich aufwachte, war er schon gegangen.",
    "answers": [
-    "Cuando me desperté ya se había ido.",
-    "Ya se había ido cuando me desperté."
+    "Cuando me desperté, ya se había ido.",
+    "Cuando me desperté, se había ido ya.",
+    "Ya se había ido cuando me desperté.",
+    "Se había ido ya cuando me desperté."
    ],
    "extra": [
     "era"
    ],
    "why": "Das Gehen war vor dem Aufwachen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-16",
@@ -298,7 +300,7 @@
     "dijiste"
    ],
    "why": "*decir* hat das Partizip *dicho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-17",
@@ -311,7 +313,7 @@
     "Yo había comido ya."
    ],
    "why": "Imperfecto von *haber* und Partizip.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-18",
@@ -321,14 +323,21 @@
     "Habíamos olvidado la llave.",
     "Nosotros habíamos olvidado la llave.",
     "Nosotras habíamos olvidado la llave.",
+    "Nos habíamos olvidado la llave.",
+    "Nosotros nos habíamos olvidado la llave.",
+    "Nosotras nos habíamos olvidado la llave.",
+    "Nos habíamos olvidado de la llave.",
+    "Nosotros nos habíamos olvidado de la llave.",
+    "Nosotras nos habíamos olvidado de la llave.",
+    "Nos habíamos dejado la llave.",
+    "Nosotros nos habíamos dejado la llave.",
+    "Nosotras nos habíamos dejado la llave.",
     "Se nos había olvidado la llave.",
     "A nosotros se nos había olvidado la llave.",
-    "A nosotras se nos había olvidado la llave.",
-    "Nos habíamos olvidado la llave.",
-    "Nos habíamos olvidado de la llave."
+    "A nosotras se nos había olvidado la llave."
    ],
    "why": "Imperfecto von *haber* und Partizip.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-19",
@@ -339,22 +348,30 @@
     "Él nunca había estado en España.",
     "No había estado nunca en España.",
     "Él no había estado nunca en España.",
-    "Nunca antes había estado en España."
+    "Nunca antes había estado en España.",
+    "Él nunca antes había estado en España.",
+    "Nunca había estado antes en España.",
+    "Él nunca había estado antes en España.",
+    "Nunca había estado en España antes.",
+    "Él nunca había estado en España antes.",
+    "Todavía no había estado nunca en España.",
+    "Aún no había estado nunca en España."
    ],
    "why": "*estar* hat das Partizip *estado*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-20",
    "t": "translate",
    "de": "Hattest du sie schon angerufen? (deine Mutter)",
    "answers": [
-    "¿ya la habías llamado?",
+    "¿Ya la habías llamado?",
     "¿Tú ya la habías llamado?",
-    "¿La habías llamado ya?"
+    "¿La habías llamado ya?",
+    "¿Tú la habías llamado ya?"
    ],
    "why": "Das Pronomen steht vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-03-21",
@@ -367,12 +384,12 @@
     "Ella dijo que ella había cerrado la puerta."
    ],
    "why": "Das Schließen war vor dem Sagen.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
   {
-   "from": "Llegué tarde y la tienda cerró antes.",
+   "from": "La tienda cerró a las ocho. Llegué a las ocho y media.",
    "task": "Sag es in einem Satz: Cuando llegué, …",
    "to": "Cuando llegué, la tienda ya había cerrado."
   }
@@ -386,5 +403,5 @@
    "Cuando empezó el concierto, ya había anochecido. Nunca antes había oído una voz así."
   ]
  },
- "checked": false
+ "checked": true
 }

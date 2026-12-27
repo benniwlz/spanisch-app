@@ -1,0 +1,362 @@
+{
+ "id": "empresa2",
+ "title": "In der Firma",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B1",
+ "order": 24,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es el ambiente en tu trabajo?",
+  "de": "Erzähl von Kollegen, Aufgaben und einem Projekt.",
+  "words": [
+   "el proyecto",
+   "el plazo",
+   "encargarse de"
+  ],
+  "model": "Trabajo en un departamento pequeño y el ambiente es muy bueno. Yo me encargo de los pedidos. Ahora tenemos un proyecto importante y el plazo termina en junio, así que hay bastante estrés.",
+  "modelDe": "Ich arbeite in einer kleinen Abteilung, und die Stimmung ist sehr gut. Ich kümmere mich um die Bestellungen. Zurzeit haben wir ein wichtiges Projekt, und die Frist endet im Juni, also gibt es ziemlich viel Stress."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "empresa2-001",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el departamento",
+   "mark": "el",
+   "de": "die Abteilung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja en el departamento de ventas.",
+    "de": "Sie arbeitet in der Verkaufsabteilung."
+   },
+   "region": "In Lateinamerika auch: die Wohnung",
+   "checked": false
+  },
+  {
+   "id": "empresa2-002",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el proyecto",
+   "mark": "el",
+   "de": "das Projekt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El proyecto termina en junio.",
+    "de": "Das Projekt endet im Juni."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-003",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el plazo",
+   "mark": "el",
+   "de": "die Frist, die Rate",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Faltan dos días para el plazo.",
+    "de": "Bis zur Frist sind es noch zwei Tage."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-004",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tarea",
+   "mark": "la",
+   "de": "die Aufgabe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo muchas tareas esta semana.",
+    "de": "Ich habe diese Woche viele Aufgaben."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-005",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "encargarse de",
+   "mark": "arse",
+   "de": "sich kümmern um, zuständig sein für",
+   "hint": "Schreibung: me encargué",
+   "forms": null,
+   "example": {
+    "es": "Yo me encargo de las bebidas.",
+    "de": "Ich kümmere mich um die Getränke."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-006",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ambiente",
+   "mark": "el",
+   "de": "die Stimmung, die Atmosphäre",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay buen ambiente en la oficina.",
+    "de": "Im Büro herrscht gute Stimmung."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-007",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pedido",
+   "mark": "el",
+   "de": "die Bestellung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pedido llega el jueves.",
+    "de": "Die Bestellung kommt am Donnerstag."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-008",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la entrega",
+   "mark": "la",
+   "de": "die Lieferung, die Abgabe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La entrega es gratuita.",
+    "de": "Die Lieferung ist kostenlos."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-009",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el producto",
+   "mark": "el",
+   "de": "das Produkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es nuestro producto más vendido.",
+    "de": "Das ist unser meistverkauftes Produkt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-010",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la venta",
+   "mark": "la",
+   "de": "der Verkauf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La casa está en venta.",
+    "de": "Das Haus steht zum Verkauf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-011",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el empresario",
+   "mark": "el",
+   "de": "der Unternehmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su padre es empresario.",
+    "de": "Ihr Vater ist Unternehmer."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-012",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el empleado",
+   "mark": "el",
+   "de": "der Angestellte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La empresa tiene cien empleados.",
+    "de": "Die Firma hat hundert Angestellte."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-013",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el socio",
+   "mark": "el",
+   "de": "der Geschäftspartner, das Mitglied",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi socio vive en Lisboa.",
+    "de": "Mein Geschäftspartner lebt in Lissabon."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-014",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la competencia",
+   "mark": "la",
+   "de": "die Konkurrenz, die Kompetenz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay mucha competencia en este sector.",
+    "de": "In dieser Branche gibt es viel Konkurrenz."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-015",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el beneficio",
+   "mark": "el",
+   "de": "der Gewinn, der Nutzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El beneficio ha subido un poco.",
+    "de": "Der Gewinn ist etwas gestiegen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-016",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pérdida",
+   "mark": "la",
+   "de": "der Verlust",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una pérdida de tiempo.",
+    "de": "Das ist Zeitverschwendung."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-017",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "verb",
+   "es": "negociar",
+   "mark": "ar",
+   "de": "verhandeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estamos negociando el precio.",
+    "de": "Wir verhandeln gerade über den Preis."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-018",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "verb",
+   "es": "aplazar",
+   "mark": "ar",
+   "de": "verschieben, zeitlich",
+   "hint": "Schreibung: aplacé",
+   "forms": null,
+   "example": {
+    "es": "Han aplazado la reunión.",
+    "de": "Die Besprechung wurde verschoben."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-019",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "verb",
+   "es": "entregar",
+   "mark": "ar",
+   "de": "abgeben, liefern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Entregué el informe ayer.",
+    "de": "Ich habe den Bericht gestern abgegeben."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "empresa2-020",
+   "pack": "empresa2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "hacer horas extra",
+   "mark": null,
+   "de": "Überstunden machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este mes hago muchas horas extra.",
+    "de": "Diesen Monat mache ich viele Überstunden."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

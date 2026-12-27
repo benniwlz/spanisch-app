@@ -1,0 +1,423 @@
+{
+ "id": "b2-02",
+ "level": "B2",
+ "n": 2,
+ "title": "Subjuntivo Perfecto und Pluscuamperfecto",
+ "short": "haya, hubiera",
+ "rule": [
+  "Auch im Subjuntivo gibt es zwei zusammengesetzte Zeiten. Sie zeigen, dass etwas schon abgeschlossen ist.",
+  "Perfecto: *haya* und Partizip. Es steht, wenn der Hauptsatz im Präsens oder Futur steht: *Espero que hayas dormido bien*, ich hoffe, dass du gut geschlafen hast. Bei einem abgeschlossenen Zeitpunkt wie *ayer* steht in Spanien eher der Subjuntivo Imperfecto: *Me alegro de que vinieras ayer*.",
+  "Pluscuamperfecto: *hubiera* oder *hubiese* und Partizip. Es steht, wenn der Hauptsatz in der Vergangenheit steht und die Sache noch früher war: *No sabía que hubiera llamado nadie*.",
+  "Vergleiche: *Espero que llegue bien*, ich hoffe, dass er gut ankommt (noch offen). *Espero que haya llegado bien*, ich hoffe, dass er gut angekommen ist.",
+  "*Ojalá hubiera venido* heißt: Wäre er doch gekommen. Es ist nicht passiert.",
+  "Nach *cuando* mit Blick in die Zukunft ebenso: *Cuando hayas terminado, avísame*."
+ ],
+ "hero": {
+  "es": "Me alegro de que hay[as] venido.",
+  "de": "Ich freue mich, dass du gekommen bist."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "Person",
+    "Perfecto",
+    "Pluscuamperfecto"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*hay[a] comido*",
+     "*hubie[ra] comido*"
+    ],
+    [
+     "tú",
+     "*hay[as] comido*",
+     "*hubie[ras] comido*"
+    ],
+    [
+     "él, ella, usted",
+     "*hay[a] comido*",
+     "*hubie[ra] comido*"
+    ],
+    [
+     "nosotros",
+     "*hay[amos] comido*",
+     "*hubié[ramos] comido*"
+    ],
+    [
+     "vosotros",
+     "*hay[áis] comido*",
+     "*hubie[rais] comido*"
+    ],
+    [
+     "ellos, ustedes",
+     "*hay[an] comido*",
+     "*hubie[ran] comido*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *espero que* reicht *has* nicht, es muss *hayas* heißen.",
+  "wrong": "Espero que has tenido un buen viaje.",
+  "right": "Espero que hay[as] tenido un buen viaje."
+ },
+ "examples": [
+  {
+   "es": "No creo que hay[an] llegado todavía.",
+   "de": "Ich glaube nicht, dass sie schon angekommen sind."
+  },
+  {
+   "es": "Es una pena que no hay[áis] podido venir.",
+   "de": "Schade, dass ihr nicht kommen konntet."
+  },
+  {
+   "es": "Me extraña que no hay[a] llamado.",
+   "de": "Es wundert mich, dass er nicht angerufen hat."
+  },
+  {
+   "es": "Ojalá lo hubie[ra] sabido antes.",
+   "de": "Hätte ich das doch früher gewusst."
+  },
+  {
+   "es": "Me dio pena que se hubie[ran] ido ya.",
+   "de": "Ich fand es schade, dass sie schon gegangen waren."
+  },
+  {
+   "es": "Cuando hay[amos] cenado, vemos la película.",
+   "de": "Wenn wir gegessen haben, sehen wir den Film."
+  },
+  {
+   "es": "Negó que hubie[ra] pasado nada.",
+   "de": "Er bestritt, dass etwas passiert war."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-02-01",
+   "t": "choice",
+   "q": "Espero que ___ bien esta noche. Tienes buena cara.",
+   "de": "Ich hoffe, du hast heute Nacht gut geschlafen. Du siehst gut aus.",
+   "options": [
+    "hayas dormido",
+    "has dormido",
+    "hubieras dormido"
+   ],
+   "answer": 0,
+   "why": "Der Hauptsatz steht im Präsens, die Nacht ist vorbei.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-02",
+   "t": "choice",
+   "q": "Me sorprendió que nadie me ___ nada antes.",
+   "de": "Es überraschte mich, dass mir vorher niemand etwas gesagt hatte.",
+   "options": [
+    "hubiera dicho",
+    "haya dicho",
+    "había dicho"
+   ],
+   "answer": 0,
+   "why": "Vergangener Hauptsatz, die Sache war noch früher.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-03",
+   "t": "choice",
+   "q": "Es posible que ya ___ el tren.",
+   "de": "Es ist möglich, dass der Zug schon abgefahren ist.",
+   "options": [
+    "haya salido",
+    "ha salido",
+    "hubiera salido"
+   ],
+   "answer": 0,
+   "why": "Nach *es posible que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-04",
+   "t": "choice",
+   "q": "Ojalá ___ más para el examen. Lo he suspendido.",
+   "de": "Hätte ich doch mehr für die Prüfung gelernt. Ich bin durchgefallen.",
+   "options": [
+    "hubiera estudiado",
+    "haya estudiado",
+    "estudie"
+   ],
+   "answer": 0,
+   "why": "Es ist nicht passiert: Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-05",
+   "t": "choice",
+   "q": "En cuanto ___, te llamo.",
+   "de": "Sobald ich fertig bin, rufe ich dich an.",
+   "options": [
+    "haya terminado",
+    "he terminado",
+    "habré terminado"
+   ],
+   "answer": 0,
+   "why": "Der Satz blickt in die Zukunft.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-06",
+   "t": "choice",
+   "q": "Creo que Marta ya ___.",
+   "de": "Ich glaube, dass Marta schon angekommen ist.",
+   "options": [
+    "ha llegado",
+    "haya llegado",
+    "hubiera llegado"
+   ],
+   "answer": 0,
+   "why": "Nach *creo que* steht der Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-07",
+   "t": "gap",
+   "q": "Me alegro de que vosotros ___ el piso. (encontrar, Perfecto)",
+   "de": "Ich freue mich, dass ihr die Wohnung gefunden habt.",
+   "answers": [
+    "hayáis encontrado"
+   ],
+   "why": "Gefühl im Präsens, die Sache ist abgeschlossen.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-08",
+   "t": "gap",
+   "q": "No creo que Luis ___ eso. (decir, Perfecto)",
+   "de": "Ich glaube nicht, dass Luis das gesagt hat.",
+   "answers": [
+    "haya dicho"
+   ],
+   "why": "*Decir* hat das Partizip *dicho*.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-09",
+   "t": "gap",
+   "q": "No podía creer que mi equipo ___. (perder, Subjuntivo Pluscuamperfecto)",
+   "de": "Ich konnte nicht glauben, dass meine Mannschaft verloren hatte.",
+   "answers": [
+    "hubiera perdido",
+    "hubiese perdido"
+   ],
+   "why": "Vergangener Hauptsatz, das Spiel war vorher.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-10",
+   "t": "gap",
+   "q": "Es raro que tus padres no ___. (llamar, Perfecto)",
+   "de": "Es ist seltsam, dass deine Eltern nicht angerufen haben.",
+   "answers": [
+    "hayan llamado"
+   ],
+   "why": "Eine Wertung verlangt den Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-11",
+   "t": "gap",
+   "q": "Ojalá nosotros ___ antes. (salir, Pluscuamperfecto)",
+   "de": "Wären wir doch früher losgefahren.",
+   "answers": [
+    "hubiéramos salido",
+    "hubiésemos salido"
+   ],
+   "why": "Es ist nicht passiert: Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-12",
+   "t": "gap",
+   "q": "Cuando tú ___ el libro, me lo dejas. (leer, Perfecto)",
+   "de": "Wenn du das Buch gelesen hast, leihst du es mir.",
+   "answers": [
+    "hayas leído"
+   ],
+   "why": "Der Satz blickt in die Zukunft.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-13",
+   "t": "order",
+   "de": "Ich hoffe, dass es euch gefallen hat.",
+   "answers": [
+    "Espero que os haya gustado."
+   ],
+   "extra": [
+    "ha"
+   ],
+   "why": "Nach *espero que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-14",
+   "t": "order",
+   "de": "Ich glaube nicht, dass sie es vergessen haben.",
+   "answers": [
+    "No creo que lo hayan olvidado."
+   ],
+   "extra": [
+    "han"
+   ],
+   "why": "Nach *no creo que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-15",
+   "t": "order",
+   "de": "Wärst du doch hier gewesen.",
+   "answers": [
+    "Ojalá hubieras estado aquí."
+   ],
+   "extra": [
+    "hayas"
+   ],
+   "why": "Es ist nicht passiert: Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-16",
+   "t": "order",
+   "de": "Vielleicht ist er schon gegangen.",
+   "answers": [
+    "Puede que ya se haya ido.",
+    "Puede que se haya ido ya."
+   ],
+   "extra": [
+    "ha"
+   ],
+   "why": "Nach *puede que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-17",
+   "t": "order",
+   "de": "Es freute mich, dass du angerufen hattest.",
+   "answers": [
+    "Me alegró que hubieras llamado."
+   ],
+   "extra": [
+    "hayas"
+   ],
+   "why": "Vergangener Hauptsatz, der Anruf war vorher.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-18",
+   "t": "translate",
+   "de": "Ich hoffe, dass du gut geschlafen hast. (Perfecto)",
+   "answers": [
+    "Espero que hayas dormido bien.",
+    "Espero que tú hayas dormido bien.",
+    "Yo espero que hayas dormido bien.",
+    "Yo espero que tú hayas dormido bien."
+   ],
+   "why": "Nach *espero que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-19",
+   "t": "translate",
+   "de": "Ich glaube nicht, dass sie gekommen ist. (Perfecto)",
+   "answers": [
+    "No creo que haya venido.",
+    "No creo que ella haya venido.",
+    "Yo no creo que haya venido.",
+    "Yo no creo que ella haya venido.",
+    "No creo que haya llegado.",
+    "No creo que ella haya llegado.",
+    "Yo no creo que haya llegado.",
+    "Yo no creo que ella haya llegado."
+   ],
+   "why": "Nach *no creo que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-20",
+   "t": "translate",
+   "de": "Schade, dass ihr nicht gewonnen habt. (Perfecto)",
+   "answers": [
+    "Es una pena que no hayáis ganado.",
+    "Es una pena que vosotros no hayáis ganado.",
+    "Es una pena que vosotras no hayáis ganado.",
+    "Qué pena que no hayáis ganado.",
+    "Qué pena que vosotros no hayáis ganado.",
+    "Qué pena que vosotras no hayáis ganado.",
+    "Es una lástima que no hayáis ganado.",
+    "Es una lástima que vosotros no hayáis ganado.",
+    "Es una lástima que vosotras no hayáis ganado.",
+    "Qué lástima que no hayáis ganado.",
+    "Qué lástima que vosotros no hayáis ganado.",
+    "Qué lástima que vosotras no hayáis ganado.",
+    "Lástima que no hayáis ganado.",
+    "Lástima que vosotros no hayáis ganado.",
+    "Lástima que vosotras no hayáis ganado."
+   ],
+   "why": "Eine Wertung verlangt den Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-21",
+   "t": "translate",
+   "de": "Hätte ich es doch gewusst. (mit ojalá)",
+   "answers": [
+    "Ojalá lo hubiera sabido.",
+    "Ojalá yo lo hubiera sabido.",
+    "Ojalá lo hubiese sabido.",
+    "Ojalá yo lo hubiese sabido.",
+    "Ojalá lo hubiera sabido yo.",
+    "Ojalá lo hubiese sabido yo.",
+    "Ojalá que lo hubiera sabido.",
+    "Ojalá que lo hubiese sabido."
+   ],
+   "why": "Es ist nicht passiert: Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-02-22",
+   "t": "translate",
+   "de": "Es ist möglich, dass wir uns geirrt haben. (Perfecto)",
+   "answers": [
+    "Es posible que nos hayamos equivocado.",
+    "Es posible que nosotros nos hayamos equivocado.",
+    "Es posible que nosotras nos hayamos equivocado.",
+    "Puede que nos hayamos equivocado.",
+    "Puede ser que nos hayamos equivocado."
+   ],
+   "why": "Nach *es posible que* steht der Subjuntivo.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Has aprobado. Me alegro.",
+   "task": "Verbinde es mit: Me alegro de que …",
+   "to": "Me alegro de que hayas aprobado."
+  },
+  {
+   "from": "No vino. Qué pena.",
+   "task": "Sag es als Bedauern mit ojalá.",
+   "to": "Ojalá hubiera venido."
+  }
+ ],
+ "speak": {
+  "pattern": "Me alegro de que … Es una pena que … Ojalá …",
+  "de": "Blick auf das letzte Jahr zurück: Was freut dich, was ist schade, was hättest du dir anders gewünscht?",
+  "examples": [
+   "Me alegro de que mi hermana haya encontrado trabajo. Es una pena que hayamos viajado tan poco. Ojalá hubiera tenido más tiempo.",
+   "Me alegro de que mis amigos me hayan visitado. Es una pena que el verano haya sido tan corto. Ojalá hubiéramos ido al mar.",
+   "Me alegro de que todo haya salido bien. Es una pena que mi vecina se haya mudado. Ojalá la hubiera visto más."
+  ]
+ },
+ "checked": true
+}

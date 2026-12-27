@@ -1,0 +1,396 @@
+{
+ "id": "b1-14",
+ "level": "B1",
+ "n": 14,
+ "title": "Verbkonstruktionen: acabar de, volver a, seguir, dejar de",
+ "short": "Verbkonstruktionen",
+ "rule": [
+  "Spanisch sagt mit einem Verb, wofür das Deutsche ein kleines Wort wie „gerade“, „wieder“ oder „immer noch“ nimmt. Nur das erste Verb wird gebeugt.",
+  "*Acabar de* mit Infinitiv: gerade eben etwas getan haben. *Acabo de llegar*, ich bin gerade angekommen. Das Präsens genügt, obwohl es um Vergangenes geht.",
+  "*Volver a* mit Infinitiv: etwas noch einmal tun. *No vuelvas a llamar*, ruf nicht wieder an.",
+  "*Dejar de* mit Infinitiv: aufhören. *Ha dejado de llover*, es hat aufgehört zu regnen. *Empezar a* mit Infinitiv: anfangen.",
+  "*Seguir* mit Gerundio: weiterhin, immer noch. *Sigo trabajando allí*. Verneint heißt es *seguir sin* mit Infinitiv: *Sigo sin entenderlo*, ich verstehe es immer noch nicht.",
+  "*Llevar* mit Zeitangabe und Gerundio: seit einer Zeit etwas tun. *Llevo dos años aprendiendo español*, ich lerne seit zwei Jahren Spanisch."
+ ],
+ "hero": {
+  "es": "Acab[o de] llegar y ya vuelv[o a] salir.",
+  "de": "Ich bin gerade angekommen und gehe schon wieder los."
+ },
+ "tables": [
+  {
+   "title": "Ein Verb, ein deutsches Wort",
+   "head": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "*acabar [de] comer*",
+     "gerade gegessen haben"
+    ],
+    [
+     "*volver [a] comer*",
+     "wieder essen"
+    ],
+    [
+     "*dejar [de] comer*",
+     "aufhören zu essen"
+    ],
+    [
+     "*empezar [a] comer*",
+     "anfangen zu essen"
+    ],
+    [
+     "*seguir com[iendo]*",
+     "weiteressen"
+    ],
+    [
+     "*llevar una hora com[iendo]*",
+     "seit einer Stunde essen"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *seguir* steht das Gerundio, nie der Infinitiv mit *a*.",
+  "wrong": "Sigo a vivir en Berlín.",
+  "right": "Sigo viv[iendo] en Berlín."
+ },
+ "examples": [
+  {
+   "es": "Acab[amos de] cenar.",
+   "de": "Wir haben gerade zu Abend gegessen."
+  },
+  {
+   "es": "Ha vuelto [a] nevar.",
+   "de": "Es hat wieder geschneit."
+  },
+  {
+   "es": "¿Sigues estudi[ando] en Granada?",
+   "de": "Studierst du immer noch in Granada?"
+  },
+  {
+   "es": "Dejé [de] comer carne hace un año.",
+   "de": "Ich habe vor einem Jahr aufgehört, Fleisch zu essen."
+  },
+  {
+   "es": "Llevo una hora esper[ando].",
+   "de": "Ich warte seit einer Stunde."
+  },
+  {
+   "es": "El bebé ha empezado [a] andar.",
+   "de": "Das Baby hat angefangen zu laufen."
+  },
+  {
+   "es": "Seguimos [sin] saber nada.",
+   "de": "Wir wissen immer noch nichts."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-14-01",
+   "t": "choice",
+   "q": "No tengo hambre, ___ comer.",
+   "de": "Ich habe keinen Hunger, ich habe gerade gegessen.",
+   "options": [
+    "acabo de",
+    "dejo de",
+    "vuelvo a"
+   ],
+   "answer": 0,
+   "why": "„Gerade eben“ heißt *acabar de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-02",
+   "t": "choice",
+   "q": "Mi abuelo sigue ___ al fútbol los domingos.",
+   "de": "Mein Opa spielt sonntags immer noch Fußball.",
+   "options": [
+    "jugando",
+    "a jugar",
+    "jugar"
+   ],
+   "answer": 0,
+   "why": "Nach *seguir* steht das Gerundio.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-03",
+   "t": "choice",
+   "q": "¿Puedes ___ explicarlo? No lo he entendido.",
+   "de": "Kannst du es noch einmal erklären? Ich habe es nicht verstanden.",
+   "options": [
+    "volver a",
+    "dejar de",
+    "acabar de"
+   ],
+   "answer": 0,
+   "why": "„Noch einmal“ heißt *volver a*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-04",
+   "t": "choice",
+   "q": "Ya no llueve. Ha ___ llover.",
+   "de": "Es regnet nicht mehr. Es hat aufgehört.",
+   "options": [
+    "dejado de",
+    "empezado a",
+    "vuelto a"
+   ],
+   "answer": 0,
+   "why": "Aufhören heißt *dejar de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-05",
+   "t": "choice",
+   "q": "___ tres años viviendo en Málaga.",
+   "de": "Ich wohne seit drei Jahren in Málaga.",
+   "options": [
+    "Llevo",
+    "Sigo",
+    "Acabo"
+   ],
+   "answer": 0,
+   "why": "*Llevar* steht mit einer Zeitangabe.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-06",
+   "t": "choice",
+   "q": "He leído el texto dos veces y sigo ___ nada.",
+   "de": "Ich habe den Text zweimal gelesen und verstehe immer noch nichts.",
+   "options": [
+    "sin entender",
+    "no entendiendo",
+    "no entender"
+   ],
+   "answer": 0,
+   "why": "Verneint heißt es *seguir sin* mit Infinitiv.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-07",
+   "t": "gap",
+   "q": "El tren acaba ___ salir.",
+   "de": "Der Zug ist gerade abgefahren.",
+   "answers": [
+    "de"
+   ],
+   "why": "*Acabar* verbindet sich mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-08",
+   "t": "gap",
+   "q": "Mis vecinos llevan toda la noche ___. (discutir)",
+   "de": "Meine Nachbarn streiten schon die ganze Nacht.",
+   "answers": [
+    "discutiendo"
+   ],
+   "why": "Nach *llevar* mit Zeitangabe steht das Gerundio.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-09",
+   "t": "gap",
+   "q": "No vuelvas ___ hacer eso.",
+   "de": "Mach das nicht noch einmal.",
+   "answers": [
+    "a"
+   ],
+   "why": "*Volver* verbindet sich mit *a*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-10",
+   "t": "gap",
+   "q": "¿Tú ___ trabajando en el hotel? (seguir)",
+   "de": "Arbeitest du immer noch im Hotel?",
+   "answers": [
+    "sigues"
+   ],
+   "why": "*Seguir* wechselt von e zu i.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-11",
+   "t": "gap",
+   "q": "¿Cuándo dejaste ___ fumar?",
+   "de": "Wann hast du aufgehört zu rauchen?",
+   "answers": [
+    "de"
+   ],
+   "why": "*Dejar* verbindet sich hier mit *de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-12",
+   "t": "gap",
+   "q": "Son las ocho y la gente empieza ___ llegar.",
+   "de": "Es ist acht, und die Leute fangen an zu kommen.",
+   "answers": [
+    "a"
+   ],
+   "why": "*Empezar* verbindet sich mit *a*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-13",
+   "t": "order",
+   "de": "Ich habe sie gerade gesehen.",
+   "answers": [
+    "Acabo de verla."
+   ],
+   "extra": [
+    "a"
+   ],
+   "why": "„Gerade eben“ heißt *acabar de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-14",
+   "t": "order",
+   "de": "Hör auf zu weinen.",
+   "answers": [
+    "Deja de llorar."
+   ],
+   "extra": [
+    "a"
+   ],
+   "why": "Aufhören heißt *dejar de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-15",
+   "t": "order",
+   "de": "Sie sucht immer noch Arbeit.",
+   "answers": [
+    "Sigue buscando trabajo."
+   ],
+   "extra": [
+    "buscar"
+   ],
+   "why": "Nach *seguir* steht das Gerundio.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-16",
+   "t": "order",
+   "de": "Ich habe das Buch noch einmal gelesen.",
+   "answers": [
+    "He vuelto a leer el libro."
+   ],
+   "extra": [
+    "de"
+   ],
+   "why": "„Noch einmal“ heißt *volver a*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-17",
+   "t": "order",
+   "de": "Wir sprechen seit zwei Stunden.",
+   "answers": [
+    "Llevamos dos horas hablando.",
+    "Llevamos hablando dos horas."
+   ],
+   "extra": [
+    "desde"
+   ],
+   "why": "*Llevar* braucht kein Wort für „seit“.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-18",
+   "t": "translate",
+   "de": "Ich bin gerade aufgestanden. (mit acabar de)",
+   "answers": [
+    "Acabo de levantarme.",
+    "Yo acabo de levantarme.",
+    "Me acabo de levantar.",
+    "Yo me acabo de levantar."
+   ],
+   "why": "„Gerade eben“ heißt *acabar de*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-19",
+   "t": "translate",
+   "de": "Er arbeitet immer noch dort. (mit seguir)",
+   "answers": [
+    "Sigue trabajando allí.",
+    "Él sigue trabajando allí.",
+    "Sigue trabajando ahí.",
+    "Él sigue trabajando ahí."
+   ],
+   "why": "Nach *seguir* steht das Gerundio.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-20",
+   "t": "translate",
+   "de": "Ich lerne seit einem Jahr Spanisch. (mit llevar)",
+   "answers": [
+    "Llevo un año aprendiendo español.",
+    "Yo llevo un año aprendiendo español.",
+    "Llevo un año estudiando español.",
+    "Yo llevo un año estudiando español.",
+    "Llevo aprendiendo español un año.",
+    "Llevo estudiando español un año."
+   ],
+   "why": "Nach *llevar* mit Zeitangabe steht das Gerundio.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-21",
+   "t": "translate",
+   "de": "Es hat angefangen zu regnen.",
+   "answers": [
+    "Ha empezado a llover.",
+    "Empezó a llover.",
+    "Ha comenzado a llover.",
+    "Comenzó a llover.",
+    "Se ha puesto a llover.",
+    "Se puso a llover."
+   ],
+   "why": "Anfangen heißt *empezar a*.",
+   "checked": true
+  },
+  {
+   "id": "b1-14-22",
+   "t": "translate",
+   "de": "Ruf mich nicht wieder an. (mit volver, zu einem Freund)",
+   "answers": [
+    "No me vuelvas a llamar.",
+    "No vuelvas a llamarme."
+   ],
+   "why": "„Wieder“ heißt *volver a*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Todavía vivo con mis padres.",
+   "task": "Sag es mit seguir.",
+   "to": "Sigo viviendo con mis padres."
+  },
+  {
+   "from": "He llamado hace un minuto.",
+   "task": "Sag es mit acabar de.",
+   "to": "Acabo de llamar."
+  }
+ ],
+ "speak": {
+  "pattern": "Llevo … He dejado de … y he empezado a …",
+  "de": "Erzähl, was du seit Längerem machst, womit du aufgehört und was du neu angefangen hast.",
+  "examples": [
+   "Llevo cinco años viviendo en esta ciudad. He dejado de usar el coche y he empezado a ir en bici.",
+   "Llevo un año aprendiendo español. He dejado de tener vergüenza y he empezado a hablar con gente.",
+   "Llevo tres meses entrenando. He dejado de fumar y he empezado a dormir mejor."
+  ]
+ },
+ "checked": true
+}

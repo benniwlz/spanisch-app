@@ -1,0 +1,362 @@
+{
+ "id": "infancia2",
+ "title": "Kinder und Erziehung",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B1",
+ "order": 22,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué normas había en tu casa cuando eras pequeño?",
+  "de": "Erzähl von den Regeln deiner Kindheit und was du davon hältst.",
+  "words": [
+   "la educación",
+   "obedecer",
+   "castigar"
+  ],
+  "model": "En mi casa teníamos que cenar todos juntos y no podíamos ver la tele entre semana. Si no obedecíamos, mis padres nos castigaban sin postre. Hoy creo que eran estrictos, pero justos.",
+  "modelDe": "Bei uns mussten wir alle zusammen zu Abend essen und durften unter der Woche nicht fernsehen. Wenn wir nicht gehorchten, bekamen wir zur Strafe keinen Nachtisch. Heute finde ich, sie waren streng, aber gerecht."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "infancia2-001",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la educación",
+   "mark": "la",
+   "de": "die Erziehung, die Bildung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La educación empieza en casa.",
+    "de": "Erziehung beginnt zu Hause."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-002",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "verb",
+   "es": "educar",
+   "mark": "ar",
+   "de": "erziehen",
+   "hint": "Schreibung: eduqué",
+   "forms": null,
+   "example": {
+    "es": "Educan a sus hijos con mucho cariño.",
+    "de": "Sie erziehen ihre Kinder sehr liebevoll."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-003",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "verb",
+   "es": "obedecer",
+   "mark": "er",
+   "de": "gehorchen",
+   "hint": "Unregelmäßig: yo obedezco",
+   "forms": null,
+   "example": {
+    "es": "El perro no me obedece.",
+    "de": "Der Hund gehorcht mir nicht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-004",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "verb",
+   "es": "castigar",
+   "mark": "ar",
+   "de": "bestrafen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La castigaron sin salir.",
+    "de": "Sie bekam Hausarrest."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-005",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "adj",
+   "es": "estricto",
+   "mark": "o",
+   "de": "streng",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo era muy estricto.",
+    "de": "Mein Opa war sehr streng."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-006",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "adj",
+   "es": "justo",
+   "mark": "o",
+   "de": "gerecht, knapp",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No es justo.",
+    "de": "Das ist nicht gerecht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-007",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "adj",
+   "es": "travieso",
+   "mark": "o",
+   "de": "frech, unartig",
+   "hint": "Von Kindern",
+   "forms": null,
+   "example": {
+    "es": "Es un niño muy travieso.",
+    "de": "Er ist ein sehr frecher Junge."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-008",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "adj",
+   "es": "mimado",
+   "mark": "o",
+   "de": "verwöhnt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pequeño está muy mimado.",
+    "de": "Der Kleine ist sehr verwöhnt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-009",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la guardería",
+   "mark": "la",
+   "de": "die Kinderkrippe, die Kita",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevo al niño a la guardería.",
+    "de": "Ich bringe das Kind in die Kita."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-010",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el juguete",
+   "mark": "el",
+   "de": "das Spielzeug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Recoge tus juguetes.",
+    "de": "Räum dein Spielzeug auf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-011",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la muñeca",
+   "mark": "la",
+   "de": "die Puppe, das Handgelenk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele la muñeca.",
+    "de": "Mir tut das Handgelenk weh."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-012",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cuento",
+   "mark": "el",
+   "de": "das Märchen, die Erzählung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cada noche le leo un cuento.",
+    "de": "Jeden Abend lese ich ihm ein Märchen vor."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-013",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el columpio",
+   "mark": "el",
+   "de": "die Schaukel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños esperan junto al columpio.",
+    "de": "Die Kinder warten an der Schaukel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-014",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pañal",
+   "mark": "el",
+   "de": "die Windel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que cambiarle el pañal.",
+    "de": "Man muss ihm die Windel wechseln."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-015",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el embarazo",
+   "mark": "el",
+   "de": "die Schwangerschaft",
+   "hint": "Falscher Freund: nichts Peinliches",
+   "forms": null,
+   "example": {
+    "es": "El embarazo va muy bien.",
+    "de": "Die Schwangerschaft verläuft sehr gut."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-016",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el parto",
+   "mark": "el",
+   "de": "die Geburt, die Entbindung",
+   "hint": "Das Geborenwerden: el nacimiento",
+   "forms": null,
+   "example": {
+    "es": "El parto duró seis horas.",
+    "de": "Die Geburt dauerte sechs Stunden."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-017",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el nacimiento",
+   "mark": "el",
+   "de": "die Geburt",
+   "hint": "Entbindung: el parto. Heißt auch: die Krippe an Weihnachten",
+   "forms": null,
+   "example": {
+    "es": "Escribe tu fecha de nacimiento.",
+    "de": "Schreib dein Geburtsdatum auf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-018",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el canguro",
+   "mark": null,
+   "de": "der Babysitter, das Känguru",
+   "hint": "Babysitterin: la canguro",
+   "forms": null,
+   "example": {
+    "es": "Buscamos un canguro para el viernes.",
+    "de": "Wir suchen einen Babysitter für Freitag."
+   },
+   "region": "In Lateinamerika meist: *la niñera*",
+   "checked": false
+  },
+  {
+   "id": "infancia2-019",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "verb",
+   "es": "cuidar",
+   "mark": "ar",
+   "de": "aufpassen auf, pflegen",
+   "hint": "Mit Personen: cuidar a",
+   "forms": null,
+   "example": {
+    "es": "Mi madre cuida a los niños.",
+    "de": "Meine Mutter passt auf die Kinder auf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "infancia2-020",
+   "pack": "infancia2",
+   "level": "B1",
+   "type": "verb",
+   "es": "crecer juntos",
+   "mark": null,
+   "de": "zusammen aufwachsen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis primos y yo crecimos juntos.",
+    "de": "Meine Cousins und ich sind zusammen aufgewachsen."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

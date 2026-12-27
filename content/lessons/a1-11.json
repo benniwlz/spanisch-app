@@ -325,7 +325,7 @@
    "t": "translate",
    "de": "mein Bruder und meine Schwestern",
    "answers": [
-    "mi hermano y mis hermanas"
+    "Mi hermano y mis hermanas"
    ],
    "why": "Einzahl *mi*, Mehrzahl *mis*.",
    "checked": true
@@ -368,7 +368,7 @@
    "t": "translate",
    "de": "diese Woche",
    "answers": [
-    "esta semana"
+    "Esta semana"
    ],
    "why": "*semana* ist weiblich, gemeint ist die jetzige.",
    "checked": true

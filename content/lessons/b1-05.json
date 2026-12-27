@@ -8,9 +8,9 @@
   "Der Subjuntivo ist keine Zeit, sondern ein Modus: Er steht, wenn etwas gewünscht, bezweifelt oder gewertet wird, statt einfach festgestellt. Das Deutsche hat dafür meist den normalen Indikativ.",
   "Die Endungen tauschen ihren Vokal. Verben auf *-ar* bekommen e: *hable*. Verben auf *-er* und *-ir* bekommen a: *coma*, *viva*.",
   "Ausgangspunkt ist die Ich-Form im Präsens ohne o. So erbst du die Unregelmäßigkeit: *tengo* wird *tenga*, *hago* wird *haga*, *conozco* wird *conozca*.",
-  "Der Stammwechsel e zu ie und o zu ue bleibt wie im Präsens: *quiera*, *pueda*, aber *queramos*, *podamos*. Verben auf *-ir* wechseln auch bei *nosotros* und *vosotros*: *pidamos*, *durmamos*.",
+  "Der Stammwechsel e zu ie und o zu ue bleibt wie im Präsens: *quiera*, *pueda*, aber *queramos*, *podamos*. Verben auf *-ir* mit Stammwechsel haben auch bei *nosotros* und *vosotros* einen Wechsel, dort zu i oder u: *sintamos*, *durmamos*. Bei *pedir* steht überall i: *pida*, *pidamos*.",
   "Sechs Verben musst du lernen: *sea* (ser), *esté* (estar), *vaya* (ir), *haya* (haber), *sepa* (saber), *dé* (dar). Die Schreibung passt sich an: *busque*, *llegue*, *empiece*.",
-  "Hier steht immer *Quiero que* oder *Espero que* davor. Wann genau der Subjuntivo nötig ist, kommt in den nächsten Lektionen."
+  "Hier steht immer eine Form von *querer que* oder *esperar que* davor, zum Beispiel *Quiero que* oder *Espero que*. Wann genau der Subjuntivo nötig ist, kommt in den nächsten Lektionen."
  ],
  "hero": {
   "es": "Quiero que habl[es] con ella y que com[as] algo.",
@@ -113,7 +113,7 @@
    ],
    "answer": 0,
    "why": "Aus *digo* wird *diga, digas*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-02",
@@ -127,12 +127,12 @@
    ],
    "answer": 0,
    "why": "Aus *vengo* wird *venga*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-03",
    "t": "choice",
-   "q": "Wie heißt die Form von *ir* für *nosotros*?",
+   "q": "Wie heißt die Form von *ir* für *nosotros* im Subjuntivo?",
    "options": [
     "vayamos",
     "vamos",
@@ -140,7 +140,7 @@
    ],
    "answer": 0,
    "why": "*ir* bildet den Subjuntivo mit *vay-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-04",
@@ -149,12 +149,12 @@
    "de": "Wir möchten, dass ihr glücklich seid.",
    "options": [
     "seáis",
-    "estéis",
+    "seréis",
     "sois"
    ],
    "answer": 0,
    "why": "*ser* bildet *sea, seas, sea, seamos, seáis, sean*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-05",
@@ -168,7 +168,7 @@
    ],
    "answer": 0,
    "why": "Aus *hay* wird *haya*, immer in der Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-06",
@@ -181,7 +181,7 @@
    ],
    "answer": 0,
    "why": "Vor e wird c zu qu, damit der Laut bleibt.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-07",
@@ -192,7 +192,7 @@
     "comas"
    ],
    "why": "Verben auf *-er* bekommen a.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-08",
@@ -203,7 +203,7 @@
     "llamen"
    ],
    "why": "Verben auf *-ar* bekommen e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-09",
@@ -214,7 +214,7 @@
     "haga"
    ],
    "why": "Aus *hago* wird *haga*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-10",
@@ -225,7 +225,7 @@
     "podáis"
    ],
    "why": "Bei *vosotros* gibt es keinen Wechsel zu ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-11",
@@ -236,7 +236,7 @@
     "esté"
    ],
    "why": "*estar* bildet *esté* mit Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-12",
@@ -247,7 +247,7 @@
     "durmamos"
    ],
    "why": "Verben auf *-ir* wechseln bei *nosotros* von o zu u.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-13",
@@ -260,7 +260,7 @@
     "ayudas"
    ],
    "why": "Verben auf *-ar* bekommen e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-14",
@@ -273,7 +273,7 @@
     "tienen"
    ],
    "why": "Aus *tengo* wird *tengan*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-15",
@@ -286,7 +286,7 @@
     "salimos"
    ],
    "why": "Aus *salgo* wird *salgamos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-16",
@@ -299,7 +299,7 @@
     "gusta"
    ],
    "why": "*gustar* bekommt e: *guste*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-17",
@@ -312,7 +312,7 @@
     "sabes"
    ],
    "why": "*saber* bildet *sepa*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-18",
@@ -325,7 +325,7 @@
     "Yo quiero que tú hables conmigo."
    ],
    "why": "Verben auf *-ar* bekommen e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-19",
@@ -335,14 +335,10 @@
     "Espero que vengas.",
     "Espero que tú vengas.",
     "Yo espero que vengas.",
-    "Yo espero que tú vengas.",
-    "Espero que vayas.",
-    "Espero que tú vayas.",
-    "Yo espero que vayas.",
-    "Yo espero que tú vayas."
+    "Yo espero que tú vengas."
    ],
    "why": "Aus *vengo* wird *venga*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-20",
@@ -357,10 +353,19 @@
     "Nosotros queremos que vosotras seáis felices.",
     "Nosotras queremos que seáis felices.",
     "Nosotras queremos que vosotros seáis felices.",
-    "Nosotras queremos que vosotras seáis felices."
+    "Nosotras queremos que vosotras seáis felices.",
+    "Queremos que estéis felices.",
+    "Queremos que vosotros estéis felices.",
+    "Nosotros queremos que estéis felices.",
+    "Nosotros queremos que vosotros estéis felices.",
+    "Queremos que vosotras estéis felices.",
+    "Nosotros queremos que vosotras estéis felices.",
+    "Nosotras queremos que estéis felices.",
+    "Nosotras queremos que vosotros estéis felices.",
+    "Nosotras queremos que vosotras estéis felices."
    ],
    "why": "*ser* bildet *sea*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-21",
@@ -372,7 +377,7 @@
     "Espero que no esté lloviendo."
    ],
    "why": "Der Wechsel zu ue bleibt: *llueva*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-05-22",
@@ -385,7 +390,7 @@
     "Ella quiere que yo abra la ventana."
    ],
    "why": "Verben auf *-ir* bekommen a.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -409,5 +414,5 @@
    "Espero que todos tengan tiempo y que la casa sea bonita. Quiero que durmamos allí."
   ]
  },
- "checked": false
+ "checked": true
 }

@@ -1,0 +1,421 @@
+{
+ "id": "b2-07",
+ "level": "B2",
+ "n": 7,
+ "title": "Relativpronomen mit Präposition, el cual, cuyo",
+ "short": "el cual, cuyo",
+ "rule": [
+  "Nach einer Präposition steht *el que, la que, los que, las que*: *la razón por la que vine*, *los amigos con los que viajo*. Die Präposition steht immer vor dem Relativpronomen, nie am Satzende.",
+  "Nach *a, con, de, en* fällt der Artikel bei Dingen oft weg, vor allem in geschriebenen Texten: *la casa en que nací*.",
+  "*El cual, la cual, los cuales, las cuales* bedeutet dasselbe, klingt förmlicher und steht gern nach längeren Präpositionen: *la mesa sobre la cual …*, *un motivo a causa del cual …*. Ohne Präposition steht es nur zwischen Kommas.",
+  "*Cuyo* heißt „dessen, deren“. Es richtet sich nach dem Wort dahinter, nicht nach dem Besitzer: *un autor cuyos libros leo*, *una mujer cuyo hijo conozco*. Danach steht kein Artikel.",
+  "*Lo cual* und *lo que* nach Komma beziehen sich auf den ganzen Satz davor: *No contestó, lo cual me extrañó*, was mich wunderte.",
+  "Im Gespräch umgeht man *cuyo* oft: *una mujer que tiene un hijo que …*"
+ ],
+ "hero": {
+  "es": "Es una escritora cuy[as] novelas me encantan.",
+  "de": "Sie ist eine Schriftstellerin, deren Romane ich liebe."
+ },
+ "tables": [
+  {
+   "title": "cuyo richtet sich nach dem Besitz",
+   "head": [
+    "Besitzer",
+    "Besitz"
+   ],
+   "rows": [
+    [
+     "*el chico*",
+     "*cuy[o] padre*"
+    ],
+    [
+     "*el chico*",
+     "*cuy[a] madre*"
+    ],
+    [
+     "*la ciudad*",
+     "*cuy[os] parques*"
+    ],
+    [
+     "*la ciudad*",
+     "*cuy[as] calles*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "*Cuyo* richtet sich nach dem Wort danach, nicht nach dem Besitzer.",
+  "wrong": "Un hombre cuyo hijas viven en Chile.",
+  "right": "Un hombre cuy[as] hijas viven en Chile."
+ },
+ "examples": [
+  {
+   "es": "Esa es la razón por [la que] no fui.",
+   "de": "Das ist der Grund, weshalb ich nicht hingegangen bin."
+  },
+  {
+   "es": "Los amigos con [los que] viajo son de Cádiz.",
+   "de": "Die Freunde, mit denen ich reise, sind aus Cádiz."
+  },
+  {
+   "es": "Es un tema sobre [el cual] se ha escrito mucho.",
+   "de": "Es ist ein Thema, über das viel geschrieben wurde."
+  },
+  {
+   "es": "Vive en un pueblo cuy[o] nombre no recuerdo.",
+   "de": "Er lebt in einem Dorf, an dessen Namen ich mich nicht erinnere."
+  },
+  {
+   "es": "Llegó tarde, [lo cual] no es normal en él.",
+   "de": "Er kam zu spät, was für ihn nicht normal ist."
+  },
+  {
+   "es": "La empresa para [la que] trabajo es sueca.",
+   "de": "Die Firma, für die ich arbeite, ist schwedisch."
+  },
+  {
+   "es": "La silla en [la que] estás sentado es antigua.",
+   "de": "Der Stuhl, auf dem du sitzt, ist alt."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-07-01",
+   "t": "choice",
+   "q": "La chica con ___ sale mi hermano es enfermera.",
+   "de": "Das Mädchen, mit dem mein Bruder ausgeht, ist Krankenschwester.",
+   "options": [
+    "la que",
+    "el que",
+    "cual"
+   ],
+   "answer": 0,
+   "why": "Der Artikel richtet sich nach *la chica*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-02",
+   "t": "choice",
+   "q": "Es un actor ___ películas no conozco.",
+   "de": "Er ist ein Schauspieler, dessen Filme ich nicht kenne.",
+   "options": [
+    "cuyas",
+    "cuyo",
+    "de quien las"
+   ],
+   "answer": 0,
+   "why": "*Cuyo* richtet sich nach *películas*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-03",
+   "t": "choice",
+   "q": "El problema ___ te hablé ya está resuelto.",
+   "de": "Das Problem, von dem ich dir erzählt habe, ist schon gelöst.",
+   "options": [
+    "del que",
+    "que",
+    "cuyo"
+   ],
+   "answer": 0,
+   "why": "*Hablar de* braucht *de* vor dem Relativpronomen.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-04",
+   "t": "choice",
+   "q": "No me ha saludado, ___ me parece raro.",
+   "de": "Er hat mich nicht gegrüßt, was ich seltsam finde.",
+   "options": [
+    "lo cual",
+    "el cual",
+    "cuyo"
+   ],
+   "answer": 0,
+   "why": "*Lo cual* bezieht sich auf den ganzen Satz.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-05",
+   "t": "choice",
+   "q": "La señora ___ perro ladra tanto vive arriba.",
+   "de": "Die Frau, deren Hund so viel bellt, wohnt oben.",
+   "options": [
+    "cuyo",
+    "cuya",
+    "la cual"
+   ],
+   "answer": 0,
+   "why": "*Cuyo* richtet sich nach *perro*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-06",
+   "t": "choice",
+   "q": "Las razones por ___ lo hizo no están claras.",
+   "de": "Die Gründe, aus denen er es tat, sind nicht klar.",
+   "options": [
+    "las que",
+    "los que",
+    "cuyas"
+   ],
+   "answer": 0,
+   "why": "Der Artikel richtet sich nach *las razones*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-07",
+   "t": "gap",
+   "q": "El hotel en ___ dormimos era precioso. (Artikel + que)",
+   "de": "Das Hotel, in dem wir schliefen, war wunderschön.",
+   "answers": [
+    "el que"
+   ],
+   "why": "Der Artikel richtet sich nach *el hotel*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-08",
+   "t": "gap",
+   "q": "Tengo un amigo ___ padres son pilotos. (dessen)",
+   "de": "Ich habe einen Freund, dessen Eltern Piloten sind.",
+   "answers": [
+    "cuyos"
+   ],
+   "why": "*Cuyo* richtet sich nach *padres*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-09",
+   "t": "gap",
+   "q": "Las personas a ___ invité no vinieron. (Artikel + que)",
+   "de": "Die Personen, die ich eingeladen hatte, kamen nicht.",
+   "answers": [
+    "las que"
+   ],
+   "why": "Der Artikel richtet sich nach *las personas*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-10",
+   "t": "gap",
+   "q": "Es una ciudad ___ historia es muy interesante. (deren)",
+   "de": "Es ist eine Stadt, deren Geschichte sehr interessant ist.",
+   "answers": [
+    "cuya"
+   ],
+   "why": "*Cuyo* richtet sich nach *historia*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-11",
+   "t": "gap",
+   "q": "Aprobó todo, ___ alegró mucho a sus padres. (lo …)",
+   "de": "Er bestand alles, was seine Eltern sehr freute.",
+   "answers": [
+    "lo cual",
+    "lo que"
+   ],
+   "why": "Es bezieht sich auf den ganzen Satz.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-12",
+   "t": "gap",
+   "q": "El motivo por ___ te llamo es otro. (Artikel + que)",
+   "de": "Der Grund, weshalb ich dich anrufe, ist ein anderer.",
+   "answers": [
+    "el que"
+   ],
+   "why": "Der Artikel richtet sich nach *el motivo*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-13",
+   "t": "order",
+   "de": "Das ist die Kollegin, mit der ich arbeite.",
+   "answers": [
+    "Esta es la compañera con la que trabajo."
+   ],
+   "extra": [
+    "cuya"
+   ],
+   "why": "Die Präposition steht vor *la que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-14",
+   "t": "order",
+   "de": "Das ist ein Land, dessen Küste sehr lang ist.",
+   "answers": [
+    "Es un país cuya costa es muy larga."
+   ],
+   "extra": [
+    "cuyo"
+   ],
+   "why": "*Cuyo* richtet sich nach *costa*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-15",
+   "t": "order",
+   "de": "Der Film, über den alle reden, ist aus Argentinien.",
+   "answers": [
+    "La película de la que todos hablan es argentina.",
+    "La película de la que hablan todos es argentina."
+   ],
+   "extra": [
+    "cuya"
+   ],
+   "why": "*Hablar de* braucht *de* vor *la que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-16",
+   "t": "order",
+   "de": "Sie hat Ja gesagt, was mich überrascht hat.",
+   "answers": [
+    "Ha dicho que sí, lo cual me ha sorprendido."
+   ],
+   "extra": [
+    "cuyo"
+   ],
+   "why": "*Lo cual* bezieht sich auf den ganzen Satz.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-17",
+   "t": "order",
+   "de": "Das Messer, mit dem ich schneide, ist alt.",
+   "answers": [
+    "El cuchillo con el que corto es viejo."
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "Der Artikel richtet sich nach *el cuchillo*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-18",
+   "t": "translate",
+   "de": "Das ist der Grund, warum ich hier bin.",
+   "answers": [
+    "Esta es la razón por la que estoy aquí.",
+    "Esta es la razón por la cual estoy aquí.",
+    "Esa es la razón por la que estoy aquí.",
+    "Esa es la razón por la cual estoy aquí.",
+    "Este es el motivo por el que estoy aquí.",
+    "Este es el motivo por el cual estoy aquí.",
+    "Ese es el motivo por el que estoy aquí.",
+    "Ese es el motivo por el cual estoy aquí.",
+    "Es la razón por la que estoy aquí.",
+    "Es la razón por la cual estoy aquí.",
+    "Es el motivo por el que estoy aquí.",
+    "Es el motivo por el cual estoy aquí."
+   ],
+   "why": "„Warum“ heißt nach *razón* *por la que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-19",
+   "t": "translate",
+   "de": "Eine Frau, deren Kinder in Spanien leben.",
+   "answers": [
+    "Una mujer cuyos hijos viven en España.",
+    "Una señora cuyos hijos viven en España."
+   ],
+   "why": "*Cuyo* richtet sich nach *hijos*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-20",
+   "t": "translate",
+   "de": "Die Freunde, mit denen ich wohne, sind nett.",
+   "answers": [
+    "Los amigos con los que vivo son simpáticos.",
+    "Los amigos con los que yo vivo son simpáticos.",
+    "Los amigos con los que vivo son majos.",
+    "Los amigos con los que yo vivo son majos.",
+    "Los amigos con los que vivo son amables.",
+    "Los amigos con los que yo vivo son amables.",
+    "Los amigos con quienes vivo son simpáticos.",
+    "Los amigos con quienes yo vivo son simpáticos.",
+    "Los amigos con quienes vivo son majos.",
+    "Los amigos con quienes yo vivo son majos.",
+    "Los amigos con quienes vivo son amables.",
+    "Los amigos con quienes yo vivo son amables.",
+    "Los amigos con los cuales vivo son simpáticos.",
+    "Los amigos con los cuales yo vivo son simpáticos.",
+    "Los amigos con los cuales vivo son majos.",
+    "Los amigos con los cuales yo vivo son majos.",
+    "Los amigos con los cuales vivo son amables.",
+    "Los amigos con los cuales yo vivo son amables."
+   ],
+   "why": "Die Präposition steht vor *los que*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-21",
+   "t": "translate",
+   "de": "Das Haus, in dem ich geboren wurde, ist sehr alt.",
+   "answers": [
+    "La casa en la que nací es muy antigua.",
+    "La casa en la que yo nací es muy antigua.",
+    "La casa en la que nací es muy vieja.",
+    "La casa en la que yo nací es muy vieja.",
+    "La casa donde nací es muy antigua.",
+    "La casa donde yo nací es muy antigua.",
+    "La casa donde nací es muy vieja.",
+    "La casa donde yo nací es muy vieja.",
+    "La casa en la cual nací es muy antigua.",
+    "La casa en la cual yo nací es muy antigua.",
+    "La casa en la cual nací es muy vieja.",
+    "La casa en la cual yo nací es muy vieja.",
+    "La casa en que nací es muy antigua.",
+    "La casa en que yo nací es muy antigua.",
+    "La casa en que nací es muy vieja.",
+    "La casa en que yo nací es muy vieja."
+   ],
+   "why": "Der Artikel richtet sich nach *la casa*.",
+   "checked": true
+  },
+  {
+   "id": "b2-07-22",
+   "t": "translate",
+   "de": "Er kam nicht, was mich ärgerte. (mit molestar)",
+   "answers": [
+    "No vino, lo cual me molestó.",
+    "Él no vino, lo cual me molestó.",
+    "No vino, lo que me molestó.",
+    "Él no vino, lo que me molestó.",
+    "No vino, cosa que me molestó.",
+    "Él no vino, cosa que me molestó."
+   ],
+   "why": "*Lo cual* bezieht sich auf den ganzen Satz.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Trabajo para una empresa. La empresa es francesa.",
+   "task": "Beginne mit: La empresa para …",
+   "to": "La empresa para la que trabajo es francesa."
+  },
+  {
+   "from": "Conozco a un músico. Sus canciones son muy tristes.",
+   "task": "Verbinde die Sätze mit cuyo in der richtigen Form.",
+   "to": "Conozco a un músico cuyas canciones son muy tristes."
+  }
+ ],
+ "speak": {
+  "pattern": "Es … cuyo … La razón por la que … Nunca …, lo cual …",
+  "de": "Stell jemanden vor, den du bewunderst, und erklär warum.",
+  "examples": [
+   "Es una científica cuyo trabajo ha ayudado a mucha gente. La razón por la que la admiro es su paciencia. Nunca habla de sí misma, lo cual me gusta.",
+   "Es un músico cuya voz reconozco enseguida. La razón por la que lo admiro es que sigue aprendiendo. Nunca repite un concierto, lo cual me parece increíble.",
+   "Es una vecina cuyos hijos viven lejos. La razón por la que la admiro es su alegría. Nunca se queja, lo cual no es fácil."
+  ]
+ },
+ "checked": true
+}

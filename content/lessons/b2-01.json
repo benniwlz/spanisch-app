@@ -1,0 +1,441 @@
+{
+ "id": "b2-01",
+ "level": "B2",
+ "n": 1,
+ "title": "Subjuntivo Imperfecto",
+ "short": "Subj. Imperfecto",
+ "rule": [
+  "Der Subjuntivo Imperfecto steht dort, wo du schon den Subjuntivo Präsens kennst, aber der Hauptsatz in der Vergangenheit oder im Condicional steht: *Quería que vinieras*, *Me gustaría que vinieras*.",
+  "Bildung ohne Ausnahme: Nimm die Form von *ellos* im Indefinido und ersetze *-ron* durch *-ra, -ras, -ra, -ramos, -rais, -ran*. Aus *tuvieron* wird *tuviera*, aus *hablaron* wird *hablara*.",
+  "Bei *nosotros* kommt ein Akzent dazu: *habláramos*, *tuviéramos*.",
+  "Es gibt eine zweite Reihe mit *-se*: *hablase, tuviese*. Sie bedeutet dasselbe und ist in Spanien häufig zu lesen und zu hören. Hier üben wir die Formen mit *-ra*.",
+  "*Ser* und *ir* haben dieselbe Form: *fuera*. *Quisiera* ist eine sehr höfliche Bitte: *Quisiera hablar con usted*.",
+  "Das Deutsche hat hier meist kein eigenes Zeichen: „Ich wollte, dass du kommst“."
+ ],
+ "hero": {
+  "es": "Quería que vinie[ras] a verme.",
+  "de": "Ich wollte, dass du mich besuchst."
+ },
+ "tables": [
+  {
+   "title": "Von ellos aus",
+   "head": [
+    "Indefinido",
+    "yo",
+    "nosotros"
+   ],
+   "rows": [
+    [
+     "*habla[ron]*",
+     "*habla[ra]*",
+     "*hablá[ramos]*"
+    ],
+    [
+     "*comie[ron]*",
+     "*comie[ra]*",
+     "*comié[ramos]*"
+    ],
+    [
+     "*vivie[ron]*",
+     "*vivie[ra]*",
+     "*vivié[ramos]*"
+    ],
+    [
+     "*tuvie[ron]*",
+     "*tuvie[ra]*",
+     "*tuvié[ramos]*"
+    ],
+    [
+     "*hicie[ron]*",
+     "*hicie[ra]*",
+     "*hicié[ramos]*"
+    ],
+    [
+     "*fue[ron]*",
+     "*fue[ra]*",
+     "*fué[ramos]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Steht der Hauptsatz in der Vergangenheit, rückt der Subjuntivo mit.",
+  "wrong": "Quería que vengas a mi fiesta, pero no pudiste.",
+  "right": "Quería que vinie[ras] a mi fiesta, pero no pudiste."
+ },
+ "examples": [
+  {
+   "es": "Me pidió que le ayuda[ra].",
+   "de": "Er bat mich, ihm zu helfen."
+  },
+  {
+   "es": "Me gustaría que me llama[ras] más.",
+   "de": "Ich hätte gern, dass du mich öfter anrufst."
+  },
+  {
+   "es": "No creía que fue[ra] tan difícil.",
+   "de": "Ich glaubte nicht, dass es so schwierig war."
+  },
+  {
+   "es": "Era importante que todos lo supie[ran].",
+   "de": "Es war wichtig, dass alle es wussten."
+  },
+  {
+   "es": "Nos fuimos antes de que llovie[ra].",
+   "de": "Wir gingen, bevor es regnete."
+  },
+  {
+   "es": "Quisie[ra] cambiar esta camisa.",
+   "de": "Ich würde gern dieses Hemd umtauschen."
+  },
+  {
+   "es": "Esperábamos que tuvie[rais] suerte.",
+   "de": "Wir hofften, dass ihr Glück haben würdet."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-01-01",
+   "t": "choice",
+   "q": "Mis padres querían que yo ___ Medicina.",
+   "de": "Meine Eltern wollten, dass ich Medizin studiere.",
+   "options": [
+    "estudiara",
+    "estudie",
+    "estudiaba"
+   ],
+   "answer": 0,
+   "why": "Der Hauptsatz steht in der Vergangenheit.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-02",
+   "t": "choice",
+   "q": "Me gustaría que ___ con nosotros. (venir, vosotros)",
+   "de": "Ich fände es schön, wenn ihr mit uns kämt.",
+   "options": [
+    "vinierais",
+    "vengáis",
+    "vendríais"
+   ],
+   "answer": 0,
+   "why": "Nach *me gustaría que* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-03",
+   "t": "choice",
+   "q": "Von welcher Form gehst du bei der Bildung aus?",
+   "options": [
+    "ellos im Indefinido",
+    "yo im Präsens",
+    "yo im Imperfecto"
+   ],
+   "answer": 0,
+   "why": "*-ron* fällt weg, *-ra* kommt dazu.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-04",
+   "t": "choice",
+   "q": "Te lo expliqué para que lo ___.",
+   "de": "Ich habe es dir erklärt, damit du es verstehst.",
+   "options": [
+    "entendieras",
+    "entiendes",
+    "entendías"
+   ],
+   "answer": 0,
+   "why": "*Para que* verlangt den Subjuntivo, der Hauptsatz ist vergangen.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-05",
+   "t": "choice",
+   "q": "Wie heißt die Wir-Form von *poder*?",
+   "options": [
+    "pudiéramos",
+    "pudieramos",
+    "podiéramos"
+   ],
+   "answer": 0,
+   "why": "Aus *pudieron* wird *pudiéramos* mit Akzent.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-06",
+   "t": "choice",
+   "q": "No había nadie que ___ alemán.",
+   "de": "Es gab niemanden, der Deutsch sprach.",
+   "options": [
+    "hablara",
+    "habla",
+    "hable"
+   ],
+   "answer": 0,
+   "why": "Vergangener Hauptsatz und etwas, das es nicht gab.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-07",
+   "t": "gap",
+   "q": "El profesor quería que nosotros ___ más. (leer)",
+   "de": "Der Lehrer wollte, dass wir mehr lesen.",
+   "answers": [
+    "leyéramos",
+    "leyésemos"
+   ],
+   "why": "Aus *leyeron* wird *leyéramos*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-08",
+   "t": "gap",
+   "q": "Me gustaría que tú me ___ la verdad. (decir)",
+   "de": "Ich hätte gern, dass du mir die Wahrheit sagst.",
+   "answers": [
+    "dijeras",
+    "dijeses"
+   ],
+   "why": "Aus *dijeron* wird *dijeras*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-09",
+   "t": "gap",
+   "q": "No creíamos que Marta ___ tan pronto. (llegar)",
+   "de": "Wir glaubten nicht, dass Marta so früh kommen würde.",
+   "answers": [
+    "llegara",
+    "llegase"
+   ],
+   "why": "Aus *llegaron* wird *llegara*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-10",
+   "t": "gap",
+   "q": "Era necesario que alguien lo ___. (hacer)",
+   "de": "Es war nötig, dass es jemand machte.",
+   "answers": [
+    "hiciera",
+    "hiciese"
+   ],
+   "why": "Aus *hicieron* wird *hiciera*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-11",
+   "t": "gap",
+   "q": "Me pidieron que ___ silencio. (guardar, yo)",
+   "de": "Sie baten mich, still zu sein.",
+   "answers": [
+    "guardara",
+    "guardase"
+   ],
+   "why": "Aus *guardaron* wird *guardara*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-12",
+   "t": "gap",
+   "q": "Sentí mucho que vosotros no ___ venir. (poder)",
+   "de": "Es tat mir sehr leid, dass ihr nicht kommen konntet.",
+   "answers": [
+    "pudierais",
+    "pudieseis"
+   ],
+   "why": "Aus *pudieron* wird *pudierais*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-13",
+   "t": "order",
+   "de": "Ich wollte nicht, dass du es weißt.",
+   "answers": [
+    "No quería que lo supieras."
+   ],
+   "extra": [
+    "sepas"
+   ],
+   "why": "Der Hauptsatz steht in der Vergangenheit.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-14",
+   "t": "order",
+   "de": "Ich hätte gern, dass du hier wärst.",
+   "answers": [
+    "Me gustaría que estuvieras aquí."
+   ],
+   "extra": [
+    "estés"
+   ],
+   "why": "Nach *me gustaría que* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-15",
+   "t": "order",
+   "de": "Sie baten uns zu warten.",
+   "answers": [
+    "Nos pidieron que esperáramos."
+   ],
+   "extra": [
+    "esperemos"
+   ],
+   "why": "Der Hauptsatz steht in der Vergangenheit.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-16",
+   "t": "order",
+   "de": "Er ging, bevor wir ankamen.",
+   "answers": [
+    "Se fue antes de que llegáramos.",
+    "Antes de que llegáramos, se fue."
+   ],
+   "extra": [
+    "llegamos"
+   ],
+   "why": "*Antes de que* verlangt den Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-17",
+   "t": "order",
+   "de": "Es war normal, dass er Angst hatte.",
+   "answers": [
+    "Era normal que tuviera miedo."
+   ],
+   "extra": [
+    "tenía"
+   ],
+   "why": "Eine Wertung verlangt den Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-18",
+   "t": "translate",
+   "de": "Ich wollte, dass du kommst.",
+   "answers": [
+    "Quería que vinieras.",
+    "Quería que tú vinieras.",
+    "Yo quería que vinieras.",
+    "Yo quería que tú vinieras.",
+    "Quería que vinieses.",
+    "Quería que tú vinieses.",
+    "Yo quería que vinieses.",
+    "Yo quería que tú vinieses."
+   ],
+   "why": "Aus *vinieron* wird *vinieras*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-19",
+   "t": "translate",
+   "de": "Ich hätte gern, dass sie bleibt. (mit gustar)",
+   "answers": [
+    "Me gustaría que se quedara.",
+    "Me gustaría que ella se quedara.",
+    "A mí me gustaría que se quedara.",
+    "A mí me gustaría que ella se quedara.",
+    "Me gustaría que se quedase.",
+    "Me gustaría que ella se quedase.",
+    "A mí me gustaría que se quedase.",
+    "A mí me gustaría que ella se quedase."
+   ],
+   "why": "Nach *me gustaría que* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-20",
+   "t": "translate",
+   "de": "Er bat mich, die Tür zu schließen.",
+   "answers": [
+    "Me pidió que cerrara la puerta.",
+    "Él me pidió que cerrara la puerta.",
+    "Me pidió que cerrase la puerta.",
+    "Él me pidió que cerrase la puerta.",
+    "Me pidió que yo cerrara la puerta.",
+    "Él me pidió que yo cerrara la puerta.",
+    "Me pidió que yo cerrase la puerta.",
+    "Él me pidió que yo cerrase la puerta."
+   ],
+   "why": "Aus *cerraron* wird *cerrara*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-21",
+   "t": "translate",
+   "de": "Ich glaubte nicht, dass es möglich war.",
+   "answers": [
+    "No creía que fuera posible.",
+    "Yo no creía que fuera posible.",
+    "No creía que fuese posible.",
+    "Yo no creía que fuese posible.",
+    "No creí que fuera posible.",
+    "Yo no creí que fuera posible.",
+    "No creí que fuese posible.",
+    "Yo no creí que fuese posible.",
+    "No pensaba que fuera posible.",
+    "Yo no pensaba que fuera posible.",
+    "No pensaba que fuese posible.",
+    "Yo no pensaba que fuese posible.",
+    "No creía que eso fuera posible.",
+    "Yo no creía que eso fuera posible.",
+    "No creía que eso fuese posible.",
+    "Yo no creía que eso fuese posible.",
+    "No creí que eso fuera posible.",
+    "Yo no creí que eso fuera posible.",
+    "No creí que eso fuese posible.",
+    "Yo no creí que eso fuese posible.",
+    "No pensaba que eso fuera posible.",
+    "Yo no pensaba que eso fuera posible.",
+    "No pensaba que eso fuese posible.",
+    "Yo no pensaba que eso fuese posible.",
+    "No pensé que fuera posible.",
+    "Yo no pensé que fuera posible.",
+    "No pensé que fuese posible.",
+    "Yo no pensé que fuese posible."
+   ],
+   "why": "*Ser* bildet *fuera*.",
+   "checked": true
+  },
+  {
+   "id": "b2-01-22",
+   "t": "translate",
+   "de": "Ich würde gern mit Ihnen sprechen. (sehr höflich, mit querer, eine Person)",
+   "answers": [
+    "Quisiera hablar con usted.",
+    "Yo quisiera hablar con usted.",
+    "Querría hablar con usted.",
+    "Yo querría hablar con usted."
+   ],
+   "why": "*Quisiera* ist eine sehr höfliche Bitte.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Quiero que vengas.",
+   "task": "Setz den Satz in die Vergangenheit. Beginne mit: Quería que …",
+   "to": "Quería que vinieras."
+  },
+  {
+   "from": "Es importante que lo sepan.",
+   "task": "Setz den Satz in die Vergangenheit. Beginne mit: Era importante que …",
+   "to": "Era importante que lo supieran."
+  }
+ ],
+ "speak": {
+  "pattern": "Cuando era pequeño, mis padres querían que … No querían que … Hoy me gustaría que …",
+  "de": "Erzähl, was deine Eltern früher von dir wollten und was du dir heute von anderen wünschst.",
+  "examples": [
+   "De niña, mis padres querían que aprendiera a tocar el piano. No querían que volviera tarde. Hoy me gustaría que mis hijos leyeran más.",
+   "De niño, mis padres querían que comiera de todo. No querían que viera tanto la tele. Hoy me gustaría que la gente tuviera más tiempo.",
+   "De niño, mis padres querían que fuera al médico sin llorar. No querían que discutiera con mi hermana. Hoy me gustaría que viviéramos más cerca."
+  ]
+ },
+ "checked": true
+}

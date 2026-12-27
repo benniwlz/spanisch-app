@@ -280,7 +280,7 @@
    "t": "translate",
    "de": "ein grünes Auto",
    "answers": [
-    "un coche verde"
+    "Un coche verde"
    ],
    "why": "Die Farbe steht hinter dem Substantiv, *verde* ist männlich und weiblich gleich.",
    "checked": true
@@ -313,8 +313,8 @@
    "t": "translate",
    "de": "zwei schwarze Katzen",
    "answers": [
-    "dos gatos negros",
-    "dos gatas negras"
+    "Dos gatos negros",
+    "Dos gatas negras"
    ],
    "why": "Das Adjektiv steht dahinter und in der Mehrzahl.",
    "checked": true
@@ -324,8 +324,8 @@
    "t": "translate",
    "de": "ein gutes Restaurant",
    "answers": [
-    "un buen restaurante",
-    "un restaurante bueno"
+    "Un buen restaurante",
+    "Un restaurante bueno"
    ],
    "why": "Vor dem Substantiv wird *bueno* zu *buen*.",
    "checked": true

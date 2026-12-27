@@ -1,0 +1,362 @@
+{
+ "id": "viajar2",
+ "title": "Reisen planen",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B1",
+ "order": 6,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo organizas un viaje?",
+  "de": "Beschreib, wie du eine Reise planst und was schon mal schiefging.",
+  "words": [
+   "el presupuesto",
+   "con antelación",
+   "el itinerario"
+  ],
+  "model": "Primero miro el presupuesto y reservo el vuelo con antelación. Después preparo el itinerario, pero dejo días libres. Una vez olvidé el pasaporte en casa y perdí el avión.",
+  "modelDe": "Zuerst schaue ich auf das Budget und buche den Flug im Voraus. Danach plane ich die Route, lasse aber Tage frei. Einmal vergaß ich den Reisepass zu Hause und verpasste das Flugzeug."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "viajar2-001",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el destino",
+   "mark": "el",
+   "de": "das Reiseziel, das Schicksal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nuestro destino es Menorca.",
+    "de": "Unser Reiseziel ist Menorca."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-002",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el itinerario",
+   "mark": "el",
+   "de": "die Reiseroute",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El itinerario incluye tres ciudades.",
+    "de": "Die Route umfasst drei Städte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-003",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el presupuesto",
+   "mark": "el",
+   "de": "das Budget, der Kostenvoranschlag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tenemos un presupuesto pequeño.",
+    "de": "Wir haben ein kleines Budget."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-004",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "con antelación",
+   "mark": null,
+   "de": "im Voraus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que reservar con antelación.",
+    "de": "Man muss im Voraus reservieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-005",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de última hora",
+   "mark": null,
+   "de": "in letzter Minute, Last-minute-",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compré un billete de última hora.",
+    "de": "Ich kaufte ein Last-minute-Ticket."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-006",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la agencia de viajes",
+   "mark": "la",
+   "de": "das Reisebüro",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La agencia de viajes organizó todo.",
+    "de": "Das Reisebüro hat alles organisiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-007",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el folleto",
+   "mark": "el",
+   "de": "die Broschüre, der Prospekt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Coge un folleto de la ciudad.",
+    "de": "Nimm eine Broschüre der Stadt mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-008",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el guía",
+   "mark": null,
+   "de": "der Reiseführer als Person",
+   "hint": "Das Buch: la guía",
+   "forms": null,
+   "example": {
+    "es": "El guía habla cuatro idiomas.",
+    "de": "Der Reiseführer spricht vier Sprachen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-009",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la guía",
+   "mark": "la",
+   "de": "der Reiseführer als Buch",
+   "hint": "Auch: die Reiseleiterin",
+   "forms": null,
+   "example": {
+    "es": "He comprado una guía de Asturias.",
+    "de": "Ich habe einen Reiseführer über Asturien gekauft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-010",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el seguro",
+   "mark": "el",
+   "de": "die Versicherung",
+   "hint": "Als Adjektiv: sicher",
+   "forms": null,
+   "example": {
+    "es": "¿Tienes seguro de viaje?",
+    "de": "Hast du eine Reiseversicherung?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-011",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la aduana",
+   "mark": "la",
+   "de": "der Zoll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos pararon en la aduana.",
+    "de": "Am Zoll wurden wir angehalten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-012",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el visado",
+   "mark": "el",
+   "de": "das Visum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No necesitas visado para México.",
+    "de": "Für Mexiko brauchst du kein Visum."
+   },
+   "region": "In Lateinamerika: *la visa*",
+   "checked": true
+  },
+  {
+   "id": "viajar2-013",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la embajada",
+   "mark": "la",
+   "de": "die Botschaft",
+   "hint": "Von Ländern. Mitteilung: el mensaje",
+   "forms": null,
+   "example": {
+    "es": "La embajada está cerrada hoy.",
+    "de": "Die Botschaft ist heute geschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-014",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el alojamiento",
+   "mark": "el",
+   "de": "die Unterkunft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El alojamiento está incluido.",
+    "de": "Die Unterkunft ist inbegriffen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-015",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tienda de campaña",
+   "mark": "la",
+   "de": "das Zelt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dormimos en una tienda de campaña.",
+    "de": "Wir schliefen in einem Zelt."
+   },
+   "region": "In Lateinamerika meist: *la carpa*",
+   "checked": true
+  },
+  {
+   "id": "viajar2-016",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el saco de dormir",
+   "mark": "el",
+   "de": "der Schlafsack",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lleva un saco de dormir.",
+    "de": "Nimm einen Schlafsack mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-017",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la temporada alta",
+   "mark": "la",
+   "de": "die Hochsaison",
+   "hint": "Nebensaison: la temporada baja",
+   "forms": null,
+   "example": {
+    "es": "En temporada alta todo es más caro.",
+    "de": "In der Hochsaison ist alles teurer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-018",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "adj",
+   "es": "lleno",
+   "mark": "o",
+   "de": "voll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hostal está lleno.",
+    "de": "Die Pension ist voll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-019",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "adj",
+   "es": "vacío",
+   "mark": "o",
+   "de": "leer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En enero la playa está vacía.",
+    "de": "Im Januar ist der Strand leer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar2-020",
+   "pack": "viajar2",
+   "level": "B1",
+   "type": "verb",
+   "es": "recorrer",
+   "mark": "er",
+   "de": "bereisen, zurücklegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Recorrimos toda la costa en moto.",
+    "de": "Wir bereisten die ganze Küste mit dem Motorrad."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "id": "b1-12",
+ "level": "B1",
+ "n": 12,
+ "title": "Indirekte Rede in der Gegenwart",
+ "short": "Dice que",
+ "rule": [
+  "Gibst du wieder, was jemand gerade sagt, beginnt der Nebensatz mit *que*: *Ana dice que está cansada*. Weglassen darfst du *que* nicht, auch wenn es im Deutschen geht: „Ana sagt, sie ist müde“.",
+  "Steht *dice* im Präsens, bleibt bei Aussagen und Fragen die Zeit gleich. Es ändern sich Personen, Pronomen, Possessive und oft Ortsangaben: *Tengo frío* wird *Dice que tiene frío*. Auch *venir* und *ir* wechseln mit der Sichtweise: *¿Vienes?* wird *Pregunta si voy*.",
+  "Fragen: Bei Ja-Nein-Fragen steht *si* (ob): *Pregunta si vienes*. Bei Fragewörtern bleibt das Fragewort mit Akzent: *Pregunta dónde vives*. Davor kann im Gespräch auch *que* stehen.",
+  "Aufforderungen werden zu *que* mit Subjuntivo: *¡Ven!* wird *Dice que vengas*. So unterscheidest du *Dice que vienes*, er sagt, dass du kommst, und *Dice que vengas*, er sagt, du sollst kommen.",
+  "Das deutsche „sollen“ hat in solchen Sätzen also kein eigenes Wort, der Subjuntivo reicht."
+ ],
+ "hero": {
+  "es": "Mamá dice [que] veng[as] ya.",
+  "de": "Mama sagt, du sollst jetzt kommen."
+ },
+ "tables": [
+  {
+   "title": "Direkt und indirekt",
+   "head": [
+    "Direkt",
+    "Indirekt"
+   ],
+   "rows": [
+    [
+     "*Estoy en casa.*",
+     "*Dice [que] está en casa.*"
+    ],
+    [
+     "*¿Tienes tiempo?*",
+     "*Pregunta [si] tengo tiempo.*"
+    ],
+    [
+     "*¿Dónde vives?*",
+     "*Pregunta [dónde] vivo.*"
+    ],
+    [
+     "*Espera aquí.*",
+     "*Dice [que] espere aquí.*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Eine weitergegebene Aufforderung steht im Subjuntivo.",
+  "wrong": "Mi madre dice que vienes a comer, no llegues tarde.",
+  "right": "Mi madre dice que veng[as] a comer, no llegues tarde."
+ },
+ "examples": [
+  {
+   "es": "Pablo dice [que] no puede venir.",
+   "de": "Pablo sagt, dass er nicht kommen kann."
+  },
+  {
+   "es": "Pregunta [si] hay algo de comer.",
+   "de": "Sie fragt, ob es etwas zu essen gibt."
+  },
+  {
+   "es": "Quieren saber [cuándo] llegamos.",
+   "de": "Sie wollen wissen, wann wir ankommen."
+  },
+  {
+   "es": "El médico dice que descans[es].",
+   "de": "Der Arzt sagt, du sollst dich ausruhen."
+  },
+  {
+   "es": "Me pide que le ayud[e].",
+   "de": "Er bittet mich, ihm zu helfen."
+  },
+  {
+   "es": "Dicen que mañana hará sol.",
+   "de": "Es heißt, dass morgen die Sonne scheint."
+  },
+  {
+   "es": "Dile que lo sient[o].",
+   "de": "Sag ihr, dass es mir leidtut."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-12-01",
+   "t": "choice",
+   "q": "„Tengo hambre.“ Luis dice que ___ hambre.",
+   "de": "Luis sagt, dass er Hunger hat.",
+   "options": [
+    "tiene",
+    "tengo",
+    "tenga"
+   ],
+   "answer": 0,
+   "why": "Die Person wechselt, die Zeit bleibt.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-02",
+   "t": "choice",
+   "q": "„¿Vienes?“ Eva pregunta ___ voy.",
+   "de": "Eva fragt, ob ich komme.",
+   "options": [
+    "si",
+    "que",
+    "cuando"
+   ],
+   "answer": 0,
+   "why": "Ja-Nein-Fragen stehen mit *si*.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-03",
+   "t": "choice",
+   "q": "„Llámame.“ Mi hermana dice que la ___.",
+   "de": "Meine Schwester sagt, ich soll sie anrufen.",
+   "options": [
+    "llame",
+    "llamo",
+    "llama"
+   ],
+   "answer": 0,
+   "why": "Eine Aufforderung wird zum Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-04",
+   "t": "choice",
+   "q": "„¿A qué hora sales?“ Quiere saber ___ salgo.",
+   "de": "Er will wissen, um wie viel Uhr ich losgehe.",
+   "options": [
+    "a qué hora",
+    "a que hora",
+    "si a qué hora"
+   ],
+   "answer": 0,
+   "why": "Das Fragewort bleibt mit Akzent.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-05",
+   "t": "choice",
+   "q": "„He perdido mi bolso.“ Marta dice que ha perdido ___ bolso.",
+   "de": "Marta sagt, dass sie ihre Tasche verloren hat.",
+   "options": [
+    "su",
+    "mi",
+    "tu"
+   ],
+   "answer": 0,
+   "why": "Auch das Possessiv wechselt die Person.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-06",
+   "t": "choice",
+   "q": "Welcher Satz heißt „Er sagt, du sollst kommen“?",
+   "options": [
+    "Dice que vengas.",
+    "Dice que vienes.",
+    "Dice si vienes."
+   ],
+   "answer": 0,
+   "why": "„Sollen“ steckt im Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-07",
+   "t": "gap",
+   "q": "„No sé nadar.“ Mi vecino dice que no ___ nadar.",
+   "de": "Mein Nachbar sagt, dass er nicht schwimmen kann.",
+   "answers": [
+    "sabe"
+   ],
+   "why": "Die Person wechselt, die Zeit bleibt.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-08",
+   "t": "gap",
+   "q": "„¿Tenéis hijos?“ La señora pregunta si ___ hijos.",
+   "de": "Die Frau fragt, ob wir Kinder haben.",
+   "answers": [
+    "tenemos"
+   ],
+   "why": "Aus „ihr“ wird „wir“.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-09",
+   "t": "gap",
+   "q": "„Come más fruta.“ El médico me dice que ___ más fruta.",
+   "de": "Der Arzt sagt mir, ich soll mehr Obst essen.",
+   "answers": [
+    "coma"
+   ],
+   "why": "Eine Aufforderung wird zum Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-10",
+   "t": "gap",
+   "q": "„¿Dónde está el baño?“ Un chico pregunta ___ está el baño.",
+   "de": "Ein Junge fragt, wo die Toilette ist.",
+   "answers": [
+    "dónde"
+   ],
+   "why": "Das Fragewort bleibt mit Akzent.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-11",
+   "t": "gap",
+   "q": "„Os esperamos.“ Dicen que nos ___.",
+   "de": "Sie sagen, dass sie auf uns warten.",
+   "answers": [
+    "esperan"
+   ],
+   "why": "Die Person wechselt, die Zeit bleibt.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-12",
+   "t": "gap",
+   "q": "„No fuméis aquí.“ El camarero dice que no ___ aquí.",
+   "de": "Der Kellner sagt, wir sollen hier nicht rauchen.",
+   "answers": [
+    "fumemos"
+   ],
+   "why": "Eine Aufforderung wird zum Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-13",
+   "t": "order",
+   "de": "Er sagt, dass er keine Zeit hat.",
+   "answers": [
+    "Dice que no tiene tiempo."
+   ],
+   "extra": [
+    "tenga"
+   ],
+   "why": "Eine Aussage bleibt im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-14",
+   "t": "order",
+   "de": "Sie fragt, ob du Kaffee möchtest.",
+   "answers": [
+    "Pregunta si quieres café."
+   ],
+   "extra": [
+    "quieras"
+   ],
+   "why": "Ja-Nein-Fragen stehen mit *si*.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-15",
+   "t": "order",
+   "de": "Papa sagt, du sollst das Fenster schließen.",
+   "answers": [
+    "Papá dice que cierres la ventana."
+   ],
+   "extra": [
+    "cierras"
+   ],
+   "why": "Eine Aufforderung wird zum Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-16",
+   "t": "order",
+   "de": "Ich weiß nicht, was er will.",
+   "answers": [
+    "No sé qué quiere."
+   ],
+   "extra": [
+    "si"
+   ],
+   "why": "Das Fragewort bleibt mit Akzent.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-17",
+   "t": "order",
+   "de": "Sag ihnen, dass wir später kommen.",
+   "answers": [
+    "Diles que llegamos más tarde."
+   ],
+   "extra": [
+    "si"
+   ],
+   "why": "*Decir* verbindet sich mit *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-18",
+   "t": "translate",
+   "de": "Sie sagt, dass sie müde ist.",
+   "answers": [
+    "Dice que está cansada.",
+    "Dice que ella está cansada.",
+    "Ella dice que está cansada.",
+    "Ella dice que ella está cansada.",
+    "Dice que tiene sueño.",
+    "Ella dice que tiene sueño."
+   ],
+   "why": "Eine Aussage bleibt im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-19",
+   "t": "translate",
+   "de": "Er fragt, wo ich wohne.",
+   "answers": [
+    "Pregunta dónde vivo.",
+    "Pregunta dónde vivo yo.",
+    "Él pregunta dónde vivo.",
+    "Él pregunta dónde vivo yo.",
+    "Pregunta que dónde vivo.",
+    "Pregunta que dónde vivo yo.",
+    "Él pregunta que dónde vivo.",
+    "Él pregunta que dónde vivo yo.",
+    "Me pregunta dónde vivo.",
+    "Me pregunta dónde vivo yo.",
+    "Él me pregunta dónde vivo.",
+    "Él me pregunta dónde vivo yo.",
+    "Me pregunta que dónde vivo.",
+    "Me pregunta que dónde vivo yo.",
+    "Él me pregunta que dónde vivo.",
+    "Él me pregunta que dónde vivo yo."
+   ],
+   "why": "Das Fragewort bleibt mit Akzent.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-20",
+   "t": "translate",
+   "de": "Er sagt, ich soll warten.",
+   "answers": [
+    "Dice que espere.",
+    "Dice que yo espere.",
+    "Él dice que espere.",
+    "Él dice que yo espere.",
+    "Me dice que espere.",
+    "Me dice que yo espere.",
+    "Él me dice que espere.",
+    "Él me dice que yo espere.",
+    "Dice que tengo que esperar.",
+    "Él dice que tengo que esperar.",
+    "Me dice que tengo que esperar.",
+    "Él me dice que tengo que esperar.",
+    "Dice que debo esperar.",
+    "Él dice que debo esperar.",
+    "Me dice que debo esperar.",
+    "Él me dice que debo esperar."
+   ],
+   "why": "Eine Aufforderung wird zum Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-21",
+   "t": "translate",
+   "de": "Sie fragen, ob wir kommen. (mehrere Männer, mit ir)",
+   "answers": [
+    "Preguntan si vamos.",
+    "Preguntan si nosotros vamos.",
+    "Preguntan si nosotras vamos.",
+    "Preguntan si vamos nosotros.",
+    "Preguntan si vamos nosotras.",
+    "Ellos preguntan si vamos.",
+    "Ellos preguntan si nosotros vamos.",
+    "Ellos preguntan si nosotras vamos.",
+    "Ellos preguntan si vamos nosotros.",
+    "Ellos preguntan si vamos nosotras.",
+    "Nos preguntan si vamos.",
+    "Nos preguntan si nosotros vamos.",
+    "Nos preguntan si nosotras vamos.",
+    "Nos preguntan si vamos nosotros.",
+    "Nos preguntan si vamos nosotras.",
+    "Ellos nos preguntan si vamos.",
+    "Ellos nos preguntan si nosotros vamos.",
+    "Ellos nos preguntan si nosotras vamos.",
+    "Ellos nos preguntan si vamos nosotros.",
+    "Ellos nos preguntan si vamos nosotras."
+   ],
+   "why": "Ja-Nein-Fragen stehen mit *si*.",
+   "checked": true
+  },
+  {
+   "id": "b1-12-22",
+   "t": "translate",
+   "de": "Sag ihm, dass ich hier bin.",
+   "answers": [
+    "Dile que estoy aquí.",
+    "Dile que yo estoy aquí.",
+    "Dile que estoy acá.",
+    "Dile que yo estoy acá."
+   ],
+   "why": "*Decir* verbindet sich mit *que*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "„Estoy enferma y no puedo ir.“",
+   "task": "Gib es wieder: Clara dice que …",
+   "to": "Clara dice que está enferma y que no puede ir."
+  },
+  {
+   "from": "„Trae pan.“",
+   "task": "Gib es wieder: Mi padre dice que …",
+   "to": "Mi padre dice que traiga pan."
+  }
+ ],
+ "speak": {
+  "pattern": "… dice que … También pregunta si … Y quiere que …",
+  "de": "Eine Freundin hat angerufen. Gib weiter, was sie sagt, fragt und möchte.",
+  "examples": [
+   "Lucía dice que tiene entradas para el teatro. También pregunta si estamos libres el viernes. Y quiere que la llames esta noche.",
+   "Marta dice que llega a las seis. También pregunta si hay sitio para aparcar. Y quiere que la esperemos para cenar.",
+   "Elena dice que está mejor. También pregunta si tienes su libro. Y quiere que se lo lleves mañana."
+  ]
+ },
+ "checked": true
+}

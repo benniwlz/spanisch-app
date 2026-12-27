@@ -1,0 +1,421 @@
+{
+ "id": "b2-05",
+ "level": "B2",
+ "n": 5,
+ "title": "Indirekte Rede mit Zeitverschiebung",
+ "short": "Dijo que",
+ "rule": [
+  "Steht der Einleitungssatz in der Vergangenheit, etwa *dijo, preguntó, contó*, rücken die Zeiten im Nebensatz eine Stufe zurück. Nach dem Perfecto bleiben sie meist stehen: *Ha dicho que está cansada*.",
+  "Präsens wird Imperfecto: *Estoy cansada* wird *Dijo que estaba cansada*. Perfecto und Indefinido werden Pluscuamperfecto: *He llamado* wird *Dijo que había llamado*. Futur wird Condicional: *Vendré* wird *Dijo que vendría*.",
+  "Aufforderungen und Subjuntivo Präsens werden Subjuntivo Imperfecto: *Espera* wird *Me dijo que esperara*.",
+  "Imperfecto, Condicional und Pluscuamperfecto bleiben, wie sie sind.",
+  "Auch Zeit und Ort wandern mit: *hoy* wird *ese día*, *mañana* wird *al día siguiente*, *ayer* wird *el día anterior*, *aquí* wird oft *allí*.",
+  "Gilt die Aussage noch immer, darf die Zeit stehen bleiben: *Me dijo que vive en Lugo*. Auch das Indefinido bleibt im Alltag oft stehen: *Dijo que llegó tarde*. In den Übungen verschieben wir immer."
+ ],
+ "hero": {
+  "es": "Dijo que est[aba] cansada y que llamar[ía] más tarde.",
+  "de": "Sie sagte, sie sei müde und werde später anrufen."
+ },
+ "tables": [
+  {
+   "title": "Eine Stufe zurück",
+   "head": [
+    "Direkt",
+    "Indirekt"
+   ],
+   "rows": [
+    [
+     "*Teng[o] frío.*",
+     "*Dijo que ten[ía] frío.*"
+    ],
+    [
+     "*He com[ido].*",
+     "*Dijo que había com[ido].*"
+    ],
+    [
+     "*Llegu[é] tarde.*",
+     "*Dijo que había lleg[ado] tarde.*"
+    ],
+    [
+     "*Ir[é] mañana.*",
+     "*Dijo que ir[ía] al día siguiente.*"
+    ],
+    [
+     "*Esper[a].*",
+     "*Dijo que espera[ra].*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Aus dem Futur wird nach *dijo que* das Condicional.",
+  "wrong": "Dijo ayer que vendrá, pero no vino.",
+  "right": "Dijo ayer que vendr[ía], pero no vino."
+ },
+ "examples": [
+  {
+   "es": "Me contó que hab[ía] perdido el trabajo.",
+   "de": "Er erzählte mir, dass er seine Arbeit verloren hatte."
+  },
+  {
+   "es": "Preguntaron si quer[íamos] algo más.",
+   "de": "Sie fragten, ob wir noch etwas wollten."
+  },
+  {
+   "es": "Le pregunté dónde viv[ía].",
+   "de": "Ich fragte sie, wo sie wohnte."
+  },
+  {
+   "es": "Prometieron que lo har[ían] pronto.",
+   "de": "Sie versprachen, dass sie es bald tun würden."
+  },
+  {
+   "es": "El médico me dijo que descansa[ra].",
+   "de": "Der Arzt sagte mir, ich solle mich ausruhen."
+  },
+  {
+   "es": "Me pidió que no se lo dije[ra] a nadie.",
+   "de": "Sie bat mich, es niemandem zu sagen."
+  },
+  {
+   "es": "Dijo que se ir[ía] al día siguiente.",
+   "de": "Er sagte, er werde am nächsten Tag gehen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-05-01",
+   "t": "choice",
+   "q": "„Estoy enferma.“ Ana dijo que ___ enferma.",
+   "de": "Ana sagte, sie sei krank.",
+   "options": [
+    "estaba",
+    "estuviera",
+    "estará"
+   ],
+   "answer": 0,
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-02",
+   "t": "choice",
+   "q": "„Os llamaré.“ Prometió que nos ___, pero no lo hizo.",
+   "de": "Er versprach, dass er uns anrufen werde, tat es aber nicht.",
+   "options": [
+    "llamaría",
+    "llamara",
+    "llamará"
+   ],
+   "answer": 0,
+   "why": "Futur wird Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-03",
+   "t": "choice",
+   "q": "„He visto a tu primo.“ Me dijo que ___ a mi primo.",
+   "de": "Sie sagte mir, sie habe meinen Cousin gesehen.",
+   "options": [
+    "había visto",
+    "hubiera visto",
+    "vería"
+   ],
+   "answer": 0,
+   "why": "Perfecto wird Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-04",
+   "t": "choice",
+   "q": "„Cierra la puerta.“ Me dijo que ___ la puerta.",
+   "de": "Er sagte mir, ich solle die Tür schließen.",
+   "options": [
+    "cerrara",
+    "cerraba",
+    "cerraría"
+   ],
+   "answer": 0,
+   "why": "Eine Aufforderung wird Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-05",
+   "t": "choice",
+   "q": "„¿Tienes hermanos?“ Me preguntó ___ hermanos.",
+   "de": "Sie fragte mich, ob ich Geschwister habe.",
+   "options": [
+    "si tenía",
+    "si tuviera",
+    "que tenía"
+   ],
+   "answer": 0,
+   "why": "Ja-Nein-Frage mit *si*, Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-06",
+   "t": "choice",
+   "q": "„Me voy mañana.“ Dijo que se iba ___.",
+   "de": "Er sagte, er gehe am nächsten Tag.",
+   "options": [
+    "al día siguiente",
+    "el día anterior",
+    "ese día"
+   ],
+   "answer": 0,
+   "why": "*Mañana* wird *al día siguiente*.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-07",
+   "t": "gap",
+   "q": "„No sé nada.“ Luis dijo que no ___ nada.",
+   "de": "Luis sagte, er wisse nichts.",
+   "answers": [
+    "sabía"
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-08",
+   "t": "gap",
+   "q": "„Compré las entradas.“ Marta me contó que ___ las entradas. (comprar, Zeit eine Stufe zurück)",
+   "de": "Marta erzählte mir, sie habe die Karten gekauft.",
+   "answers": [
+    "había comprado"
+   ],
+   "why": "Indefinido wird Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-09",
+   "t": "gap",
+   "q": "„¿Vendréis a la boda?“ Nos preguntaron si ___ a la boda. (ir, nosotros)",
+   "de": "Sie fragten uns, ob wir zur Hochzeit kämen.",
+   "answers": [
+    "iríamos"
+   ],
+   "why": "Futur wird Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-10",
+   "t": "gap",
+   "q": "„Hablad más bajo.“ La señora nos pidió que ___ más bajo.",
+   "de": "Die Frau bat uns, leiser zu sprechen.",
+   "answers": [
+    "habláramos",
+    "hablásemos"
+   ],
+   "why": "Eine Bitte wird Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-11",
+   "t": "gap",
+   "q": "„¿Dónde está el museo?“ Un turista me preguntó dónde ___ el museo.",
+   "de": "Ein Tourist fragte mich, wo das Museum sei.",
+   "answers": [
+    "estaba"
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-12",
+   "t": "gap",
+   "q": "„No te preocupes.“ Mi madre me dijo que no me ___.",
+   "de": "Meine Mutter sagte mir, ich solle mir keine Sorgen machen.",
+   "answers": [
+    "preocupara",
+    "preocupase"
+   ],
+   "why": "Subjuntivo Präsens wird Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-13",
+   "t": "order",
+   "de": "Sie sagte, sie habe keine Zeit.",
+   "answers": [
+    "Dijo que no tenía tiempo."
+   ],
+   "extra": [
+    "tuviera"
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-14",
+   "t": "order",
+   "de": "Er fragte mich, ob ich kommen könne.",
+   "answers": [
+    "Me preguntó si podía ir."
+   ],
+   "extra": [
+    "pueda"
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-15",
+   "t": "order",
+   "de": "Sie sagten, sie würden uns helfen.",
+   "answers": [
+    "Dijeron que nos ayudarían."
+   ],
+   "extra": [
+    "ayudaran"
+   ],
+   "why": "Futur wird Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-16",
+   "t": "order",
+   "de": "Er bat mich, nicht zu rauchen.",
+   "answers": [
+    "Me pidió que no fumara."
+   ],
+   "extra": [
+    "fumaba"
+   ],
+   "why": "Eine Bitte wird Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-17",
+   "t": "order",
+   "de": "Ich sagte dir, dass es schwierig war.",
+   "answers": [
+    "Te dije que era difícil."
+   ],
+   "extra": [
+    "sea"
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-18",
+   "t": "translate",
+   "de": "Er sagte, er sei müde.",
+   "answers": [
+    "Dijo que estaba cansado.",
+    "Dijo que él estaba cansado.",
+    "Él dijo que estaba cansado.",
+    "Él dijo que él estaba cansado.",
+    "Dijo que tenía sueño.",
+    "Dijo que él tenía sueño.",
+    "Él dijo que tenía sueño.",
+    "Él dijo que él tenía sueño."
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-19",
+   "t": "translate",
+   "de": "Sie sagte, sie werde morgen anrufen. (morgen von heute aus)",
+   "answers": [
+    "Dijo que llamaría mañana.",
+    "Dijo que ella llamaría mañana.",
+    "Ella dijo que llamaría mañana.",
+    "Ella dijo que ella llamaría mañana.",
+    "Dijo que iba a llamar mañana.",
+    "Dijo que ella iba a llamar mañana.",
+    "Ella dijo que iba a llamar mañana.",
+    "Ella dijo que ella iba a llamar mañana.",
+    "Dijo que mañana llamaría.",
+    "Ella dijo que mañana llamaría.",
+    "Dijo que mañana iba a llamar.",
+    "Ella dijo que mañana iba a llamar.",
+    "Dijo que llamará mañana.",
+    "Ella dijo que llamará mañana.",
+    "Dijo que mañana llamará.",
+    "Ella dijo que mañana llamará.",
+    "Dijo que va a llamar mañana.",
+    "Ella dijo que va a llamar mañana."
+   ],
+   "why": "Futur wird Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-20",
+   "t": "translate",
+   "de": "Ich fragte ihn, wo er wohnte.",
+   "answers": [
+    "Le pregunté dónde vivía.",
+    "Le pregunté dónde vivía él.",
+    "Le pregunté que dónde vivía.",
+    "Le pregunté que dónde vivía él.",
+    "Yo le pregunté dónde vivía.",
+    "Yo le pregunté dónde vivía él.",
+    "Yo le pregunté que dónde vivía.",
+    "Yo le pregunté que dónde vivía él."
+   ],
+   "why": "Präsens wird Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-21",
+   "t": "translate",
+   "de": "Sie sagte mir, ich solle warten.",
+   "answers": [
+    "Me dijo que esperara.",
+    "Ella me dijo que esperara.",
+    "Me dijo que esperase.",
+    "Ella me dijo que esperase.",
+    "Me dijo que tenía que esperar.",
+    "Ella me dijo que tenía que esperar.",
+    "Me dijo que debía esperar.",
+    "Ella me dijo que debía esperar."
+   ],
+   "why": "Eine Aufforderung wird Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-05-22",
+   "t": "translate",
+   "de": "Er erzählte mir, dass er krank gewesen war.",
+   "answers": [
+    "Me contó que había estado enfermo.",
+    "Me contó que él había estado enfermo.",
+    "Él me contó que había estado enfermo.",
+    "Él me contó que él había estado enfermo.",
+    "Me contó que había estado malo.",
+    "Me contó que él había estado malo.",
+    "Él me contó que había estado malo.",
+    "Él me contó que él había estado malo."
+   ],
+   "why": "Das Pluscuamperfecto zeigt, dass es vorher war.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "„Tengo hambre y quiero comer.“",
+   "task": "Gib es wieder: El niño dijo que …",
+   "to": "El niño dijo que tenía hambre y que quería comer."
+  },
+  {
+   "from": "„Llámame esta noche.“",
+   "task": "Gib es wieder: Eva me dijo que …",
+   "to": "Eva me dijo que la llamara esa noche."
+  }
+ ],
+ "speak": {
+  "pattern": "Me dijo que … Luego me preguntó si … Al final me pidió que …",
+  "de": "Erzähl ein Gespräch von früher nach: Was hat die andere Person gesagt, gefragt und gewollt?",
+  "examples": [
+   "Me dijo que había encontrado un piso. Luego me preguntó si podía ayudarle con la mudanza. Al final me pidió que llevara el coche.",
+   "Me dijo que estaba cansada de su trabajo. Luego me preguntó si conocía a alguien en Madrid. Al final me pidió que no se lo contara a nadie.",
+   "Me dijo que volvería en mayo. Luego me preguntó si tenía sitio en casa. Al final me pidió que le escribiera."
+  ]
+ },
+ "checked": true
+}

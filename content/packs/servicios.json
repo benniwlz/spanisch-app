@@ -1,0 +1,362 @@
+{
+ "id": "servicios",
+ "title": "Behörden und Dienste",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B1",
+ "order": 16,
+ "version": 1,
+ "speak": {
+  "q": "¿Has tenido que hacer algún trámite difícil?",
+  "de": "Erzähl von einem Behördengang.",
+  "words": [
+   "el formulario",
+   "el turno",
+   "el funcionario"
+  ],
+  "model": "Cuando me mudé, tuve que empadronarme. Rellené un formulario, cogí un número y esperé mi turno durante una hora. El funcionario me dijo que faltaba una copia del contrato y tuve que volver al día siguiente.",
+  "modelDe": "Als ich umzog, musste ich mich anmelden. Ich füllte ein Formular aus, zog eine Nummer und wartete eine Stunde, bis ich dran war. Der Beamte sagte mir, dass eine Kopie des Vertrags fehlte, und ich musste am nächsten Tag wiederkommen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "servicios-001",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el trámite",
+   "mark": "el",
+   "de": "der Behördengang, die Formalität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un trámite muy sencillo.",
+    "de": "Das ist eine sehr einfache Formalität."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-002",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el formulario",
+   "mark": "el",
+   "de": "das Formular",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene que rellenar este formulario.",
+    "de": "Sie müssen dieses Formular ausfüllen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-003",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "verb",
+   "es": "rellenar",
+   "mark": "ar",
+   "de": "ausfüllen, füllen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Rellena los datos, por favor.",
+    "de": "Füll bitte die Angaben aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-004",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el funcionario",
+   "mark": "el",
+   "de": "der Beamte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El funcionario fue muy amable.",
+    "de": "Der Beamte war sehr freundlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-005",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el turno",
+   "mark": "el",
+   "de": "die Reihe, die Schicht",
+   "hint": "Ich bin dran: es mi turno",
+   "forms": null,
+   "example": {
+    "es": "Espere su turno, por favor.",
+    "de": "Warten Sie bitte, bis Sie dran sind."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-006",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "los datos personales",
+   "mark": "los",
+   "de": "die persönlichen Daten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No doy mis datos personales.",
+    "de": "Ich gebe meine persönlichen Daten nicht weiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-007",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la copia",
+   "mark": "la",
+   "de": "die Kopie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito dos copias del pasaporte.",
+    "de": "Ich brauche zwei Kopien des Passes."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-008",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el permiso",
+   "mark": "el",
+   "de": "die Erlaubnis, die Genehmigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tengo permiso de trabajo.",
+    "de": "Ich habe keine Arbeitserlaubnis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-009",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "verb",
+   "es": "solicitar",
+   "mark": "ar",
+   "de": "beantragen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He solicitado una beca.",
+    "de": "Ich habe ein Stipendium beantragt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-010",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la solicitud",
+   "mark": "la",
+   "de": "der Antrag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han aceptado mi solicitud.",
+    "de": "Mein Antrag wurde angenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-011",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "verb",
+   "es": "empadronarse",
+   "mark": "arse",
+   "de": "sich am Wohnort anmelden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me empadroné en Valencia.",
+    "de": "Ich habe mich in Valencia angemeldet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-012",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sello",
+   "mark": "el",
+   "de": "die Briefmarke, der Stempel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta el sello de la oficina.",
+    "de": "Der Stempel des Amtes fehlt."
+   },
+   "region": "In Lateinamerika für Briefmarke: *la estampilla*",
+   "checked": true
+  },
+  {
+   "id": "servicios-013",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la carta certificada",
+   "mark": "la",
+   "de": "der Einschreibebrief",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mándalo por carta certificada.",
+    "de": "Schick es per Einschreiben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-014",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sobre",
+   "mark": "el",
+   "de": "der Umschlag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pon la carta en el sobre.",
+    "de": "Steck den Brief in den Umschlag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-015",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el buzón",
+   "mark": "el",
+   "de": "der Briefkasten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hay nada en el buzón.",
+    "de": "Im Briefkasten ist nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-016",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la comisaría",
+   "mark": "la",
+   "de": "die Polizeiwache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fuimos a la comisaría.",
+    "de": "Wir gingen auf die Polizeiwache."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-017",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la denuncia",
+   "mark": "la",
+   "de": "die Anzeige",
+   "hint": "Bei der Polizei. In Zeitung oder Internet: el anuncio",
+   "forms": null,
+   "example": {
+    "es": "Puse una denuncia por robo.",
+    "de": "Ich habe Anzeige wegen Diebstahls erstattet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-018",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ladrón",
+   "mark": "el",
+   "de": "der Dieb",
+   "hint": "Die Diebin: la ladrona",
+   "forms": null,
+   "example": {
+    "es": "El ladrón entró por la ventana.",
+    "de": "Der Dieb kam durchs Fenster."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-019",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "los bomberos",
+   "mark": "los",
+   "de": "die Feuerwehr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los bomberos llegaron enseguida.",
+    "de": "Die Feuerwehr kam sofort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "servicios-020",
+   "pack": "servicios",
+   "level": "B1",
+   "type": "noun",
+   "es": "las obras",
+   "mark": "las",
+   "de": "die Bauarbeiten",
+   "hint": "Die einzelne Baustelle: la obra",
+   "forms": null,
+   "example": {
+    "es": "No puedo dormir por las obras de la calle.",
+    "de": "Wegen der Bauarbeiten in der Straße kann ich nicht schlafen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

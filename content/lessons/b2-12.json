@@ -1,0 +1,396 @@
+{
+ "id": "b2-12",
+ "level": "B2",
+ "n": 12,
+ "title": "Vermutungen mit Futur und Condicional",
+ "short": "Estará en casa",
+ "rule": [
+  "Mit dem Futur vermutest du etwas über jetzt: *¿Dónde está Ana? – Estará en casa*, sie wird wohl zu Hause sein. Das kennst du aus dem Deutschen: „Er wird wohl schlafen“.",
+  "Für Vergangenes, das noch mit heute zu tun hat, nimmst du das Futuro Perfecto: *Habrá perdido el tren*, er wird den Zug verpasst haben.",
+  "Vermutungen über früher stehen im Condicional: *Serían las tres*, es war wohl drei Uhr. *Tendría unos veinte años*, sie war wohl um die zwanzig.",
+  "Liegt es noch weiter zurück, steht das zusammengesetzte Condicional: *Habría salido antes*, er war wohl vorher gegangen.",
+  "Faustregel: *está* wird *estará*, *ha llegado* wird *habrá llegado*, *estaba* wird *estaría*, *llegó* wird *llegaría*.",
+  "In Fragen fragst du dich selbst: *¿Quién será?*, wer mag das sein? Mit *deber de* geht es auch: *Debe de estar enfermo*."
+ ],
+ "hero": {
+  "es": "No contesta. Estar[á] durmiendo.",
+  "de": "Er geht nicht ran. Er schläft wohl."
+ },
+ "tables": [
+  {
+   "title": "Sicher und vermutet",
+   "head": [
+    "Sicher",
+    "Vermutet"
+   ],
+   "rows": [
+    [
+     "*Est[á] en casa*",
+     "*Estar[á] en casa*"
+    ],
+    [
+     "*Ha salid[o]*",
+     "*Habr[á] salid[o]*"
+    ],
+    [
+     "*Er[an] las tres*",
+     "*Ser[ían] las tres*"
+    ],
+    [
+     "*Ten[ía] sueño*",
+     "*Tendr[ía] sueño*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Eine Vermutung über gestern steht im Condicional, nicht im Futur.",
+  "wrong": "Ayer a esa hora estará durmiendo.",
+  "right": "Ayer a esa hora estar[ía] durmiendo."
+ },
+ "examples": [
+  {
+   "es": "¿Qué hora ser[á]?",
+   "de": "Wie spät mag es sein?"
+  },
+  {
+   "es": "Tendr[á] unos cuarenta años.",
+   "de": "Er ist wohl um die vierzig."
+  },
+  {
+   "es": "Se habr[án] equivocado de calle.",
+   "de": "Sie werden sich in der Straße geirrt haben."
+  },
+  {
+   "es": "Ser[ían] las dos cuando volvimos.",
+   "de": "Es war wohl zwei, als wir zurückkamen."
+  },
+  {
+   "es": "¿Quién llamar[á] a estas horas?",
+   "de": "Wer ruft denn um diese Zeit an?"
+  },
+  {
+   "es": "Habr[ía] unas cien personas en la sala.",
+   "de": "Es waren wohl um die hundert Leute im Saal."
+  },
+  {
+   "es": "Debe de [ser] muy caro.",
+   "de": "Das ist bestimmt sehr teuer."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-12-01",
+   "t": "choice",
+   "q": "Luisa no está en la oficina. ___ de vacaciones.",
+   "de": "Luisa ist nicht im Büro. Sie ist wohl im Urlaub.",
+   "options": [
+    "Estará",
+    "Estaría",
+    "Esté"
+   ],
+   "answer": 0,
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-02",
+   "t": "choice",
+   "q": "Anoche oí un ruido. ___ el gato.",
+   "de": "Gestern Nacht hörte ich ein Geräusch. Es war wohl die Katze.",
+   "options": [
+    "Sería",
+    "Será",
+    "Sea"
+   ],
+   "answer": 0,
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-03",
+   "t": "choice",
+   "q": "Todavía no han llegado. ___ tráfico.",
+   "de": "Sie sind noch nicht da. Es ist wohl viel Verkehr.",
+   "options": [
+    "Habrá",
+    "Habría",
+    "Haya"
+   ],
+   "answer": 0,
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-04",
+   "t": "choice",
+   "q": "Marta tiene los ojos rojos. ___ mal.",
+   "de": "Marta hat rote Augen. Sie hat wohl schlecht geschlafen.",
+   "options": [
+    "Habrá dormido",
+    "Habría dormido",
+    "Haya dormido"
+   ],
+   "answer": 0,
+   "why": "Eine Vermutung über heute Nacht: Futuro Perfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-05",
+   "t": "choice",
+   "q": "Was bedeutet *¿Quién será?* an der Tür?",
+   "options": [
+    "Wer mag das sein?",
+    "Wer wird es werden?",
+    "Wer war es?"
+   ],
+   "answer": 0,
+   "why": "Mit dem Futur fragst du dich selbst.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-06",
+   "t": "choice",
+   "q": "Cuando hicieron esta foto, mi abuela ___ unos quince años.",
+   "de": "Als dieses Foto gemacht wurde, war meine Oma wohl um die fünfzehn.",
+   "options": [
+    "tendría",
+    "tendrá",
+    "tenga"
+   ],
+   "answer": 0,
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-07",
+   "t": "gap",
+   "q": "No encuentro mis gafas. ¿Dónde ___? (estar)",
+   "de": "Ich finde meine Brille nicht. Wo mag sie sein?",
+   "answers": [
+    "estarán"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-08",
+   "t": "gap",
+   "q": "Tu hermano no coge el teléfono. ___ en una reunión. (estar)",
+   "de": "Dein Bruder geht nicht ans Telefon. Er ist wohl in einer Besprechung.",
+   "answers": [
+    "estará"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-09",
+   "t": "gap",
+   "q": "Cuando salimos del cine ayer, ___ las once. (ser)",
+   "de": "Als wir gestern aus dem Kino kamen, war es wohl elf.",
+   "answers": [
+    "serían"
+   ],
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-10",
+   "t": "gap",
+   "q": "El suelo está mojado. ___ esta noche. (llover)",
+   "de": "Der Boden ist nass. Es hat heute Nacht wohl geregnet.",
+   "answers": [
+    "habrá llovido"
+   ],
+   "why": "Vergangen mit Bezug zu jetzt: Futuro Perfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-11",
+   "t": "gap",
+   "q": "¿Por qué se fue tan pronto de la fiesta de ayer? – ___ que madrugar. (tener)",
+   "de": "Warum ging sie gestern so früh von der Party? – Sie musste wohl früh aufstehen.",
+   "answers": [
+    "tendría"
+   ],
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-12",
+   "t": "gap",
+   "q": "Ese coche ___ una fortuna, es nuevo. (costar)",
+   "de": "Dieses Auto kostet wohl ein Vermögen, es ist neu.",
+   "answers": [
+    "costará"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-13",
+   "t": "order",
+   "de": "Es ist wohl schon spät.",
+   "answers": [
+    "Ya será tarde.",
+    "Será tarde ya.",
+    "Será ya tarde."
+   ],
+   "extra": [
+    "sería"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-14",
+   "t": "order",
+   "de": "Sie wird den Bus verpasst haben.",
+   "answers": [
+    "Habrá perdido el autobús."
+   ],
+   "extra": [
+    "habría"
+   ],
+   "why": "Vergangen mit Bezug zu jetzt: Futuro Perfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-15",
+   "t": "order",
+   "de": "Es waren wohl viele Leute auf dem Konzert.",
+   "answers": [
+    "Habría mucha gente en el concierto.",
+    "En el concierto habría mucha gente."
+   ],
+   "extra": [
+    "habrá"
+   ],
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-16",
+   "t": "order",
+   "de": "Er war damals wohl sehr jung.",
+   "answers": [
+    "Entonces sería muy joven.",
+    "Sería muy joven entonces.",
+    "Sería entonces muy joven."
+   ],
+   "extra": [
+    "será"
+   ],
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-17",
+   "t": "order",
+   "de": "Die Kinder haben wohl Hunger.",
+   "answers": [
+    "Los niños tendrán hambre.",
+    "Tendrán hambre los niños."
+   ],
+   "extra": [
+    "tendrían"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-18",
+   "t": "translate",
+   "de": "Wo mag er sein? (im Futur)",
+   "answers": [
+    "¿Dónde estará?",
+    "¿Dónde estará él?"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-19",
+   "t": "translate",
+   "de": "Sie schläft wohl. (im Futur)",
+   "answers": [
+    "Estará durmiendo.",
+    "Ella estará durmiendo.",
+    "Estará dormida.",
+    "Ella estará dormida.",
+    "Dormirá.",
+    "Ella dormirá."
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-20",
+   "t": "translate",
+   "de": "Sie werden den Schlüssel vergessen haben. (mehrere Männer)",
+   "answers": [
+    "Habrán olvidado la llave.",
+    "Se habrán olvidado la llave.",
+    "Ellos habrán olvidado la llave.",
+    "Ellos se habrán olvidado la llave.",
+    "Se habrán olvidado de la llave.",
+    "Ellos se habrán olvidado de la llave.",
+    "Se les habrá olvidado la llave.",
+    "Se habrán dejado la llave.",
+    "Ellos se habrán dejado la llave.",
+    "A ellos se les habrá olvidado la llave."
+   ],
+   "why": "Vergangen mit Bezug zu jetzt: Futuro Perfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-21",
+   "t": "translate",
+   "de": "Es war wohl ein Uhr. (nachts, im Condicional)",
+   "answers": [
+    "Sería la una.",
+    "Sería la una de la madrugada.",
+    "Sería la una de la mañana.",
+    "Sería la una de la noche."
+   ],
+   "why": "Eine Vermutung über früher steht im Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-12-22",
+   "t": "translate",
+   "de": "Wie alt mag sie sein? (im Futur)",
+   "answers": [
+    "¿Cuántos años tendrá?",
+    "¿Cuántos años tendrá ella?",
+    "¿Qué edad tendrá?",
+    "¿Qué edad tendrá ella?"
+   ],
+   "why": "Eine Vermutung über jetzt steht im Futur.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Seguramente está enferma.",
+   "task": "Sag es nur mit dem Futur.",
+   "to": "Estará enferma."
+  },
+  {
+   "from": "Probablemente eran las cinco.",
+   "task": "Sag es nur mit dem Condicional.",
+   "to": "Serían las cinco."
+  }
+ ],
+ "speak": {
+  "pattern": "… no ha venido. Estará … Habrá … O quizá …",
+  "de": "Ein Freund ist nicht zur Verabredung gekommen und meldet sich nicht. Was könnte los sein?",
+  "examples": [
+   "Mario no ha venido. Estará durmiendo todavía. Habrá apagado el móvil. O quizá se ha equivocado de día.",
+   "Clara no ha venido. Estará en un atasco. Habrá salido tarde de casa. O quizá no tiene batería.",
+   "Pedro no ha venido. Estará trabajando. Habrá tenido un problema en la oficina. O quizá ha perdido el tren."
+  ]
+ },
+ "checked": true
+}

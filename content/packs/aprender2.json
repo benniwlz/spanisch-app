@@ -1,0 +1,362 @@
+{
+ "id": "aprender2",
+ "title": "Sprachen lernen",
+ "topic": "Schule, Studium, Lernen",
+ "level": "B1",
+ "order": 20,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo aprendes mejor?",
+  "de": "Gib Tipps zum Sprachenlernen aus eigener Erfahrung.",
+  "words": [
+   "practicar",
+   "el acento",
+   "la memoria"
+  ],
+  "model": "A mí me ayuda practicar todos los días, por lo menos diez minutos. Escucho canciones y repito las frases en voz alta. No me preocupa el acento. Lo importante es no tener miedo a equivocarse.",
+  "modelDe": "Mir hilft es, jeden Tag zu üben, mindestens zehn Minuten. Ich höre Lieder und wiederhole die Sätze laut. Der Akzent macht mir keine Sorgen. Wichtig ist, keine Angst vor Fehlern zu haben."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "aprender2-001",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "practicar",
+   "mark": "ar",
+   "de": "üben",
+   "hint": "Schreibung: practiqué",
+   "forms": null,
+   "example": {
+    "es": "Practico español con mi vecina.",
+    "de": "Ich übe Spanisch mit meiner Nachbarin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-002",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "equivocarse",
+   "mark": "arse",
+   "de": "sich irren, einen Fehler machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he equivocado de puerta.",
+    "de": "Ich habe mich in der Tür geirrt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-003",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el acento",
+   "mark": "el",
+   "de": "der Akzent, die Betonung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene acento andaluz.",
+    "de": "Er hat einen andalusischen Akzent."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-004",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pronunciación",
+   "mark": "la",
+   "de": "die Aussprache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu pronunciación es muy clara.",
+    "de": "Deine Aussprache ist sehr deutlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-005",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "pronunciar",
+   "mark": "ar",
+   "de": "aussprechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cómo se pronuncia esta palabra?",
+    "de": "Wie spricht man dieses Wort aus?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-006",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el significado",
+   "mark": "el",
+   "de": "die Bedeutung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No conozco el significado de esta palabra.",
+    "de": "Ich kenne die Bedeutung dieses Wortes nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-007",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la lengua materna",
+   "mark": "la",
+   "de": "die Muttersprache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su lengua materna es el gallego.",
+    "de": "Seine Muttersprache ist Galicisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-008",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gramática",
+   "mark": "la",
+   "de": "die Grammatik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La gramática no es tan difícil.",
+    "de": "Die Grammatik ist nicht so schwer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-009",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el vocabulario",
+   "mark": "el",
+   "de": "der Wortschatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo para ampliar mi vocabulario.",
+    "de": "Ich lese, um meinen Wortschatz zu erweitern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-010",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la memoria",
+   "mark": "la",
+   "de": "das Gedächtnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo mala memoria para los nombres.",
+    "de": "Ich habe ein schlechtes Namensgedächtnis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-011",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el nivel",
+   "mark": "el",
+   "de": "das Niveau, die Stufe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué nivel de español tienes?",
+    "de": "Welches Spanischniveau hast du?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-012",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el progreso",
+   "mark": "el",
+   "de": "der Fortschritt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Has hecho muchos progresos.",
+    "de": "Du hast viele Fortschritte gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-013",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el esfuerzo",
+   "mark": "el",
+   "de": "die Anstrengung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha sido un gran esfuerzo.",
+    "de": "Das war eine große Anstrengung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-014",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "concentrarse",
+   "mark": "arse",
+   "de": "sich konzentrieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No puedo concentrarme con este ruido.",
+    "de": "Bei diesem Lärm kann ich mich nicht konzentrieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-015",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "distraerse",
+   "mark": "erse",
+   "de": "sich ablenken lassen",
+   "hint": "Unregelmäßig: me distraigo",
+   "forms": null,
+   "example": {
+    "es": "Me distraigo con el móvil.",
+    "de": "Ich lasse mich vom Handy ablenken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-016",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "repasar",
+   "mark": "ar",
+   "de": "wiederholen, durchgehen",
+   "hint": "Vor Prüfungen. Noch einmal sagen: repetir",
+   "forms": null,
+   "example": {
+    "es": "Tengo que repasar los verbos.",
+    "de": "Ich muss die Verben wiederholen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-017",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "en voz alta",
+   "mark": null,
+   "de": "laut, mit lauter Stimme",
+   "hint": "Leise: en voz baja",
+   "forms": null,
+   "example": {
+    "es": "Lee el texto en voz alta.",
+    "de": "Lies den Text laut vor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-018",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "verb",
+   "es": "expresarse",
+   "mark": "arse",
+   "de": "sich ausdrücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se expresa muy bien en inglés.",
+    "de": "Sie drückt sich auf Englisch sehr gut aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-019",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "adj",
+   "es": "bilingüe",
+   "mark": null,
+   "de": "zweisprachig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis hijos son bilingües.",
+    "de": "Meine Kinder sind zweisprachig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aprender2-020",
+   "pack": "aprender2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el intercambio",
+   "mark": "el",
+   "de": "der Austausch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hago un intercambio de idiomas.",
+    "de": "Ich mache einen Sprachaustausch."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

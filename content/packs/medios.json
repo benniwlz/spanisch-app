@@ -1,0 +1,362 @@
+{
+ "id": "medios",
+ "title": "Medien und Nachrichten",
+ "topic": "Technik, Internet, Medien",
+ "level": "B1",
+ "order": 19,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo te informas de lo que pasa en el mundo?",
+  "de": "Erzähl, welche Medien du nutzt und wem du vertraust.",
+  "words": [
+   "la fuente",
+   "el titular",
+   "fiable"
+  ],
+  "model": "Leo los titulares en el móvil y por la noche escucho un pódcast de noticias. No me fío de todo lo que veo en las redes. Si algo me parece raro, busco otra fuente más fiable.",
+  "modelDe": "Ich lese die Schlagzeilen auf dem Handy, und abends höre ich einen Nachrichtenpodcast. Ich traue nicht allem, was ich in den Netzwerken sehe. Wenn mir etwas komisch vorkommt, suche ich eine andere, zuverlässigere Quelle."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "medios-001",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "los medios de comunicación",
+   "mark": "los",
+   "de": "die Medien",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los medios de comunicación hablan de la huelga.",
+    "de": "Die Medien berichten über den Streik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-002",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el artículo",
+   "mark": "el",
+   "de": "der Artikel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He leído un artículo interesante.",
+    "de": "Ich habe einen interessanten Artikel gelesen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-003",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el titular",
+   "mark": "el",
+   "de": "die Schlagzeile",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo leo los titulares.",
+    "de": "Ich lese nur die Schlagzeilen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-004",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el telediario",
+   "mark": "el",
+   "de": "die Fernsehnachrichten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El telediario empieza a las tres.",
+    "de": "Die Nachrichten beginnen um drei."
+   },
+   "region": "In Lateinamerika meist: *el noticiero*",
+   "checked": true
+  },
+  {
+   "id": "medios-005",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la fuente",
+   "mark": "la",
+   "de": "die Quelle, der Brunnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es la fuente de esa noticia?",
+    "de": "Was ist die Quelle dieser Nachricht?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-006",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el presentador",
+   "mark": "el",
+   "de": "der Moderator",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El presentador hace muchas preguntas.",
+    "de": "Der Moderator stellt viele Fragen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-007",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el programa",
+   "mark": "el",
+   "de": "die Sendung, das Programm",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Es mi programa favorito.",
+    "de": "Das ist meine Lieblingssendung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-008",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el canal",
+   "mark": "el",
+   "de": "der Sender, der Kanal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿En qué canal ponen el partido?",
+    "de": "Auf welchem Sender läuft das Spiel?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-009",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el anuncio",
+   "mark": "el",
+   "de": "die Werbung, die Anzeige",
+   "hint": "Werbung allgemein: la publicidad. Anzeige bei der Polizei: la denuncia",
+   "forms": null,
+   "example": {
+    "es": "Odio los anuncios en la radio.",
+    "de": "Ich hasse Werbung im Radio."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-010",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "la publicidad",
+   "mark": "la",
+   "de": "die Werbung allgemein",
+   "hint": "Einzelner Spot: el anuncio",
+   "forms": null,
+   "example": {
+    "es": "Hay demasiada publicidad en internet.",
+    "de": "Im Internet gibt es zu viel Werbung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-011",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el usuario",
+   "mark": "el",
+   "de": "der Benutzer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribe tu nombre de usuario.",
+    "de": "Gib deinen Benutzernamen ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-012",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el comentario",
+   "mark": "el",
+   "de": "der Kommentar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No leo los comentarios.",
+    "de": "Ich lese die Kommentare nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-013",
+   "pack": "medios",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pódcast",
+   "mark": "el",
+   "de": "der Podcast",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escucho un pódcast sobre historia.",
+    "de": "Ich höre einen Podcast über Geschichte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-014",
+   "pack": "medios",
+   "level": "B1",
+   "type": "verb",
+   "es": "informarse",
+   "mark": "arse",
+   "de": "sich informieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me informo en varios periódicos.",
+    "de": "Ich informiere mich in mehreren Zeitungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-015",
+   "pack": "medios",
+   "level": "B1",
+   "type": "verb",
+   "es": "suscribirse",
+   "mark": "irse",
+   "de": "abonnieren",
+   "hint": "Mit a: suscribirse a",
+   "forms": null,
+   "example": {
+    "es": "Me he suscrito a un canal español.",
+    "de": "Ich habe einen spanischen Kanal abonniert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-016",
+   "pack": "medios",
+   "level": "B1",
+   "type": "verb",
+   "es": "grabar",
+   "mark": "ar",
+   "de": "aufnehmen",
+   "hint": "Ton und Bild",
+   "forms": null,
+   "example": {
+    "es": "Grabamos un vídeo en la playa.",
+    "de": "Wir nahmen am Strand ein Video auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-017",
+   "pack": "medios",
+   "level": "B1",
+   "type": "verb",
+   "es": "emitir",
+   "mark": "ir",
+   "de": "senden, ausstrahlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Emiten el programa los jueves.",
+    "de": "Die Sendung läuft donnerstags."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-018",
+   "pack": "medios",
+   "level": "B1",
+   "type": "adj",
+   "es": "fiable",
+   "mark": null,
+   "de": "zuverlässig",
+   "hint": "Von Quellen und Geräten. Personen auch: de confianza",
+   "forms": null,
+   "example": {
+    "es": "Es una fuente muy fiable.",
+    "de": "Das ist eine sehr zuverlässige Quelle."
+   },
+   "region": "In Lateinamerika meist: *confiable*",
+   "checked": true
+  },
+  {
+   "id": "medios-019",
+   "pack": "medios",
+   "level": "B1",
+   "type": "adj",
+   "es": "falso",
+   "mark": "o",
+   "de": "falsch, unecht",
+   "hint": "Nicht richtig: incorrecto",
+   "forms": null,
+   "example": {
+    "es": "Era una noticia falsa.",
+    "de": "Es war eine Falschmeldung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medios-020",
+   "pack": "medios",
+   "level": "B1",
+   "type": "adj",
+   "es": "actual",
+   "mark": null,
+   "de": "aktuell, heutig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La situación actual es difícil.",
+    "de": "Die aktuelle Lage ist schwierig."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "id": "b2-08",
+ "level": "B2",
+ "n": 8,
+ "title": "Einräumung: aunque, por más que",
+ "short": "aunque, por más que",
+ "rule": [
+  "*Aunque* heißt „obwohl“ und „auch wenn“. Mit Indikativ teilst du eine Tatsache mit: *Aunque llueve, salgo*, obwohl es regnet, gehe ich raus.",
+  "Mit Subjuntivo ist es offen oder für dich nicht wichtig: *Aunque llueva, saldré*, auch wenn es regnet, gehe ich raus. Das kann heißen, dass du nicht weißt, ob es regnet, oder dass es keine Rolle spielt.",
+  "Ist es nur gedacht, steht der Subjuntivo Imperfecto: *Aunque fuera rico, trabajaría*, selbst wenn ich reich wäre, würde ich arbeiten.",
+  "*Por más que* und *por mucho que* heißen „so sehr auch, wie viel auch“. Bei Tatsachen steht meist der Indikativ, sonst der Subjuntivo: *Por más que lo intento, no me sale*; *Por mucho que insistas, no iré*.",
+  "*A pesar de* (trotz) steht mit Substantiv oder Infinitiv: *a pesar de la lluvia*, *a pesar de estar cansado*. Vor einem ganzen Satz heißt es *a pesar de que*.",
+  "*Sin embargo* und *no obstante* heißen „trotzdem, jedoch“ und beginnen einen neuen Satz."
+ ],
+ "hero": {
+  "es": "Aunque est[é] cansada, ir[é] a la fiesta.",
+  "de": "Auch wenn ich müde bin, gehe ich zur Party."
+ },
+ "tables": [
+  {
+   "title": "Tatsache, offen, gedacht",
+   "head": [
+    "Tatsache",
+    "Offen",
+    "Gedacht"
+   ],
+   "rows": [
+    [
+     "*Aunque llu[eve], salgo*",
+     "*Aunque llu[eva], saldré*",
+     "*Aunque llovie[ra], saldría*"
+    ],
+    [
+     "*Aunque [es] caro, lo compro*",
+     "*Aunque se[a] caro, lo compraré*",
+     "*Aunque fue[ra] caro, lo compraría*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Trotz“ mit Substantiv heißt *a pesar de*, nicht *aunque*.",
+  "wrong": "Aunque la lluvia, salimos.",
+  "right": "A pesar [de] la lluvia, salimos."
+ },
+ "examples": [
+  {
+   "es": "Aunque viv[e] cerca, nunca viene.",
+   "de": "Obwohl er in der Nähe wohnt, kommt er nie."
+  },
+  {
+   "es": "No se lo diré aunque me lo pid[a].",
+   "de": "Ich sage es ihr nicht, auch wenn sie mich darum bittet."
+  },
+  {
+   "es": "Por más que busc[o], no encuentro las llaves.",
+   "de": "So viel ich auch suche, ich finde die Schlüssel nicht."
+  },
+  {
+   "es": "Por mucho que grit[es], no te oirá.",
+   "de": "So laut du auch schreist, er wird dich nicht hören."
+  },
+  {
+   "es": "A pesar [de] ser rico, vive en un piso pequeño.",
+   "de": "Obwohl er reich ist, lebt er in einer kleinen Wohnung."
+  },
+  {
+   "es": "Aunque quisie[ra], no podría ayudarte.",
+   "de": "Selbst wenn ich wollte, könnte ich dir nicht helfen."
+  },
+  {
+   "es": "Es caro. Sin embargo, merece la pena.",
+   "de": "Es ist teuer. Trotzdem lohnt es sich."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-08-01",
+   "t": "choice",
+   "q": "Aunque ___ mucho, ayer perdieron el partido.",
+   "de": "Obwohl sie viel trainierten, verloren sie gestern das Spiel.",
+   "options": [
+    "entrenaron",
+    "entrenen",
+    "entrenarían"
+   ],
+   "answer": 0,
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-02",
+   "t": "choice",
+   "q": "Aunque mañana ___, iremos a la playa. No sé qué tiempo hará.",
+   "de": "Auch wenn es morgen regnet, fahren wir an den Strand. Ich weiß nicht, wie das Wetter wird.",
+   "options": [
+    "llueva",
+    "lloverá",
+    "lloviera"
+   ],
+   "answer": 0,
+   "why": "Es ist offen, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-03",
+   "t": "choice",
+   "q": "___ la música, he dormido bien.",
+   "de": "Trotz der Musik habe ich gut geschlafen.",
+   "options": [
+    "A pesar de",
+    "Aunque",
+    "Sin embargo"
+   ],
+   "answer": 0,
+   "why": "Vor einem Substantiv steht *a pesar de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-04",
+   "t": "choice",
+   "q": "Aunque ___ millonario, seguiría trabajando.",
+   "de": "Selbst wenn ich Millionär wäre, würde ich weiterarbeiten.",
+   "options": [
+    "fuera",
+    "soy",
+    "sería"
+   ],
+   "answer": 0,
+   "why": "Nur gedacht: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-05",
+   "t": "choice",
+   "q": "Por mucho que ___, no me vas a convencer.",
+   "de": "So sehr du auch darauf bestehst, du überzeugst mich nicht.",
+   "options": [
+    "insistas",
+    "insistirás",
+    "insistieras"
+   ],
+   "answer": 0,
+   "why": "Der Satz blickt in die Zukunft, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-06",
+   "t": "choice",
+   "q": "Estudió poco. ___, aprobó.",
+   "de": "Er lernte wenig. Trotzdem bestand er.",
+   "options": [
+    "Sin embargo",
+    "Aunque",
+    "A pesar"
+   ],
+   "answer": 0,
+   "why": "*Sin embargo* beginnt einen neuen Satz.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-07",
+   "t": "gap",
+   "q": "Aunque ya ___ las doce, no tengo sueño. (ser)",
+   "de": "Obwohl es schon zwölf ist, bin ich nicht müde.",
+   "answers": [
+    "son"
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-08",
+   "t": "gap",
+   "q": "A pesar de ___ enfermo, Luis fue a trabajar. (estar)",
+   "de": "Obwohl Luis krank war, ging er arbeiten.",
+   "answers": [
+    "estar"
+   ],
+   "why": "Nach *a pesar de* steht der Infinitiv.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-09",
+   "t": "gap",
+   "q": "No cambiaré de opinión aunque me ___ mil razones. (dar, tú)",
+   "de": "Ich ändere meine Meinung nicht, auch wenn du mir tausend Gründe nennst.",
+   "answers": [
+    "des"
+   ],
+   "why": "Es ist offen, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-10",
+   "t": "gap",
+   "q": "Aunque ___ más dinero, no compraría ese coche. (tener, yo)",
+   "de": "Selbst wenn ich mehr Geld hätte, würde ich dieses Auto nicht kaufen.",
+   "answers": [
+    "tuviera",
+    "tuviese"
+   ],
+   "why": "Nur gedacht: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-11",
+   "t": "gap",
+   "q": "A pesar de que ___ mucho frío ayer, salimos a pasear. (hacer)",
+   "de": "Obwohl es gestern sehr kalt war, gingen wir spazieren.",
+   "answers": [
+    "hacía",
+    "hizo"
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-12",
+   "t": "gap",
+   "q": "Por más que ___, no engordo. (comer, Tatsache)",
+   "de": "So viel ich auch esse, ich nehme nicht zu.",
+   "answers": [
+    "como"
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-13",
+   "t": "order",
+   "de": "Auch wenn du mir nicht glaubst, ist es wahr.",
+   "answers": [
+    "Aunque no me creas, es verdad.",
+    "Es verdad aunque no me creas."
+   ],
+   "extra": [
+    "creerás"
+   ],
+   "why": "Es ist offen, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-14",
+   "t": "order",
+   "de": "Trotz der Kälte gingen wir schwimmen.",
+   "answers": [
+    "A pesar del frío fuimos a nadar.",
+    "Fuimos a nadar a pesar del frío."
+   ],
+   "extra": [
+    "aunque"
+   ],
+   "why": "Vor einem Substantiv steht *a pesar de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-15",
+   "t": "order",
+   "de": "Obwohl sie Schwestern sind, reden sie nicht miteinander.",
+   "answers": [
+    "Aunque son hermanas, no se hablan.",
+    "No se hablan aunque son hermanas."
+   ],
+   "extra": [
+    "serían"
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-16",
+   "t": "order",
+   "de": "Selbst wenn es kostenlos wäre, ginge ich nicht hin.",
+   "answers": [
+    "Aunque fuera gratis, no iría.",
+    "No iría aunque fuera gratis."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Nur gedacht: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-17",
+   "t": "order",
+   "de": "So sehr ich es auch versuche, ich verstehe es nicht.",
+   "answers": [
+    "Por más que lo intento, no lo entiendo.",
+    "No lo entiendo por más que lo intento."
+   ],
+   "extra": [
+    "aunque"
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-18",
+   "t": "translate",
+   "de": "Obwohl es teuer ist, kaufe ich es. (Tatsache)",
+   "answers": [
+    "Aunque es caro, lo compro.",
+    "Aunque es caro, lo voy a comprar.",
+    "Lo compro aunque es caro.",
+    "Lo voy a comprar aunque es caro.",
+    "A pesar de que es caro, lo compro.",
+    "A pesar de que es caro, lo voy a comprar.",
+    "A pesar de ser caro, lo compro.",
+    "A pesar de ser caro, lo voy a comprar.",
+    "Aunque es caro, lo compraré.",
+    "Aunque es caro, me lo compro.",
+    "Lo compro a pesar de que es caro.",
+    "Lo compro a pesar de ser caro."
+   ],
+   "why": "Eine Tatsache steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-19",
+   "t": "translate",
+   "de": "Auch wenn es morgen regnet, gehen wir wandern. (offen)",
+   "answers": [
+    "Aunque mañana llueva, iremos de excursión.",
+    "Aunque mañana llueva, iremos de senderismo.",
+    "Aunque mañana llueva, vamos de excursión.",
+    "Aunque mañana llueva, vamos de senderismo.",
+    "Aunque mañana llueva, vamos a ir de excursión.",
+    "Aunque mañana llueva, vamos a ir de senderismo.",
+    "Aunque llueva mañana, iremos de excursión.",
+    "Aunque llueva mañana, iremos de senderismo.",
+    "Aunque llueva mañana, vamos de excursión.",
+    "Aunque llueva mañana, vamos de senderismo.",
+    "Aunque llueva mañana, vamos a ir de excursión.",
+    "Aunque llueva mañana, vamos a ir de senderismo.",
+    "Aunque mañana llueva, haremos senderismo.",
+    "Aunque mañana llueva, vamos a hacer senderismo.",
+    "Aunque llueva mañana, haremos senderismo.",
+    "Aunque llueva mañana, vamos a hacer senderismo.",
+    "Iremos de excursión aunque mañana llueva.",
+    "Iremos de excursión aunque llueva mañana.",
+    "Vamos a hacer senderismo aunque mañana llueva.",
+    "Vamos a hacer senderismo aunque llueva mañana.",
+    "Haremos senderismo aunque llueva mañana.",
+    "Aunque mañana llueva, iremos a hacer senderismo."
+   ],
+   "why": "Es ist offen, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-20",
+   "t": "translate",
+   "de": "Trotz des Regens spielten sie.",
+   "answers": [
+    "A pesar de la lluvia, jugaron.",
+    "A pesar de la lluvia, ellos jugaron.",
+    "A pesar de la lluvia, jugaban.",
+    "A pesar de la lluvia, ellos jugaban.",
+    "A pesar de la lluvia, ellas jugaron.",
+    "A pesar de la lluvia, ellas jugaban.",
+    "Jugaron a pesar de la lluvia.",
+    "Ellos jugaron a pesar de la lluvia.",
+    "Jugaban a pesar de la lluvia.",
+    "Ellos jugaban a pesar de la lluvia.",
+    "Ellas jugaron a pesar de la lluvia.",
+    "Ellas jugaban a pesar de la lluvia.",
+    "Pese a la lluvia, jugaron.",
+    "Pese a la lluvia, ellos jugaron.",
+    "Pese a la lluvia, jugaban.",
+    "Pese a la lluvia, ellos jugaban.",
+    "Pese a la lluvia, ellas jugaron.",
+    "Pese a la lluvia, ellas jugaban.",
+    "Jugaron pese a la lluvia.",
+    "Ellos jugaron pese a la lluvia.",
+    "Ellas jugaron pese a la lluvia.",
+    "Jugaban pese a la lluvia."
+   ],
+   "why": "Vor einem Substantiv steht *a pesar de*.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-21",
+   "t": "translate",
+   "de": "Selbst wenn ich könnte, würde ich es nicht tun.",
+   "answers": [
+    "Aunque pudiera, no lo haría.",
+    "Aunque yo pudiera, no lo haría.",
+    "Aunque pudiese, no lo haría.",
+    "Aunque yo pudiese, no lo haría.",
+    "No lo haría aunque pudiera.",
+    "Yo no lo haría aunque pudiera.",
+    "No lo haría aunque pudiese.",
+    "Yo no lo haría aunque pudiese.",
+    "Incluso si pudiera, no lo haría.",
+    "Incluso si pudiese, no lo haría.",
+    "Aunque pudiera, yo no lo haría.",
+    "Aunque pudiese, yo no lo haría.",
+    "No lo haría ni aunque pudiera.",
+    "Ni aunque pudiera lo haría.",
+    "No lo haría incluso si pudiera."
+   ],
+   "why": "Nur gedacht: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-08-22",
+   "t": "translate",
+   "de": "Er ist müde. Trotzdem arbeitet er.",
+   "answers": [
+    "Está cansado. Sin embargo, trabaja.",
+    "Está cansado. Sin embargo, él trabaja.",
+    "Él está cansado. Sin embargo, trabaja.",
+    "Él está cansado. Sin embargo, él trabaja.",
+    "Está cansado. No obstante, trabaja.",
+    "Está cansado. No obstante, él trabaja.",
+    "Él está cansado. No obstante, trabaja.",
+    "Él está cansado. No obstante, él trabaja.",
+    "Está cansado. Aun así, trabaja.",
+    "Está cansado. Aun así, él trabaja.",
+    "Él está cansado. Aun así, trabaja.",
+    "Él está cansado. Aun así, él trabaja.",
+    "Está cansado. Sin embargo, sigue trabajando.",
+    "Él está cansado. Sin embargo, sigue trabajando.",
+    "Está cansado. No obstante, sigue trabajando.",
+    "Él está cansado. No obstante, sigue trabajando.",
+    "Está cansado. Aun así, sigue trabajando.",
+    "Él está cansado. Aun así, sigue trabajando.",
+    "Está cansado. A pesar de eso, trabaja.",
+    "Está cansado. A pesar de ello, trabaja.",
+    "Él está cansado. A pesar de eso, trabaja.",
+    "Él está cansado. A pesar de ello, trabaja."
+   ],
+   "why": "*Sin embargo* beginnt einen neuen Satz.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hace frío, pero salgo sin abrigo.",
+   "task": "Beginne mit: Aunque …",
+   "to": "Aunque hace frío, salgo sin abrigo."
+  },
+  {
+   "from": "Aunque había tráfico, llegamos a tiempo.",
+   "task": "Sag es mit a pesar de und Substantiv.",
+   "to": "A pesar del tráfico, llegamos a tiempo."
+  }
+ ],
+ "speak": {
+  "pattern": "Aunque …, … Por más que …, … A pesar de …",
+  "de": "Sprich über etwas, das du tust oder magst, obwohl einiges dagegen spricht.",
+  "examples": [
+   "Aunque es caro, sigo viviendo en el centro. Por más que busco, no encuentro nada mejor. A pesar del ruido, me encanta mi calle.",
+   "Aunque no tengo mucho tiempo, aprendo español. Por más que estudio, olvido palabras. A pesar de los errores, hablo cada día mejor.",
+   "Aunque llueva, voy al trabajo en bici. Por más que mis amigos se rían, no cambiaré. A pesar del frío, llego de buen humor."
+  ]
+ },
+ "checked": true
+}

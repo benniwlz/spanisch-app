@@ -1,0 +1,362 @@
+{
+ "id": "caracter2",
+ "title": "Charakter 2",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B1",
+ "order": 15,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo eres tú?",
+  "de": "Beschreib deine Stärken und eine Schwäche ehrlich.",
+  "words": [
+   "el defecto",
+   "la paciencia",
+   "creativo"
+  ],
+  "model": "Creo que soy bastante creativa y muy sociable. Mi mayor defecto es la falta de paciencia: no me gusta esperar. Mis amigos dicen que soy optimista incluso en los días malos.",
+  "modelDe": "Ich glaube, ich bin ziemlich kreativ und sehr gesellig. Mein größter Fehler ist fehlende Geduld: Ich warte nicht gern. Meine Freunde sagen, dass ich sogar an schlechten Tagen optimistisch bin."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "caracter2-001",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la virtud",
+   "mark": "la",
+   "de": "die Tugend, die Stärke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su mayor virtud es la paciencia.",
+    "de": "Ihre größte Stärke ist die Geduld."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-002",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el defecto",
+   "mark": "el",
+   "de": "der Fehler, der Makel",
+   "hint": "Charakter oder Ware. Irrtum: el error",
+   "forms": null,
+   "example": {
+    "es": "Todos tenemos defectos.",
+    "de": "Wir alle haben Fehler."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-003",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la paciencia",
+   "mark": "la",
+   "de": "die Geduld",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido la paciencia.",
+    "de": "Ich habe die Geduld verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-004",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "sociable",
+   "mark": null,
+   "de": "gesellig, kontaktfreudig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hijo es muy sociable.",
+    "de": "Mein Sohn ist sehr kontaktfreudig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-005",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "cariñoso",
+   "mark": "o",
+   "de": "liebevoll, zärtlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es muy cariñoso con sus nietos.",
+    "de": "Er ist sehr liebevoll zu seinen Enkeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-006",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "sensible",
+   "mark": null,
+   "de": "sensibel, empfindlich",
+   "hint": "Vernünftig heißt: sensato",
+   "forms": null,
+   "example": {
+    "es": "Tengo la piel muy sensible.",
+    "de": "Ich habe sehr empfindliche Haut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-007",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "sensato",
+   "mark": "o",
+   "de": "vernünftig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una decisión muy sensata.",
+    "de": "Das ist eine sehr vernünftige Entscheidung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-008",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "optimista",
+   "mark": null,
+   "de": "optimistisch",
+   "hint": "Eine Form für beide Geschlechter",
+   "forms": null,
+   "example": {
+    "es": "Soy optimista con el futuro.",
+    "de": "Ich blicke optimistisch in die Zukunft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-009",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "pesimista",
+   "mark": null,
+   "de": "pessimistisch",
+   "hint": "Eine Form für beide Geschlechter",
+   "forms": null,
+   "example": {
+    "es": "No seas tan pesimista.",
+    "de": "Sei nicht so pessimistisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-010",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "creativo",
+   "mark": "o",
+   "de": "kreativ",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesitamos gente creativa.",
+    "de": "Wir brauchen kreative Leute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-011",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "curioso",
+   "mark": "o",
+   "de": "neugierig, merkwürdig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los gatos son muy curiosos.",
+    "de": "Katzen sind sehr neugierig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-012",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "honesto",
+   "mark": "o",
+   "de": "ehrlich",
+   "hint": "Auch: sincero, honrado",
+   "forms": null,
+   "example": {
+    "es": "Fue honesta conmigo.",
+    "de": "Sie war ehrlich zu mir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-013",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "cobarde",
+   "mark": null,
+   "de": "feige",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No soy cobarde, soy prudente.",
+    "de": "Ich bin nicht feige, ich bin vorsichtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-014",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "prudente",
+   "mark": null,
+   "de": "vorsichtig, besonnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Conduce de forma prudente.",
+    "de": "Er fährt vorsichtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-015",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "despistado",
+   "mark": "o",
+   "de": "zerstreut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy muy despistada, lo pierdo todo.",
+    "de": "Ich bin sehr zerstreut, ich verliere alles."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-016",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "celoso",
+   "mark": "o",
+   "de": "eifersüchtig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su novio es muy celoso.",
+    "de": "Ihr Freund ist sehr eifersüchtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-017",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "modesto",
+   "mark": "o",
+   "de": "bescheiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es famoso, pero muy modesto.",
+    "de": "Er ist berühmt, aber sehr bescheiden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-018",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "pesado",
+   "mark": "o",
+   "de": "schwer, nervig",
+   "hint": "Beim Gewicht. Von Personen: nervig. Schwierig: difícil",
+   "forms": null,
+   "example": {
+    "es": "La maleta es muy pesada.",
+    "de": "Der Koffer ist sehr schwer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-019",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "adj",
+   "es": "majo",
+   "mark": "o",
+   "de": "nett",
+   "hint": "Umgangssprachlich, typisch Spanien",
+   "forms": null,
+   "example": {
+    "es": "Tus padres son muy majos.",
+    "de": "Deine Eltern sind sehr nett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter2-020",
+   "pack": "caracter2",
+   "level": "B1",
+   "type": "verb",
+   "es": "comportarse",
+   "mark": "arse",
+   "de": "sich benehmen",
+   "hint": "Auch: portarse",
+   "forms": null,
+   "example": {
+    "es": "Los niños se comportaron muy bien.",
+    "de": "Die Kinder benahmen sich sehr gut."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

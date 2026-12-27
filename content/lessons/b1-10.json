@@ -1,0 +1,431 @@
+{
+ "id": "b1-10",
+ "level": "B1",
+ "n": 10,
+ "title": "Relativsätze mit que, quien, donde, lo que",
+ "short": "Relativsätze",
+ "rule": [
+  "*Que* ist das wichtigste Relativpronomen. Es passt für Personen und Dinge, Einzahl und Mehrzahl, und ändert sich nie: *la mujer que canta*, *los libros que leo*. Weglassen darfst du es nicht.",
+  "*Donde* steht für Orte: *el pueblo donde nací*. Es heißt „wo“ oder „in dem“.",
+  "*Lo que* heißt „was, das, was“ und bezieht sich auf einen ganzen Gedanken: *No me gusta lo que dices*. „Alles, was“ heißt *todo lo que*. Nach Verben wie *entender* oder *saber* geht auch die indirekte Frage mit *qué*: *No entiendo lo que dices* oder *No entiendo qué dices*.",
+  "*Quien*, Mehrzahl *quienes*, steht nur für Personen, meist nach einer Präposition: *la amiga con quien vivo*. Im Alltag häufiger ist die Präposition mit Artikel und *que*: *la amiga con la que vivo*. Der Artikel richtet sich nach der Person oder Sache. *De* und *el* werden zu *del que*, *a* und *el* zu *al que*.",
+  "Kein Komma, wenn der Satz bestimmt, wer oder was gemeint ist: *El chico que vive arriba es médico*. Kommas nur bei Zusatzinformationen: *Mi hermano, que vive en Lugo, es médico*. Im Deutschen steht dagegen immer ein Komma."
+ ],
+ "hero": {
+  "es": "La casa [donde] vivo es la [que] ves allí.",
+  "de": "Das Haus, in dem ich wohne, ist das, das du dort siehst."
+ },
+ "tables": [
+  {
+   "title": "Welches Wort?",
+   "head": [
+    "Wort",
+    "Bezug",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "*que*",
+     "Personen, Dinge",
+     "*el tren [que] sale*"
+    ],
+    [
+     "*donde*",
+     "Orte",
+     "*el bar [donde] ceno*"
+    ],
+    [
+     "*lo que*",
+     "ganzer Gedanke",
+     "*[lo que] quiero*"
+    ],
+    [
+     "*con el que*",
+     "mit Präposition",
+     "*el amigo con [el que] juego*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Alles, was“ oder „das, was“ braucht *lo que*, nicht nur *que*.",
+  "wrong": "No me gusta que dices.",
+  "right": "No me gusta [lo que] dices."
+ },
+ "examples": [
+  {
+   "es": "El chico [que] trabaja aquí es de Cuba.",
+   "de": "Der Junge, der hier arbeitet, ist aus Kuba."
+  },
+  {
+   "es": "El libro [que] me regalaste es muy bueno.",
+   "de": "Das Buch, das du mir geschenkt hast, ist sehr gut."
+  },
+  {
+   "es": "Este es el parque [donde] nos conocimos.",
+   "de": "Das ist der Park, in dem wir uns kennengelernt haben."
+  },
+  {
+   "es": "Haz [lo que] quieras.",
+   "de": "Mach, was du willst."
+  },
+  {
+   "es": "Eso es todo [lo que] sé.",
+   "de": "Das ist alles, was ich weiß."
+  },
+  {
+   "es": "La mujer con [la que] hablas es mi jefa.",
+   "de": "Die Frau, mit der du sprichst, ist meine Chefin."
+  },
+  {
+   "es": "Mi tía, [que] tiene noventa años, vive sola.",
+   "de": "Meine Tante, die neunzig ist, lebt allein."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-10-01",
+   "t": "choice",
+   "q": "La película ___ vimos ayer era muy larga.",
+   "de": "Der Film, den wir gestern gesehen haben, war sehr lang.",
+   "options": [
+    "que",
+    "quien",
+    "lo que"
+   ],
+   "answer": 0,
+   "why": "Für Dinge steht *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-02",
+   "t": "choice",
+   "q": "El hotel ___ dormimos no tenía ascensor.",
+   "de": "Das Hotel, in dem wir schliefen, hatte keinen Aufzug.",
+   "options": [
+    "donde",
+    "que",
+    "lo que"
+   ],
+   "answer": 0,
+   "why": "Für Orte steht *donde*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-03",
+   "t": "choice",
+   "q": "No me gusta ___ has hecho.",
+   "de": "Mir gefällt nicht, was du getan hast.",
+   "options": [
+    "lo que",
+    "que",
+    "quien"
+   ],
+   "answer": 0,
+   "why": "Ein ganzer Gedanke braucht *lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-04",
+   "t": "choice",
+   "q": "Los amigos con ___ viajo son de Bilbao.",
+   "de": "Die Freunde, mit denen ich reise, sind aus Bilbao.",
+   "options": [
+    "los que",
+    "que",
+    "el que"
+   ],
+   "answer": 0,
+   "why": "Der Artikel richtet sich nach *los amigos*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-05",
+   "t": "choice",
+   "q": "Te doy todo ___ tengo.",
+   "de": "Ich gebe dir alles, was ich habe.",
+   "options": [
+    "lo que",
+    "que",
+    "el que"
+   ],
+   "answer": 0,
+   "why": "„Alles, was“ heißt *todo lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-06",
+   "t": "choice",
+   "q": "La persona de ___ te hablé es mi vecino.",
+   "de": "Die Person, von der ich dir erzählt habe, ist mein Nachbar.",
+   "options": [
+    "quien",
+    "donde",
+    "lo que"
+   ],
+   "answer": 0,
+   "why": "Nach einer Präposition passt für Personen *quien*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-07",
+   "t": "gap",
+   "q": "El coche ___ está en la puerta es de Luis.",
+   "de": "Das Auto, das vor der Tür steht, gehört Luis.",
+   "answers": [
+    "que"
+   ],
+   "why": "Für Dinge steht *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-08",
+   "t": "gap",
+   "q": "Esta es la calle ___ vivía de pequeña.",
+   "de": "Das ist die Straße, in der ich als Kind wohnte.",
+   "answers": [
+    "donde",
+    "en la que",
+    "en donde",
+    "en que"
+   ],
+   "why": "Für Orte steht *donde*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-09",
+   "t": "gap",
+   "q": "¿Entiendes ___ quiero decir?",
+   "de": "Verstehst du, was ich sagen will?",
+   "answers": [
+    "lo que",
+    "qué"
+   ],
+   "why": "Ein ganzer Gedanke braucht *lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-10",
+   "t": "gap",
+   "q": "La silla en ___ te sientas está rota. (Artikel + que)",
+   "de": "Der Stuhl, auf dem du sitzt, ist kaputt.",
+   "answers": [
+    "la que"
+   ],
+   "why": "Der Artikel richtet sich nach *la silla*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-11",
+   "t": "gap",
+   "q": "Mis primos, ___ viven en México, vienen en verano.",
+   "de": "Meine Cousins, die in Mexiko leben, kommen im Sommer.",
+   "answers": [
+    "que",
+    "quienes"
+   ],
+   "why": "Bei Zusatzinformationen steht *que* zwischen Kommas.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-12",
+   "t": "gap",
+   "q": "El problema ___ hablamos es serio. (de + Artikel + que)",
+   "de": "Das Problem, über das wir sprechen, ist ernst.",
+   "answers": [
+    "del que"
+   ],
+   "why": "*Problema* ist männlich, und *de* + *el* wird zu *del*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-13",
+   "t": "order",
+   "de": "Das ist das Restaurant, in dem wir gegessen haben.",
+   "answers": [
+    "Este es el restaurante donde comimos."
+   ],
+   "extra": [
+    "que"
+   ],
+   "why": "Für Orte steht *donde*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-14",
+   "t": "order",
+   "de": "Die Frau, die gerade reinkommt, ist Ärztin.",
+   "answers": [
+    "La mujer que entra ahora es médica.",
+    "La mujer que ahora entra es médica."
+   ],
+   "extra": [
+    "quien"
+   ],
+   "why": "Ohne Präposition steht für Personen *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-15",
+   "t": "order",
+   "de": "Was du sagst, ist nicht wahr.",
+   "answers": [
+    "Lo que dices no es verdad.",
+    "No es verdad lo que dices."
+   ],
+   "extra": [
+    "que"
+   ],
+   "why": "Ein ganzer Gedanke braucht *lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-16",
+   "t": "order",
+   "de": "Die Freundin, mit der ich wohne, kommt aus Lima.",
+   "answers": [
+    "La amiga con la que vivo es de Lima."
+   ],
+   "extra": [
+    "el"
+   ],
+   "why": "Der Artikel richtet sich nach *la amiga*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-17",
+   "t": "order",
+   "de": "Ich mag die Schuhe, die du trägst.",
+   "answers": [
+    "Me gustan los zapatos que llevas.",
+    "Los zapatos que llevas me gustan."
+   ],
+   "extra": [
+    "quienes"
+   ],
+   "why": "Für Dinge steht *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-18",
+   "t": "translate",
+   "de": "Das Buch, das ich lese, ist interessant.",
+   "answers": [
+    "El libro que leo es interesante.",
+    "El libro que estoy leyendo es interesante.",
+    "El libro que yo leo es interesante.",
+    "El libro que yo estoy leyendo es interesante."
+   ],
+   "why": "Für Dinge steht *que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-19",
+   "t": "translate",
+   "de": "Das ist die Stadt, in der ich wohne.",
+   "answers": [
+    "Esta es la ciudad donde vivo.",
+    "Esta es la ciudad donde yo vivo.",
+    "Esta es la ciudad en la que vivo.",
+    "Esta es la ciudad en la que yo vivo.",
+    "Esta es la ciudad en donde vivo.",
+    "Esta es la ciudad en donde yo vivo.",
+    "Esa es la ciudad donde vivo.",
+    "Esa es la ciudad donde yo vivo.",
+    "Esa es la ciudad en la que vivo.",
+    "Esa es la ciudad en la que yo vivo.",
+    "Esa es la ciudad en donde vivo.",
+    "Esa es la ciudad en donde yo vivo.",
+    "Es la ciudad donde vivo.",
+    "Es la ciudad en la que vivo.",
+    "Esta es la ciudad en que vivo.",
+    "Esa es la ciudad en que vivo."
+   ],
+   "why": "Für Orte steht *donde*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-20",
+   "t": "translate",
+   "de": "Ich verstehe nicht, was du sagst.",
+   "answers": [
+    "No entiendo lo que dices.",
+    "No entiendo lo que tú dices.",
+    "Yo no entiendo lo que dices.",
+    "Yo no entiendo lo que tú dices.",
+    "No entiendo lo que estás diciendo.",
+    "No entiendo lo que tú estás diciendo.",
+    "Yo no entiendo lo que estás diciendo.",
+    "Yo no entiendo lo que tú estás diciendo.",
+    "No comprendo lo que dices.",
+    "No comprendo lo que tú dices.",
+    "Yo no comprendo lo que dices.",
+    "Yo no comprendo lo que tú dices.",
+    "No comprendo lo que estás diciendo.",
+    "No comprendo lo que tú estás diciendo.",
+    "Yo no comprendo lo que estás diciendo.",
+    "Yo no comprendo lo que tú estás diciendo.",
+    "No entiendo qué dices.",
+    "Yo no entiendo qué dices.",
+    "No entiendo qué estás diciendo.",
+    "Yo no entiendo qué estás diciendo.",
+    "No comprendo qué dices.",
+    "No comprendo qué estás diciendo."
+   ],
+   "why": "Ein ganzer Gedanke braucht *lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-21",
+   "t": "translate",
+   "de": "Das ist alles, was ich brauche.",
+   "answers": [
+    "Es todo lo que necesito.",
+    "Es todo lo que yo necesito.",
+    "Eso es todo lo que necesito.",
+    "Eso es todo lo que yo necesito.",
+    "Esto es todo lo que necesito.",
+    "Esto es todo lo que yo necesito."
+   ],
+   "why": "„Alles, was“ heißt *todo lo que*.",
+   "checked": true
+  },
+  {
+   "id": "b1-10-22",
+   "t": "translate",
+   "de": "Der Junge, der dort wohnt, heißt Pablo.",
+   "answers": [
+    "El chico que vive allí se llama Pablo.",
+    "El chico que vive ahí se llama Pablo.",
+    "El muchacho que vive allí se llama Pablo.",
+    "El muchacho que vive ahí se llama Pablo.",
+    "El niño que vive allí se llama Pablo.",
+    "El niño que vive ahí se llama Pablo."
+   ],
+   "why": "Für Personen steht *que*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Tengo una vecina. Mi vecina toca el piano.",
+   "task": "Verbinde beide Sätze zu einem.",
+   "to": "Tengo una vecina que toca el piano."
+  },
+  {
+   "from": "Trabajo en una oficina. La oficina está en el centro.",
+   "task": "Beginne mit: La oficina donde …",
+   "to": "La oficina donde trabajo está en el centro."
+  }
+ ],
+ "speak": {
+  "pattern": "Es una persona que … Es un lugar donde … Lo que más me gusta es …",
+  "de": "Beschreib einen Menschen und einen Ort, die dir wichtig sind.",
+  "examples": [
+   "Es una persona que siempre me escucha. Es un lugar donde pasábamos los veranos. Lo que más me gusta es el silencio.",
+   "Es una persona que cocina muy bien. Es un lugar donde se puede ver el mar. Lo que más me gusta es la luz.",
+   "Es una persona que conozco desde hace años. Es un lugar donde nadie tiene prisa. Lo que más me gusta es volver allí."
+  ]
+ },
+ "checked": true
+}

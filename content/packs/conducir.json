@@ -1,0 +1,362 @@
+{
+ "id": "conducir",
+ "title": "Mit dem Auto unterwegs",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B1",
+ "order": 14,
+ "version": 1,
+ "speak": {
+  "q": "¿Has tenido alguna vez una avería o un accidente?",
+  "de": "Erzähl, was auf der Straße passiert ist.",
+  "words": [
+   "la avería",
+   "la grúa",
+   "frenar"
+  ],
+  "model": "Íbamos por la autopista cuando el coche empezó a hacer un ruido raro. Frené y paré a un lado. Era una avería del motor. Esperamos dos horas a la grúa y perdimos el ferry.",
+  "modelDe": "Wir fuhren auf der Autobahn, als das Auto anfing, ein seltsames Geräusch zu machen. Ich bremste und hielt am Rand. Es war ein Motorschaden. Wir warteten zwei Stunden auf den Abschleppwagen und verpassten die Fähre."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "conducir-001",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la carretera",
+   "mark": "la",
+   "de": "die Landstraße, die Straße außerorts",
+   "hint": "In der Stadt: la calle",
+   "forms": null,
+   "example": {
+    "es": "La carretera tiene muchas curvas.",
+    "de": "Die Landstraße hat viele Kurven."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-002",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la autopista",
+   "mark": "la",
+   "de": "die Autobahn",
+   "hint": "Oft mit Maut. Ohne Maut: la autovía",
+   "forms": null,
+   "example": {
+    "es": "Hay niebla en la autopista.",
+    "de": "Auf der Autobahn ist Nebel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-003",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el peaje",
+   "mark": "el",
+   "de": "die Maut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El peaje cuesta ocho euros.",
+    "de": "Die Maut kostet acht Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-004",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el atasco",
+   "mark": "el",
+   "de": "der Stau",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegamos tarde por un atasco.",
+    "de": "Wir kamen wegen eines Staus zu spät."
+   },
+   "region": "In Lateinamerika oft: *el embotellamiento*",
+   "checked": true
+  },
+  {
+   "id": "conducir-005",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gasolinera",
+   "mark": "la",
+   "de": "die Tankstelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Hay una gasolinera cerca?",
+    "de": "Gibt es in der Nähe eine Tankstelle?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-006",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gasolina",
+   "mark": "la",
+   "de": "das Benzin",
+   "hint": "Tanken: echar gasolina",
+   "forms": null,
+   "example": {
+    "es": "Nos queda poca gasolina.",
+    "de": "Wir haben nur noch wenig Benzin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-007",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "verb",
+   "es": "aparcar",
+   "mark": "ar",
+   "de": "parken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No se puede aparcar aquí.",
+    "de": "Hier darf man nicht parken."
+   },
+   "region": "In Lateinamerika: *estacionar*, *parquear*",
+   "checked": true
+  },
+  {
+   "id": "conducir-008",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el aparcamiento",
+   "mark": "el",
+   "de": "der Parkplatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El aparcamiento está lleno.",
+    "de": "Der Parkplatz ist voll."
+   },
+   "region": "In Lateinamerika: *el estacionamiento*",
+   "checked": true
+  },
+  {
+   "id": "conducir-009",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "verb",
+   "es": "frenar",
+   "mark": "ar",
+   "de": "bremsen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Frena, hay un niño.",
+    "de": "Brems, da ist ein Kind."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-010",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "verb",
+   "es": "adelantar",
+   "mark": "ar",
+   "de": "überholen, vorziehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí está prohibido adelantar.",
+    "de": "Hier ist Überholen verboten."
+   },
+   "region": "In Lateinamerika meist: *rebasar*, *pasar*",
+   "checked": true
+  },
+  {
+   "id": "conducir-011",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rueda",
+   "mark": "la",
+   "de": "das Rad, der Reifen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se ha pinchado una rueda.",
+    "de": "Ein Reifen ist platt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-012",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el volante",
+   "mark": "el",
+   "de": "das Lenkrad",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No sueltes el volante.",
+    "de": "Lass das Lenkrad nicht los."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-013",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el maletero",
+   "mark": "el",
+   "de": "der Kofferraum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las bolsas están en el maletero.",
+    "de": "Die Taschen sind im Kofferraum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-014",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cinturón",
+   "mark": "el",
+   "de": "der Gürtel, der Gurt",
+   "hint": "Im Auto: el cinturón de seguridad",
+   "forms": null,
+   "example": {
+    "es": "Ponte el cinturón, por favor.",
+    "de": "Schnall dich bitte an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-015",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el casco",
+   "mark": "el",
+   "de": "der Helm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En moto hay que llevar casco.",
+    "de": "Auf dem Motorrad muss man einen Helm tragen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-016",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la multa",
+   "mark": "la",
+   "de": "die Geldstrafe, der Strafzettel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me han puesto una multa.",
+    "de": "Ich habe einen Strafzettel bekommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-017",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el accidente",
+   "mark": "el",
+   "de": "der Unfall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hubo un accidente en el cruce.",
+    "de": "An der Kreuzung gab es einen Unfall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-018",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la avería",
+   "mark": "la",
+   "de": "die Panne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuvimos una avería en la autovía.",
+    "de": "Wir hatten auf der Autobahn eine Panne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-019",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la grúa",
+   "mark": "la",
+   "de": "der Abschleppwagen, der Kran",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La grúa se llevó mi coche.",
+    "de": "Der Abschleppwagen nahm mein Auto mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conducir-020",
+   "pack": "conducir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el carné de conducir",
+   "mark": "el",
+   "de": "der Führerschein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me saqué el carné de conducir en junio.",
+    "de": "Ich habe im Juni den Führerschein gemacht."
+   },
+   "region": "In Lateinamerika: *la licencia de conducir*",
+   "checked": true
+  }
+ ]
+}

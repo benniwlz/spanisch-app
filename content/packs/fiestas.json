@@ -1,0 +1,362 @@
+{
+ "id": "fiestas",
+ "title": "Feste und Bräuche",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B1",
+ "order": 17,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué fiesta te gusta más?",
+  "de": "Beschreib ein Fest aus deiner Gegend: wann, was, mit wem.",
+  "words": [
+   "celebrar",
+   "la costumbre",
+   "el desfile"
+  ],
+  "model": "En mi región se celebra el Carnaval en febrero. Hay un desfile con música y casi todos van disfrazados. Lo que más me gusta es ver a la gente mayor y a los niños juntos en la calle.",
+  "modelDe": "In meiner Region feiert man im Februar Karneval. Es gibt einen Umzug mit Musik, und fast alle sind verkleidet. Am besten gefällt mir, Ältere und Kinder zusammen auf der Straße zu sehen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "fiestas-001",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "verb",
+   "es": "celebrar",
+   "mark": "ar",
+   "de": "feiern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Celebramos su cumpleaños en el campo.",
+    "de": "Wir feierten seinen Geburtstag auf dem Land."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-002",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la Navidad",
+   "mark": "la",
+   "de": "Weihnachten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En Navidad viene toda la familia.",
+    "de": "An Weihnachten kommt die ganze Familie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-003",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la Nochebuena",
+   "mark": "la",
+   "de": "der Heiligabend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cenamos juntos en Nochebuena.",
+    "de": "An Heiligabend essen wir zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-004",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la Nochevieja",
+   "mark": "la",
+   "de": "der Silvesterabend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En Nochevieja se comen doce uvas.",
+    "de": "An Silvester isst man zwölf Weintrauben."
+   },
+   "region": "In Lateinamerika meist: *Año Nuevo*, *fin de año*",
+   "checked": true
+  },
+  {
+   "id": "fiestas-005",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "los Reyes Magos",
+   "mark": "los",
+   "de": "die Heiligen Drei Könige",
+   "hint": "Bringen in Spanien am 6. Januar die Geschenke",
+   "forms": null,
+   "example": {
+    "es": "Los Reyes Magos traen los regalos.",
+    "de": "Die Heiligen Drei Könige bringen die Geschenke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-006",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la Semana Santa",
+   "mark": "la",
+   "de": "die Karwoche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En Semana Santa hay procesiones.",
+    "de": "In der Karwoche gibt es Prozessionen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-007",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el villancico",
+   "mark": "el",
+   "de": "das Weihnachtslied",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños cantan villancicos.",
+    "de": "Die Kinder singen Weihnachtslieder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-008",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el día festivo",
+   "mark": "el",
+   "de": "der Feiertag",
+   "hint": "Auch: el festivo",
+   "forms": null,
+   "example": {
+    "es": "Mañana es día festivo.",
+    "de": "Morgen ist Feiertag."
+   },
+   "region": "In Lateinamerika oft: *el feriado*",
+   "checked": true
+  },
+  {
+   "id": "fiestas-009",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "phrase",
+   "es": "hacer puente",
+   "mark": null,
+   "de": "den Brückentag freinehmen",
+   "hint": "Das lange Wochenende selbst: el puente",
+   "forms": null,
+   "example": {
+    "es": "En mayo hacemos puente y vamos a Cádiz.",
+    "de": "Im Mai nehmen wir den Brückentag frei und fahren nach Cádiz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-010",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tradición",
+   "mark": "la",
+   "de": "die Tradition",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una tradición muy antigua.",
+    "de": "Das ist eine sehr alte Tradition."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-011",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el desfile",
+   "mark": "el",
+   "de": "der Umzug, die Parade",
+   "hint": "Wohnungswechsel: la mudanza",
+   "forms": null,
+   "example": {
+    "es": "El desfile pasa por mi calle.",
+    "de": "Der Umzug kommt durch meine Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-012",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "verb",
+   "es": "disfrazarse",
+   "mark": "arse",
+   "de": "sich verkleiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me disfracé de pirata.",
+    "de": "Ich verkleidete mich als Pirat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-013",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "los fuegos artificiales",
+   "mark": "los",
+   "de": "das Feuerwerk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vimos los fuegos artificiales desde el puente.",
+    "de": "Wir sahen das Feuerwerk von der Brücke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-014",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "verb",
+   "es": "brindar",
+   "mark": "ar",
+   "de": "anstoßen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Brindamos por los novios.",
+    "de": "Wir stießen auf das Brautpaar an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-015",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "verb",
+   "es": "felicitar",
+   "mark": "ar",
+   "de": "gratulieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La llamé para felicitarla.",
+    "de": "Ich rief sie an, um ihr zu gratulieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-016",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "phrase",
+   "es": "¡felicidades!",
+   "mark": null,
+   "de": "herzlichen Glückwunsch",
+   "hint": "Auch: ¡enhorabuena! bei Erfolgen",
+   "forms": null,
+   "example": {
+    "es": "¡Felicidades! ¿Cuántos años cumples?",
+    "de": "Herzlichen Glückwunsch! Wie alt wirst du?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-017",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el invitado",
+   "mark": "el",
+   "de": "der Gast",
+   "hint": "Im Hotel: el huésped. Im Lokal: el cliente",
+   "forms": null,
+   "example": {
+    "es": "Vinieron más de cien invitados.",
+    "de": "Es kamen mehr als hundert Gäste."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-018",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "verb",
+   "es": "envolver",
+   "mark": "er",
+   "de": "einpacken",
+   "hint": "Unregelmäßig: yo envuelvo",
+   "forms": null,
+   "example": {
+    "es": "¿Me lo puede envolver para regalo?",
+    "de": "Können Sie es als Geschenk einpacken?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-019",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la feria",
+   "mark": "la",
+   "de": "das Volksfest, die Messe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En abril se celebra la feria.",
+    "de": "Im April findet das Volksfest statt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fiestas-020",
+   "pack": "fiestas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la verbena",
+   "mark": "la",
+   "de": "das Straßenfest mit Tanz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Bailamos en la verbena del barrio.",
+    "de": "Wir tanzten beim Straßenfest im Viertel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -5,7 +5,7 @@
  "title": "Subjuntivo nach Zweifel und verneinter Meinung",
  "short": "Zweifel und Meinung",
  "rule": [
-  "Was du für wahr hältst, steht im Indikativ: *Creo que tiene razón*, *Es verdad que llueve*. Sobald du verneinst oder zweifelst, kommt der Subjuntivo: *No creo que tenga razón*.",
+  "Was du für wahr hältst, steht im Indikativ: *Creo que tiene razón*, *Es verdad que llueve*, auch *Creo que no tiene razón*. Verneinst du das Glauben selbst oder zweifelst du, kommt der Subjuntivo: *No creo que tenga razón*. In der Frage *¿No crees que es tarde?* bleibt meist der Indikativ.",
   "Zweifel und Möglichkeit: *dudo que, puede que, es posible que, es probable que* stehen mit Subjuntivo.",
   "Wertungen mit *es* und Adjektiv ebenso: *Es importante que duermas*, *Es normal que estés nervioso*. Ausnahme sind Feststellungen: *es verdad, es cierto, es evidente, está claro que* mit Indikativ, solange sie nicht verneint sind.",
   "Ohne *que* und ohne bestimmte Person steht der Infinitiv: *Es importante dormir*.",
@@ -91,7 +91,7 @@
    ],
    "answer": 0,
    "why": "Nach *no creo que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-02",
@@ -105,7 +105,7 @@
    ],
    "answer": 0,
    "why": "Nach *creo que* steht der Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-03",
@@ -119,7 +119,7 @@
    ],
    "answer": 0,
    "why": "Nach *es importante que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-04",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "*A lo mejor* steht immer mit Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-05",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "Eine Feststellung steht im Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-06",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "Ohne bestimmte Person steht der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-07",
@@ -172,7 +172,7 @@
     "sepan"
    ],
    "why": "Nach *dudo que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-08",
@@ -183,7 +183,7 @@
     "llegue"
    ],
    "why": "Vor e wird g zu gu.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-09",
@@ -194,7 +194,7 @@
     "tienes"
    ],
    "why": "Nach *creo que* steht der Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-10",
@@ -205,7 +205,7 @@
     "llegue"
    ],
    "why": "Die Verneinung verlangt den Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-11",
@@ -216,7 +216,7 @@
     "vayamos"
    ],
    "why": "Nach *puede que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-12",
@@ -227,7 +227,7 @@
     "es"
    ],
    "why": "*Está claro que* stellt fest, also Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-13",
@@ -237,10 +237,10 @@
     "No creo que sea importante."
    ],
    "extra": [
-    "es"
+    "ser"
    ],
    "why": "Nach *no creo que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-14",
@@ -253,20 +253,21 @@
     "tienen"
    ],
    "why": "Nach *es posible que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-15",
    "t": "order",
    "de": "Ich glaube, der Laden ist geschlossen.",
    "answers": [
-    "Creo que la tienda está cerrada."
+    "Creo que la tienda está cerrada.",
+    "Creo que está cerrada la tienda."
    ],
    "extra": [
     "esté"
    ],
    "why": "Nach *creo que* steht der Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-16",
@@ -279,7 +280,7 @@
     "hablas"
    ],
    "why": "Eine Wertung steht mit Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-17",
@@ -292,12 +293,12 @@
     "ayuda"
    ],
    "why": "Nach *puede que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-18",
    "t": "translate",
-   "de": "Ich glaube nicht, dass er krank ist.",
+   "de": "Ich glaube nicht, dass er krank ist. (Beginne mit: No creo)",
    "answers": [
     "No creo que esté enfermo.",
     "No creo que él esté enfermo.",
@@ -309,7 +310,7 @@
     "Yo no creo que él esté malo."
    ],
    "why": "Nach *no creo que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-19",
@@ -323,10 +324,26 @@
     "Creo que está malo.",
     "Creo que él está malo.",
     "Yo creo que está malo.",
-    "Yo creo que él está malo."
+    "Yo creo que él está malo.",
+    "Pienso que está enfermo.",
+    "Pienso que está malo.",
+    "Pienso que él está enfermo.",
+    "Pienso que él está malo.",
+    "Yo pienso que está enfermo.",
+    "Yo pienso que está malo.",
+    "Yo pienso que él está enfermo.",
+    "Yo pienso que él está malo.",
+    "Me parece que está enfermo.",
+    "Me parece que está malo.",
+    "Me parece que él está enfermo.",
+    "Me parece que él está malo.",
+    "A mí me parece que está enfermo.",
+    "A mí me parece que está malo.",
+    "A mí me parece que él está enfermo.",
+    "A mí me parece que él está malo."
    ],
    "why": "Nach *creo que* steht der Indikativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-20",
@@ -339,7 +356,7 @@
     "Es importante que tú vayas."
    ],
    "why": "Nach *es importante que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-21",
@@ -368,7 +385,7 @@
     "Yo dudo de que lo sepan ellas."
    ],
    "why": "Nach *dudo que* steht der Subjuntivo.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-07-22",
@@ -378,15 +395,13 @@
     "Es normal que estemos cansados.",
     "Es normal que nosotros estemos cansados.",
     "Es normal que estemos cansadas.",
-    "Es normal que nosotros estemos cansadas.",
-    "Es normal que nosotras estemos cansados.",
     "Es normal que nosotras estemos cansadas.",
     "Es normal que tengamos sueño.",
     "Es normal que nosotros tengamos sueño.",
     "Es normal que nosotras tengamos sueño."
    ],
    "why": "Eine Wertung steht mit Subjuntivo.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -407,8 +422,8 @@
   "examples": [
    "Creo que vamos a trabajar más desde casa, pero no creo que desaparezcan las oficinas. Es posible que tengamos más tiempo libre.",
    "Creo que las máquinas van a hacer muchas tareas, pero no creo que puedan hacerlo todo. Es posible que haya trabajos nuevos.",
-   "Creo que aprender idiomas va a ser importante, pero no creo que sea fácil para todos. Es posible que las clases cambien mucho."
+   "Creo que los idiomas van a ser importantes en el trabajo, pero no creo que sean fáciles para todos. Es posible que las empresas paguen más cursos."
   ]
  },
- "checked": false
+ "checked": true
 }

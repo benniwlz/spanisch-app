@@ -1,0 +1,362 @@
+{
+ "id": "conectores2",
+ "title": "Sätze verbinden",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B1",
+ "order": 2,
+ "version": 1,
+ "speak": {
+  "q": "¿Por qué elegiste tu trabajo o tus estudios?",
+  "de": "Begründe deine Wahl mit gut verbundenen Sätzen.",
+  "words": [
+   "por eso",
+   "aunque",
+   "además"
+  ],
+  "model": "Siempre me han gustado los niños, por eso estudié Magisterio. Además, tengo muchas vacaciones. Aunque el sueldo no es muy alto, estoy contenta con mi decisión.",
+  "modelDe": "Ich mochte Kinder schon immer, deshalb studierte ich Lehramt. Außerdem habe ich viele Ferien. Auch wenn das Gehalt nicht sehr hoch ist, bin ich mit meiner Entscheidung zufrieden."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "conectores2-001",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "por eso",
+   "mark": null,
+   "de": "deshalb, deswegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llovía, por eso cogimos un taxi.",
+    "de": "Es regnete, deshalb nahmen wir ein Taxi."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-002",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "así que",
+   "mark": null,
+   "de": "also, sodass",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo hambre, así que voy a cocinar.",
+    "de": "Ich habe Hunger, also koche ich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-003",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "además",
+   "mark": "á",
+   "de": "außerdem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es rápido y, además, barato.",
+    "de": "Es ist schnell und außerdem billig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-004",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "sin embargo",
+   "mark": null,
+   "de": "jedoch, trotzdem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es pequeño. Sin embargo, me gusta.",
+    "de": "Es ist klein. Trotzdem gefällt es mir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-005",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "aunque",
+   "mark": null,
+   "de": "obwohl, auch wenn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aunque es viejo, funciona bien.",
+    "de": "Obwohl es alt ist, funktioniert es gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-006",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "mientras",
+   "mark": null,
+   "de": "während",
+   "hint": "Vor einem Satz. Vor einem Substantiv: durante",
+   "forms": null,
+   "example": {
+    "es": "Mientras cocino, escucho la radio.",
+    "de": "Während ich koche, höre ich Radio."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-007",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "en cambio",
+   "mark": null,
+   "de": "dagegen, hingegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ella madruga; yo, en cambio, no.",
+    "de": "Sie steht früh auf, ich dagegen nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-008",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "en cuanto",
+   "mark": null,
+   "de": "sobald",
+   "hint": "Zukunft mit Subjuntivo: en cuanto llegue",
+   "forms": null,
+   "example": {
+    "es": "En cuanto llegué, me acosté.",
+    "de": "Sobald ich ankam, ging ich ins Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-009",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "hasta que",
+   "mark": null,
+   "de": "bis",
+   "hint": "Vor einem Satz. Vor Zeitangabe: hasta",
+   "forms": null,
+   "example": {
+    "es": "Esperé hasta que dejó de llover.",
+    "de": "Ich wartete, bis es aufhörte zu regnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-010",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "desde que",
+   "mark": null,
+   "de": "seit, seitdem",
+   "hint": "Vor einem Satz. Zeitpunkt: desde. Dauer: desde hace",
+   "forms": null,
+   "example": {
+    "es": "Desde que vivo aquí, duermo mejor.",
+    "de": "Seit ich hier wohne, schlafe ich besser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-011",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "para que",
+   "mark": null,
+   "de": "damit",
+   "hint": "Immer mit Subjuntivo",
+   "forms": null,
+   "example": {
+    "es": "Lo repito para que lo entiendas.",
+    "de": "Ich wiederhole es, damit du es verstehst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-012",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "en vez de",
+   "mark": null,
+   "de": "statt, anstatt",
+   "hint": "Auch: en lugar de",
+   "forms": null,
+   "example": {
+    "es": "Bebe agua en vez de vino.",
+    "de": "Er trinkt Wasser statt Wein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-013",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "a pesar de",
+   "mark": null,
+   "de": "trotz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Salimos a pesar de la lluvia.",
+    "de": "Trotz des Regens gingen wir raus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-014",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "gracias a",
+   "mark": null,
+   "de": "dank",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo conseguí gracias a ti.",
+    "de": "Dank dir habe ich es geschafft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-015",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "por ejemplo",
+   "mark": null,
+   "de": "zum Beispiel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta el deporte, por ejemplo, el tenis.",
+    "de": "Ich mag Sport, zum Beispiel Tennis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-016",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "es decir",
+   "mark": null,
+   "de": "das heißt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vuelvo el uno, es decir, mañana.",
+    "de": "Ich komme am Ersten zurück, das heißt morgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-017",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "por lo menos",
+   "mark": null,
+   "de": "wenigstens, mindestens",
+   "hint": "Auch: al menos",
+   "forms": null,
+   "example": {
+    "es": "Duermo por lo menos siete horas.",
+    "de": "Ich schlafe mindestens sieben Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-018",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "sobre todo",
+   "mark": null,
+   "de": "vor allem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo mucho, sobre todo en verano.",
+    "de": "Ich lese viel, vor allem im Sommer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-019",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "al principio",
+   "mark": null,
+   "de": "am Anfang, anfangs",
+   "hint": "Nicht verwechseln: en principio, grundsätzlich",
+   "forms": null,
+   "example": {
+    "es": "Al principio no entendía nada.",
+    "de": "Am Anfang verstand ich nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores2-020",
+   "pack": "conectores2",
+   "level": "B1",
+   "type": "other",
+   "es": "al final",
+   "mark": null,
+   "de": "am Ende, schließlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Al final nos quedamos en casa.",
+    "de": "Am Ende blieben wir zu Hause."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

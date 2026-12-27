@@ -303,7 +303,7 @@
    "t": "translate",
    "de": "die Tür des Hotels",
    "answers": [
-    "la puerta del hotel"
+    "La puerta del hotel"
    ],
    "why": "*de* und *el* werden zu *del*.",
    "checked": true
@@ -325,7 +325,7 @@
    "t": "translate",
    "de": "ein Tisch und zwei Stühle",
    "answers": [
-    "una mesa y dos sillas"
+    "Una mesa y dos sillas"
    ],
    "why": "*mesa* ist im Spanischen weiblich.",
    "checked": true
@@ -335,8 +335,8 @@
    "t": "translate",
    "de": "noch ein Bier",
    "answers": [
-    "otra cerveza",
-    "una cerveza más"
+    "Otra cerveza",
+    "Una cerveza más"
    ],
    "why": "*otra* steht ohne *una*.",
    "checked": true

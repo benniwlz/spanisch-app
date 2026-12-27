@@ -1,0 +1,438 @@
+{
+ "id": "b1-08",
+ "level": "B1",
+ "n": 8,
+ "title": "Subjuntivo nach cuando, para que, antes de que",
+ "short": "cuando, para que",
+ "rule": [
+  "Nach *cuando* entscheidet die Zeit. Blickt der Satz in die Zukunft, steht der Subjuntivo: *Cuando llegue, te llamo*. Bei Gewohnheiten und Vergangenem steht der Indikativ: *Cuando llego, ceno*; *Cuando llegué, cené*.",
+  "Genauso funktionieren *en cuanto* (sobald), *hasta que* (bis), *mientras* (solange) und *después de que* (nachdem).",
+  "*Para que* (damit) und *antes de que* (bevor) stehen immer mit Subjuntivo: *Te lo explico para que lo entiendas*. Ebenso *sin que* (ohne dass) und *a no ser que* (es sei denn).",
+  "Handelt in beiden Teilen dieselbe Person, steht nach *para* der Infinitiv, nicht *para que*: *Llamo para reservar*. Auch nach *antes de*, *después de*, *hasta* und *sin* nimmst du dann normalerweise den Infinitiv.",
+  "Nie steht nach *cuando* das Futur, wenn es „wenn, sobald“ heißt. Nur nach dem Fragewort *cuándo* mit Akzent ist es möglich, auch in indirekten Fragen: *¿Cuándo vendrás?*, *No sé cuándo vendrá*."
+ ],
+ "hero": {
+  "es": "Cuando llegu[es], te estar[é] esperando en la estación.",
+  "de": "Wenn du ankommst, warte ich am Bahnhof auf dich."
+ },
+ "tables": [
+  {
+   "title": "cuando mit zwei Gesichtern",
+   "head": [
+    "Gewohnheit",
+    "Zukunft"
+   ],
+   "rows": [
+    [
+     "*Cuando teng[o] tiempo, leo*",
+     "*Cuando teng[a] tiempo, leeré*"
+    ],
+    [
+     "*Cuando sal[es], cierras*",
+     "*Cuando salg[as], cierra*"
+    ],
+    [
+     "*Siempre espero hasta que vien[e]*",
+     "*Esperaré hasta que veng[a]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das deutsche „wenn“ mit Zukunft verlangt nach *cuando* den Subjuntivo, nicht das Futur.",
+  "wrong": "Cuando llegarás, llámame.",
+  "right": "Cuando llegu[es], llámame."
+ },
+ "examples": [
+  {
+   "es": "Cuando se[a] mayor, quiere ser médica.",
+   "de": "Wenn sie groß ist, will sie Ärztin werden."
+  },
+  {
+   "es": "En cuanto lo sep[a], te lo digo.",
+   "de": "Sobald ich es weiß, sage ich es dir."
+  },
+  {
+   "es": "Te dejo la llave para que pued[as] entrar.",
+   "de": "Ich lasse dir den Schlüssel da, damit du reinkannst."
+  },
+  {
+   "es": "Vámonos antes de que lluev[a].",
+   "de": "Lass uns gehen, bevor es regnet."
+  },
+  {
+   "es": "Quédate aquí hasta que vuelv[a].",
+   "de": "Bleib hier, bis ich zurückkomme."
+  },
+  {
+   "es": "Siempre que v[oy] a Jaén, compro aceite.",
+   "de": "Immer wenn ich nach Jaén fahre, kaufe ich Öl."
+  },
+  {
+   "es": "Me voy sin que nadie me ve[a].",
+   "de": "Ich gehe, ohne dass mich jemand sieht."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-08-01",
+   "t": "choice",
+   "q": "Cuando ___ a casa esta tarde, te escribo.",
+   "de": "Wenn ich heute Nachmittag nach Hause komme, schreibe ich dir.",
+   "options": [
+    "llegue",
+    "llegaré",
+    "llego"
+   ],
+   "answer": 0,
+   "why": "Der Satz blickt in die Zukunft, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-02",
+   "t": "choice",
+   "q": "Cuando ___ al cine, siempre compramos palomitas.",
+   "de": "Wenn wir ins Kino gehen, kaufen wir immer Popcorn.",
+   "options": [
+    "vamos",
+    "vayamos",
+    "iremos"
+   ],
+   "answer": 0,
+   "why": "Eine Gewohnheit steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-03",
+   "t": "choice",
+   "q": "Habla más alto para que todos te ___.",
+   "de": "Sprich lauter, damit dich alle hören.",
+   "options": [
+    "oigan",
+    "oyen",
+    "oirán"
+   ],
+   "answer": 0,
+   "why": "Nach *para que* steht immer der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-04",
+   "t": "choice",
+   "q": "Tenemos que volver antes de que ___ de noche.",
+   "de": "Wir müssen zurück sein, bevor es Nacht wird.",
+   "options": [
+    "sea",
+    "es",
+    "será"
+   ],
+   "answer": 0,
+   "why": "Nach *antes de que* steht immer der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-05",
+   "t": "choice",
+   "q": "Llamo ___ una mesa.",
+   "de": "Ich rufe an, um einen Tisch zu reservieren.",
+   "options": [
+    "para reservar",
+    "para que reserve",
+    "para que reservo"
+   ],
+   "answer": 0,
+   "why": "Dieselbe Person handelt, also Infinitiv.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-06",
+   "t": "choice",
+   "q": "Cuando ___ a Teresa, trabajaba en un banco.",
+   "de": "Als ich Teresa kennenlernte, arbeitete sie in einer Bank.",
+   "options": [
+    "conocí",
+    "conozca",
+    "conozco"
+   ],
+   "answer": 0,
+   "why": "Vergangenes steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-07",
+   "t": "gap",
+   "q": "En cuanto ___ los deberes, salimos. (terminar, tú)",
+   "de": "Sobald du die Hausaufgaben fertig hast, gehen wir raus.",
+   "answers": [
+    "termines"
+   ],
+   "why": "*En cuanto* mit Blick in die Zukunft: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-08",
+   "t": "gap",
+   "q": "No me voy hasta que me ___ la verdad. (decir, tú)",
+   "de": "Ich gehe nicht, bis du mir die Wahrheit sagst.",
+   "answers": [
+    "digas"
+   ],
+   "why": "*Hasta que* mit Blick in die Zukunft: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-09",
+   "t": "gap",
+   "q": "Te doy mi número para que me ___. (llamar)",
+   "de": "Ich gebe dir meine Nummer, damit du mich anrufst.",
+   "answers": [
+    "llames"
+   ],
+   "why": "Nach *para que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-10",
+   "t": "gap",
+   "q": "Cuando ___ 18 años, me sacaré el carné de conducir. (tener, yo)",
+   "de": "Wenn ich 18 bin, mache ich den Führerschein.",
+   "answers": [
+    "tenga"
+   ],
+   "why": "Der Satz blickt in die Zukunft.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-11",
+   "t": "gap",
+   "q": "Todos los días, cuando mi padre ___ del trabajo, paseamos al perro. (volver)",
+   "de": "Jeden Tag, wenn mein Vater von der Arbeit kommt, gehen wir mit dem Hund raus.",
+   "answers": [
+    "vuelve"
+   ],
+   "why": "Eine Gewohnheit steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-12",
+   "t": "gap",
+   "q": "Cierra la ventana antes de que ___ los mosquitos. (entrar)",
+   "de": "Mach das Fenster zu, bevor die Mücken reinkommen.",
+   "answers": [
+    "entren"
+   ],
+   "why": "Nach *antes de que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-13",
+   "t": "order",
+   "de": "Wenn du nach Spanien kommst, besuch mich.",
+   "answers": [
+    "Cuando vengas a España, visítame.",
+    "Visítame cuando vengas a España."
+   ],
+   "extra": [
+    "vienes"
+   ],
+   "why": "Der Satz blickt in die Zukunft.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-14",
+   "t": "order",
+   "de": "Ich erkläre es dir, damit du es verstehst.",
+   "answers": [
+    "Te lo explico para que lo entiendas.",
+    "Para que lo entiendas, te lo explico."
+   ],
+   "extra": [
+    "entiendes"
+   ],
+   "why": "Nach *para que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-15",
+   "t": "order",
+   "de": "Wir warten hier, bis sie kommen.",
+   "answers": [
+    "Esperamos aquí hasta que lleguen.",
+    "Hasta que lleguen, esperamos aquí."
+   ],
+   "extra": [
+    "llegan"
+   ],
+   "why": "*Hasta que* mit Blick in die Zukunft: Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-16",
+   "t": "order",
+   "de": "Ruf mich an, bevor du losgehst.",
+   "answers": [
+    "Llámame antes de salir.",
+    "Antes de salir, llámame."
+   ],
+   "extra": [
+    "salgas"
+   ],
+   "why": "Ohne *que* folgt der Infinitiv.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-17",
+   "t": "order",
+   "de": "Ich gehe, ohne dass sie es merkt.",
+   "answers": [
+    "Me voy sin que se dé cuenta.",
+    "Sin que se dé cuenta, me voy."
+   ],
+   "extra": [
+    "da"
+   ],
+   "why": "Nach *sin que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-18",
+   "t": "translate",
+   "de": "Wenn ich Zeit habe, rufe ich dich an. (in der Zukunft, mit cuando)",
+   "answers": [
+    "Cuando tenga tiempo, te llamo.",
+    "Cuando yo tenga tiempo, te llamo.",
+    "Cuando tenga tiempo, te llamaré.",
+    "Cuando yo tenga tiempo, te llamaré.",
+    "Te llamo cuando tenga tiempo.",
+    "Te llamo cuando yo tenga tiempo.",
+    "Te llamaré cuando tenga tiempo.",
+    "Te llamaré cuando yo tenga tiempo.",
+    "Cuando tenga tiempo, te voy a llamar.",
+    "Cuando yo tenga tiempo, te voy a llamar.",
+    "Te voy a llamar cuando tenga tiempo.",
+    "Te voy a llamar cuando yo tenga tiempo."
+   ],
+   "why": "Der Satz blickt in die Zukunft, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-19",
+   "t": "translate",
+   "de": "Ich spreche langsam, damit du mich verstehst.",
+   "answers": [
+    "Hablo despacio para que me entiendas.",
+    "Hablo despacio para que tú me entiendas.",
+    "Yo hablo despacio para que me entiendas.",
+    "Yo hablo despacio para que tú me entiendas.",
+    "Hablo lento para que me entiendas.",
+    "Hablo lento para que tú me entiendas.",
+    "Yo hablo lento para que me entiendas.",
+    "Yo hablo lento para que tú me entiendas.",
+    "Hablo despacio para que me comprendas.",
+    "Hablo despacio para que tú me comprendas.",
+    "Yo hablo despacio para que me comprendas.",
+    "Yo hablo despacio para que tú me comprendas.",
+    "Hablo lento para que me comprendas.",
+    "Hablo lento para que tú me comprendas.",
+    "Yo hablo lento para que me comprendas.",
+    "Yo hablo lento para que tú me comprendas.",
+    "Hablo lentamente para que me entiendas.",
+    "Hablo lentamente para que tú me entiendas.",
+    "Yo hablo lentamente para que me entiendas.",
+    "Yo hablo lentamente para que tú me entiendas.",
+    "Hablo lentamente para que me comprendas.",
+    "Yo hablo lentamente para que me comprendas.",
+    "Estoy hablando despacio para que me entiendas."
+   ],
+   "why": "Nach *para que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-20",
+   "t": "translate",
+   "de": "Wenn ich nach Hause komme, esse ich zu Abend. (Gewohnheit)",
+   "answers": [
+    "Cuando llego a casa, ceno.",
+    "Cuando yo llego a casa, ceno.",
+    "Ceno cuando llego a casa.",
+    "Yo ceno cuando llego a casa.",
+    "Cuando vuelvo a casa, ceno.",
+    "Cuando yo vuelvo a casa, ceno.",
+    "Ceno cuando vuelvo a casa.",
+    "Yo ceno cuando vuelvo a casa.",
+    "Al llegar a casa, ceno.",
+    "Ceno al llegar a casa.",
+    "Cuando regreso a casa, ceno."
+   ],
+   "why": "Eine Gewohnheit steht im Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b1-08-21",
+   "t": "translate",
+   "de": "Wir gehen, bevor er kommt.",
+   "answers": [
+    "Nos vamos antes de que venga.",
+    "Nos vamos antes de que venga él.",
+    "Nosotros nos vamos antes de que venga.",
+    "Nosotros nos vamos antes de que venga él.",
+    "Nos vamos antes de que llegue.",
+    "Nos vamos antes de que llegue él.",
+    "Nosotros nos vamos antes de que llegue.",
+    "Nosotros nos vamos antes de que llegue él.",
+    "Nosotras nos vamos antes de que venga.",
+    "Nosotras nos vamos antes de que venga él.",
+    "Nosotras nos vamos antes de que llegue.",
+    "Nosotras nos vamos antes de que llegue él.",
+    "Nos vamos antes de que él venga.",
+    "Nosotros nos vamos antes de que él venga.",
+    "Nos vamos antes de que él llegue.",
+    "Nosotros nos vamos antes de que él llegue.",
+    "Nosotras nos vamos antes de que él venga.",
+    "Nosotras nos vamos antes de que él llegue.",
+    "Nos iremos antes de que venga.",
+    "Nosotros nos iremos antes de que venga.",
+    "Nos iremos antes de que llegue.",
+    "Nosotros nos iremos antes de que llegue.",
+    "Nos marchamos antes de que venga.",
+    "Nosotros nos marchamos antes de que venga.",
+    "Nos marchamos antes de que llegue.",
+    "Nosotros nos marchamos antes de que llegue.",
+    "Nosotras nos iremos antes de que venga.",
+    "Nosotras nos iremos antes de que llegue.",
+    "Nosotras nos marchamos antes de que venga.",
+    "Nosotras nos marchamos antes de que llegue.",
+    "Nos iremos antes de que él venga.",
+    "Nos iremos antes de que él llegue.",
+    "Nos marchamos antes de que él venga.",
+    "Nos marchamos antes de que él llegue.",
+    "Nos vamos a ir antes de que llegue.",
+    "Nos vamos a ir antes de que venga."
+   ],
+   "why": "Nach *antes de que* steht der Subjuntivo.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Cuando llego a casa, te escribo.",
+   "task": "Sag es über morgen. Beginne mit: Mañana, cuando …",
+   "to": "Mañana, cuando llegue a casa, te escribo."
+  },
+  {
+   "from": "Te lo digo. Así lo sabes.",
+   "task": "Verbinde beide Sätze mit para que.",
+   "to": "Te lo digo para que lo sepas."
+  }
+ ],
+ "speak": {
+  "pattern": "Cuando …, … Y en cuanto …, …",
+  "de": "Sprich über deine Pläne: Was machst du, wenn ein bestimmter Moment gekommen ist?",
+  "examples": [
+   "Cuando tenga vacaciones, iré al norte de España. Y en cuanto llegue, buscaré una playa tranquila.",
+   "Cuando termine este curso, buscaré otro trabajo. Y en cuanto lo encuentre, me mudaré.",
+   "Cuando hable bien español, viajaré por Chile. Y en cuanto vuelva, te lo contaré todo."
+  ]
+ },
+ "checked": true
+}

@@ -1,0 +1,445 @@
+{
+ "id": "b2-10",
+ "level": "B2",
+ "n": 10,
+ "title": "Passiv mit ser und estar",
+ "short": "fue construido",
+ "rule": [
+  "Das Vorgangspassiv bildest du mit *ser* und Partizip: *La casa fue construida en 1900*, das Haus wurde gebaut. Wer es tat, steht mit *por*: *por un arquitecto famoso*.",
+  "Das Zustandspassiv steht mit *estar* und Partizip: *La puerta está cerrada*, die Tür ist geschlossen. Es zeigt das Ergebnis.",
+  "Das Partizip richtet sich bei *ser* und *estar* nach dem Subjekt: *los puentes fueron construidos*, *las tiendas están abiertas*. Nur nach *haber* bleibt es unverändert.",
+  "„Wurde“ ist also meist *fue* oder *fueron*, „ist“ im Sinn von „ist fertig“ ist *está*. Bei Gewohnheiten in der Vergangenheit heißt „wurde“ *era*: *El rey era elegido por los nobles*.",
+  "Im Gespräch klingt das Passiv mit *ser* steif. Üblich sind *se* (*Se construyó en 1900*) oder die Sie-Form, also die 3. Person Mehrzahl ohne Subjekt (*Me han robado la bici*, mir wurde das Fahrrad gestohlen). In Zeitungen und Geschichtstexten ist *ser* normal.",
+  "„Mir wurde gesagt“ geht nicht mit *ser*. Sag *Me dijeron* oder *Me han dicho*."
+ ],
+ "hero": {
+  "es": "El puente fue construid[o] en 1920 y hoy está cerrad[o].",
+  "de": "Die Brücke wurde 1920 gebaut und ist heute gesperrt."
+ },
+ "tables": [
+  {
+   "title": "Vorgang und Zustand",
+   "head": [
+    "Vorgang",
+    "Zustand"
+   ],
+   "rows": [
+    [
+     "*La carta fue escrit[a]*",
+     "*La carta está escrit[a]*"
+    ],
+    [
+     "*El piso fue vendid[o]*",
+     "*El piso está vendid[o]*"
+    ],
+    [
+     "*Las calles fueron cortad[as]*",
+     "*Las calles están cortad[as]*"
+    ],
+    [
+     "*Los puentes fueron destruid[os]*",
+     "*Los puentes están destruid[os]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *ser* richtet sich das Partizip nach dem Subjekt.",
+  "wrong": "La novela fue escrito por una mujer.",
+  "right": "La novela fue escrit[a] por una mujer."
+ },
+ "examples": [
+  {
+   "es": "América fue poblad[a] hace miles de años.",
+   "de": "Amerika wurde vor Tausenden von Jahren besiedelt."
+  },
+  {
+   "es": "El cuadro fue pintad[o] por Goya.",
+   "de": "Das Bild wurde von Goya gemalt."
+  },
+  {
+   "es": "Las tiendas est[án] cerradas los domingos.",
+   "de": "Die Geschäfte sind sonntags geschlossen."
+  },
+  {
+   "es": "Los ladrones fueron detenid[os] anoche.",
+   "de": "Die Diebe wurden gestern Nacht festgenommen."
+  },
+  {
+   "es": "La mesa ya est[á] puesta.",
+   "de": "Der Tisch ist schon gedeckt."
+  },
+  {
+   "es": "Me han rob[ado] la cartera.",
+   "de": "Mir wurde die Brieftasche gestohlen."
+  },
+  {
+   "es": "El examen será corregid[o] por dos profesores.",
+   "de": "Die Prüfung wird von zwei Lehrern korrigiert."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-10-01",
+   "t": "choice",
+   "q": "La iglesia ___ destruida en 1755 por un terremoto.",
+   "de": "Die Kirche wurde 1755 durch ein Erdbeben zerstört.",
+   "options": [
+    "fue",
+    "estuvo",
+    "había"
+   ],
+   "answer": 0,
+   "why": "Ein Vorgang mit *por* steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-02",
+   "t": "choice",
+   "q": "No podemos entrar, la puerta ___ cerrada con llave.",
+   "de": "Wir können nicht hinein, die Tür ist abgeschlossen.",
+   "options": [
+    "está",
+    "es",
+    "ha"
+   ],
+   "answer": 0,
+   "why": "Ein Zustand steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-03",
+   "t": "choice",
+   "q": "Las cartas fueron ___ por mi abuelo.",
+   "de": "Die Briefe wurden von meinem Opa geschrieben.",
+   "options": [
+    "escritas",
+    "escrito",
+    "escribidas"
+   ],
+   "answer": 0,
+   "why": "Das Partizip richtet sich nach *las cartas*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-04",
+   "t": "choice",
+   "q": "Wie sagst du im Gespräch „Mir wurde gesagt“?",
+   "options": [
+    "Me han dicho",
+    "Soy dicho",
+    "He sido dicho"
+   ],
+   "answer": 0,
+   "why": "Hier geht *ser* nicht, du nimmst die Sie-Form.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-05",
+   "t": "choice",
+   "q": "Ya puedes sentarte, la cena ___ preparada.",
+   "de": "Du kannst dich schon setzen, das Abendessen ist fertig.",
+   "options": [
+    "está",
+    "es",
+    "fue"
+   ],
+   "answer": 0,
+   "why": "Das Ergebnis steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-06",
+   "t": "choice",
+   "q": "El premio fue entregado ___ la ministra.",
+   "de": "Der Preis wurde von der Ministerin überreicht.",
+   "options": [
+    "por",
+    "de",
+    "para"
+   ],
+   "answer": 0,
+   "why": "Wer es tut, steht mit *por*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-07",
+   "t": "gap",
+   "q": "Los heridos ___ llevados al hospital ayer. (ser)",
+   "de": "Die Verletzten wurden gestern ins Krankenhaus gebracht.",
+   "answers": [
+    "fueron"
+   ],
+   "why": "Vergangener Vorgang, Mehrzahl.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-08",
+   "t": "gap",
+   "q": "Esta foto fue ___ en Marruecos. (hacer)",
+   "de": "Dieses Foto wurde in Marokko gemacht.",
+   "answers": [
+    "hecha"
+   ],
+   "why": "Das Partizip richtet sich nach *esta foto*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-09",
+   "t": "gap",
+   "q": "Cuando llegamos, las tiendas ya ___ cerradas. (estar)",
+   "de": "Als wir ankamen, waren die Geschäfte schon geschlossen.",
+   "answers": [
+    "estaban"
+   ],
+   "why": "Ein Zustand im Hintergrund steht im Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-10",
+   "t": "gap",
+   "q": "El nuevo hospital será ___ en mayo. (abrir)",
+   "de": "Das neue Krankenhaus wird im Mai eröffnet.",
+   "answers": [
+    "abierto"
+   ],
+   "why": "*Abrir* hat das Partizip *abierto*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-11",
+   "t": "gap",
+   "q": "Las ventanas están ___. ¿Quién ha sido? (romper)",
+   "de": "Die Fenster sind kaputt. Wer war das?",
+   "answers": [
+    "rotas"
+   ],
+   "why": "Das Partizip richtet sich nach *las ventanas*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-12",
+   "t": "gap",
+   "q": "La ley ___ aprobada por el Parlamento la semana pasada. (ser)",
+   "de": "Das Gesetz wurde letzte Woche vom Parlament verabschiedet.",
+   "answers": [
+    "fue"
+   ],
+   "why": "Vergangener Vorgang mit *por*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-13",
+   "t": "order",
+   "de": "Das Museum wurde 1819 eröffnet.",
+   "answers": [
+    "El museo fue inaugurado en 1819.",
+    "En 1819 fue inaugurado el museo.",
+    "Fue inaugurado el museo en 1819.",
+    "En 1819 el museo fue inaugurado."
+   ],
+   "extra": [
+    "estuvo"
+   ],
+   "why": "Ein Vorgang steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-14",
+   "t": "order",
+   "de": "Das Problem ist schon gelöst.",
+   "answers": [
+    "El problema ya está resuelto.",
+    "Ya está resuelto el problema.",
+    "El problema está ya resuelto.",
+    "El problema está resuelto ya.",
+    "Está ya resuelto el problema.",
+    "Ya está el problema resuelto."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Das Ergebnis steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-15",
+   "t": "order",
+   "de": "Diese Lieder wurden von Frauen geschrieben.",
+   "answers": [
+    "Estas canciones fueron escritas por mujeres."
+   ],
+   "extra": [
+    "escrito"
+   ],
+   "why": "Das Partizip richtet sich nach *estas canciones*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-16",
+   "t": "order",
+   "de": "Mir wurde das Handy gestohlen.",
+   "answers": [
+    "Me han robado el móvil."
+   ],
+   "extra": [
+    "sido"
+   ],
+   "why": "Im Gespräch steht die Sie-Form.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-17",
+   "t": "order",
+   "de": "Die Betten sind schon gemacht.",
+   "answers": [
+    "Las camas ya están hechas.",
+    "Ya están hechas las camas.",
+    "Las camas están ya hechas.",
+    "Las camas están hechas ya.",
+    "Ya están las camas hechas.",
+    "Están ya hechas las camas."
+   ],
+   "extra": [
+    "son"
+   ],
+   "why": "Das Ergebnis steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-18",
+   "t": "translate",
+   "de": "Die Stadt wurde von den Römern gegründet. (mit ser)",
+   "answers": [
+    "La ciudad fue fundada por los romanos."
+   ],
+   "why": "Das Partizip richtet sich nach *la ciudad*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-19",
+   "t": "translate",
+   "de": "Die Bank ist geschlossen.",
+   "answers": [
+    "El banco está cerrado."
+   ],
+   "why": "Ein Zustand steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-20",
+   "t": "translate",
+   "de": "Die Briefe wurden gestern verschickt. (mit ser)",
+   "answers": [
+    "Las cartas fueron enviadas ayer.",
+    "Las cartas fueron mandadas ayer.",
+    "Ayer fueron enviadas las cartas.",
+    "Ayer fueron mandadas las cartas.",
+    "Las cartas ayer fueron enviadas.",
+    "Las cartas ayer fueron mandadas.",
+    "Ayer las cartas fueron enviadas.",
+    "Ayer las cartas fueron mandadas."
+   ],
+   "why": "Das Partizip richtet sich nach *las cartas*.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-21",
+   "t": "translate",
+   "de": "Mir wurde gesagt, dass du krank bist.",
+   "answers": [
+    "Me han dicho que estás enfermo.",
+    "Me han dicho que tú estás enfermo.",
+    "Me han dicho que estás enferma.",
+    "Me han dicho que tú estás enferma.",
+    "Me han dicho que estás malo.",
+    "Me han dicho que tú estás malo.",
+    "Me han dicho que estás mala.",
+    "Me han dicho que tú estás mala.",
+    "Me han dicho que estabas enfermo.",
+    "Me han dicho que tú estabas enfermo.",
+    "Me han dicho que estabas enferma.",
+    "Me han dicho que tú estabas enferma.",
+    "Me han dicho que estabas malo.",
+    "Me han dicho que tú estabas malo.",
+    "Me han dicho que estabas mala.",
+    "Me han dicho que tú estabas mala.",
+    "Me dijeron que estás enfermo.",
+    "Me dijeron que tú estás enfermo.",
+    "Me dijeron que estás enferma.",
+    "Me dijeron que tú estás enferma.",
+    "Me dijeron que estás malo.",
+    "Me dijeron que tú estás malo.",
+    "Me dijeron que estás mala.",
+    "Me dijeron que tú estás mala.",
+    "Me dijeron que estabas enfermo.",
+    "Me dijeron que tú estabas enfermo.",
+    "Me dijeron que estabas enferma.",
+    "Me dijeron que tú estabas enferma.",
+    "Me dijeron que estabas malo.",
+    "Me dijeron que tú estabas malo.",
+    "Me dijeron que estabas mala.",
+    "Me dijeron que tú estabas mala.",
+    "Me han contado que estás enfermo.",
+    "Me han contado que estás enferma.",
+    "Me han contado que estabas enfermo.",
+    "Me han contado que estabas enferma.",
+    "Me contaron que estás enfermo.",
+    "Me contaron que estás enferma.",
+    "Me contaron que estabas enfermo.",
+    "Me contaron que estabas enferma.",
+    "Se me ha dicho que estás enfermo.",
+    "Se me ha dicho que estás enferma.",
+    "Se me dijo que estabas enfermo.",
+    "Se me dijo que estabas enferma."
+   ],
+   "why": "Hier geht *ser* nicht, du nimmst die Sie-Form.",
+   "checked": true
+  },
+  {
+   "id": "b2-10-22",
+   "t": "translate",
+   "de": "Das Essen ist schon gemacht.",
+   "answers": [
+    "La comida ya está hecha.",
+    "La comida ya está preparada.",
+    "La comida ya está lista.",
+    "Ya está hecha la comida.",
+    "Ya está preparada la comida.",
+    "Ya está lista la comida.",
+    "La comida está ya hecha.",
+    "La comida está ya preparada.",
+    "Ya está la comida hecha.",
+    "Ya está la comida preparada.",
+    "Ya está la comida lista.",
+    "La comida está ya lista.",
+    "La comida está hecha ya.",
+    "La comida está preparada ya."
+   ],
+   "why": "Das Ergebnis steht mit *estar*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Un incendio destruyó el teatro.",
+   "task": "Sag es im Passiv mit ser.",
+   "to": "El teatro fue destruido por un incendio."
+  },
+  {
+   "from": "Han vendido todas las entradas.",
+   "task": "Nenn das Ergebnis. Beginne mit: Todas las entradas …",
+   "to": "Todas las entradas están vendidas."
+  }
+ ],
+ "speak": {
+  "pattern": "… fue construido / construida … Hoy está … Se dice que …",
+  "de": "Stell ein Gebäude oder einen Ort in deiner Stadt vor: Wann ist er entstanden, wie ist er heute?",
+  "examples": [
+   "El ayuntamiento fue construido en el siglo XV. Hoy está muy bien conservado. Se dice que tiene un túnel secreto.",
+   "La fábrica fue construida en 1890. Hoy está convertida en un museo. Se dice que van a abrir un café.",
+   "El puente fue destruido en la guerra y fue reconstruido después. Hoy está cerrado a los coches. Se dice que es el más antiguo de la región."
+  ]
+ },
+ "checked": true
+}

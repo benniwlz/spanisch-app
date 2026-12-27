@@ -300,7 +300,7 @@
    "t": "translate",
    "de": "die Autos",
    "answers": [
-    "los coches"
+    "Los coches"
    ],
    "why": "*coche* ist männlich, der Plural endet auf *-s*.",
    "checked": true
@@ -310,7 +310,7 @@
    "t": "translate",
    "de": "die Städte",
    "answers": [
-    "las ciudades"
+    "Las ciudades"
    ],
    "why": "Wörter auf *-dad* sind weiblich, nach Konsonant kommt *-es*.",
    "checked": true
@@ -320,7 +320,7 @@
    "t": "translate",
    "de": "die Hände",
    "answers": [
-    "las manos"
+    "Las manos"
    ],
    "why": "*mano* ist weiblich.",
    "checked": true
@@ -330,7 +330,7 @@
    "t": "translate",
    "de": "zwei Uhren (am Arm oder an der Wand)",
    "answers": [
-    "dos relojes"
+    "Dos relojes"
    ],
    "why": "Nach dem Konsonanten j kommt *-es*.",
    "checked": true
@@ -340,7 +340,7 @@
    "t": "translate",
    "de": "die Probleme",
    "answers": [
-    "los problemas"
+    "Los problemas"
    ],
    "why": "*problema* ist männlich, also *los*.",
    "checked": true

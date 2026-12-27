@@ -1,0 +1,362 @@
+{
+ "id": "paisaje2",
+ "title": "Landschaft und Wetter",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B1",
+ "order": 18,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es el paisaje donde vives?",
+  "de": "Beschreib die Landschaft und das Klima in deiner Region.",
+  "words": [
+   "el clima",
+   "el valle",
+   "la niebla"
+  ],
+  "model": "Vivo en un valle rodeado de colinas. El clima es suave, pero en otoño hay niebla casi todas las mañanas. En primavera los campos están verdes y a veces hay tormentas fuertes.",
+  "modelDe": "Ich wohne in einem Tal, das von Hügeln umgeben ist. Das Klima ist mild, aber im Herbst ist fast jeden Morgen Nebel. Im Frühling sind die Felder grün, und manchmal gibt es starke Gewitter."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "paisaje2-001",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el clima",
+   "mark": "el",
+   "de": "das Klima",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "El clima de Galicia es húmedo.",
+    "de": "Das Klima in Galicien ist feucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-002",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la temperatura",
+   "mark": "la",
+   "de": "die Temperatur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La temperatura ha bajado diez grados.",
+    "de": "Die Temperatur ist um zehn Grad gesunken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-003",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el grado",
+   "mark": "el",
+   "de": "der Grad",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estamos a treinta grados.",
+    "de": "Wir haben dreißig Grad."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-004",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pronóstico",
+   "mark": "el",
+   "de": "die Vorhersage",
+   "hint": "Beim Wetter in Spanien auch: la previsión",
+   "forms": null,
+   "example": {
+    "es": "El pronóstico no es bueno.",
+    "de": "Die Vorhersage ist nicht gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-005",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tormenta",
+   "mark": "la",
+   "de": "das Gewitter, der Sturm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Anoche hubo una tormenta.",
+    "de": "Letzte Nacht gab es ein Gewitter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-006",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rayo",
+   "mark": "el",
+   "de": "der Blitz, der Strahl",
+   "hint": "Der Blitz, der einschlägt. Das Aufleuchten am Himmel: el relámpago",
+   "forms": null,
+   "example": {
+    "es": "Cayó un rayo en el árbol.",
+    "de": "Ein Blitz schlug in den Baum ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-007",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el trueno",
+   "mark": "el",
+   "de": "der Donner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Al perro le dan miedo los truenos.",
+    "de": "Der Hund hat Angst vor Donner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-008",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la niebla",
+   "mark": "la",
+   "de": "der Nebel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No se ve nada con la niebla.",
+    "de": "Bei dem Nebel sieht man nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-009",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el viento",
+   "mark": "el",
+   "de": "der Wind",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El viento viene del norte.",
+    "de": "Der Wind kommt von Norden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-010",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sombra",
+   "mark": "la",
+   "de": "der Schatten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vamos a sentarnos a la sombra.",
+    "de": "Setzen wir uns in den Schatten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-011",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "adj",
+   "es": "húmedo",
+   "mark": "o",
+   "de": "feucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ropa todavía está húmeda.",
+    "de": "Die Wäsche ist noch feucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-012",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "adj",
+   "es": "seco",
+   "mark": "o",
+   "de": "trocken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El verano aquí es muy seco.",
+    "de": "Der Sommer ist hier sehr trocken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-013",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "adj",
+   "es": "nublado",
+   "mark": "o",
+   "de": "bewölkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mañana estará nublado.",
+    "de": "Morgen wird es bewölkt sein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-014",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el valle",
+   "mark": "el",
+   "de": "das Tal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pueblo está en un valle.",
+    "de": "Das Dorf liegt in einem Tal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-015",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la colina",
+   "mark": "la",
+   "de": "der Hügel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un castillo en la colina.",
+    "de": "Auf dem Hügel steht eine Burg."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-016",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cueva",
+   "mark": "la",
+   "de": "die Höhle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Visitamos una cueva muy antigua.",
+    "de": "Wir besuchten eine sehr alte Höhle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-017",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el desierto",
+   "mark": "el",
+   "de": "die Wüste",
+   "hint": "Dessert heißt: el postre",
+   "forms": null,
+   "example": {
+    "es": "En Almería hay un desierto.",
+    "de": "In Almería gibt es eine Wüste."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-018",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la orilla",
+   "mark": "la",
+   "de": "das Ufer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Paseamos por la orilla del río.",
+    "de": "Wir gingen am Flussufer spazieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-019",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la piedra",
+   "mark": "la",
+   "de": "der Stein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La casa es de piedra.",
+    "de": "Das Haus ist aus Stein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "paisaje2-020",
+   "pack": "paisaje2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tierra",
+   "mark": "la",
+   "de": "die Erde, das Land",
+   "hint": "Land als Boden. Staat: el país. Gegensatz zur Stadt: el campo",
+   "forms": null,
+   "example": {
+    "es": "La tierra está muy seca.",
+    "de": "Die Erde ist sehr trocken."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

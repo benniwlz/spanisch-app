@@ -1,0 +1,362 @@
+{
+ "id": "medico2",
+ "title": "In der Arztpraxis",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "B1",
+ "order": 9,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te recomendó el médico?",
+  "de": "Erzähl von einem Arztbesuch: Problem, Untersuchung, Rat.",
+  "words": [
+   "la consulta",
+   "recetar",
+   "la radiografía"
+  ],
+  "model": "Me caí de la bici y me dolía mucho el brazo. En la consulta me hicieron una radiografía, pero no estaba roto. La médica me recetó una pomada y me dijo que tenía que descansar una semana.",
+  "modelDe": "Ich fiel vom Fahrrad, und mein Arm tat sehr weh. In der Praxis wurde ich geröntgt, aber er war nicht gebrochen. Die Ärztin verschrieb mir eine Salbe und sagte, ich müsse eine Woche Pause machen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "medico2-001",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la consulta",
+   "mark": "la",
+   "de": "die Arztpraxis, die Sprechstunde",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La consulta abre a las nueve.",
+    "de": "Die Praxis öffnet um neun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-002",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sala de espera",
+   "mark": "la",
+   "de": "das Wartezimmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sala de espera está llena.",
+    "de": "Das Wartezimmer ist voll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-003",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el paciente",
+   "mark": null,
+   "de": "der Patient",
+   "hint": "Die Patientin: la paciente",
+   "forms": null,
+   "example": {
+    "es": "El paciente ya está mejor.",
+    "de": "Dem Patienten geht es schon besser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-004",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tratamiento",
+   "mark": "el",
+   "de": "die Behandlung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tratamiento dura dos semanas.",
+    "de": "Die Behandlung dauert zwei Wochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-005",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "recetar",
+   "mark": "ar",
+   "de": "verschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me recetó un jarabe.",
+    "de": "Er verschrieb mir einen Hustensaft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-006",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el jarabe",
+   "mark": "el",
+   "de": "der Hustensaft, der Sirup",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este jarabe es para la tos.",
+    "de": "Dieser Saft ist gegen Husten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-007",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pomada",
+   "mark": "la",
+   "de": "die Salbe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ponte la pomada dos veces al día.",
+    "de": "Trag die Salbe zweimal am Tag auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-008",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la inyección",
+   "mark": "la",
+   "de": "die Spritze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me pusieron una inyección.",
+    "de": "Ich bekam eine Spritze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-009",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vacuna",
+   "mark": "la",
+   "de": "die Impfung, der Impfstoff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya me han puesto la vacuna.",
+    "de": "Ich bin schon geimpft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-010",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la radiografía",
+   "mark": "la",
+   "de": "das Röntgenbild",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me hicieron una radiografía del pie.",
+    "de": "Mein Fuß wurde geröntgt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-011",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el análisis de sangre",
+   "mark": "el",
+   "de": "die Blutuntersuchung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mañana tengo un análisis de sangre.",
+    "de": "Morgen habe ich eine Blutuntersuchung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-012",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "operar",
+   "mark": "ar",
+   "de": "operieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La operaron de la rodilla.",
+    "de": "Sie wurde am Knie operiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-013",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "curar",
+   "mark": "ar",
+   "de": "heilen, versorgen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La enfermera me curó la herida.",
+    "de": "Die Krankenschwester versorgte meine Wunde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-014",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "marearse",
+   "mark": "arse",
+   "de": "schwindlig werden, reisekrank werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me mareo en los barcos.",
+    "de": "Auf Schiffen wird mir übel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-015",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "vomitar",
+   "mark": "ar",
+   "de": "sich übergeben",
+   "hint": "Auch: devolver",
+   "forms": null,
+   "example": {
+    "es": "El niño ha vomitado dos veces.",
+    "de": "Das Kind hat sich zweimal übergeben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-016",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "verb",
+   "es": "desmayarse",
+   "mark": "arse",
+   "de": "ohnmächtig werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se desmayó por el calor.",
+    "de": "Sie wurde wegen der Hitze ohnmächtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-017",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la venda",
+   "mark": "la",
+   "de": "der Verband",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevo una venda en la mano.",
+    "de": "Ich trage einen Verband an der Hand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-018",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tirita",
+   "mark": "la",
+   "de": "das Pflaster",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienes una tirita?",
+    "de": "Hast du ein Pflaster?"
+   },
+   "region": "In Lateinamerika meist: *la curita*",
+   "checked": true
+  },
+  {
+   "id": "medico2-019",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "adj",
+   "es": "grave",
+   "mark": null,
+   "de": "schlimm, ernst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No es nada grave.",
+    "de": "Es ist nichts Schlimmes."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medico2-020",
+   "pack": "medico2",
+   "level": "B1",
+   "type": "adj",
+   "es": "leve",
+   "mark": null,
+   "de": "leicht, geringfügig",
+   "hint": "Leicht vom Gewicht: ligero",
+   "forms": null,
+   "example": {
+    "es": "Es una herida leve.",
+    "de": "Es ist eine leichte Verletzung."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

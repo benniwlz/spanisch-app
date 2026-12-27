@@ -1,0 +1,362 @@
+{
+ "id": "plantas",
+ "title": "Garten und Pflanzen",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B1",
+ "order": 28,
+ "version": 1,
+ "speak": {
+  "q": "¿Te gusta cuidar plantas?",
+  "de": "Erzähl von einem Garten, einem Balkon oder einer Pflanze.",
+  "words": [
+   "regar",
+   "la semilla",
+   "la maceta"
+  ],
+  "model": "Tengo un balcón pequeño, pero lleno de macetas. En primavera planto semillas de albahaca y tomates. En agosto hay que regar todos los días. Una vez me fui de vacaciones y se secó casi todo.",
+  "modelDe": "Ich habe einen kleinen Balkon, aber er ist voller Blumentöpfe. Im Frühling säe ich Basilikum und Tomaten. Im August muss man jeden Tag gießen. Einmal fuhr ich in den Urlaub, und fast alles vertrocknete."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "plantas-001",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la planta de interior",
+   "mark": "la",
+   "de": "die Zimmerpflanze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me regaló una planta de interior.",
+    "de": "Sie schenkte mir eine Zimmerpflanze."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-002",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la hoja",
+   "mark": "la",
+   "de": "das Blatt",
+   "hint": "Baum und Papier",
+   "forms": null,
+   "example": {
+    "es": "En otoño caen las hojas.",
+    "de": "Im Herbst fallen die Blätter."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-003",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rama",
+   "mark": "la",
+   "de": "der Ast, der Zweig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pájaro está en la rama.",
+    "de": "Der Vogel sitzt auf dem Ast."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-004",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la raíz",
+   "mark": "la",
+   "de": "die Wurzel",
+   "hint": "Mehrzahl: raíces",
+   "forms": null,
+   "example": {
+    "es": "El árbol tiene raíces muy profundas.",
+    "de": "Der Baum hat sehr tiefe Wurzeln."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-005",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la semilla",
+   "mark": "la",
+   "de": "der Samen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Planta las semillas en marzo.",
+    "de": "Pflanz die Samen im März."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-006",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la maceta",
+   "mark": "la",
+   "de": "der Blumentopf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las macetas están en el balcón.",
+    "de": "Die Blumentöpfe stehen auf dem Balkon."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-007",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "verb",
+   "es": "regar",
+   "mark": "ar",
+   "de": "gießen",
+   "hint": "Unregelmäßig: yo riego",
+   "forms": null,
+   "example": {
+    "es": "Riego las plantas por la noche.",
+    "de": "Ich gieße die Pflanzen abends."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-008",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "verb",
+   "es": "plantar",
+   "mark": "ar",
+   "de": "pflanzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Plantamos un olivo en el jardín.",
+    "de": "Wir pflanzten einen Olivenbaum im Garten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-009",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "verb",
+   "es": "secarse",
+   "mark": "arse",
+   "de": "trocknen, vertrocknen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las flores se han secado.",
+    "de": "Die Blumen sind vertrocknet."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-010",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el césped",
+   "mark": "el",
+   "de": "der Rasen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No pises el césped.",
+    "de": "Betritt nicht den Rasen."
+   },
+   "region": "In Lateinamerika meist: *el pasto*, *la grama*",
+   "checked": false
+  },
+  {
+   "id": "plantas-011",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el huerto",
+   "mark": "el",
+   "de": "der Gemüsegarten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo tiene un huerto.",
+    "de": "Mein Opa hat einen Gemüsegarten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-012",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rosa",
+   "mark": "la",
+   "de": "die Rose",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le compró una rosa roja.",
+    "de": "Er kaufte ihr eine rote Rose."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-013",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el girasol",
+   "mark": "el",
+   "de": "die Sonnenblume",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay campos de girasoles en Castilla.",
+    "de": "In Kastilien gibt es Sonnenblumenfelder."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-014",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el olivo",
+   "mark": "el",
+   "de": "der Olivenbaum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este olivo tiene cien años.",
+    "de": "Dieser Olivenbaum ist hundert Jahre alt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-015",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pino",
+   "mark": "el",
+   "de": "die Kiefer, die Pinie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un bosque de pinos cerca.",
+    "de": "In der Nähe ist ein Kiefernwald."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-016",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la seta",
+   "mark": "la",
+   "de": "der Pilz",
+   "hint": "Zum Essen aus dem Laden: el champiñón",
+   "forms": null,
+   "example": {
+    "es": "En octubre buscamos setas.",
+    "de": "Im Oktober suchen wir Pilze."
+   },
+   "region": "In Lateinamerika meist: *el hongo*",
+   "checked": false
+  },
+  {
+   "id": "plantas-017",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la mariposa",
+   "mark": "la",
+   "de": "der Schmetterling",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una mariposa entró por la ventana.",
+    "de": "Ein Schmetterling flog durchs Fenster."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-018",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la araña",
+   "mark": "la",
+   "de": "die Spinne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una araña en la bañera.",
+    "de": "In der Badewanne ist eine Spinne."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-019",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la mosca",
+   "mark": "la",
+   "de": "die Fliege",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En verano hay muchas moscas.",
+    "de": "Im Sommer gibt es viele Fliegen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "plantas-020",
+   "pack": "plantas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la hormiga",
+   "mark": "la",
+   "de": "die Ameise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay hormigas en la cocina.",
+    "de": "In der Küche sind Ameisen."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

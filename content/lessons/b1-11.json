@@ -1,0 +1,462 @@
+{
+ "id": "b1-11",
+ "level": "B1",
+ "n": 11,
+ "title": "Reale Bedingungssätze",
+ "short": "Si tengo tiempo",
+ "rule": [
+  "*Si* heißt „wenn, falls“. Bei einer Bedingung, die gut möglich ist, steht nach *si* das Präsens: *Si tengo tiempo, voy*.",
+  "Im Hauptsatz passt das Präsens, das Futur oder eine Aufforderung: *Si llueve, me quedo*; *Si llueve, me quedaré*; *Si llueve, quédate*.",
+  "Nach diesem *si* steht nie das Futur und nie der Subjuntivo Präsens. Falsch wäre *si tendré* oder *si tenga*.",
+  "„Wenn“ hat zwei Bedeutungen. Ist es unsicher, ob es passiert, nimm *si*: *Si viene* heißt „falls er kommt“. Passiert es sicher und ist nur der Zeitpunkt in der Zukunft offen, nimm *cuando* mit Subjuntivo: *Cuando venga* heißt „sobald er kommt“. Bei Gewohnheiten („immer wenn“) steht *cuando* mit Präsens: *Cuando llueve, me quedo en casa*.",
+  "*Si* ohne Akzent heißt „wenn“ oder „ob“, *sí* mit Akzent heißt „ja“. „Ob“ darf auch mit Futur stehen: *No sé si vendrá*."
+ ],
+ "hero": {
+  "es": "Si [hace] sol, [iremos] a la playa.",
+  "de": "Wenn die Sonne scheint, gehen wir an den Strand."
+ },
+ "tables": [
+  {
+   "title": "Nach si das Präsens",
+   "head": [
+    "Bedingung",
+    "Folge"
+   ],
+   "rows": [
+    [
+     "*Si quier[es]*",
+     "*te ayud[o]*"
+    ],
+    [
+     "*Si llam[a]*",
+     "*se lo dir[é]*"
+    ],
+    [
+     "*Si tien[es] frío*",
+     "*ponte el jersey*"
+    ],
+    [
+     "*Si no com[es]*",
+     "*vas a tener hambre*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *si* steht das Präsens, auch wenn es um morgen geht.",
+  "wrong": "Si tendré tiempo, te llamaré.",
+  "right": "Si teng[o] tiempo, te llamaré."
+ },
+ "examples": [
+  {
+   "es": "Si no te das prisa, perder[ás] el tren.",
+   "de": "Wenn du dich nicht beeilst, verpasst du den Zug."
+  },
+  {
+   "es": "Si v[es] a Marta, dile que me llame.",
+   "de": "Wenn du Marta siehst, sag ihr, sie soll mich anrufen."
+  },
+  {
+   "es": "Si quer[éis], cenamos fuera.",
+   "de": "Wenn ihr wollt, essen wir auswärts."
+  },
+  {
+   "es": "Te ayudar[é] si puedo.",
+   "de": "Ich helfe dir, wenn ich kann."
+  },
+  {
+   "es": "Si no funcion[a], lo cambiamos.",
+   "de": "Wenn es nicht funktioniert, tauschen wir es um."
+  },
+  {
+   "es": "Si cen[o] tarde, duermo mal.",
+   "de": "Wenn ich spät zu Abend esse, schlafe ich schlecht."
+  },
+  {
+   "es": "No sé si vendr[án].",
+   "de": "Ich weiß nicht, ob sie kommen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-11-01",
+   "t": "choice",
+   "q": "Si mañana ___, no saldremos.",
+   "de": "Wenn es morgen regnet, gehen wir nicht raus.",
+   "options": [
+    "llueve",
+    "lloverá",
+    "llueva"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht hier das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-02",
+   "t": "choice",
+   "q": "Si ___ hambre, hay tortilla en la nevera.",
+   "de": "Wenn du Hunger hast, im Kühlschrank ist Tortilla.",
+   "options": [
+    "tienes",
+    "tengas",
+    "tendrás"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht hier das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-03",
+   "t": "choice",
+   "q": "Te espero en casa. ___ llegues, cenamos.",
+   "de": "Ich warte zu Hause auf dich. Sobald du da bist, essen wir.",
+   "options": [
+    "Cuando",
+    "Si",
+    "Sí"
+   ],
+   "answer": 0,
+   "why": "Der Subjuntivo *llegues* passt nur zu *cuando*.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-04",
+   "t": "choice",
+   "q": "Si no entiendes algo, ___.",
+   "de": "Wenn du etwas nicht verstehst, frag mich.",
+   "options": [
+    "pregúntame",
+    "me pregunta",
+    "preguntarme"
+   ],
+   "answer": 0,
+   "why": "Im Hauptsatz darf eine Aufforderung stehen.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-05",
+   "t": "choice",
+   "q": "No sé si Laura ___ mañana.",
+   "de": "Ich weiß nicht, ob Laura morgen kommt.",
+   "options": [
+    "vendrá",
+    "venga",
+    "venir"
+   ],
+   "answer": 0,
+   "why": "Heißt *si* „ob“, ist das Futur möglich.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-06",
+   "t": "choice",
+   "q": "Si estudias, ___ el examen.",
+   "de": "Wenn du lernst, bestehst du die Prüfung.",
+   "options": [
+    "aprobarás",
+    "apruebes",
+    "aprobar"
+   ],
+   "answer": 0,
+   "why": "Im Hauptsatz passt das Futur.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-07",
+   "t": "gap",
+   "q": "Si vosotros ___ ayuda, llamadnos. (necesitar)",
+   "de": "Wenn ihr Hilfe braucht, ruft uns an.",
+   "answers": [
+    "necesitáis"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-08",
+   "t": "gap",
+   "q": "Si no ___ el autobús, iremos en taxi. (venir)",
+   "de": "Wenn der Bus nicht kommt, fahren wir mit dem Taxi.",
+   "answers": [
+    "viene"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-09",
+   "t": "gap",
+   "q": "Si tomo café por la noche, no ___. (dormir, Präsens)",
+   "de": "Wenn ich abends Kaffee trinke, schlafe ich nicht.",
+   "answers": [
+    "duermo"
+   ],
+   "why": "Was immer gilt, steht zweimal im Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-10",
+   "t": "gap",
+   "q": "Si quieres, yo te ___ mañana. (acompañar, Futur)",
+   "de": "Wenn du willst, begleite ich dich morgen.",
+   "answers": [
+    "acompañaré"
+   ],
+   "why": "Im Hauptsatz passt das Futur.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-11",
+   "t": "gap",
+   "q": "Si ___ frío, cierra la ventana. (hacer)",
+   "de": "Wenn es kalt ist, mach das Fenster zu.",
+   "answers": [
+    "hace"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-12",
+   "t": "gap",
+   "q": "Si salís ahora, ___ a tiempo. (llegar, Futur)",
+   "de": "Wenn ihr jetzt losgeht, kommt ihr rechtzeitig an.",
+   "answers": [
+    "llegaréis"
+   ],
+   "why": "Im Hauptsatz passt das Futur.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-13",
+   "t": "order",
+   "de": "Wenn du kannst, komm früher.",
+   "answers": [
+    "Si puedes, ven antes.",
+    "Ven antes si puedes."
+   ],
+   "extra": [
+    "puedas"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-14",
+   "t": "order",
+   "de": "Wenn wir Geld haben, reisen wir nach Peru.",
+   "answers": [
+    "Si tenemos dinero, viajaremos a Perú.",
+    "Viajaremos a Perú si tenemos dinero."
+   ],
+   "extra": [
+    "tendremos"
+   ],
+   "why": "Nach *si* steht nie das Futur.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-15",
+   "t": "order",
+   "de": "Wenn es dir nicht gefällt, sag es mir.",
+   "answers": [
+    "Si no te gusta, dímelo.",
+    "Dímelo si no te gusta."
+   ],
+   "extra": [
+    "guste"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-16",
+   "t": "order",
+   "de": "Ich weiß nicht, ob er recht hat.",
+   "answers": [
+    "No sé si tiene razón."
+   ],
+   "extra": [
+    "tenga"
+   ],
+   "why": "*Si* heißt hier „ob“.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-17",
+   "t": "order",
+   "de": "Falls sie anrufen, bin ich nicht da.",
+   "answers": [
+    "Si llaman, no estoy.",
+    "No estoy si llaman."
+   ],
+   "extra": [
+    "llamen"
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-18",
+   "t": "translate",
+   "de": "Wenn du willst, helfe ich dir.",
+   "answers": [
+    "Si quieres, te ayudo.",
+    "Si quieres, yo te ayudo.",
+    "Si tú quieres, te ayudo.",
+    "Si tú quieres, yo te ayudo.",
+    "Si quieres, te ayudaré.",
+    "Si quieres, yo te ayudaré.",
+    "Si tú quieres, te ayudaré.",
+    "Si tú quieres, yo te ayudaré.",
+    "Te ayudo si quieres.",
+    "Te ayudo si tú quieres.",
+    "Yo te ayudo si quieres.",
+    "Yo te ayudo si tú quieres.",
+    "Te ayudaré si quieres.",
+    "Te ayudaré si tú quieres.",
+    "Yo te ayudaré si quieres.",
+    "Yo te ayudaré si tú quieres.",
+    "Si quieres, te voy a ayudar.",
+    "Te voy a ayudar si quieres.",
+    "Si quieres, voy a ayudarte.",
+    "Voy a ayudarte si quieres."
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-19",
+   "t": "translate",
+   "de": "Wenn es regnet, bleiben wir zu Hause.",
+   "answers": [
+    "Si llueve, nos quedamos en casa.",
+    "Si llueve, nosotros nos quedamos en casa.",
+    "Si llueve, nos quedaremos en casa.",
+    "Si llueve, nosotros nos quedaremos en casa.",
+    "Si llueve, nosotras nos quedamos en casa.",
+    "Si llueve, nosotras nos quedaremos en casa.",
+    "Nos quedamos en casa si llueve.",
+    "Nosotros nos quedamos en casa si llueve.",
+    "Nos quedaremos en casa si llueve.",
+    "Nosotros nos quedaremos en casa si llueve.",
+    "Nosotras nos quedamos en casa si llueve.",
+    "Nosotras nos quedaremos en casa si llueve.",
+    "Si llueve, nos vamos a quedar en casa.",
+    "Si llueve, vamos a quedarnos en casa.",
+    "Nos vamos a quedar en casa si llueve.",
+    "Vamos a quedarnos en casa si llueve.",
+    "Si está lloviendo, nos quedamos en casa."
+   ],
+   "why": "Nach *si* steht das Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-20",
+   "t": "translate",
+   "de": "Wenn ich Zeit habe, komme ich. (falls)",
+   "answers": [
+    "Si tengo tiempo, voy.",
+    "Si yo tengo tiempo, voy.",
+    "Si tengo tiempo, iré.",
+    "Si yo tengo tiempo, iré.",
+    "Si tengo tiempo, vengo.",
+    "Si yo tengo tiempo, vengo.",
+    "Si tengo tiempo, vendré.",
+    "Si yo tengo tiempo, vendré.",
+    "Voy si tengo tiempo.",
+    "Yo voy si tengo tiempo.",
+    "Iré si tengo tiempo.",
+    "Yo iré si tengo tiempo.",
+    "Vengo si tengo tiempo.",
+    "Yo vengo si tengo tiempo.",
+    "Vendré si tengo tiempo.",
+    "Yo vendré si tengo tiempo.",
+    "Si tengo tiempo, yo voy.",
+    "Si tengo tiempo, yo iré.",
+    "Si tengo tiempo, voy a ir.",
+    "Voy a ir si tengo tiempo."
+   ],
+   "why": "„Falls“ heißt *si* mit Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b1-11-21",
+   "t": "translate",
+   "de": "Wenn du müde bist, geh schlafen.",
+   "answers": [
+    "Si estás cansado, vete a dormir.",
+    "Si tú estás cansado, vete a dormir.",
+    "Si estás cansado, ve a dormir.",
+    "Si tú estás cansado, ve a dormir.",
+    "Si estás cansado, vete a la cama.",
+    "Si tú estás cansado, vete a la cama.",
+    "Si estás cansado, acuéstate.",
+    "Si tú estás cansado, acuéstate.",
+    "Si estás cansado, duerme.",
+    "Si tú estás cansado, duerme.",
+    "Si estás cansada, vete a dormir.",
+    "Si tú estás cansada, vete a dormir.",
+    "Si estás cansada, ve a dormir.",
+    "Si tú estás cansada, ve a dormir.",
+    "Si estás cansada, vete a la cama.",
+    "Si tú estás cansada, vete a la cama.",
+    "Si estás cansada, acuéstate.",
+    "Si tú estás cansada, acuéstate.",
+    "Si estás cansada, duerme.",
+    "Si tú estás cansada, duerme.",
+    "Vete a dormir si estás cansado.",
+    "Vete a dormir si tú estás cansado.",
+    "Vete a dormir si estás cansada.",
+    "Vete a dormir si tú estás cansada.",
+    "Ve a dormir si estás cansado.",
+    "Ve a dormir si tú estás cansado.",
+    "Ve a dormir si estás cansada.",
+    "Ve a dormir si tú estás cansada.",
+    "Vete a la cama si estás cansado.",
+    "Vete a la cama si tú estás cansado.",
+    "Vete a la cama si estás cansada.",
+    "Vete a la cama si tú estás cansada.",
+    "Acuéstate si estás cansado.",
+    "Acuéstate si tú estás cansado.",
+    "Acuéstate si estás cansada.",
+    "Acuéstate si tú estás cansada.",
+    "Si tienes sueño, vete a dormir.",
+    "Si tienes sueño, ve a dormir.",
+    "Si tienes sueño, vete a la cama.",
+    "Si tienes sueño, acuéstate.",
+    "Vete a dormir si tienes sueño.",
+    "Vete a la cama si tienes sueño.",
+    "Acuéstate si tienes sueño.",
+    "Si tienes sueño, duerme.",
+    "Si estás cansado, ve a la cama.",
+    "Si estás cansada, ve a la cama."
+   ],
+   "why": "Im Hauptsatz darf eine Aufforderung stehen.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Quizá llueva mañana. Entonces no iremos.",
+   "task": "Verbinde es mit si.",
+   "to": "Si llueve mañana, no iremos."
+  },
+  {
+   "from": "Cuando venga Ana, comemos.",
+   "task": "Es ist nicht sicher, dass Ana kommt. Sag es mit si.",
+   "to": "Si viene Ana, comemos."
+  }
+ ],
+ "speak": {
+  "pattern": "Si … este fin de semana, … Y si no, …",
+  "de": "Sprich über dein Wochenende: Was machst du je nach Wetter oder Zeit?",
+  "examples": [
+   "Si hace buen tiempo este fin de semana, haré una excursión. Y si no, me quedaré en casa leyendo.",
+   "Si tengo tiempo este fin de semana, limpiaré el piso. Y si no, lo haré el lunes.",
+   "Si vienen mis amigos este fin de semana, haremos una cena. Y si no, iré al cine."
+  ]
+ },
+ "checked": true
+}

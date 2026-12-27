@@ -1,0 +1,362 @@
+{
+ "id": "biografia",
+ "title": "Lebenslauf und Erinnerungen",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B1",
+ "order": 10,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo fue tu infancia?",
+  "de": "Erzähl von deiner Kindheit und einem wichtigen Moment.",
+  "words": [
+   "nacer",
+   "crecer",
+   "la juventud"
+  ],
+  "model": "Nací en un pueblo pequeño y crecí con mis abuelos. Teníamos gallinas y pasábamos el día en la calle. Cuando cumplí doce años, nos mudamos a la ciudad y todo cambió para mí.",
+  "modelDe": "Ich wurde in einem kleinen Dorf geboren und wuchs bei meinen Großeltern auf. Wir hatten Hühner und verbrachten den Tag draußen. Als ich zwölf wurde, zogen wir in die Stadt, und für mich änderte sich alles."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "biografia-001",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "nacer",
+   "mark": "er",
+   "de": "geboren werden",
+   "hint": "Unregelmäßig: yo nazco",
+   "forms": null,
+   "example": {
+    "es": "Nací en noviembre.",
+    "de": "Ich bin im November geboren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-002",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "crecer",
+   "mark": "er",
+   "de": "wachsen, aufwachsen",
+   "hint": "Unregelmäßig: yo crezco",
+   "forms": null,
+   "example": {
+    "es": "Crecí en el campo.",
+    "de": "Ich bin auf dem Land aufgewachsen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-003",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "morir",
+   "mark": "ir",
+   "de": "sterben",
+   "hint": "Unregelmäßig: muere. Partizip: muerto",
+   "forms": null,
+   "example": {
+    "es": "Mi bisabuelo murió muy joven.",
+    "de": "Mein Urgroßvater starb sehr jung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-004",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "la infancia",
+   "mark": "la",
+   "de": "die Kindheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuve una infancia feliz.",
+    "de": "Ich hatte eine glückliche Kindheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-005",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "la juventud",
+   "mark": "la",
+   "de": "die Jugend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En su juventud vivió en Francia.",
+    "de": "In ihrer Jugend lebte sie in Frankreich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-006",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vejez",
+   "mark": "la",
+   "de": "das Alter, der Lebensabend",
+   "hint": "Lebensjahre: la edad",
+   "forms": null,
+   "example": {
+    "es": "Disfruta de su vejez.",
+    "de": "Er genießt sein Alter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-007",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vida",
+   "mark": "la",
+   "de": "das Leben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La vida en el pueblo es tranquila.",
+    "de": "Das Leben im Dorf ist ruhig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-008",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "la muerte",
+   "mark": "la",
+   "de": "der Tod",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Habla de la muerte sin miedo.",
+    "de": "Sie spricht ohne Angst über den Tod."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-009",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el adulto",
+   "mark": "el",
+   "de": "der Erwachsene",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los adultos pagan diez euros.",
+    "de": "Erwachsene zahlen zehn Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-010",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el adolescente",
+   "mark": null,
+   "de": "der Jugendliche, der Teenager",
+   "hint": "Die Jugendliche: la adolescente",
+   "forms": null,
+   "example": {
+    "es": "Los adolescentes duermen mucho.",
+    "de": "Teenager schlafen viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-011",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el recuerdo de infancia",
+   "mark": "el",
+   "de": "die Kindheitserinnerung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es mi primer recuerdo de infancia.",
+    "de": "Es ist meine erste Kindheitserinnerung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-012",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "criar",
+   "mark": "ar",
+   "de": "großziehen, aufziehen",
+   "hint": "Schreibung: yo crío",
+   "forms": null,
+   "example": {
+    "es": "Me criaron mis abuelos.",
+    "de": "Meine Großeltern haben mich großgezogen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-013",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el gemelo",
+   "mark": "el",
+   "de": "der Zwilling",
+   "hint": "Meist eineiig. Zweieiig: el mellizo. Heißt auch: die Wade",
+   "forms": null,
+   "example": {
+    "es": "Son gemelos, pero muy diferentes.",
+    "de": "Sie sind Zwillinge, aber sehr verschieden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-014",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el suegro",
+   "mark": "el",
+   "de": "der Schwiegervater",
+   "hint": "Die Schwiegermutter: la suegra",
+   "forms": null,
+   "example": {
+    "es": "Mi suegro cocina muy bien.",
+    "de": "Mein Schwiegervater kocht sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-015",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cuñado",
+   "mark": "el",
+   "de": "der Schwager",
+   "hint": "Die Schwägerin: la cuñada",
+   "forms": null,
+   "example": {
+    "es": "Mi cuñado es de Murcia.",
+    "de": "Mein Schwager ist aus Murcia."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-016",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sobrino",
+   "mark": "el",
+   "de": "der Neffe",
+   "hint": "Die Nichte: la sobrina",
+   "forms": null,
+   "example": {
+    "es": "Mis sobrinos vienen el domingo.",
+    "de": "Meine Neffen und Nichten kommen am Sonntag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-017",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el viudo",
+   "mark": "el",
+   "de": "der Witwer",
+   "hint": "Die Witwe: la viuda",
+   "forms": null,
+   "example": {
+    "es": "Mi tío se quedó viudo muy joven.",
+    "de": "Mein Onkel wurde sehr jung Witwer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-018",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "parecerse a",
+   "mark": "se",
+   "de": "jemandem ähnlich sein",
+   "hint": "Unregelmäßig: me parezco",
+   "forms": null,
+   "example": {
+    "es": "Te pareces a tu padre.",
+    "de": "Du siehst deinem Vater ähnlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-019",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "verb",
+   "es": "adoptar",
+   "mark": "ar",
+   "de": "adoptieren, annehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han adoptado a una niña.",
+    "de": "Sie haben ein Mädchen adoptiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "biografia-020",
+   "pack": "biografia",
+   "level": "B1",
+   "type": "noun",
+   "es": "el jubilado",
+   "mark": "el",
+   "de": "der Rentner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El museo es gratis para los jubilados.",
+    "de": "Das Museum ist für Rentner kostenlos."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

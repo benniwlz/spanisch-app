@@ -1,0 +1,362 @@
+{
+ "id": "salircomer",
+ "title": "Essen gehen wie in Spanien",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B1",
+ "order": 5,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué plato típico recomiendas?",
+  "de": "Empfiehl ein Gericht und beschreib, wie es schmeckt.",
+  "words": [
+   "el sabor",
+   "recomendar",
+   "estar hecho"
+  ],
+  "model": "Te recomiendo el salmorejo, una crema fría de tomate típica de Córdoba. Tiene un sabor suave y se sirve con huevo y jamón. En verano está buenísimo y es muy fácil de preparar.",
+  "modelDe": "Ich empfehle dir Salmorejo, eine kalte Tomatencreme, die typisch für Córdoba ist. Sie schmeckt mild und wird mit Ei und Schinken serviert. Im Sommer schmeckt sie herrlich und ist sehr leicht zuzubereiten."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "salircomer-001",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sabor",
+   "mark": "el",
+   "de": "der Geschmack",
+   "hint": "Beim Essen. Guter Stil: el gusto",
+   "forms": null,
+   "example": {
+    "es": "Me encanta el sabor del ajo.",
+    "de": "Ich liebe den Geschmack von Knoblauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-002",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "verb",
+   "es": "recomendar",
+   "mark": "ar",
+   "de": "empfehlen",
+   "hint": "Unregelmäßig: yo recomiendo",
+   "forms": null,
+   "example": {
+    "es": "¿Qué nos recomienda?",
+    "de": "Was empfehlen Sie uns?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-003",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "la especialidad",
+   "mark": "la",
+   "de": "die Spezialität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La especialidad de la casa es el cordero.",
+    "de": "Die Spezialität des Hauses ist Lamm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-004",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "los mariscos",
+   "mark": "los",
+   "de": "die Meeresfrüchte",
+   "hint": "In Spanien meist Einzahl: el marisco",
+   "forms": null,
+   "example": {
+    "es": "En Galicia comimos mariscos.",
+    "de": "In Galicien aßen wir Meeresfrüchte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-005",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gamba",
+   "mark": "la",
+   "de": "die Garnele",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una ración de gambas, por favor.",
+    "de": "Eine Portion Garnelen, bitte."
+   },
+   "region": "In Lateinamerika meist: *el camarón*",
+   "checked": true
+  },
+  {
+   "id": "salircomer-006",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cordero",
+   "mark": "el",
+   "de": "das Lamm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cordero está muy tierno.",
+    "de": "Das Lamm ist sehr zart."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-007",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ternera",
+   "mark": "la",
+   "de": "das Kalbfleisch, das Rindfleisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero un filete de ternera.",
+    "de": "Ich möchte ein Rindersteak."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-008",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "el filete",
+   "mark": "el",
+   "de": "das Steak, das Filet",
+   "hint": "Dünne Scheibe Fleisch oder Fisch. Das Filetstück: el solomillo",
+   "forms": null,
+   "example": {
+    "es": "El filete, poco hecho, por favor.",
+    "de": "Das Steak bitte blutig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-009",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a la plancha",
+   "mark": null,
+   "de": "gegrillt, auf der Platte gebraten",
+   "hint": "Auf der heißen Platte. Vom Grillrost: a la parrilla",
+   "forms": null,
+   "example": {
+    "es": "Pescado a la plancha con ensalada.",
+    "de": "Gebratener Fisch mit Salat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-010",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "phrase",
+   "es": "al horno",
+   "mark": null,
+   "de": "aus dem Ofen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las patatas al horno están listas.",
+    "de": "Die Ofenkartoffeln sind fertig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-011",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "adj",
+   "es": "frito",
+   "mark": "o",
+   "de": "frittiert, gebraten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero huevos fritos con patatas.",
+    "de": "Ich möchte Spiegeleier mit Kartoffeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-012",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "adj",
+   "es": "tierno",
+   "mark": "o",
+   "de": "zart",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta carne es muy tierna.",
+    "de": "Dieses Fleisch ist sehr zart."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-013",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "adj",
+   "es": "amargo",
+   "mark": "o",
+   "de": "bitter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El café sin azúcar es amargo.",
+    "de": "Kaffee ohne Zucker ist bitter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-014",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "adj",
+   "es": "ácido",
+   "mark": "o",
+   "de": "sauer",
+   "hint": "Bei Zitrone und Obst. Auch: agrio, etwa bei saurer Milch",
+   "forms": null,
+   "example": {
+    "es": "El limón es muy ácido.",
+    "de": "Die Zitrone ist sehr sauer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-015",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "adj",
+   "es": "casero",
+   "mark": "o",
+   "de": "hausgemacht",
+   "hint": "Als Substantiv: der Vermieter",
+   "forms": null,
+   "example": {
+    "es": "Las croquetas son caseras.",
+    "de": "Die Kroketten sind hausgemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-016",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "el vinagre",
+   "mark": "el",
+   "de": "der Essig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ensalada lleva aceite y vinagre.",
+    "de": "An den Salat kommen Öl und Essig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-017",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "la aceituna",
+   "mark": "la",
+   "de": "die Olive",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ponen aceitunas con la bebida.",
+    "de": "Zum Getränk gibt es Oliven."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-018",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sobremesa",
+   "mark": "la",
+   "de": "das Beisammensitzen nach dem Essen",
+   "hint": "Typisch spanisch, kann Stunden dauern",
+   "forms": null,
+   "example": {
+    "es": "La sobremesa duró dos horas.",
+    "de": "Wir saßen nach dem Essen noch zwei Stunden zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-019",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "verb",
+   "es": "picar",
+   "mark": "ar",
+   "de": "eine Kleinigkeit essen",
+   "hint": "Heißt auch: stechen, jucken, scharf sein",
+   "forms": null,
+   "example": {
+    "es": "¿Quieres picar algo?",
+    "de": "Möchtest du eine Kleinigkeit essen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "salircomer-020",
+   "pack": "salircomer",
+   "level": "B1",
+   "type": "phrase",
+   "es": "invitar a una ronda",
+   "mark": null,
+   "de": "eine Runde ausgeben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy invito yo a una ronda.",
+    "de": "Heute gebe ich eine Runde aus."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

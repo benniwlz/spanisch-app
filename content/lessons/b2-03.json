@@ -1,0 +1,446 @@
+{
+ "id": "b2-03",
+ "level": "B2",
+ "n": 3,
+ "title": "Irreale Bedingungssätze der Gegenwart",
+ "short": "Si tuviera",
+ "rule": [
+  "Stellst du dir etwas vor, das nicht so ist oder kaum passieren wird, heißt es nach *si* Subjuntivo Imperfecto und im Hauptsatz Condicional: *Si tuviera dinero, viajaría*.",
+  "Das entspricht dem Deutschen „Wenn ich Geld hätte, würde ich reisen“. Aber nach *si* im Sinn von „wenn“ steht im Spanischen nie das Condicional. Falsch wäre *si tendría*. Nur wenn *si* „ob“ heißt, ist es möglich: *No sé si podría*.",
+  "Unterschied zur realen Bedingung: *Si tengo tiempo, voy* ist gut möglich. *Si tuviera tiempo, iría* heißt: Ich habe keine Zeit.",
+  "Ratschläge: *Si yo fuera tú, hablaría con ella*, wenn ich du wäre. *Si estuviera en tu lugar*, an deiner Stelle.",
+  "*Como si* (als ob) steht immer mit Subjuntivo Imperfecto oder Pluscuamperfecto: *Habla como si lo supiera todo*.",
+  "Die Reihenfolge ist frei. Steht *si* in der Mitte, fällt das Komma weg."
+ ],
+ "hero": {
+  "es": "Si tuvie[ra] más tiempo, aprender[ía] a tocar la guitarra.",
+  "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen."
+ },
+ "tables": [
+  {
+   "title": "Möglich oder nur gedacht",
+   "head": [
+    "Möglich",
+    "Nur gedacht"
+   ],
+   "rows": [
+    [
+     "*Si teng[o] tiempo*",
+     "*Si tuvie[ra] tiempo*"
+    ],
+    [
+     "*te ayudar[é]*",
+     "*te ayudar[ía]*"
+    ],
+    [
+     "*Si vien[e] Ana*",
+     "*Si vinie[ra] Ana*"
+    ],
+    [
+     "*se lo dir[é]*",
+     "*se lo dir[ía]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Im Deutschen kann in beiden Satzteilen „hätte“ oder „würde“ stehen. Im Spanischen nicht: Nach *si* steht *tuviera*, nie *tendría*.",
+  "wrong": "Si tendría dinero, compraría una casa.",
+  "right": "Si tuvie[ra] dinero, compraría una casa."
+ },
+ "examples": [
+  {
+   "es": "Si fue[ra] más joven, me mudar[ía] a otro país.",
+   "de": "Wenn ich jünger wäre, würde ich in ein anderes Land ziehen."
+  },
+  {
+   "es": "¿Qué har[ías] si te tocara la lotería?",
+   "de": "Was würdest du tun, wenn du im Lotto gewinnen würdest?"
+  },
+  {
+   "es": "Si vivié[ramos] más cerca, nos ver[íamos] más.",
+   "de": "Wenn wir näher beieinander wohnen würden, würden wir uns öfter sehen."
+  },
+  {
+   "es": "Yo no lo har[ía] si fue[ra] tú.",
+   "de": "Ich würde es nicht tun, wenn ich du wäre."
+  },
+  {
+   "es": "Me mira como si no me conocie[ra].",
+   "de": "Er sieht mich an, als ob er mich nicht kennen würde."
+  },
+  {
+   "es": "Si no hicie[ra] tanto frío, saldríamos.",
+   "de": "Wenn es nicht so kalt wäre, würden wir rausgehen."
+  },
+  {
+   "es": "Si supie[ra] la respuesta, te la diría.",
+   "de": "Wenn ich die Antwort wüsste, würde ich sie dir sagen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-03-01",
+   "t": "choice",
+   "q": "Si ___ rico, no trabajaría tanto.",
+   "de": "Wenn ich reich wäre, würde ich nicht so viel arbeiten.",
+   "options": [
+    "fuera",
+    "sería",
+    "soy"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht nie das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-02",
+   "t": "choice",
+   "q": "Si tuviéramos un jardín, ___ tomates.",
+   "de": "Wenn wir einen Garten hätten, würden wir Tomaten anbauen.",
+   "options": [
+    "plantaríamos",
+    "plantamos",
+    "plantemos"
+   ],
+   "answer": 0,
+   "why": "Im Hauptsatz steht das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-03",
+   "t": "choice",
+   "q": "Habla como si ___ el jefe.",
+   "de": "Er redet, als ob er der Chef wäre.",
+   "options": [
+    "fuera",
+    "es",
+    "sería"
+   ],
+   "answer": 0,
+   "why": "Nach *como si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-04",
+   "t": "choice",
+   "q": "Si mañana ___ tiempo, te llamo. Es bastante probable.",
+   "de": "Wenn ich morgen Zeit habe, rufe ich dich an. Das ist ziemlich wahrscheinlich.",
+   "options": [
+    "tengo",
+    "tuviera",
+    "tendría"
+   ],
+   "answer": 0,
+   "why": "Eine gut mögliche Bedingung steht im Präsens.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-05",
+   "t": "choice",
+   "q": "¿Qué ___ si vieras un oso?",
+   "de": "Was würdest du tun, wenn du einen Bären sehen würdest?",
+   "options": [
+    "harías",
+    "harás",
+    "hicieras"
+   ],
+   "answer": 0,
+   "why": "Im Hauptsatz steht das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-06",
+   "t": "choice",
+   "q": "Si yo ___ en tu lugar, no firmaría.",
+   "de": "An deiner Stelle würde ich nicht unterschreiben.",
+   "options": [
+    "estuviera",
+    "estaría",
+    "esté"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht hier der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-07",
+   "t": "gap",
+   "q": "Si ___ coche, iríamos a la montaña. (tener, nosotros)",
+   "de": "Wenn wir ein Auto hätten, würden wir in die Berge fahren.",
+   "answers": [
+    "tuviéramos",
+    "tuviésemos"
+   ],
+   "why": "Aus *tuvieron* wird *tuviéramos*.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-08",
+   "t": "gap",
+   "q": "Si me lo pidieras, te ___. (ayudar)",
+   "de": "Wenn du mich darum bitten würdest, würde ich dir helfen.",
+   "answers": [
+    "ayudaría"
+   ],
+   "why": "Im Hauptsatz steht das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-09",
+   "t": "gap",
+   "q": "Si vosotros ___ menos, dormiríais mejor. (trabajar)",
+   "de": "Wenn ihr weniger arbeiten würdet, würdet ihr besser schlafen.",
+   "answers": [
+    "trabajarais",
+    "trabajaseis"
+   ],
+   "why": "Aus *trabajaron* wird *trabajarais*.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-10",
+   "t": "gap",
+   "q": "Gastan dinero como si ___ millonarios. (ser)",
+   "de": "Sie geben Geld aus, als ob sie Millionäre wären.",
+   "answers": [
+    "fueran",
+    "fuesen"
+   ],
+   "why": "Nach *como si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-11",
+   "t": "gap",
+   "q": "Si pudiera elegir, ___ en primavera. (viajar, yo)",
+   "de": "Wenn ich wählen könnte, würde ich im Frühling reisen.",
+   "answers": [
+    "viajaría"
+   ],
+   "why": "Im Hauptsatz steht das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-12",
+   "t": "gap",
+   "q": "Si mi abuela ___ hoy, no entendería nada. (vivir)",
+   "de": "Wenn meine Oma heute leben würde, würde sie nichts verstehen.",
+   "answers": [
+    "viviera",
+    "viviese"
+   ],
+   "why": "Aus *vivieron* wird *viviera*.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-13",
+   "t": "order",
+   "de": "Wenn ich könnte, würde ich dir helfen.",
+   "answers": [
+    "Si pudiera, te ayudaría.",
+    "Te ayudaría si pudiera."
+   ],
+   "extra": [
+    "podría"
+   ],
+   "why": "Nach *si* steht nie das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-14",
+   "t": "order",
+   "de": "Wenn du hier wärst, wäre alles besser.",
+   "answers": [
+    "Si estuvieras aquí, todo sería mejor.",
+    "Todo sería mejor si estuvieras aquí.",
+    "Si estuvieras aquí, sería todo mejor.",
+    "Sería todo mejor si estuvieras aquí."
+   ],
+   "extra": [
+    "estarías"
+   ],
+   "why": "Nach *si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-15",
+   "t": "order",
+   "de": "Was würdest du mit so viel Geld tun?",
+   "answers": [
+    "¿Qué harías con tanto dinero?",
+    "Con tanto dinero, ¿qué harías?"
+   ],
+   "extra": [
+    "hicieras"
+   ],
+   "why": "Im Hauptsatz steht das Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-16",
+   "t": "order",
+   "de": "Sie tut so, als ob sie schlafen würde.",
+   "answers": [
+    "Hace como si durmiera."
+   ],
+   "extra": [
+    "duerme"
+   ],
+   "why": "Nach *como si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-17",
+   "t": "order",
+   "de": "Wenn das wahr wäre, wüsste ich es.",
+   "answers": [
+    "Si fuera verdad, lo sabría.",
+    "Lo sabría si fuera verdad."
+   ],
+   "extra": [
+    "sería"
+   ],
+   "why": "Nach *si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-18",
+   "t": "translate",
+   "de": "Wenn ich Zeit hätte, würde ich kommen.",
+   "answers": [
+    "Si tuviera tiempo, iría.",
+    "Si yo tuviera tiempo, iría.",
+    "Si tuviera tiempo, vendría.",
+    "Si yo tuviera tiempo, vendría.",
+    "Si tuviese tiempo, iría.",
+    "Si yo tuviese tiempo, iría.",
+    "Si tuviese tiempo, vendría.",
+    "Si yo tuviese tiempo, vendría.",
+    "Iría si tuviera tiempo.",
+    "Yo iría si tuviera tiempo.",
+    "Iría si tuviese tiempo.",
+    "Yo iría si tuviese tiempo.",
+    "Vendría si tuviera tiempo.",
+    "Yo vendría si tuviera tiempo.",
+    "Vendría si tuviese tiempo.",
+    "Yo vendría si tuviese tiempo.",
+    "Si tuviera tiempo, yo iría.",
+    "Si tuviera tiempo, yo vendría.",
+    "Si tuviese tiempo, yo iría.",
+    "Si tuviese tiempo, yo vendría."
+   ],
+   "why": "Erst Subjuntivo Imperfecto, dann Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-19",
+   "t": "translate",
+   "de": "Wenn ich du wäre, würde ich mehr schlafen.",
+   "answers": [
+    "Si fuera tú, dormiría más.",
+    "Si yo fuera tú, dormiría más.",
+    "Si fuese tú, dormiría más.",
+    "Si yo fuese tú, dormiría más.",
+    "Dormiría más si fuera tú.",
+    "Yo dormiría más si fuera tú.",
+    "Dormiría más si fuese tú.",
+    "Yo dormiría más si fuese tú.",
+    "Si fuera tú, yo dormiría más.",
+    "Si yo fuera tú, yo dormiría más.",
+    "Si fuese tú, yo dormiría más.",
+    "Si yo fuese tú, yo dormiría más.",
+    "Si estuviera en tu lugar, dormiría más.",
+    "Si yo estuviera en tu lugar, dormiría más.",
+    "Dormiría más si yo fuera tú.",
+    "Yo que tú dormiría más.",
+    "Yo en tu lugar dormiría más."
+   ],
+   "why": "„Wenn ich du wäre“ heißt *si fuera tú*.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-20",
+   "t": "translate",
+   "de": "Was würdest du tun, wenn es regnen würde?",
+   "answers": [
+    "¿Qué harías si lloviera?",
+    "¿Qué harías tú si lloviera?",
+    "¿Qué harías si lloviese?",
+    "¿Qué harías tú si lloviese?",
+    "Si lloviera, ¿qué harías?",
+    "Si lloviese, ¿qué harías?",
+    "¿Tú qué harías si lloviera?",
+    "¿Tú qué harías si lloviese?",
+    "Si lloviera, ¿qué harías tú?",
+    "Si lloviera, ¿tú qué harías?"
+   ],
+   "why": "Nach *si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-21",
+   "t": "translate",
+   "de": "Er redet, als ob er alles wüsste.",
+   "answers": [
+    "Habla como si supiera todo.",
+    "Él habla como si supiera todo.",
+    "Habla como si supiese todo.",
+    "Él habla como si supiese todo.",
+    "Habla como si lo supiera todo.",
+    "Él habla como si lo supiera todo.",
+    "Habla como si lo supiese todo.",
+    "Él habla como si lo supiese todo."
+   ],
+   "why": "Nach *como si* steht der Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-03-22",
+   "t": "translate",
+   "de": "Wenn wir in Spanien leben würden, würden wir jeden Tag Fisch essen.",
+   "answers": [
+    "Si viviéramos en España, comeríamos pescado todos los días.",
+    "Si nosotros viviéramos en España, comeríamos pescado todos los días.",
+    "Si viviésemos en España, comeríamos pescado todos los días.",
+    "Si nosotros viviésemos en España, comeríamos pescado todos los días.",
+    "Si nosotras viviéramos en España, comeríamos pescado todos los días.",
+    "Si nosotras viviésemos en España, comeríamos pescado todos los días.",
+    "Si viviéramos en España, comeríamos pescado cada día.",
+    "Si viviésemos en España, comeríamos pescado cada día.",
+    "Comeríamos pescado todos los días si viviéramos en España.",
+    "Comeríamos pescado todos los días si viviésemos en España.",
+    "Si viviéramos en España, todos los días comeríamos pescado.",
+    "Si viviésemos en España, todos los días comeríamos pescado.",
+    "Comeríamos pescado cada día si viviéramos en España.",
+    "Comeríamos pescado cada día si viviésemos en España.",
+    "Si nosotros viviéramos en España, comeríamos pescado cada día.",
+    "Si nosotras viviéramos en España, comeríamos pescado cada día."
+   ],
+   "why": "Erst Subjuntivo Imperfecto, dann Condicional.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "No tengo coche, por eso voy en bici.",
+   "task": "Beginne mit: Si tuviera coche, …",
+   "to": "Si tuviera coche, no iría en bici."
+  },
+  {
+   "from": "Si tengo tiempo, te ayudo.",
+   "task": "Es ist aber unwahrscheinlich. Sag es irreal.",
+   "to": "Si tuviera tiempo, te ayudaría."
+  }
+ ],
+ "speak": {
+  "pattern": "Si … un año libre, … También … si …",
+  "de": "Stell dir vor, du hättest ein ganzes Jahr frei. Was würdest du machen?",
+  "examples": [
+   "Si tuviera un año libre, viajaría por Sudamérica. También aprendería a bailar si encontrara un buen profesor.",
+   "Si tuviera un año libre, escribiría un libro. También viviría en el campo si pudiera llevarme al perro.",
+   "Si tuviera un año libre, pasaría más tiempo con mis padres. También haría el Camino de Santiago si no fuera tan largo."
+  ]
+ },
+ "checked": true
+}

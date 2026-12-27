@@ -100,12 +100,12 @@
    "de": "Könnten Sie bitte das Fenster öffnen?",
    "options": [
     "Podría",
-    "Podía",
+    "Podería",
     "Podrías"
    ],
    "answer": 0,
    "why": "Höfliche Bitten stehen im Condicional.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-02",
@@ -114,12 +114,12 @@
    "de": "Ich an deiner Stelle würde die Wahrheit sagen.",
    "options": [
     "diría",
-    "decía",
+    "diré",
     "decería"
    ],
    "answer": 0,
    "why": "*decir* hat den Stamm *dir-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-03",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "Nach *gustar* steht ein Infinitiv, also Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-04",
@@ -142,12 +142,12 @@
    "de": "Du bist sehr müde. Du solltest dich ausruhen.",
    "options": [
     "Deberías",
-    "Debías",
+    "Deberían",
     "Debería"
    ],
    "answer": 0,
    "why": "*Deberías* mit Infinitiv ist ein Ratschlag an dich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-05",
@@ -160,7 +160,7 @@
    ],
    "answer": 0,
    "why": "Das Condicional hängt *-ía* an den ganzen Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-06",
@@ -171,7 +171,7 @@
     "hablaría"
    ],
    "why": "Ratschläge stehen im Condicional.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-07",
@@ -182,7 +182,7 @@
     "harías"
    ],
    "why": "*hacer* hat den Stamm *har-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-08",
@@ -193,7 +193,7 @@
     "tendríamos"
    ],
    "why": "*tener* hat den Stamm *tendr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-09",
@@ -204,7 +204,7 @@
     "sería"
    ],
    "why": "„Es wäre“ heißt *sería*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-10",
@@ -215,7 +215,7 @@
     "gustaría"
    ],
    "why": "Vor einem Infinitiv steht *gustaría* in der Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-11",
@@ -226,7 +226,7 @@
     "venderían"
    ],
    "why": "Die Endung *-ían* hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-12",
@@ -239,7 +239,7 @@
     "gustaba"
    ],
    "why": "Höfliche Wünsche stehen im Condicional.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-13",
@@ -252,7 +252,7 @@
     "debes"
    ],
    "why": "*Deberías* klingt weicher als *debes*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-14",
@@ -266,7 +266,7 @@
     "puedes"
    ],
    "why": "Höfliche Bitten stehen im Condicional.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-15",
@@ -280,7 +280,7 @@
     "harás"
    ],
    "why": "*en mi lugar* heißt an meiner Stelle.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-16",
@@ -293,7 +293,7 @@
     "pagábamos"
    ],
    "why": "Die Endung *-íamos* hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-17",
@@ -301,10 +301,12 @@
    "de": "Ich würde gern in Madrid wohnen.",
    "answers": [
     "Me gustaría vivir en Madrid.",
-    "A mí me gustaría vivir en Madrid."
+    "A mí me gustaría vivir en Madrid.",
+    "Querría vivir en Madrid.",
+    "Yo querría vivir en Madrid."
    ],
    "why": "„Ich würde gern“ heißt *me gustaría*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-18",
@@ -317,35 +319,43 @@
     "Tú tendrías que hablar con ella."
    ],
    "why": "Ratschläge stehen mit *deberías*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-19",
    "t": "translate",
-   "de": "Könnten Sie mir das Salz geben?",
+   "de": "Könnten Sie mir das Salz geben? (eine Person)",
    "answers": [
     "¿Me podría dar la sal?",
     "¿Me podría dar usted la sal?",
-    "¿Me podría pasar la sal?",
-    "¿Me podría pasar usted la sal?",
+    "¿Me podría usted dar la sal?",
+    "¿Usted me podría dar la sal?",
     "¿Podría darme la sal?",
     "¿Podría usted darme la sal?",
+    "¿Podría darme usted la sal?",
+    "¿Usted podría darme la sal?",
+    "¿Me podría pasar la sal?",
+    "¿Me podría pasar usted la sal?",
+    "¿Me podría usted pasar la sal?",
+    "¿Usted me podría pasar la sal?",
     "¿Podría pasarme la sal?",
-    "¿Podría usted pasarme la sal?"
+    "¿Podría usted pasarme la sal?",
+    "¿Podría pasarme usted la sal?",
+    "¿Usted podría pasarme la sal?"
    ],
    "why": "Höfliche Bitten stehen im Condicional.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-20",
    "t": "translate",
    "de": "Es wäre besser. (als allgemeine Aussage)",
    "answers": [
-    "sería mejor.",
+    "Sería mejor.",
     "Eso sería mejor."
    ],
    "why": "„Es wäre“ heißt *sería*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-02-21",
@@ -356,14 +366,14 @@
     "Yo no lo haría."
    ],
    "why": "*hacer* hat den Stamm *har-*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
   {
-   "from": "Quiero un café.",
+   "from": "Quiero tomar un café.",
    "task": "Sag es höflicher mit gustar.",
-   "to": "Me gustaría un café."
+   "to": "Me gustaría tomar un café."
   },
   {
    "from": "Duerme más.",
@@ -380,5 +390,5 @@
    "Yo que tú, haría un curso y no dejaría el trabajo todavía. Deberías pensarlo bien."
   ]
  },
- "checked": false
+ "checked": true
 }

@@ -1,0 +1,362 @@
+{
+ "id": "medioambiente",
+ "title": "Umwelt",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B1",
+ "order": 8,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces por el medio ambiente?",
+  "de": "Erzähl, was du im Alltag für die Umwelt tust und was dir schwerfällt.",
+  "words": [
+   "reciclar",
+   "contaminar",
+   "ahorrar energía"
+  ],
+  "model": "En casa separamos la basura y reciclamos el vidrio y el papel. Intento usar menos plástico y voy en bici al trabajo. Lo más difícil para mí es no coger el avión en vacaciones.",
+  "modelDe": "Zu Hause trennen wir den Müll und recyceln Glas und Papier. Ich versuche, weniger Plastik zu benutzen, und fahre mit dem Rad zur Arbeit. Am schwersten fällt mir, im Urlaub nicht zu fliegen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "medioambiente-001",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el medio ambiente",
+   "mark": "el",
+   "de": "die Umwelt",
+   "hint": "Auch zusammengeschrieben: medioambiente",
+   "forms": null,
+   "example": {
+    "es": "Hay que proteger el medio ambiente.",
+    "de": "Man muss die Umwelt schützen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-002",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la contaminación",
+   "mark": "la",
+   "de": "die Verschmutzung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La contaminación del aire es un problema.",
+    "de": "Die Luftverschmutzung ist ein Problem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-003",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "verb",
+   "es": "contaminar",
+   "mark": "ar",
+   "de": "verschmutzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los coches contaminan mucho.",
+    "de": "Autos verschmutzen die Umwelt sehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-004",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "verb",
+   "es": "reciclar",
+   "mark": "ar",
+   "de": "recyceln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reciclamos el papel y el vidrio.",
+    "de": "Wir recyceln Papier und Glas."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-005",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "verb",
+   "es": "proteger",
+   "mark": "er",
+   "de": "schützen",
+   "hint": "Schreibung: yo protejo",
+   "forms": null,
+   "example": {
+    "es": "Esta ley protege a los animales.",
+    "de": "Dieses Gesetz schützt die Tiere."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-006",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cambio climático",
+   "mark": "el",
+   "de": "der Klimawandel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cambio climático preocupa a los jóvenes.",
+    "de": "Der Klimawandel macht jungen Menschen Sorgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-007",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el calentamiento global",
+   "mark": "el",
+   "de": "die Erderwärmung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hablan del calentamiento global.",
+    "de": "Sie sprechen über die Erderwärmung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-008",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la energía",
+   "mark": "la",
+   "de": "die Energie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La energía solar es limpia.",
+    "de": "Solarenergie ist sauber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-009",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el plástico",
+   "mark": "el",
+   "de": "das Plastik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Usamos menos plástico que antes.",
+    "de": "Wir benutzen weniger Plastik als früher."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-010",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el vidrio",
+   "mark": "el",
+   "de": "das Glas als Material",
+   "hint": "Trinkglas: el vaso. Scheibe: el cristal",
+   "forms": null,
+   "example": {
+    "es": "La botella es de vidrio.",
+    "de": "Die Flasche ist aus Glas."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-011",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el contenedor",
+   "mark": "el",
+   "de": "der Container",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El contenedor amarillo es para plásticos.",
+    "de": "Der gelbe Container ist für Plastik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-012",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sequía",
+   "mark": "la",
+   "de": "die Dürre",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este año hay sequía en el sur.",
+    "de": "Dieses Jahr herrscht Dürre im Süden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-013",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la inundación",
+   "mark": "la",
+   "de": "die Überschwemmung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La inundación destruyó el puente.",
+    "de": "Die Überschwemmung zerstörte die Brücke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-014",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "el incendio",
+   "mark": "el",
+   "de": "der Brand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El incendio empezó en el bosque.",
+    "de": "Der Brand begann im Wald."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-015",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la naturaleza",
+   "mark": "la",
+   "de": "die Natur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta estar en la naturaleza.",
+    "de": "Ich bin gern in der Natur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-016",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "noun",
+   "es": "la especie",
+   "mark": "la",
+   "de": "die Art, die Spezies",
+   "hint": "Gewürz: la especia",
+   "forms": null,
+   "example": {
+    "es": "Es una especie protegida.",
+    "de": "Das ist eine geschützte Art."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-017",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "phrase",
+   "es": "en peligro",
+   "mark": null,
+   "de": "in Gefahr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Muchos animales están en peligro.",
+    "de": "Viele Tiere sind in Gefahr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-018",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "verb",
+   "es": "destruir",
+   "mark": "ir",
+   "de": "zerstören",
+   "hint": "Unregelmäßig: yo destruyo",
+   "forms": null,
+   "example": {
+    "es": "El fuego destruyó tres casas.",
+    "de": "Das Feuer zerstörte drei Häuser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-019",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "adj",
+   "es": "sostenible",
+   "mark": null,
+   "de": "nachhaltig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Buscan un turismo más sostenible.",
+    "de": "Sie suchen einen nachhaltigeren Tourismus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medioambiente-020",
+   "pack": "medioambiente",
+   "level": "B1",
+   "type": "adj",
+   "es": "renovable",
+   "mark": null,
+   "de": "erneuerbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Usan energías renovables.",
+    "de": "Sie nutzen erneuerbare Energien."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

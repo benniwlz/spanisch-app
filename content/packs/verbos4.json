@@ -1,0 +1,362 @@
+{
+ "id": "verbos4",
+ "title": "Wichtige Verben 4",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B1",
+ "order": 1,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué has conseguido este año?",
+  "de": "Erzähl von etwas, das du geschafft hast, und wie es dazu kam.",
+  "words": [
+   "lograr",
+   "proponerse",
+   "rendirse"
+  ],
+  "model": "En enero me propuse correr diez kilómetros. Al principio me costaba mucho, pero no me rendí. En octubre logré terminar mi primera carrera y mi familia estaba allí para celebrarlo.",
+  "modelDe": "Im Januar nahm ich mir vor, zehn Kilometer zu laufen. Am Anfang fiel es mir sehr schwer, aber ich gab nicht auf. Im Oktober schaffte ich es, mein erstes Rennen zu beenden, und meine Familie war da, um es zu feiern."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos4-001",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "lograr",
+   "mark": "ar",
+   "de": "erreichen, schaffen",
+   "hint": "Auch: conseguir",
+   "forms": null,
+   "example": {
+    "es": "Logró abrir la puerta.",
+    "de": "Sie schaffte es, die Tür zu öffnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-002",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "proponer",
+   "mark": "er",
+   "de": "vorschlagen",
+   "hint": "Unregelmäßig: yo propongo. Sich vornehmen: proponerse",
+   "forms": null,
+   "example": {
+    "es": "Propongo salir a cenar.",
+    "de": "Ich schlage vor, essen zu gehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-003",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "rendirse",
+   "mark": "irse",
+   "de": "aufgeben, sich ergeben",
+   "hint": "Unregelmäßig: me rindo",
+   "forms": null,
+   "example": {
+    "es": "No te rindas ahora.",
+    "de": "Gib jetzt nicht auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-004",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "permitir",
+   "mark": "ir",
+   "de": "erlauben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No permiten perros en la playa.",
+    "de": "Am Strand sind keine Hunde erlaubt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-005",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "prohibir",
+   "mark": "ir",
+   "de": "verbieten",
+   "hint": "Mit Akzent: yo prohíbo",
+   "forms": null,
+   "example": {
+    "es": "El médico me ha prohibido el alcohol.",
+    "de": "Der Arzt hat mir Alkohol verboten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-006",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "ofrecer",
+   "mark": "er",
+   "de": "anbieten",
+   "hint": "Unregelmäßig: yo ofrezco",
+   "forms": null,
+   "example": {
+    "es": "Me han ofrecido un trabajo.",
+    "de": "Mir wurde eine Arbeit angeboten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-007",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "aceptar",
+   "mark": "ar",
+   "de": "annehmen, akzeptieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He aceptado la invitación.",
+    "de": "Ich habe die Einladung angenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-008",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "rechazar",
+   "mark": "ar",
+   "de": "ablehnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Rechazaron nuestra propuesta.",
+    "de": "Sie lehnten unseren Vorschlag ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-009",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "exigir",
+   "mark": "ir",
+   "de": "fordern, verlangen",
+   "hint": "Schreibung: yo exijo",
+   "forms": null,
+   "example": {
+    "es": "El cliente exige una respuesta.",
+    "de": "Der Kunde verlangt eine Antwort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-010",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "advertir",
+   "mark": "ir",
+   "de": "warnen, hinweisen",
+   "hint": "Unregelmäßig: yo advierto",
+   "forms": null,
+   "example": {
+    "es": "Te advierto que es peligroso.",
+    "de": "Ich warne dich, es ist gefährlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-011",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "convencer",
+   "mark": "er",
+   "de": "überzeugen",
+   "hint": "Schreibung: yo convenzo",
+   "forms": null,
+   "example": {
+    "es": "Me has convencido.",
+    "de": "Du hast mich überzeugt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-012",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "mejorar",
+   "mark": "ar",
+   "de": "verbessern, besser werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero mejorar mi pronunciación.",
+    "de": "Ich möchte meine Aussprache verbessern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-013",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "empeorar",
+   "mark": "ar",
+   "de": "schlechter werden, verschlechtern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tiempo ha empeorado mucho.",
+    "de": "Das Wetter ist viel schlechter geworden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-014",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "aumentar",
+   "mark": "ar",
+   "de": "zunehmen, erhöhen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los precios han aumentado.",
+    "de": "Die Preise sind gestiegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-015",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "disminuir",
+   "mark": "ir",
+   "de": "abnehmen, verringern",
+   "hint": "Unregelmäßig: yo disminuyo. Bei Gewicht: adelgazar",
+   "forms": null,
+   "example": {
+    "es": "El ruido disminuye por la noche.",
+    "de": "Der Lärm nimmt nachts ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-016",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "desaparecer",
+   "mark": "er",
+   "de": "verschwinden",
+   "hint": "Unregelmäßig: yo desaparezco",
+   "forms": null,
+   "example": {
+    "es": "Mi gato desapareció en julio.",
+    "de": "Mein Kater verschwand im Juli."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-017",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "aparecer",
+   "mark": "er",
+   "de": "erscheinen, auftauchen",
+   "hint": "Unregelmäßig: yo aparezco",
+   "forms": null,
+   "example": {
+    "es": "Al final apareció mi maleta.",
+    "de": "Am Ende tauchte mein Koffer auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-018",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "suceder",
+   "mark": "er",
+   "de": "geschehen",
+   "hint": "Auch: pasar, ocurrir",
+   "forms": null,
+   "example": {
+    "es": "¿Qué ha sucedido aquí?",
+    "de": "Was ist hier geschehen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-019",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "fracasar",
+   "mark": "ar",
+   "de": "scheitern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El primer plan fracasó.",
+    "de": "Der erste Plan scheiterte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos4-020",
+   "pack": "verbos4",
+   "level": "B1",
+   "type": "verb",
+   "es": "merecer",
+   "mark": "er",
+   "de": "verdienen, wert sein",
+   "hint": "Geld verdienen: ganar. Unregelmäßig: yo merezco",
+   "forms": null,
+   "example": {
+    "es": "Te mereces unas vacaciones.",
+    "de": "Du hast dir einen Urlaub verdient."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

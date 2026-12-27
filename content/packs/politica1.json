@@ -1,0 +1,362 @@
+{
+ "id": "politica1",
+ "title": "Staat und Politik",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B1",
+ "order": 25,
+ "version": 1,
+ "speak": {
+  "q": "¿Te interesa la política?",
+  "de": "Sag, ob und wie du dich für Politik interessierst.",
+  "words": [
+   "votar",
+   "el gobierno",
+   "la ley"
+  ],
+  "model": "Me interesa la política, aunque no soy de ningún partido. Leo las noticias y siempre voy a votar. Me gustaría que el gobierno escuchara más a los jóvenes y que las leyes fueran más fáciles de entender.",
+  "modelDe": "Ich interessiere mich für Politik, auch wenn ich keiner Partei angehöre. Ich lese die Nachrichten und gehe immer wählen. Ich fände es gut, wenn die Regierung mehr auf junge Leute hören würde und die Gesetze leichter zu verstehen wären."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "politica1-001",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la política",
+   "mark": "la",
+   "de": "die Politik, die Politikerin",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Habla mucho de política.",
+    "de": "Er redet viel über Politik."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-002",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el gobierno",
+   "mark": "el",
+   "de": "die Regierung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gobierno prepara una nueva ley.",
+    "de": "Die Regierung bereitet ein neues Gesetz vor."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-003",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el presidente",
+   "mark": "el",
+   "de": "der Präsident",
+   "hint": "In Spanien auch der Regierungschef",
+   "forms": null,
+   "example": {
+    "es": "El presidente habló diez minutos.",
+    "de": "Der Präsident sprach zehn Minuten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-004",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rey",
+   "mark": "el",
+   "de": "der König",
+   "hint": "Die Königin: la reina",
+   "forms": null,
+   "example": {
+    "es": "El rey vive en Madrid.",
+    "de": "Der König lebt in Madrid."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-005",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ministro",
+   "mark": "el",
+   "de": "der Minister",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ministro visitó la escuela.",
+    "de": "Der Minister besuchte die Schule."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-006",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "las elecciones",
+   "mark": "las",
+   "de": "die Wahlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las elecciones son en mayo.",
+    "de": "Die Wahlen sind im Mai."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-007",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "verb",
+   "es": "votar",
+   "mark": "ar",
+   "de": "wählen, abstimmen",
+   "hint": "Aussuchen: elegir",
+   "forms": null,
+   "example": {
+    "es": "Voté por primera vez en 2019.",
+    "de": "Ich habe 2019 zum ersten Mal gewählt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-008",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el voto",
+   "mark": "el",
+   "de": "die Stimme bei Wahlen",
+   "hint": "Beim Sprechen: la voz",
+   "forms": null,
+   "example": {
+    "es": "Cada voto cuenta.",
+    "de": "Jede Stimme zählt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-009",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la voz",
+   "mark": "la",
+   "de": "die Stimme zum Sprechen",
+   "hint": "Bei Wahlen: el voto. Mehrzahl: voces",
+   "forms": null,
+   "example": {
+    "es": "Tiene una voz muy bonita.",
+    "de": "Sie hat eine sehr schöne Stimme."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-010",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el partido político",
+   "mark": "el",
+   "de": "die politische Partei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fundaron un nuevo partido político.",
+    "de": "Sie gründeten eine neue Partei."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-011",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ley",
+   "mark": "la",
+   "de": "das Gesetz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ley cambia en enero.",
+    "de": "Das Gesetz ändert sich im Januar."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-012",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el derecho",
+   "mark": "el",
+   "de": "das Recht",
+   "hint": "Als Adjektiv: rechts, gerade",
+   "forms": null,
+   "example": {
+    "es": "Tienes derecho a saberlo.",
+    "de": "Du hast ein Recht, es zu wissen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-013",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ciudadano",
+   "mark": "el",
+   "de": "der Bürger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los ciudadanos piden más autobuses.",
+    "de": "Die Bürger fordern mehr Busse."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-014",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sociedad",
+   "mark": "la",
+   "de": "die Gesellschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sociedad ha cambiado mucho.",
+    "de": "Die Gesellschaft hat sich sehr verändert."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-015",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la democracia",
+   "mark": "la",
+   "de": "die Demokratie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "España es una democracia desde 1978.",
+    "de": "Spanien ist seit 1978 eine Demokratie."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-016",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la libertad",
+   "mark": "la",
+   "de": "die Freiheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Luchan por la libertad.",
+    "de": "Sie kämpfen für die Freiheit."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-017",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la manifestación",
+   "mark": "la",
+   "de": "die Demonstration",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mañana hay una manifestación.",
+    "de": "Morgen gibt es eine Demonstration."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-018",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la huelga",
+   "mark": "la",
+   "de": "der Streik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los conductores están en huelga.",
+    "de": "Die Fahrer streiken."
+   },
+   "region": "In Lateinamerika meist: *el paro*",
+   "checked": false
+  },
+  {
+   "id": "politica1-019",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la guerra",
+   "mark": "la",
+   "de": "der Krieg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi bisabuela vivió la guerra.",
+    "de": "Meine Urgroßmutter erlebte den Krieg."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "politica1-020",
+   "pack": "politica1",
+   "level": "B1",
+   "type": "noun",
+   "es": "la paz",
+   "mark": "la",
+   "de": "der Frieden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero vivir en paz.",
+    "de": "Ich möchte in Frieden leben."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

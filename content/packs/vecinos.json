@@ -1,0 +1,362 @@
+{
+ "id": "vecinos",
+ "title": "Zusammenleben und Nachbarn",
+ "topic": "Alltag und Zuhause",
+ "level": "B1",
+ "order": 4,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo te llevas con tus vecinos?",
+  "de": "Erzähl von deinen Nachbarn und einem Problem im Haus.",
+  "words": [
+   "hacer ruido",
+   "molestar",
+   "la comunidad"
+  ],
+  "model": "Mis vecinos de arriba son amables, pero hacen mucho ruido. Una noche subí para hablar con ellos. Me pidieron perdón y desde entonces se quitan los zapatos. Ahora incluso tomamos café juntos.",
+  "modelDe": "Meine Nachbarn oben sind nett, machen aber viel Lärm. Eines Abends ging ich hoch, um mit ihnen zu reden. Sie entschuldigten sich, und seitdem ziehen sie die Schuhe aus. Jetzt trinken wir sogar zusammen Kaffee."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "vecinos-001",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "verb",
+   "es": "mudarse",
+   "mark": "arse",
+   "de": "umziehen",
+   "hint": "Sich umziehen: cambiarse de ropa",
+   "forms": null,
+   "example": {
+    "es": "Nos mudamos en marzo.",
+    "de": "Wir ziehen im März um."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-002",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la mudanza",
+   "mark": "la",
+   "de": "der Umzug",
+   "hint": "Festumzug: el desfile",
+   "forms": null,
+   "example": {
+    "es": "Mis amigos me ayudaron con la mudanza.",
+    "de": "Meine Freunde halfen mir beim Umzug."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-003",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el compañero de piso",
+   "mark": "el",
+   "de": "der Mitbewohner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Busco un compañero de piso.",
+    "de": "Ich suche einen Mitbewohner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-004",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "phrase",
+   "es": "compartir piso",
+   "mark": null,
+   "de": "in einer WG wohnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Comparto piso con tres personas.",
+    "de": "Ich wohne mit drei Leuten in einer WG."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-005",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el dueño",
+   "mark": "el",
+   "de": "der Besitzer",
+   "hint": "Von Wohnungen auch: el casero",
+   "forms": null,
+   "example": {
+    "es": "El dueño del piso vive abajo.",
+    "de": "Der Besitzer der Wohnung wohnt unten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-006",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el inquilino",
+   "mark": "el",
+   "de": "der Mieter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los nuevos inquilinos tienen un bebé.",
+    "de": "Die neuen Mieter haben ein Baby."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-007",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el portal",
+   "mark": "el",
+   "de": "der Hauseingang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos vemos en el portal.",
+    "de": "Wir treffen uns am Hauseingang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-008",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el timbre",
+   "mark": "el",
+   "de": "die Klingel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El timbre no funciona.",
+    "de": "Die Klingel funktioniert nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-009",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ruido",
+   "mark": "el",
+   "de": "der Lärm, das Geräusch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los vecinos hacen mucho ruido.",
+    "de": "Die Nachbarn machen viel Lärm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-010",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el silencio",
+   "mark": "el",
+   "de": "die Stille, das Schweigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito silencio para trabajar.",
+    "de": "Ich brauche Stille zum Arbeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-011",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "verb",
+   "es": "molestar",
+   "mark": "ar",
+   "de": "stören",
+   "hint": "Harmlos, anders als englisch: to molest",
+   "forms": null,
+   "example": {
+    "es": "¿Le molesta la música?",
+    "de": "Stört Sie die Musik?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-012",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la norma",
+   "mark": "la",
+   "de": "die Regel, die Vorschrift",
+   "hint": "Auch: la regla",
+   "forms": null,
+   "example": {
+    "es": "Son las normas del edificio.",
+    "de": "Das sind die Regeln des Hauses."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-013",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "verb",
+   "es": "respetar",
+   "mark": "ar",
+   "de": "respektieren, einhalten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que respetar el horario.",
+    "de": "Man muss die Zeiten einhalten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-014",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la convivencia",
+   "mark": "la",
+   "de": "das Zusammenleben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La convivencia no siempre es fácil.",
+    "de": "Das Zusammenleben ist nicht immer einfach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-015",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la comunidad",
+   "mark": "la",
+   "de": "die Gemeinschaft",
+   "hint": "Im Haus: die Eigentümergemeinschaft",
+   "forms": null,
+   "example": {
+    "es": "Hoy hay reunión de la comunidad.",
+    "de": "Heute ist Eigentümerversammlung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-016",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tubería",
+   "mark": "la",
+   "de": "die Rohrleitung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se ha roto una tubería.",
+    "de": "Ein Rohr ist gebrochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-017",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el fontanero",
+   "mark": "el",
+   "de": "der Klempner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llamamos al fontanero.",
+    "de": "Wir haben den Klempner gerufen."
+   },
+   "region": "In Lateinamerika meist: *el plomero*",
+   "checked": true
+  },
+  {
+   "id": "vecinos-018",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gotera",
+   "mark": "la",
+   "de": "die undichte Stelle in Dach oder Decke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una gotera en el salón.",
+    "de": "Im Wohnzimmer tropft es von der Decke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-019",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el enchufe",
+   "mark": "el",
+   "de": "die Steckdose, der Stecker",
+   "hint": "Umgangssprachlich auch: Beziehungen, Vitamin B",
+   "forms": null,
+   "example": {
+    "es": "No hay ningún enchufe libre.",
+    "de": "Es ist keine Steckdose frei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vecinos-020",
+   "pack": "vecinos",
+   "level": "B1",
+   "type": "verb",
+   "es": "instalar",
+   "mark": "ar",
+   "de": "installieren, einbauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mañana instalan la nueva cocina.",
+    "de": "Morgen wird die neue Küche eingebaut."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

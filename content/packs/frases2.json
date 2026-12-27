@@ -1,0 +1,362 @@
+{
+ "id": "frases2",
+ "title": "Redewendungen für jeden Tag",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B1",
+ "order": 11,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces cuando un amigo tiene un problema?",
+  "de": "Erzähl, wie du jemandem geholfen hast.",
+  "words": [
+   "echar una mano",
+   "tener en cuenta",
+   "de repente"
+  ],
+  "model": "Mi amiga se mudaba y necesitaba ayuda. Le eché una mano con las cajas. De repente empezó a llover, pero nos dio la risa. Siempre digo que hay que tener en cuenta el tiempo.",
+  "modelDe": "Meine Freundin zog um und brauchte Hilfe. Ich half ihr mit den Kisten. Plötzlich fing es an zu regnen, aber wir mussten lachen. Ich sage immer, dass man das Wetter bedenken muss."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "frases2-001",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "echar una mano",
+   "mark": null,
+   "de": "helfen, zur Hand gehen",
+   "hint": "Umgangssprachlich. Neutral: ayudar",
+   "forms": null,
+   "example": {
+    "es": "¿Me echas una mano con esto?",
+    "de": "Hilfst du mir kurz damit?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-002",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "darse cuenta",
+   "mark": null,
+   "de": "merken, bemerken",
+   "hint": "Mit Ergänzung: darse cuenta de",
+   "forms": null,
+   "example": {
+    "es": "No me di cuenta de la hora.",
+    "de": "Ich habe nicht gemerkt, wie spät es war."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-003",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "tener en cuenta",
+   "mark": null,
+   "de": "berücksichtigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ten en cuenta que hay tráfico.",
+    "de": "Bedenke, dass viel Verkehr ist."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-004",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de repente",
+   "mark": null,
+   "de": "plötzlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De repente se fue la luz.",
+    "de": "Plötzlich fiel der Strom aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-005",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a lo mejor",
+   "mark": null,
+   "de": "vielleicht",
+   "hint": "Umgangssprachlich, mit Indikativ. Auch: quizás",
+   "forms": null,
+   "example": {
+    "es": "A lo mejor vamos a la playa.",
+    "de": "Vielleicht fahren wir an den Strand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-006",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "ni idea",
+   "mark": null,
+   "de": "keine Ahnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde está Luis? – Ni idea.",
+    "de": "Wo ist Luis? – Keine Ahnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-007",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "¡qué va!",
+   "mark": null,
+   "de": "ach was, keineswegs",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Estás cansado? – ¡Qué va!",
+    "de": "Bist du müde? – Ach was."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-008",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "no me importa",
+   "mark": null,
+   "de": "es macht mir nichts aus",
+   "hint": "Auch: mir egal",
+   "forms": null,
+   "example": {
+    "es": "No me importa esperar.",
+    "de": "Es macht mir nichts aus zu warten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-009",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "por si acaso",
+   "mark": null,
+   "de": "für alle Fälle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lleva un paraguas por si acaso.",
+    "de": "Nimm für alle Fälle einen Schirm mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-010",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar harto de",
+   "mark": null,
+   "de": "etwas satthaben",
+   "hint": "Weiblich: harta",
+   "forms": null,
+   "example": {
+    "es": "Estoy harta de este ruido.",
+    "de": "Ich habe diesen Lärm satt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-011",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "meter la pata",
+   "mark": null,
+   "de": "ins Fettnäpfchen treten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Metí la pata con esa pregunta.",
+    "de": "Mit der Frage trat ich ins Fettnäpfchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-012",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "tener suerte",
+   "mark": null,
+   "de": "Glück haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos tenido suerte con el tiempo.",
+    "de": "Wir hatten Glück mit dem Wetter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-013",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar de broma",
+   "mark": null,
+   "de": "Spaß machen, scherzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Estás de broma?",
+    "de": "Machst du Witze?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-014",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "valer la pena",
+   "mark": null,
+   "de": "sich lohnen",
+   "hint": "Auch: merecer la pena",
+   "forms": null,
+   "example": {
+    "es": "Vale la pena subir a pie.",
+    "de": "Es lohnt sich, zu Fuß hochzugehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-015",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "tomar el pelo",
+   "mark": null,
+   "de": "auf den Arm nehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me estás tomando el pelo?",
+    "de": "Nimmst du mich auf den Arm?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-016",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "ponerse de acuerdo",
+   "mark": null,
+   "de": "sich einigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por fin nos pusimos de acuerdo.",
+    "de": "Endlich einigten wir uns."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-017",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a propósito",
+   "mark": null,
+   "de": "absichtlich, übrigens",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo ha hecho a propósito.",
+    "de": "Er hat es absichtlich gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-018",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "en serio",
+   "mark": null,
+   "de": "im Ernst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Lo dices en serio?",
+    "de": "Meinst du das ernst?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-019",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de vez en cuando",
+   "mark": null,
+   "de": "ab und zu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De vez en cuando comemos fuera.",
+    "de": "Ab und zu essen wir auswärts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases2-020",
+   "pack": "frases2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "cuanto antes",
+   "mark": null,
+   "de": "so bald wie möglich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llámame cuanto antes.",
+    "de": "Ruf mich so bald wie möglich an."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

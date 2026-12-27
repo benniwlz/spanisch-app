@@ -1,0 +1,486 @@
+{
+ "id": "b2-04",
+ "level": "B2",
+ "n": 4,
+ "title": "Irreale Bedingungssätze der Vergangenheit",
+ "short": "Si hubiera sabido",
+ "rule": [
+  "Hier geht es um Vergangenes, das nicht mehr zu ändern ist. Nach *si* steht der Subjuntivo Pluscuamperfecto, im Hauptsatz das zusammengesetzte Condicional: *Si lo hubiera sabido, habría venido*.",
+  "Auf Deutsch: „Wenn ich es gewusst hätte, wäre ich gekommen“. Das Hilfsverb ist im Spanischen immer *haber*, auch wo im Deutschen „wäre“ steht.",
+  "Im Hauptsatz darf auch *hubiera* stehen: *Si lo hubiera sabido, hubiera venido*. Nach *si* aber nie *habría*.",
+  "Wirkt die Vergangenheit bis heute nach, mischst du: *Si hubiera dormido más, no estaría cansado*. Bedingung damals, Folge jetzt.",
+  "*De* mit Infinitiv ist eine kürzere Form: *De haberlo sabido, habría venido*."
+ ],
+ "hero": {
+  "es": "Si me lo hubie[ras] dicho, te habr[ía] ayudado.",
+  "de": "Wenn du es mir gesagt hättest, hätte ich dir geholfen."
+ },
+ "tables": [
+  {
+   "title": "Damals und heute",
+   "head": [
+    "Bedingung",
+    "Folge"
+   ],
+   "rows": [
+    [
+     "*Si hubie[ra] llovido*",
+     "*no habr[íamos] salido*"
+    ],
+    [
+     "*Si hubie[ras] estudiado*",
+     "*habr[ías] aprobado*"
+    ],
+    [
+     "*Si hubié[ramos] ido*",
+     "*la habr[íamos] visto*"
+    ],
+    [
+     "*Si hubie[ra] comido*",
+     "*ahora no tendr[ía] hambre*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *si* steht *hubiera*, nicht *habría*.",
+  "wrong": "Si habría tenido tiempo, te habría llamado.",
+  "right": "Si hubie[ra] tenido tiempo, te habría llamado."
+ },
+ "examples": [
+  {
+   "es": "Si hubié[ramos] salido antes, no habr[íamos] perdido el tren.",
+   "de": "Wenn wir früher losgegangen wären, hätten wir den Zug nicht verpasst."
+  },
+  {
+   "es": "¿Qué habr[ías] hecho tú?",
+   "de": "Was hättest du getan?"
+  },
+  {
+   "es": "Si no te hubie[ra] conocido, no viviría aquí.",
+   "de": "Wenn ich dich nicht kennengelernt hätte, würde ich nicht hier leben."
+  },
+  {
+   "es": "Habr[ían] ganado si hubie[ran] jugado mejor.",
+   "de": "Sie hätten gewonnen, wenn sie besser gespielt hätten."
+  },
+  {
+   "es": "De [haberlo] sabido, no habría dicho nada.",
+   "de": "Hätte ich es gewusst, hätte ich nichts gesagt."
+  },
+  {
+   "es": "Yo en tu lugar habr[ía] protestado.",
+   "de": "Ich an deiner Stelle hätte mich beschwert."
+  },
+  {
+   "es": "Si me hubie[rais] llamado, os habría esperado.",
+   "de": "Wenn ihr mich angerufen hättet, hätte ich auf euch gewartet."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-04-01",
+   "t": "choice",
+   "q": "Si ___ el despertador, no habría llegado tarde.",
+   "de": "Wenn ich den Wecker gehört hätte, wäre ich nicht zu spät gekommen.",
+   "options": [
+    "hubiera oído",
+    "habría oído",
+    "oyera"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht der Subjuntivo Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-02",
+   "t": "choice",
+   "q": "Si hubieras venido, te lo ___ muy bien.",
+   "de": "Wenn du gekommen wärst, hättest du viel Spaß gehabt.",
+   "options": [
+    "habrías pasado",
+    "habías pasado",
+    "hayas pasado"
+   ],
+   "answer": 0,
+   "why": "Im Hauptsatz steht das zusammengesetzte Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-03",
+   "t": "choice",
+   "q": "Si hubiera desayunado, ahora no ___ hambre.",
+   "de": "Wenn ich gefrühstückt hätte, hätte ich jetzt keinen Hunger.",
+   "options": [
+    "tendría",
+    "tuviera",
+    "habría tenido"
+   ],
+   "answer": 0,
+   "why": "Die Folge gilt jetzt, also einfaches Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-04",
+   "t": "choice",
+   "q": "Si no ___ tanto, habríamos comido en la terraza.",
+   "de": "Wenn es nicht so geregnet hätte, hätten wir auf der Terrasse gegessen.",
+   "options": [
+    "hubiera llovido",
+    "haya llovido",
+    "habría llovido"
+   ],
+   "answer": 0,
+   "why": "Nach *si* steht der Subjuntivo Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-05",
+   "t": "choice",
+   "q": "Welcher Satz heißt „Wäre ich gegangen, hätte ich sie gesehen“?",
+   "options": [
+    "Si hubiera ido, la habría visto.",
+    "Si iría, la vería.",
+    "Si fui, la vi."
+   ],
+   "answer": 0,
+   "why": "Beide Teile sind vergangen und nicht passiert.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-06",
+   "t": "choice",
+   "q": "Yo en tu lugar no ___ nada.",
+   "de": "Ich an deiner Stelle hätte nichts unterschrieben.",
+   "options": [
+    "habría firmado",
+    "había firmado",
+    "haya firmado"
+   ],
+   "answer": 0,
+   "why": "Ein Rat im Nachhinein steht im zusammengesetzten Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-07",
+   "t": "gap",
+   "q": "Si ___ más, habríamos comprado la casa. (ahorrar, nosotros)",
+   "de": "Wenn wir mehr gespart hätten, hätten wir das Haus gekauft.",
+   "answers": [
+    "hubiéramos ahorrado",
+    "hubiésemos ahorrado"
+   ],
+   "why": "Nach *si* steht der Subjuntivo Pluscuamperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-08",
+   "t": "gap",
+   "q": "Si me lo hubieras pedido, te lo ___. (dejar)",
+   "de": "Wenn du mich darum gebeten hättest, hätte ich es dir geliehen.",
+   "answers": [
+    "habría dejado",
+    "hubiera dejado",
+    "hubiese dejado"
+   ],
+   "why": "Im Hauptsatz steht *habría* und Partizip.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-09",
+   "t": "gap",
+   "q": "Si los niños ___ la película, habrían tenido miedo. (ver)",
+   "de": "Wenn die Kinder den Film gesehen hätten, hätten sie Angst gehabt.",
+   "answers": [
+    "hubieran visto",
+    "hubiesen visto"
+   ],
+   "why": "*Ver* hat das Partizip *visto*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-10",
+   "t": "gap",
+   "q": "Si no hubiera dejado los estudios, hoy ___ médico. (ser)",
+   "de": "Wenn ich das Studium nicht abgebrochen hätte, wäre ich heute Arzt.",
+   "answers": [
+    "sería"
+   ],
+   "why": "Die Folge gilt heute, also einfaches Condicional.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-11",
+   "t": "gap",
+   "q": "¿Tú qué ___ en mi lugar? (hacer, Vergangenheit)",
+   "de": "Was hättest du an meiner Stelle getan?",
+   "answers": [
+    "habrías hecho",
+    "hubieras hecho",
+    "hubieses hecho"
+   ],
+   "why": "*Hacer* hat das Partizip *hecho*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-12",
+   "t": "gap",
+   "q": "Si vosotros ___ la verdad, no habría pasado nada. (decir)",
+   "de": "Wenn ihr die Wahrheit gesagt hättet, wäre nichts passiert.",
+   "answers": [
+    "hubierais dicho",
+    "hubieseis dicho"
+   ],
+   "why": "*Decir* hat das Partizip *dicho*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-13",
+   "t": "order",
+   "de": "Wenn ich es gewusst hätte, wäre ich gekommen.",
+   "answers": [
+    "Si lo hubiera sabido, habría venido.",
+    "Habría venido si lo hubiera sabido."
+   ],
+   "extra": [
+    "sería"
+   ],
+   "why": "Hilfsverb ist immer *haber*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-14",
+   "t": "order",
+   "de": "Wir hätten gewonnen, wenn du gespielt hättest.",
+   "answers": [
+    "Habríamos ganado si hubieras jugado.",
+    "Si hubieras jugado, habríamos ganado."
+   ],
+   "extra": [
+    "habrías"
+   ],
+   "why": "Nach *si* steht *hubiera*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-15",
+   "t": "order",
+   "de": "Wenn du mehr geschlafen hättest, wärst du nicht müde.",
+   "answers": [
+    "Si hubieras dormido más, no estarías cansado.",
+    "No estarías cansado si hubieras dormido más."
+   ],
+   "extra": [
+    "habrías"
+   ],
+   "why": "Bedingung damals, Folge jetzt.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-16",
+   "t": "order",
+   "de": "Was wäre passiert, wenn sie nicht gekommen wäre?",
+   "answers": [
+    "¿Qué habría pasado si no hubiera venido?",
+    "Si no hubiera venido, ¿qué habría pasado?"
+   ],
+   "extra": [
+    "haya"
+   ],
+   "why": "Beide Teile sind vergangen.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-17",
+   "t": "order",
+   "de": "Ohne dich hätte ich es nicht geschafft.",
+   "answers": [
+    "Sin ti no lo habría conseguido.",
+    "No lo habría conseguido sin ti."
+   ],
+   "extra": [
+    "había"
+   ],
+   "why": "*Sin ti* ersetzt den Satz mit *si*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-18",
+   "t": "translate",
+   "de": "Wenn du angerufen hättest, hätte ich gewartet.",
+   "answers": [
+    "Si hubieras llamado, habría esperado.",
+    "Si hubieras llamado, yo habría esperado.",
+    "Si tú hubieras llamado, habría esperado.",
+    "Si tú hubieras llamado, yo habría esperado.",
+    "Si hubieras llamado, hubiera esperado.",
+    "Si hubieras llamado, yo hubiera esperado.",
+    "Si tú hubieras llamado, hubiera esperado.",
+    "Si tú hubieras llamado, yo hubiera esperado.",
+    "Si hubieses llamado, habría esperado.",
+    "Si hubieses llamado, yo habría esperado.",
+    "Si tú hubieses llamado, habría esperado.",
+    "Si tú hubieses llamado, yo habría esperado.",
+    "Si hubieses llamado, hubiera esperado.",
+    "Si hubieses llamado, yo hubiera esperado.",
+    "Si tú hubieses llamado, hubiera esperado.",
+    "Si tú hubieses llamado, yo hubiera esperado.",
+    "Habría esperado si hubieras llamado.",
+    "Habría esperado si tú hubieras llamado.",
+    "Yo habría esperado si hubieras llamado.",
+    "Yo habría esperado si tú hubieras llamado.",
+    "Habría esperado si hubieses llamado.",
+    "Habría esperado si tú hubieses llamado.",
+    "Yo habría esperado si hubieses llamado.",
+    "Yo habría esperado si tú hubieses llamado.",
+    "Hubiera esperado si hubieras llamado.",
+    "Hubiera esperado si tú hubieras llamado.",
+    "Yo hubiera esperado si hubieras llamado.",
+    "Yo hubiera esperado si tú hubieras llamado.",
+    "Hubiera esperado si hubieses llamado.",
+    "Hubiera esperado si tú hubieses llamado.",
+    "Yo hubiera esperado si hubieses llamado.",
+    "Yo hubiera esperado si tú hubieses llamado.",
+    "Si me hubieras llamado, habría esperado.",
+    "Si me hubieras llamado, hubiera esperado.",
+    "Si me hubieses llamado, habría esperado.",
+    "Si me hubieses llamado, hubiera esperado.",
+    "Si me hubieras llamado, te habría esperado.",
+    "Si me hubieras llamado, te hubiera esperado.",
+    "Si me hubieses llamado, te habría esperado.",
+    "Si me hubieses llamado, te hubiera esperado.",
+    "Te habría esperado si me hubieras llamado.",
+    "Habría esperado si me hubieras llamado.",
+    "Si hubieras llamado, te habría esperado.",
+    "Si me hubieras llamado, yo habría esperado.",
+    "Si hubieras llamado, hubiese esperado.",
+    "Si hubieses llamado, hubiese esperado."
+   ],
+   "why": "Erst *hubiera*, dann *habría*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-19",
+   "t": "translate",
+   "de": "Ich hätte es nicht gekauft.",
+   "answers": [
+    "No lo habría comprado.",
+    "Yo no lo habría comprado.",
+    "No lo hubiera comprado.",
+    "Yo no lo hubiera comprado.",
+    "No lo hubiese comprado.",
+    "Yo no lo hubiese comprado."
+   ],
+   "why": "Die gedachte Vergangenheit steht mit *habría*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-20",
+   "t": "translate",
+   "de": "Wenn es nicht geregnet hätte, wären wir rausgegangen.",
+   "answers": [
+    "Si no hubiera llovido, habríamos salido.",
+    "Si no hubiera llovido, nosotros habríamos salido.",
+    "Si no hubiera llovido, hubiéramos salido.",
+    "Si no hubiera llovido, nosotros hubiéramos salido.",
+    "Si no hubiera llovido, nosotras habríamos salido.",
+    "Si no hubiera llovido, nosotras hubiéramos salido.",
+    "Si no hubiese llovido, habríamos salido.",
+    "Si no hubiese llovido, nosotros habríamos salido.",
+    "Si no hubiese llovido, hubiéramos salido.",
+    "Si no hubiese llovido, nosotros hubiéramos salido.",
+    "Si no hubiese llovido, nosotras habríamos salido.",
+    "Si no hubiese llovido, nosotras hubiéramos salido.",
+    "Habríamos salido si no hubiera llovido.",
+    "Nosotros habríamos salido si no hubiera llovido.",
+    "Habríamos salido si no hubiese llovido.",
+    "Nosotros habríamos salido si no hubiese llovido.",
+    "Hubiéramos salido si no hubiera llovido.",
+    "Nosotros hubiéramos salido si no hubiera llovido.",
+    "Hubiéramos salido si no hubiese llovido.",
+    "Nosotros hubiéramos salido si no hubiese llovido.",
+    "Nosotras habríamos salido si no hubiera llovido.",
+    "Nosotras habríamos salido si no hubiese llovido.",
+    "Nosotras hubiéramos salido si no hubiera llovido.",
+    "Nosotras hubiéramos salido si no hubiese llovido.",
+    "Si no hubiera llovido, hubiésemos salido.",
+    "Si no hubiese llovido, hubiésemos salido.",
+    "Hubiésemos salido si no hubiera llovido.",
+    "Hubiésemos salido si no hubiese llovido."
+   ],
+   "why": "Hilfsverb ist immer *haber*.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-21",
+   "t": "translate",
+   "de": "Wenn ich gelernt hätte, hätte ich jetzt eine bessere Arbeit.",
+   "answers": [
+    "Si hubiera estudiado, ahora tendría un trabajo mejor.",
+    "Si yo hubiera estudiado, ahora tendría un trabajo mejor.",
+    "Si hubiese estudiado, ahora tendría un trabajo mejor.",
+    "Si yo hubiese estudiado, ahora tendría un trabajo mejor.",
+    "Si hubiera estudiado, ahora tendría un mejor trabajo.",
+    "Si yo hubiera estudiado, ahora tendría un mejor trabajo.",
+    "Si hubiese estudiado, ahora tendría un mejor trabajo.",
+    "Si yo hubiese estudiado, ahora tendría un mejor trabajo.",
+    "Si hubiera estudiado, tendría ahora un trabajo mejor.",
+    "Si yo hubiera estudiado, tendría ahora un trabajo mejor.",
+    "Si hubiese estudiado, tendría ahora un trabajo mejor.",
+    "Si yo hubiese estudiado, tendría ahora un trabajo mejor.",
+    "Si hubiera estudiado, tendría un trabajo mejor ahora.",
+    "Si yo hubiera estudiado, tendría un trabajo mejor ahora.",
+    "Si hubiese estudiado, tendría un trabajo mejor ahora.",
+    "Si yo hubiese estudiado, tendría un trabajo mejor ahora.",
+    "Ahora tendría un trabajo mejor si hubiera estudiado.",
+    "Ahora tendría un trabajo mejor si hubiese estudiado.",
+    "Ahora tendría un mejor trabajo si hubiera estudiado.",
+    "Tendría un trabajo mejor ahora si hubiera estudiado.",
+    "Si hubiera estudiado, tendría ahora un mejor trabajo.",
+    "Si hubiera estudiado, tendría un mejor trabajo ahora."
+   ],
+   "why": "Bedingung damals, Folge jetzt.",
+   "checked": true
+  },
+  {
+   "id": "b2-04-22",
+   "t": "translate",
+   "de": "Was hättest du gesagt?",
+   "answers": [
+    "¿Qué habrías dicho?",
+    "¿Tú qué habrías dicho?",
+    "¿Qué hubieras dicho?",
+    "¿Tú qué hubieras dicho?",
+    "¿Qué habrías dicho tú?",
+    "¿Qué hubieras dicho tú?",
+    "¿Qué hubieses dicho?",
+    "¿Tú qué hubieses dicho?",
+    "¿Qué hubieses dicho tú?"
+   ],
+   "why": "*Decir* hat das Partizip *dicho*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "No me llamaste, por eso no fui.",
+   "task": "Beginne mit: Si me hubieras llamado, …",
+   "to": "Si me hubieras llamado, habría ido."
+  },
+  {
+   "from": "Comí demasiado y ahora me duele el estómago.",
+   "task": "Beginne mit: Si no hubiera comido tanto, …",
+   "to": "Si no hubiera comido tanto, ahora no me dolería el estómago."
+  }
+ ],
+ "speak": {
+  "pattern": "Si no hubiera …, no habría … Y hoy …",
+  "de": "Denk an eine Entscheidung in deinem Leben: Was wäre sonst nicht passiert, und wie wäre es heute?",
+  "examples": [
+   "Si no hubiera estudiado en Berlín, no habría conocido a mi mujer. Y hoy viviría en otra ciudad.",
+   "Si no hubiera cambiado de trabajo, no habría aprendido tanto. Y hoy estaría aburrida.",
+   "Si no hubiera hecho aquel viaje, no habría empezado a estudiar español. Y hoy no podría hablar contigo."
+  ]
+ },
+ "checked": true
+}

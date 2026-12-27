@@ -283,7 +283,7 @@
    "t": "translate",
    "de": "der Käse",
    "answers": [
-    "el queso"
+    "El queso"
    ],
    "why": "In *que* hörst du kein u.",
    "checked": true
@@ -293,7 +293,7 @@
    "t": "translate",
    "de": "guten Tag (am Vormittag)",
    "answers": [
-    "buenos días"
+    "Buenos días"
    ],
    "why": "*días* trägt einen Akzent auf dem i.",
    "checked": true
@@ -303,8 +303,8 @@
    "t": "translate",
    "de": "danke",
    "answers": [
-    "gracias",
-    "muchas gracias"
+    "Gracias",
+    "Muchas gracias"
    ],
    "why": "Das *c* vor i sprichst du in Spanien wie englisches th.",
    "checked": true

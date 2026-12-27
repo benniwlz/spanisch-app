@@ -1,0 +1,362 @@
+{
+ "id": "deporte2",
+ "title": "Fitness und Wettkampf",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B1",
+ "order": 27,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te da más satisfacción: ganar o participar?",
+  "de": "Erzähl von einem Wettkampf oder einem Spiel, das dir in Erinnerung blieb.",
+  "words": [
+   "la meta",
+   "el rival",
+   "el esfuerzo"
+  ],
+  "model": "Hace un año corrí mi primera media maratón. Entrené durante meses y al final casi no podía más. Cuando vi la meta, me olvidé del cansancio. No gané nada, pero fue uno de los mejores días del año.",
+  "modelDe": "Vor einem Jahr lief ich meinen ersten Halbmarathon. Ich trainierte monatelang, und am Ende konnte ich fast nicht mehr. Als ich das Ziel sah, vergaß ich die Müdigkeit. Ich gewann nichts, aber es war einer der besten Tage des Jahres."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "deporte2-001",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la meta",
+   "mark": "la",
+   "de": "das Ziel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegó a la meta en tercer lugar.",
+    "de": "Er kam als Dritter ins Ziel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-002",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la victoria",
+   "mark": "la",
+   "de": "der Sieg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Celebraron la victoria en la plaza.",
+    "de": "Sie feierten den Sieg auf dem Platz."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-003",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la derrota",
+   "mark": "la",
+   "de": "die Niederlage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una derrota muy dura.",
+    "de": "Es war eine sehr harte Niederlage."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-004",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rival",
+   "mark": null,
+   "de": "der Gegner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El rival era mucho mejor.",
+    "de": "Der Gegner war viel besser."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-005",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el árbitro",
+   "mark": "el",
+   "de": "der Schiedsrichter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El árbitro no lo vio.",
+    "de": "Der Schiedsrichter sah es nicht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-006",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la liga",
+   "mark": "la",
+   "de": "die Liga",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es el líder de la liga.",
+    "de": "Er ist Tabellenführer der Liga."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-007",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el estadio",
+   "mark": "el",
+   "de": "das Stadion",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El estadio estaba lleno.",
+    "de": "Das Stadion war voll."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-008",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el aficionado",
+   "mark": "el",
+   "de": "der Fan, der Amateur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los aficionados cantaron todo el partido.",
+    "de": "Die Fans sangen das ganze Spiel über."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-009",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la portería",
+   "mark": "la",
+   "de": "das Tor, die Pförtnerloge",
+   "hint": "Treffer: el gol",
+   "forms": null,
+   "example": {
+    "es": "El balón dio en la portería.",
+    "de": "Der Ball traf das Tor."
+   },
+   "region": "In Lateinamerika meist: *el arco*",
+   "checked": false
+  },
+  {
+   "id": "deporte2-010",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el gol",
+   "mark": "el",
+   "de": "das Tor als Treffer",
+   "hint": "Das Tor zum Hineinschießen: la portería",
+   "forms": null,
+   "example": {
+    "es": "Marcó dos goles.",
+    "de": "Sie schoss zwei Tore."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-011",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la raqueta",
+   "mark": "la",
+   "de": "der Schläger",
+   "hint": "Für Tennis",
+   "forms": null,
+   "example": {
+    "es": "He olvidado la raqueta en casa.",
+    "de": "Ich habe den Schläger zu Hause vergessen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-012",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pista",
+   "mark": "la",
+   "de": "die Bahn, das Spielfeld, die Spur",
+   "hint": "Tennis, Ski, Leichtathletik. Fußball: el campo",
+   "forms": null,
+   "example": {
+    "es": "Reservamos una pista de pádel.",
+    "de": "Wir reservieren einen Padelplatz."
+   },
+   "region": "In Lateinamerika für Spielfeld: *la cancha*",
+   "checked": false
+  },
+  {
+   "id": "deporte2-013",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la medalla",
+   "mark": "la",
+   "de": "die Medaille",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ganó la medalla de plata.",
+    "de": "Sie gewann die Silbermedaille."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-014",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la escalada",
+   "mark": "la",
+   "de": "das Klettern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Practico escalada los martes.",
+    "de": "Dienstags gehe ich klettern."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-015",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "verb",
+   "es": "remar",
+   "mark": "ar",
+   "de": "rudern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Remamos hasta la isla.",
+    "de": "Wir ruderten bis zur Insel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-016",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "verb",
+   "es": "montar en bici",
+   "mark": null,
+   "de": "Rad fahren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aprendí a montar en bici tarde.",
+    "de": "Ich habe spät Rad fahren gelernt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-017",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "verb",
+   "es": "patinar",
+   "mark": "ar",
+   "de": "Schlittschuh laufen, skaten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En invierno patinamos en el lago.",
+    "de": "Im Winter laufen wir auf dem See Schlittschuh."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-018",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "verb",
+   "es": "estirarse",
+   "mark": "arse",
+   "de": "sich dehnen, sich strecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que estirarse después de correr.",
+    "de": "Nach dem Laufen muss man sich dehnen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-019",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "verb",
+   "es": "lesionarse",
+   "mark": "arse",
+   "de": "sich verletzen, beim Sport",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se lesionó en el primer partido.",
+    "de": "Er verletzte sich im ersten Spiel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "deporte2-020",
+   "pack": "deporte2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la agujeta",
+   "mark": "la",
+   "de": "der Muskelkater",
+   "hint": "Fast immer Mehrzahl: tener agujetas",
+   "forms": null,
+   "example": {
+    "es": "Hoy tengo agujetas en las piernas.",
+    "de": "Heute habe ich Muskelkater in den Beinen."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

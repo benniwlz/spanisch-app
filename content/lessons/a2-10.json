@@ -328,9 +328,9 @@
    "t": "translate",
    "de": "Ich bin so müde wie du. (ich: ein Mann)",
    "answers": [
-    "estoy tan cansado como tú.",
+    "Estoy tan cansado como tú.",
     "Yo estoy tan cansado como tú.",
-    "estoy igual de cansado que tú.",
+    "Estoy igual de cansado que tú.",
     "Yo estoy igual de cansado que tú."
    ],
    "why": "Gleichheit vor Adjektiven: *tan … como*.",
@@ -341,10 +341,10 @@
    "t": "translate",
    "de": "das schönste Dorf Spaniens",
    "answers": [
-    "el pueblo más bonito de España",
-    "el pueblo más lindo de España",
-    "el pueblo más hermoso de España",
-    "el pueblo más bello de España"
+    "El pueblo más bonito de España",
+    "El pueblo más lindo de España",
+    "El pueblo más hermoso de España",
+    "El pueblo más bello de España"
    ],
    "why": "Nach dem Superlativ steht *de*.",
    "checked": true

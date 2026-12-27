@@ -105,7 +105,7 @@
    ],
    "answer": 0,
    "why": "Eine Vorhersage steht im Futur.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-02",
@@ -119,7 +119,7 @@
    ],
    "answer": 0,
    "why": "*hacer* hat im Futur den kurzen Stamm *har-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-03",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "*habrá* bleibt in der Einzahl und verliert das e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-04",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "*venir* hat den Stamm *vendr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-05",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "*decir* hat den kurzen Stamm *dir-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-06",
@@ -172,7 +172,7 @@
     "hablaré"
    ],
    "why": "Die Endung *-é* hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-07",
@@ -183,7 +183,7 @@
     "tendrás"
    ],
    "why": "*tener* hat den Stamm *tendr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-08",
@@ -194,7 +194,7 @@
     "saldrá"
    ],
    "why": "*salir* hat den Stamm *saldr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-09",
@@ -204,8 +204,8 @@
    "answers": [
     "dormiremos"
    ],
-   "why": "Im Futur gibt es keinen Stammwechsel.",
-   "checked": false
+   "why": "Den Vokalwechsel von *duermo* gibt es im Futur nicht.",
+   "checked": true
   },
   {
    "id": "b1-01-10",
@@ -216,7 +216,7 @@
     "podréis"
    ],
    "why": "*poder* verliert das e: *podr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-11",
@@ -227,7 +227,7 @@
     "tendrán"
    ],
    "why": "*tener* hat den Stamm *tendr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-12",
@@ -235,13 +235,14 @@
    "de": "Nächstes Jahr werden wir in Sevilla wohnen.",
    "answers": [
     "El año que viene viviremos en Sevilla.",
-    "Viviremos en Sevilla el año que viene."
+    "Viviremos en Sevilla el año que viene.",
+    "Viviremos el año que viene en Sevilla."
    ],
    "extra": [
     "vamos"
    ],
    "why": "Die Endung zeigt schon das Futur.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-13",
@@ -254,7 +255,7 @@
     "voy"
    ],
    "why": "Das Pronomen steht vor dem Verb.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-14",
@@ -268,7 +269,7 @@
     "será"
    ],
    "why": "Beim Wetter steht *hacer*, im Futur *hará*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-15",
@@ -281,7 +282,7 @@
     "le"
    ],
    "why": "*decir* hat im Futur den Stamm *dir-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-16",
@@ -294,18 +295,18 @@
     "habrán"
    ],
    "why": "Aus *hay* wird im Futur *habrá*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-17",
    "t": "translate",
    "de": "Ich werde dir helfen. (Futur)",
    "answers": [
-    "te ayudaré.",
+    "Te ayudaré.",
     "Yo te ayudaré."
    ],
    "why": "Die Endung *-é* hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-18",
@@ -316,45 +317,45 @@
     "Hará sol mañana."
    ],
    "why": "*hacer* hat den Stamm *har-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-19",
    "t": "translate",
    "de": "Wirst du kommen? (Futur)",
    "answers": [
-    "¿vendrás?",
+    "¿Vendrás?",
     "¿Tú vendrás?",
     "¿Vendrás tú?"
    ],
    "why": "*venir* hat den Stamm *vendr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-20",
    "t": "translate",
    "de": "Sie werden es nicht wissen. (mehrere Männer, Futur)",
    "answers": [
-    "no lo sabrán.",
+    "No lo sabrán.",
     "Ellos no lo sabrán."
    ],
    "why": "*saber* verliert das e: *sabr-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-01-21",
    "t": "translate",
    "de": "Wir werden ein Haus kaufen. (Futur)",
    "answers": [
-    "compraremos una casa.",
+    "Compraremos una casa.",
     "Nosotros compraremos una casa.",
     "Nosotras compraremos una casa.",
-    "nos compraremos una casa.",
+    "Nos compraremos una casa.",
     "Nosotros nos compraremos una casa.",
     "Nosotras nos compraremos una casa."
    ],
    "why": "Die Endung *-emos* hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -378,5 +379,5 @@
    "Dentro de dos años terminaré la carrera, y quizá haré un viaje largo."
   ]
  },
- "checked": false
+ "checked": true
 }

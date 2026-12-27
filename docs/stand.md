@@ -1,6 +1,6 @@
 # Stand
 
-**Aktuell:** Online unter https://benniwlz.github.io/spanisch-app/. Etappen 0 bis 4 gebaut: 200 Verben, 28 Lektionen (A1, A2), 50 Pakete mit 1.000 Karten, alles gegengelesen. Nächster Schritt: Etappe 5, zuerst die 15 Lektionen B1.
+**Aktuell:** Online unter https://benniwlz.github.io/spanisch-app/. Alle 56 Lektionen (A1 bis B2) und 200 Verben fertig und gegengelesen, dazu 70 Pakete mit 1.400 Karten. In Arbeit: 80 weitere Pakete (B1, B2). Danach Hör- und Lesetexte, Gesamttest.
 
 ## Etappen
 

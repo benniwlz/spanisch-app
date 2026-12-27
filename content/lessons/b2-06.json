@@ -1,0 +1,387 @@
+{
+ "id": "b2-06",
+ "level": "B2",
+ "n": 6,
+ "title": "Relativsätze mit Subjuntivo",
+ "short": "Busco a alguien que",
+ "rule": [
+  "Im Relativsatz entscheidet, ob es die Person oder Sache für dich schon gibt. Kennst du sie, steht der Indikativ: *Tengo un piso que tiene balcón*. Suchst du sie erst, steht der Subjuntivo: *Busco un piso que tenga balcón*.",
+  "Auch wenn du sagst, dass es etwas nicht gibt, folgt der Subjuntivo: *No hay nadie que lo sepa*. In Fragen, ob es etwas gibt, ebenso: *¿Hay alguien que hable alemán?*",
+  "Das Deutsche macht den Unterschied nicht. „Ich suche eine Wohnung, die einen Balkon hat“ kann beides sein.",
+  "Bei Personen, die du noch nicht kennst, fällt das *a* meist weg: *Busco un médico que hable alemán*. Vor *alguien* und *nadie* bleibt es: *Busco a alguien que …*",
+  "„Egal wer, was, wo“ steht ebenfalls mit Subjuntivo: *Haz lo que quieras*, *Come cuando quieras*, *el que quiera*.",
+  "In der Vergangenheit rückt der Subjuntivo mit: *Buscaba un piso que tuviera balcón*."
+ ],
+ "hero": {
+  "es": "Busco un piso que teng[a] mucha luz.",
+  "de": "Ich suche eine Wohnung, die viel Licht hat."
+ },
+ "tables": [
+  {
+   "title": "Bekannt oder gesucht",
+   "head": [
+    "Bekannt",
+    "Gesucht oder nicht da"
+   ],
+   "rows": [
+    [
+     "*Conozco a alguien que cocin[a] bien*",
+     "*Busco a alguien que cocin[e] bien*"
+    ],
+    [
+     "*Hay un bar que cierr[a] tarde*",
+     "*No hay ningún bar que cierr[e] tarde*"
+    ],
+    [
+     "*Haz lo que te dig[o]*",
+     "*Haz lo que quier[as]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Was du erst suchst, steht im Subjuntivo.",
+  "wrong": "Necesito un coche que es barato, ¿conoces alguno?",
+  "right": "Necesito un coche que se[a] barato, ¿conoces alguno?"
+ },
+ "examples": [
+  {
+   "es": "¿Conoces a alguien que sep[a] arreglar ordenadores?",
+   "de": "Kennst du jemanden, der Computer reparieren kann?"
+  },
+  {
+   "es": "No hay nada que me gust[e].",
+   "de": "Es gibt nichts, was mir gefällt."
+  },
+  {
+   "es": "Tengo una amiga que viv[e] en Quito.",
+   "de": "Ich habe eine Freundin, die in Quito lebt."
+  },
+  {
+   "es": "Quiero un trabajo que me dej[e] tiempo libre.",
+   "de": "Ich möchte eine Arbeit, die mir freie Zeit lässt."
+  },
+  {
+   "es": "Puedes sentarte donde quier[as].",
+   "de": "Du kannst dich hinsetzen, wo du willst."
+  },
+  {
+   "es": "Buscaban a alguien que habla[ra] ruso.",
+   "de": "Sie suchten jemanden, der Russisch sprach."
+  },
+  {
+   "es": "El que quier[a] venir, que levante la mano.",
+   "de": "Wer mitkommen will, soll die Hand heben."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-06-01",
+   "t": "choice",
+   "q": "Busco una habitación que no ___ muy cara.",
+   "de": "Ich suche ein Zimmer, das nicht sehr teuer ist. (irgendeins)",
+   "options": [
+    "sea",
+    "es",
+    "será"
+   ],
+   "answer": 0,
+   "why": "Du suchst es erst, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-02",
+   "t": "choice",
+   "q": "Vivo en una casa que ___ cien años.",
+   "de": "Ich wohne in einem Haus, das hundert Jahre alt ist.",
+   "options": [
+    "tiene",
+    "tenga",
+    "tuviera"
+   ],
+   "answer": 0,
+   "why": "Das Haus gibt es, also Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-03",
+   "t": "choice",
+   "q": "En esta clase no hay nadie que ___ italiano.",
+   "de": "In dieser Klasse gibt es niemanden, der Italienisch spricht.",
+   "options": [
+    "hable",
+    "habla",
+    "hablará"
+   ],
+   "answer": 0,
+   "why": "Nach *no hay nadie que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-04",
+   "t": "choice",
+   "q": "Come todo lo que ___, hay de sobra.",
+   "de": "Iss, so viel du willst, es ist reichlich da.",
+   "options": [
+    "quieras",
+    "quieres",
+    "querrás"
+   ],
+   "answer": 0,
+   "why": "„Egal was“ steht im Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-05",
+   "t": "choice",
+   "q": "Necesitábamos una casa que ___ jardín.",
+   "de": "Wir brauchten ein Haus, das einen Garten hatte.",
+   "options": [
+    "tuviera",
+    "tenía",
+    "tenga"
+   ],
+   "answer": 0,
+   "why": "Gesucht und vergangen: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-06",
+   "t": "choice",
+   "q": "El restaurante que te ___ ayer está aquí al lado.",
+   "de": "Das Restaurant, das ich dir gestern empfohlen habe, ist gleich hier.",
+   "options": [
+    "recomendé",
+    "recomiende",
+    "recomendara"
+   ],
+   "answer": 0,
+   "why": "Das Restaurant ist bekannt, also Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-07",
+   "t": "gap",
+   "q": "¿Hay alguien que ___ ayudarme? (poder)",
+   "de": "Gibt es jemanden, der mir helfen kann?",
+   "answers": [
+    "pueda"
+   ],
+   "why": "In der Frage, ob es jemanden gibt, steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-08",
+   "t": "gap",
+   "q": "No conozco a nadie que ___ tan bien como tú. (cantar)",
+   "de": "Ich kenne niemanden, der so gut singt wie du.",
+   "answers": [
+    "cante"
+   ],
+   "why": "Nach *nadie que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-09",
+   "t": "gap",
+   "q": "Tengo un vecino que ___ la trompeta todas las noches. (tocar)",
+   "de": "Ich habe einen Nachbarn, der jeden Abend Trompete spielt.",
+   "answers": [
+    "toca"
+   ],
+   "why": "Den Nachbarn gibt es, also Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-10",
+   "t": "gap",
+   "q": "Queremos un perro que ___ tranquilo. (ser)",
+   "de": "Wir möchten einen Hund, der ruhig ist.",
+   "answers": [
+    "sea"
+   ],
+   "why": "Ihr sucht ihn erst, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-11",
+   "t": "gap",
+   "q": "Llámame cuando ___, estoy siempre en casa. (querer)",
+   "de": "Ruf mich an, wann du willst, ich bin immer zu Hause.",
+   "answers": [
+    "quieras"
+   ],
+   "why": "„Egal wann“ steht im Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-12",
+   "t": "gap",
+   "q": "No había ninguna tienda que ___ abierta. (estar)",
+   "de": "Es gab kein Geschäft, das offen war.",
+   "answers": [
+    "estuviera",
+    "estuviese"
+   ],
+   "why": "Vergangen und nicht vorhanden: Subjuntivo Imperfecto.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-13",
+   "t": "order",
+   "de": "Ich suche jemanden, der Deutsch spricht. (egal wen)",
+   "answers": [
+    "Busco a alguien que hable alemán."
+   ],
+   "extra": [
+    "habla"
+   ],
+   "why": "Du suchst erst, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-14",
+   "t": "order",
+   "de": "Es gibt nichts, was mir fehlt.",
+   "answers": [
+    "No hay nada que me falte."
+   ],
+   "extra": [
+    "falta"
+   ],
+   "why": "Nach *nada que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-15",
+   "t": "order",
+   "de": "Mach, was du für richtig hältst.",
+   "answers": [
+    "Haz lo que te parezca mejor.",
+    "Haz lo que mejor te parezca."
+   ],
+   "extra": [
+    "parecerá"
+   ],
+   "why": "„Egal was“ steht im Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-16",
+   "t": "order",
+   "de": "Wir haben eine Lehrerin, die viel erklärt.",
+   "answers": [
+    "Tenemos una profesora que explica mucho."
+   ],
+   "extra": [
+    "explique"
+   ],
+   "why": "Die Lehrerin gibt es, also Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-17",
+   "t": "order",
+   "de": "Kennst du ein Hotel, das am Strand liegt?",
+   "answers": [
+    "¿Conoces algún hotel que esté en la playa?"
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "In der Frage, ob es eins gibt, steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-18",
+   "t": "translate",
+   "de": "Ich suche ein Buch, das nicht zu schwierig ist. (irgendeins)",
+   "answers": [
+    "Busco un libro que no sea demasiado difícil.",
+    "Yo busco un libro que no sea demasiado difícil.",
+    "Busco un libro que no sea muy difícil.",
+    "Yo busco un libro que no sea muy difícil.",
+    "Estoy buscando un libro que no sea demasiado difícil.",
+    "Yo estoy buscando un libro que no sea demasiado difícil.",
+    "Estoy buscando un libro que no sea muy difícil.",
+    "Yo estoy buscando un libro que no sea muy difícil."
+   ],
+   "why": "Du suchst es erst, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-19",
+   "t": "translate",
+   "de": "Es gibt niemanden, der es weiß.",
+   "answers": [
+    "No hay nadie que lo sepa."
+   ],
+   "why": "Nach *nadie que* steht der Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-20",
+   "t": "translate",
+   "de": "Ich habe einen Freund, der Koch ist.",
+   "answers": [
+    "Tengo un amigo que es cocinero.",
+    "Yo tengo un amigo que es cocinero."
+   ],
+   "why": "Den Freund gibt es, also Indikativ.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-21",
+   "t": "translate",
+   "de": "Wir brauchen jemanden, der fahren kann.",
+   "answers": [
+    "Necesitamos a alguien que sepa conducir.",
+    "Nosotros necesitamos a alguien que sepa conducir.",
+    "Nosotras necesitamos a alguien que sepa conducir.",
+    "Necesitamos a alguien que pueda conducir.",
+    "Nosotros necesitamos a alguien que pueda conducir.",
+    "Nosotras necesitamos a alguien que pueda conducir."
+   ],
+   "why": "Ihr sucht erst, also Subjuntivo.",
+   "checked": true
+  },
+  {
+   "id": "b2-06-22",
+   "t": "translate",
+   "de": "Du kannst essen, was du willst.",
+   "answers": [
+    "Puedes comer lo que quieras.",
+    "Tú puedes comer lo que quieras.",
+    "Puedes comer todo lo que quieras.",
+    "Tú puedes comer todo lo que quieras.",
+    "Puedes comer lo que tú quieras.",
+    "Puedes comer lo que te apetezca.",
+    "Tú puedes comer lo que te apetezca."
+   ],
+   "why": "„Egal was“ steht im Subjuntivo.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Tengo un trabajo que me gusta.",
+   "task": "Du hast noch keine solche Arbeit. Beginne mit: Busco un trabajo …",
+   "to": "Busco un trabajo que me guste."
+  },
+  {
+   "from": "Hay un tren que sale a las seis.",
+   "task": "Verneine es. Beginne mit: No hay ningún tren …",
+   "to": "No hay ningún tren que salga a las seis."
+  }
+ ],
+ "speak": {
+  "pattern": "Busco … que … y que no … Ahora tengo …, que …",
+  "de": "Beschreib die Wohnung oder die Arbeit, die du dir wünschst, und die, die du jetzt hast.",
+  "examples": [
+   "Busco un piso que tenga balcón y que no esté lejos del centro. Ahora tengo una habitación pequeña, que da a una calle con mucho ruido.",
+   "Busco un trabajo que sea creativo y que no me obligue a viajar. Ahora tengo un puesto en un banco, que me aburre bastante.",
+   "Busco una casa que tenga jardín y que no cueste demasiado. Ahora tengo un piso antiguo, que es muy frío en invierno."
+  ]
+ },
+ "checked": true
+}

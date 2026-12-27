@@ -1,0 +1,362 @@
+{
+ "id": "mercado",
+ "title": "Auf dem Markt",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B1",
+ "order": 13,
+ "version": 1,
+ "speak": {
+  "q": "¿Dónde compras la comida?",
+  "de": "Beschreib, wo und wie du Lebensmittel kaufst.",
+  "words": [
+   "fresco",
+   "el puesto",
+   "de temporada"
+  ],
+  "model": "Los sábados voy al mercado de mi barrio. Compro pescado fresco y fruta de temporada. Voy al mismo puesto de fruta desde hace años y el vendedor siempre me da a probar algo.",
+  "modelDe": "Samstags gehe ich auf den Markt in meinem Viertel. Ich kaufe frischen Fisch und Obst der Saison. Seit Jahren gehe ich zum selben Obststand, und der Verkäufer lässt mich immer etwas probieren."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "mercado-001",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "adj",
+   "es": "fresco",
+   "mark": "o",
+   "de": "frisch, kühl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pescado es muy fresco.",
+    "de": "Der Fisch ist sehr frisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-002",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de temporada",
+   "mark": null,
+   "de": "saisonal, der Saison",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo compro fruta de temporada.",
+    "de": "Ich kaufe nur Obst der Saison."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-003",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "adj",
+   "es": "ecológico",
+   "mark": "o",
+   "de": "bio, umweltfreundlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los huevos ecológicos cuestan más.",
+    "de": "Bioeier kosten mehr."
+   },
+   "region": "In Lateinamerika meist: *orgánico*",
+   "checked": true
+  },
+  {
+   "id": "mercado-004",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la docena",
+   "mark": "la",
+   "de": "das Dutzend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una docena de huevos, por favor.",
+    "de": "Ein Dutzend Eier, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-005",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la loncha",
+   "mark": "la",
+   "de": "die Scheibe Wurst oder Käse",
+   "hint": "Brot: la rebanada. Obst: la rodaja",
+   "forms": null,
+   "example": {
+    "es": "Cuatro lonchas de jamón, por favor.",
+    "de": "Vier Scheiben Schinken, bitte."
+   },
+   "region": "In Lateinamerika je nach Land: *la feta*, *la rebanada*",
+   "checked": true
+  },
+  {
+   "id": "mercado-006",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la barra de pan",
+   "mark": "la",
+   "de": "das Stangenbrot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compra una barra de pan.",
+    "de": "Kauf ein Stangenbrot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-007",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "las espinacas",
+   "mark": "las",
+   "de": "der Spinat",
+   "hint": "Im Spanischen Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "Hoy hay garbanzos con espinacas.",
+    "de": "Heute gibt es Kichererbsen mit Spinat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-008",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "el garbanzo",
+   "mark": "el",
+   "de": "die Kichererbse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los garbanzos llevan dos horas en la olla.",
+    "de": "Die Kichererbsen kochen seit zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-009",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la lenteja",
+   "mark": "la",
+   "de": "die Linse",
+   "hint": "Linse aus Glas: la lente. Kontaktlinse: la lentilla",
+   "forms": null,
+   "example": {
+    "es": "Mi abuela hace lentejas los lunes.",
+    "de": "Meine Oma kocht montags Linsen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-010",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "el calabacín",
+   "mark": "el",
+   "de": "die Zucchini",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He hecho crema de calabacín.",
+    "de": "Ich habe Zucchinicremesuppe gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-011",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la berenjena",
+   "mark": "la",
+   "de": "die Aubergine",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gustan las berenjenas con miel.",
+    "de": "Ich mag Auberginen mit Honig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-012",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "el champiñón",
+   "mark": "el",
+   "de": "der Champignon",
+   "hint": "Pilze allgemein: las setas",
+   "forms": null,
+   "example": {
+    "es": "Una pizza con champiñones, por favor.",
+    "de": "Eine Pizza mit Champignons, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-013",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cereza",
+   "mark": "la",
+   "de": "die Kirsche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las cerezas del Jerte son famosas.",
+    "de": "Die Kirschen aus dem Jerte-Tal sind berühmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-014",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sandía",
+   "mark": "la",
+   "de": "die Wassermelone",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En verano comemos mucha sandía.",
+    "de": "Im Sommer essen wir viel Wassermelone."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-015",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la piña",
+   "mark": "la",
+   "de": "die Ananas",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La piña está muy dulce.",
+    "de": "Die Ananas ist sehr süß."
+   },
+   "region": "In Argentinien: *el ananá*",
+   "checked": true
+  },
+  {
+   "id": "mercado-016",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pera",
+   "mark": "la",
+   "de": "die Birne",
+   "hint": "Lampe: la bombilla",
+   "forms": null,
+   "example": {
+    "es": "Estas peras están verdes.",
+    "de": "Diese Birnen sind unreif."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-017",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la nuez",
+   "mark": "la",
+   "de": "die Walnuss",
+   "hint": "Mehrzahl: nueces",
+   "forms": null,
+   "example": {
+    "es": "La tarta lleva nueces.",
+    "de": "In der Torte sind Walnüsse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-018",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "la almendra",
+   "mark": "la",
+   "de": "die Mandel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El turrón se hace con almendras.",
+    "de": "Turrón macht man mit Mandeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-019",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "noun",
+   "es": "el atún",
+   "mark": "el",
+   "de": "der Thunfisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me pone un trozo de empanada de atún?",
+    "de": "Geben Sie mir bitte ein Stück Thunfisch-Empanada."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mercado-020",
+   "pack": "mercado",
+   "level": "B1",
+   "type": "verb",
+   "es": "caducar",
+   "mark": "ar",
+   "de": "ablaufen, verfallen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El yogur caduca mañana.",
+    "de": "Der Joghurt läuft morgen ab."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "bienestar",
+ "title": "Körper und Wohlbefinden",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "B1",
+ "order": 30,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo te relajas después de un día duro?",
+  "de": "Erzähl, was dir nach einem anstrengenden Tag hilft.",
+  "words": [
+   "respirar",
+   "el cansancio",
+   "desconectar"
+  ],
+  "model": "Cuando llego a casa, dejo el móvil en otra habitación para desconectar. Me doy una ducha caliente y respiro hondo. Después cocino con calma. Si el cansancio es muy grande, me acuesto a las diez.",
+  "modelDe": "Wenn ich nach Hause komme, lege ich das Handy in ein anderes Zimmer, um abzuschalten. Ich dusche heiß und atme tief durch. Danach koche ich in Ruhe. Wenn ich sehr erschöpft bin, gehe ich um zehn ins Bett."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "bienestar-001",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "verb",
+   "es": "respirar",
+   "mark": "ar",
+   "de": "atmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Respira hondo.",
+    "de": "Atme tief durch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-002",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "verb",
+   "es": "desconectar",
+   "mark": "ar",
+   "de": "abschalten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito desconectar unos días.",
+    "de": "Ich muss ein paar Tage abschalten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-003",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cansancio",
+   "mark": "el",
+   "de": "die Müdigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se durmió de puro cansancio.",
+    "de": "Er schlief vor lauter Müdigkeit ein."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-004",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "adj",
+   "es": "agotado",
+   "mark": "o",
+   "de": "erschöpft, ausverkauft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy agotada después del viaje.",
+    "de": "Ich bin nach der Reise erschöpft."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-005",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el descanso",
+   "mark": "el",
+   "de": "die Erholung, die Pause",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesitas un poco de descanso.",
+    "de": "Du brauchst ein bisschen Erholung."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-006",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el hueso",
+   "mark": "el",
+   "de": "der Knochen, der Obstkern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El perro tiene un hueso.",
+    "de": "Der Hund hat einen Knochen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-007",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el músculo",
+   "mark": "el",
+   "de": "der Muskel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duelen todos los músculos.",
+    "de": "Mir tun alle Muskeln weh."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-008",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "la piel",
+   "mark": "la",
+   "de": "die Haut, das Leder",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene la piel muy clara.",
+    "de": "Sie hat sehr helle Haut."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-009",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "la uña",
+   "mark": "la",
+   "de": "der Fingernagel",
+   "hint": "Zum Einschlagen: el clavo",
+   "forms": null,
+   "example": {
+    "es": "Se muerde las uñas.",
+    "de": "Er kaut an den Nägeln."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-010",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el hombro",
+   "mark": "el",
+   "de": "die Schulter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele el hombro derecho.",
+    "de": "Mir tut die rechte Schulter weh."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-011",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el codo",
+   "mark": "el",
+   "de": "der Ellbogen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quita los codos de la mesa.",
+    "de": "Nimm die Ellbogen vom Tisch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-012",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tobillo",
+   "mark": "el",
+   "de": "der Knöchel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he torcido el tobillo.",
+    "de": "Ich habe mir den Knöchel verstaucht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-013",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pecho",
+   "mark": "el",
+   "de": "die Brust",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo dolor en el pecho.",
+    "de": "Ich habe Schmerzen in der Brust."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-014",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pulmón",
+   "mark": "el",
+   "de": "die Lunge",
+   "hint": "Beide zusammen: los pulmones",
+   "forms": null,
+   "example": {
+    "es": "Tiene los pulmones muy sanos.",
+    "de": "Er hat eine sehr gesunde Lunge."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-015",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cerebro",
+   "mark": "el",
+   "de": "das Gehirn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cerebro necesita agua.",
+    "de": "Das Gehirn braucht Wasser."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-016",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "la frente",
+   "mark": "la",
+   "de": "die Stirn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes la frente caliente.",
+    "de": "Deine Stirn ist heiß."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-017",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el labio",
+   "mark": "el",
+   "de": "die Lippe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo los labios secos.",
+    "de": "Ich habe trockene Lippen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-018",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "la lengua",
+   "mark": "la",
+   "de": "die Zunge, die Sprache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he mordido la lengua.",
+    "de": "Ich habe mir auf die Zunge gebissen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-019",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el masaje",
+   "mark": "el",
+   "de": "die Massage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me dieron un masaje en la espalda.",
+    "de": "Ich bekam eine Rückenmassage."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "bienestar-020",
+   "pack": "bienestar",
+   "level": "B1",
+   "type": "noun",
+   "es": "el equilibrio",
+   "mark": "el",
+   "de": "das Gleichgewicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdí el equilibrio y me caí.",
+    "de": "Ich verlor das Gleichgewicht und fiel hin."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

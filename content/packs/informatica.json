@@ -1,0 +1,362 @@
+{
+ "id": "informatica",
+ "title": "Computer im Alltag",
+ "topic": "Technik, Internet, Medien",
+ "level": "B1",
+ "order": 29,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces cuando no funciona el ordenador?",
+  "de": "Beschreib ein Technikproblem und wie du es löst.",
+  "words": [
+   "la copia de seguridad",
+   "reiniciar",
+   "el archivo"
+  ],
+  "model": "Cuando el ordenador va lento, primero lo reinicio. Si no funciona, busco el error en internet. Una vez perdí todas mis fotos porque no tenía copia de seguridad. Desde entonces hago una cada mes.",
+  "modelDe": "Wenn der Computer langsam ist, starte ich ihn zuerst neu. Wenn das nicht hilft, suche ich den Fehler im Internet. Einmal verlor ich alle meine Fotos, weil ich keine Sicherungskopie hatte. Seitdem mache ich jeden Monat eine."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "informatica-001",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "reiniciar",
+   "mark": "ar",
+   "de": "neu starten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reinicia el móvil y prueba otra vez.",
+    "de": "Starte das Handy neu und probier es noch mal."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-002",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la copia de seguridad",
+   "mark": "la",
+   "de": "die Sicherungskopie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Haz una copia de seguridad.",
+    "de": "Mach eine Sicherungskopie."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-003",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el programa informático",
+   "mark": "el",
+   "de": "das Computerprogramm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un programa informático muy útil.",
+    "de": "Das ist ein sehr nützliches Computerprogramm."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-004",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "actualizar",
+   "mark": "ar",
+   "de": "aktualisieren",
+   "hint": "Schreibung: actualicé",
+   "forms": null,
+   "example": {
+    "es": "Tienes que actualizar la aplicación.",
+    "de": "Du musst die App aktualisieren."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-005",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cuenta de usuario",
+   "mark": "la",
+   "de": "das Benutzerkonto",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He creado una cuenta de usuario.",
+    "de": "Ich habe ein Benutzerkonto erstellt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-006",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "iniciar sesión",
+   "mark": null,
+   "de": "sich einloggen",
+   "hint": "Sich ausloggen: cerrar sesión",
+   "forms": null,
+   "example": {
+    "es": "No puedo iniciar sesión.",
+    "de": "Ich kann mich nicht einloggen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-007",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "imprimir",
+   "mark": "ir",
+   "de": "drucken",
+   "hint": "Partizip: impreso oder imprimido",
+   "forms": null,
+   "example": {
+    "es": "¿Me imprimes el billete?",
+    "de": "Druckst du mir die Fahrkarte aus?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-008",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "escanear",
+   "mark": "ar",
+   "de": "scannen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escanea este código, por favor.",
+    "de": "Scann bitte diesen Code."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-009",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "adjuntar",
+   "mark": "ar",
+   "de": "anhängen, an eine E-Mail",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Adjunto la factura.",
+    "de": "Ich füge die Rechnung bei."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-010",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la arroba",
+   "mark": "la",
+   "de": "das At-Zeichen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi correo es ana, arroba, y el dominio.",
+    "de": "Meine Mail ist ana, At-Zeichen und die Domain."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-011",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la carpeta compartida",
+   "mark": "la",
+   "de": "der geteilte Ordner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está en la carpeta compartida.",
+    "de": "Es ist im geteilten Ordner."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-012",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el botón derecho",
+   "mark": "el",
+   "de": "die rechte Maustaste",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Haz clic con el botón derecho.",
+    "de": "Klick mit der rechten Maustaste."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-013",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "phrase",
+   "es": "hacer clic",
+   "mark": null,
+   "de": "klicken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Haz clic en el enlace.",
+    "de": "Klick auf den Link."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-014",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la conexión",
+   "mark": "la",
+   "de": "die Verbindung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La conexión es muy mala aquí.",
+    "de": "Die Verbindung ist hier sehr schlecht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-015",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el wifi",
+   "mark": "el",
+   "de": "das WLAN",
+   "hint": "Auch weiblich: la wifi",
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es la clave del wifi?",
+    "de": "Wie lautet das WLAN-Passwort?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-016",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el virus",
+   "mark": "el",
+   "de": "das Virus",
+   "hint": "Mehrzahl gleich: los virus",
+   "forms": null,
+   "example": {
+    "es": "El ordenador tiene un virus.",
+    "de": "Der Computer hat ein Virus."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-017",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el dispositivo",
+   "mark": "el",
+   "de": "das Gerät",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Funciona en todos los dispositivos.",
+    "de": "Es funktioniert auf allen Geräten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-018",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tableta",
+   "mark": "la",
+   "de": "das Tablet, die Tafel Schokolade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo los libros en la tableta.",
+    "de": "Ich lese Bücher auf dem Tablet."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "informatica-019",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "noun",
+   "es": "el altavoz",
+   "mark": "el",
+   "de": "der Lautsprecher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El altavoz suena fatal.",
+    "de": "Der Lautsprecher klingt furchtbar."
+   },
+   "region": "In Lateinamerika meist: *el parlante*",
+   "checked": false
+  },
+  {
+   "id": "informatica-020",
+   "pack": "informatica",
+   "level": "B1",
+   "type": "verb",
+   "es": "bloquearse",
+   "mark": "arse",
+   "de": "hängen bleiben, abstürzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se me ha bloqueado el ordenador.",
+    "de": "Mein Computer hat sich aufgehängt."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

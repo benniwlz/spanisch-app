@@ -1,0 +1,362 @@
+{
+ "id": "tiempo2",
+ "title": "Zeit genauer sagen",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "B1",
+ "order": 26,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué planes tienes para los próximos meses?",
+  "de": "Erzähl von deinen Plänen und nenn genaue Zeitangaben.",
+  "words": [
+   "dentro de",
+   "a finales de",
+   "el mes que viene"
+  ],
+  "model": "El mes que viene empiezo un curso de cocina. A finales de marzo viene mi prima y vamos a pintar el salón. Dentro de medio año quiero hacer un viaje largo, pero todavía no sé adónde.",
+  "modelDe": "Nächsten Monat fange ich einen Kochkurs an. Ende März kommt meine Cousine, und wir streichen das Wohnzimmer. In einem halben Jahr möchte ich eine lange Reise machen, aber ich weiß noch nicht, wohin."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "tiempo2-001",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "dentro de una hora",
+   "mark": null,
+   "de": "in einer Stunde",
+   "hint": "Ab jetzt gerechnet",
+   "forms": null,
+   "example": {
+    "es": "El tren sale dentro de una hora.",
+    "de": "Der Zug fährt in einer Stunde."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-002",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "el mes que viene",
+   "mark": null,
+   "de": "nächsten Monat",
+   "hint": "Auch: el próximo mes",
+   "forms": null,
+   "example": {
+    "es": "Me mudo el mes que viene.",
+    "de": "Ich ziehe nächsten Monat um."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-003",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "la semana pasada",
+   "mark": null,
+   "de": "letzte Woche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La semana pasada estuve enfermo.",
+    "de": "Letzte Woche war ich krank."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-004",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "hace dos años",
+   "mark": null,
+   "de": "vor zwei Jahren",
+   "hint": "Seit zwei Jahren: desde hace dos años",
+   "forms": null,
+   "example": {
+    "es": "Nos conocimos hace dos años.",
+    "de": "Wir haben uns vor zwei Jahren kennengelernt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-005",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "pasado mañana",
+   "mark": null,
+   "de": "übermorgen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Volvemos pasado mañana.",
+    "de": "Wir kommen übermorgen zurück."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-006",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "anteayer",
+   "mark": null,
+   "de": "vorgestern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegó anteayer por la noche.",
+    "de": "Er kam vorgestern Abend an."
+   },
+   "region": "In Lateinamerika oft: *antier*",
+   "checked": false
+  },
+  {
+   "id": "tiempo2-007",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "anoche",
+   "mark": null,
+   "de": "gestern Abend, gestern Nacht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Anoche dormí muy mal.",
+    "de": "Letzte Nacht habe ich sehr schlecht geschlafen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-008",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a principios de",
+   "mark": null,
+   "de": "Anfang, zu Beginn des Zeitraums",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vuelve a principios de mayo.",
+    "de": "Sie kommt Anfang Mai zurück."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-009",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a mediados de",
+   "mark": null,
+   "de": "Mitte eines Zeitraums",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A mediados de julio cerramos.",
+    "de": "Mitte Juli schließen wir."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-010",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a finales de",
+   "mark": null,
+   "de": "Ende eines Zeitraums",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se casan a finales de año.",
+    "de": "Sie heiraten Ende des Jahres."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-011",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el siglo",
+   "mark": "el",
+   "de": "das Jahrhundert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El castillo es del siglo XII.",
+    "de": "Die Burg ist aus dem zwölften Jahrhundert."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-012",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la década",
+   "mark": "la",
+   "de": "das Jahrzehnt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivió una década en Perú.",
+    "de": "Sie lebte ein Jahrzehnt in Peru."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-013",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la época",
+   "mark": "la",
+   "de": "die Epoche, die Zeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En aquella época no había móviles.",
+    "de": "Damals gab es keine Handys."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-014",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rato",
+   "mark": "el",
+   "de": "die Weile",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Espera un rato.",
+    "de": "Warte eine Weile."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-015",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el futuro",
+   "mark": "el",
+   "de": "die Zukunft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie conoce el futuro.",
+    "de": "Niemand kennt die Zukunft."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-016",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pasado",
+   "mark": "el",
+   "de": "die Vergangenheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No habla nunca de su pasado.",
+    "de": "Er spricht nie über seine Vergangenheit."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-017",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a tiempo",
+   "mark": null,
+   "de": "rechtzeitig, pünktlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El avión llegó a tiempo.",
+    "de": "Das Flugzeug kam pünktlich an."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-018",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de momento",
+   "mark": null,
+   "de": "im Moment, vorerst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De momento vivo con mis padres.",
+    "de": "Vorerst wohne ich bei meinen Eltern."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-019",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "hoy en día",
+   "mark": null,
+   "de": "heutzutage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy en día todos tienen prisa.",
+    "de": "Heutzutage haben es alle eilig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "tiempo2-020",
+   "pack": "tiempo2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "poco a poco",
+   "mark": null,
+   "de": "nach und nach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Poco a poco entiendo más.",
+    "de": "Nach und nach verstehe ich mehr."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

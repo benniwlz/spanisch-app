@@ -287,8 +287,8 @@
    "t": "translate",
    "de": "Ich gebe es dir. (das Buch)",
    "answers": [
-    "te lo doy.",
-    "te lo doy a ti.",
+    "Te lo doy.",
+    "Te lo doy a ti.",
     "Yo te lo doy.",
     "Yo te lo doy a ti."
    ],
@@ -328,7 +328,7 @@
    "t": "translate",
    "de": "Gibst du sie mir? (die Schlüssel, las llaves)",
    "answers": [
-    "¿me las das?",
+    "¿Me las das?",
     "¿Tú me las das?"
    ],
    "why": "*llaves* ist weiblich und Mehrzahl.",
@@ -339,13 +339,13 @@
    "t": "translate",
    "de": "Ich will es euch zeigen. (das Haus, la casa)",
    "answers": [
-    "os la quiero enseñar.",
+    "Os la quiero enseñar.",
     "Yo os la quiero enseñar.",
-    "os la quiero mostrar.",
+    "Os la quiero mostrar.",
     "Yo os la quiero mostrar.",
-    "quiero enseñárosla.",
+    "Quiero enseñárosla.",
     "Yo quiero enseñárosla.",
-    "quiero mostrárosla.",
+    "Quiero mostrárosla.",
     "Yo quiero mostrárosla."
    ],
    "why": "*casa* ist weiblich.",

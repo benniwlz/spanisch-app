@@ -1,0 +1,362 @@
+{
+ "id": "verbos5",
+ "title": "Wichtige Verben 5",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B1",
+ "order": 21,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué cambio importante ha habido en tu vida?",
+  "de": "Erzähl, was sich verändert hat und wie du damit umgegangen bist.",
+  "words": [
+   "convertirse en",
+   "resolver",
+   "depender de"
+  ],
+  "model": "Cuando nació mi hija, todo cambió. Tuve que resolver muchos problemas nuevos y dormía muy poco. Poco a poco la casa se convirtió en un lugar más alegre. Ahora mi tiempo libre depende de ella, pero no me quejo.",
+  "modelDe": "Als meine Tochter geboren wurde, änderte sich alles. Ich musste viele neue Probleme lösen und schlief sehr wenig. Nach und nach wurde das Haus zu einem fröhlicheren Ort. Jetzt hängt meine Freizeit von ihr ab, aber ich beklage mich nicht."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "verbos5-001",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "resolver",
+   "mark": "er",
+   "de": "lösen, klären",
+   "hint": "Unregelmäßig: yo resuelvo. Partizip: resuelto",
+   "forms": null,
+   "example": {
+    "es": "Ya hemos resuelto el problema.",
+    "de": "Wir haben das Problem schon gelöst."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-002",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "depender de",
+   "mark": null,
+   "de": "abhängen von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Depende del tiempo.",
+    "de": "Es hängt vom Wetter ab."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-003",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "convertirse en",
+   "mark": "se",
+   "de": "sich verwandeln in, zu etwas werden",
+   "hint": "Unregelmäßig: me convierto",
+   "forms": null,
+   "example": {
+    "es": "El garaje se convirtió en un taller.",
+    "de": "Die Garage wurde zu einer Werkstatt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-004",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "imaginarse",
+   "mark": "arse",
+   "de": "sich vorstellen",
+   "hint": "Sich jemandem vorstellen: presentarse",
+   "forms": null,
+   "example": {
+    "es": "Imagínate una casa junto al mar.",
+    "de": "Stell dir ein Haus am Meer vor."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-005",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "presentarse",
+   "mark": "arse",
+   "de": "sich vorstellen, mit Namen",
+   "hint": "In Gedanken: imaginarse",
+   "forms": null,
+   "example": {
+    "es": "Me presenté a los nuevos vecinos.",
+    "de": "Ich stellte mich den neuen Nachbarn vor."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-006",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "suponer",
+   "mark": "er",
+   "de": "annehmen, vermuten",
+   "hint": "Unregelmäßig: yo supongo",
+   "forms": null,
+   "example": {
+    "es": "Supongo que ya lo sabes.",
+    "de": "Ich nehme an, du weißt es schon."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-007",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "reconocer",
+   "mark": "er",
+   "de": "wiedererkennen, zugeben",
+   "hint": "Unregelmäßig: yo reconozco",
+   "forms": null,
+   "example": {
+    "es": "No te he reconocido con gafas.",
+    "de": "Ich habe dich mit Brille nicht erkannt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-008",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "admitir",
+   "mark": "ir",
+   "de": "zugeben, zulassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Admitió su error.",
+    "de": "Er gab seinen Fehler zu."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-009",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "negar",
+   "mark": "ar",
+   "de": "leugnen, verneinen",
+   "hint": "Unregelmäßig: yo niego. Sich weigern: negarse a",
+   "forms": null,
+   "example": {
+    "es": "Lo niega todo.",
+    "de": "Er leugnet alles."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-010",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "demostrar",
+   "mark": "ar",
+   "de": "beweisen, zeigen",
+   "hint": "Unregelmäßig: yo demuestro",
+   "forms": null,
+   "example": {
+    "es": "Has demostrado mucha paciencia.",
+    "de": "Du hast viel Geduld bewiesen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-011",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "comprobar",
+   "mark": "ar",
+   "de": "überprüfen, nachsehen",
+   "hint": "Unregelmäßig: yo compruebo",
+   "forms": null,
+   "example": {
+    "es": "Comprueba si está cerrada la puerta.",
+    "de": "Sieh nach, ob die Tür zu ist."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-012",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "fingir",
+   "mark": "ir",
+   "de": "vortäuschen, so tun als ob",
+   "hint": "Schreibung: yo finjo",
+   "forms": null,
+   "example": {
+    "es": "Finge que no me ve.",
+    "de": "Er tut so, als ob er mich nicht sieht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-013",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "crear",
+   "mark": "ar",
+   "de": "schaffen, erstellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han creado una aplicación útil.",
+    "de": "Sie haben eine nützliche App erstellt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-014",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "desarrollar",
+   "mark": "ar",
+   "de": "entwickeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desarrollan juegos para niños.",
+    "de": "Sie entwickeln Spiele für Kinder."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-015",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "participar",
+   "mark": "ar",
+   "de": "teilnehmen",
+   "hint": "Mit en: participar en",
+   "forms": null,
+   "example": {
+    "es": "Participé en un concurso de cocina.",
+    "de": "Ich nahm an einem Kochwettbewerb teil."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-016",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "pertenecer",
+   "mark": "er",
+   "de": "gehören, angehören",
+   "hint": "Mit a. Unregelmäßig: yo pertenezco",
+   "forms": null,
+   "example": {
+    "es": "Esta casa pertenece a mi familia.",
+    "de": "Dieses Haus gehört meiner Familie."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-017",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "ocultar",
+   "mark": "ar",
+   "de": "verbergen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No me ocultes nada.",
+    "de": "Verheimliche mir nichts."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-018",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "descubrir",
+   "mark": "ir",
+   "de": "entdecken",
+   "hint": "Partizip: descubierto",
+   "forms": null,
+   "example": {
+    "es": "Descubrimos una playa preciosa.",
+    "de": "Wir entdeckten einen wunderschönen Strand."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-019",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "escoger",
+   "mark": "er",
+   "de": "auswählen",
+   "hint": "Auch: elegir. Schreibung: yo escojo",
+   "forms": null,
+   "example": {
+    "es": "Escoge el color que quieras.",
+    "de": "Such dir die Farbe aus, die du willst."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos5-020",
+   "pack": "verbos5",
+   "level": "B1",
+   "type": "verb",
+   "es": "soltar",
+   "mark": "ar",
+   "de": "loslassen",
+   "hint": "Unregelmäßig: yo suelto",
+   "forms": null,
+   "example": {
+    "es": "No sueltes la cuerda.",
+    "de": "Lass das Seil nicht los."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

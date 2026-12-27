@@ -48,7 +48,7 @@
   }
  ],
  "error": {
-  "text": "Das Deutsche erzählt fast alles im Präteritum. Für das Wetter im Hintergrund braucht das Spanische das Imperfecto.",
+  "text": "Im Deutschen steht beides im Präteritum: Es regnete, als ich rausging. Für das Wetter im Hintergrund braucht das Spanische das Imperfecto. *Cuando salí, llovió* hieße, dass der Regen erst danach kam.",
   "wrong": "Cuando salí, llovió.",
   "right": "Cuando salí, llov[ía]."
  },
@@ -95,7 +95,7 @@
    ],
    "answer": 0,
    "why": "Das Ankommen ist eine einzelne Handlung.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-02",
@@ -109,7 +109,7 @@
    ],
    "answer": 0,
    "why": "Das Wetter ist der Hintergrund, die Handlung ist *fuimos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-03",
@@ -123,7 +123,7 @@
    ],
    "answer": 0,
    "why": "Das Vergessen war vorher passiert.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-04",
@@ -137,7 +137,7 @@
    ],
    "answer": 0,
    "why": "*todavía no* reicht bis heute, also Perfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-05",
@@ -151,7 +151,7 @@
    ],
    "answer": 0,
    "why": "Eine Gewohnheit von früher steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-06",
@@ -165,7 +165,7 @@
    ],
    "answer": 0,
    "why": "Drei Handlungen folgen aufeinander.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-07",
@@ -176,7 +176,7 @@
     "dormía"
    ],
    "why": "Was gerade lief, steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-08",
@@ -187,7 +187,7 @@
     "compró"
    ],
    "why": "*El lunes pasado* ist abgeschlossen, also Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-09",
@@ -198,7 +198,7 @@
     "había terminado"
    ],
    "why": "Das Konzert war vorher zu Ende gegangen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-10",
@@ -209,7 +209,7 @@
     "era"
    ],
    "why": "Beschreibungen von früher stehen im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-11",
@@ -220,7 +220,7 @@
     "hemos trabajado"
    ],
    "why": "*Esta semana* gehört zur Gegenwart, in Spanien also Perfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-12",
@@ -231,7 +231,7 @@
     "se apagó"
    ],
    "why": "*De repente* leitet eine einzelne Handlung ein.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-13",
@@ -245,7 +245,7 @@
     "nevó"
    ],
    "why": "Das Wetter ist Hintergrund, also Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-14",
@@ -258,7 +258,7 @@
     "estuve"
    ],
    "why": "Zustand im Imperfecto, Rückblick im Pluscuamperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-15",
@@ -272,7 +272,7 @@
     "fue"
    ],
    "why": "Uhrzeit und Umstände stehen im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-16",
@@ -282,13 +282,14 @@
     "De repente alguien abrió la ventana.",
     "Alguien abrió de repente la ventana.",
     "Alguien abrió la ventana de repente.",
-    "De repente abrió alguien la ventana."
+    "De repente abrió alguien la ventana.",
+    "Alguien de repente abrió la ventana."
    ],
    "extra": [
     "abría"
    ],
    "why": "Eine plötzliche Handlung steht im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-17",
@@ -298,13 +299,15 @@
     "Ya habíamos vendido la casa cuando llamaste.",
     "Cuando llamaste ya habíamos vendido la casa.",
     "Habíamos vendido ya la casa cuando llamaste.",
-    "Cuando llamaste habíamos vendido ya la casa."
+    "Cuando llamaste habíamos vendido ya la casa.",
+    "Cuando llamaste habíamos vendido la casa ya.",
+    "Habíamos vendido la casa ya cuando llamaste."
    ],
    "extra": [
     "hemos"
    ],
    "why": "Der Verkauf lag vor dem Anruf.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-18",
@@ -312,10 +315,14 @@
    "de": "Als ich aufstand, war es kalt.",
    "answers": [
     "Cuando me levanté, hacía frío.",
-    "Hacía frío cuando me levanté."
+    "Hacía frío cuando me levanté.",
+    "Cuando yo me levanté, hacía frío.",
+    "Hacía frío cuando yo me levanté.",
+    "Al levantarme, hacía frío.",
+    "Hacía frío al levantarme."
    ],
    "why": "Das Aufstehen ist die Handlung, die Kälte der Hintergrund.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-19",
@@ -331,10 +338,21 @@
     "Llegué ayer a casa a las ocho.",
     "Volví ayer a casa a las ocho.",
     "Yo ayer llegué a casa a las ocho.",
-    "Yo ayer volví a casa a las ocho."
+    "Yo ayer volví a casa a las ocho.",
+    "Ayer yo llegué a casa a las ocho.",
+    "Ayer yo volví a casa a las ocho.",
+    "Yo llegué ayer a casa a las ocho.",
+    "Yo volví ayer a casa a las ocho.",
+    "Ayer llegué a las ocho a casa.",
+    "Ayer volví a las ocho a casa.",
+    "Llegué a casa a las ocho ayer.",
+    "Volví a casa a las ocho ayer.",
+    "Ayer regresé a casa a las ocho.",
+    "Ayer a las ocho regresé a casa.",
+    "Regresé a casa ayer a las ocho."
    ],
    "why": "*Ayer* ist abgeschlossen, also Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-20",
@@ -354,7 +372,7 @@
     "Nosotras vivíamos en el campo antes."
    ],
    "why": "*Antes* beschreibt einen früheren Zustand.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-21",
@@ -366,10 +384,16 @@
     "El tren había salido ya.",
     "Ya había salido el tren.",
     "Ya se había ido el tren.",
-    "Había salido ya el tren."
+    "Había salido ya el tren.",
+    "El tren se había ido ya.",
+    "Se había ido ya el tren.",
+    "El tren ya había partido.",
+    "El tren había partido ya.",
+    "Ya había partido el tren.",
+    "El tren ya se había marchado."
    ],
    "why": "Rückblick heißt Pluscuamperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "b1-04-22",
@@ -399,10 +423,38 @@
     "Mientras comíamos, el teléfono sonó.",
     "Mientras cenábamos, el teléfono sonó.",
     "Mientras estábamos comiendo, el teléfono sonó.",
-    "Mientras estábamos cenando, el teléfono sonó."
+    "Mientras estábamos cenando, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotros comíamos.",
+    "El teléfono sonó mientras nosotros comíamos.",
+    "Mientras nosotros comíamos, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotros cenábamos.",
+    "El teléfono sonó mientras nosotros cenábamos.",
+    "Mientras nosotros cenábamos, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotros estábamos comiendo.",
+    "El teléfono sonó mientras nosotros estábamos comiendo.",
+    "Mientras nosotros estábamos comiendo, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotros estábamos cenando.",
+    "El teléfono sonó mientras nosotros estábamos cenando.",
+    "Mientras nosotros estábamos cenando, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotras comíamos.",
+    "El teléfono sonó mientras nosotras comíamos.",
+    "Mientras nosotras comíamos, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotras cenábamos.",
+    "El teléfono sonó mientras nosotras cenábamos.",
+    "Mientras nosotras cenábamos, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotras estábamos comiendo.",
+    "El teléfono sonó mientras nosotras estábamos comiendo.",
+    "Mientras nosotras estábamos comiendo, el teléfono sonó.",
+    "Sonó el teléfono mientras nosotras estábamos cenando.",
+    "El teléfono sonó mientras nosotras estábamos cenando.",
+    "Mientras nosotras estábamos cenando, el teléfono sonó.",
+    "Mientras almorzábamos, sonó el teléfono.",
+    "Mientras almorzábamos, el teléfono sonó.",
+    "Sonó el teléfono mientras almorzábamos.",
+    "El teléfono sonó mientras almorzábamos."
    ],
    "why": "Was lief, steht im Imperfecto, das Klingeln im Indefinido.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -426,5 +478,5 @@
    "Era tarde y no había nadie en la oficina. De repente sonó la alarma. Yo ya había cerrado la puerta."
   ]
  },
- "checked": false
+ "checked": true
 }

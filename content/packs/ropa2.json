@@ -1,0 +1,362 @@
+{
+ "id": "ropa2",
+ "title": "Mode und Material",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B1",
+ "order": 23,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué ropa te gusta llevar?",
+  "de": "Beschreib deinen Stil und ein Kleidungsstück, das dir wichtig ist.",
+  "words": [
+   "cómodo",
+   "estar de moda",
+   "la lana"
+  ],
+  "model": "No me interesa mucho lo que está de moda. Prefiero ropa cómoda y de buena calidad. Mi prenda favorita es un jersey de lana que me hizo mi abuela. Tiene ya quince años y todavía me queda bien.",
+  "modelDe": "Mich interessiert nicht sehr, was gerade Mode ist. Ich mag lieber bequeme Kleidung von guter Qualität. Mein Lieblingsstück ist ein Wollpullover, den mir meine Oma gemacht hat. Er ist schon fünfzehn Jahre alt und passt mir noch."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "ropa2-001",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la moda",
+   "mark": "la",
+   "de": "die Mode",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No sigo la moda.",
+    "de": "Ich folge der Mode nicht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-002",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar de moda",
+   "mark": null,
+   "de": "in Mode sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este color está de moda.",
+    "de": "Diese Farbe ist in Mode."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-003",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la prenda",
+   "mark": "la",
+   "de": "das Kleidungsstück",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es mi prenda favorita.",
+    "de": "Das ist mein Lieblingsstück."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-004",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la lana",
+   "mark": "la",
+   "de": "die Wolle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El jersey es de lana.",
+    "de": "Der Pullover ist aus Wolle."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-005",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la seda",
+   "mark": "la",
+   "de": "die Seide",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevaba un pañuelo de seda.",
+    "de": "Sie trug ein Seidentuch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-006",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tela",
+   "mark": "la",
+   "de": "der Stoff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta tela es muy suave.",
+    "de": "Dieser Stoff ist sehr weich."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-007",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la calidad",
+   "mark": "la",
+   "de": "die Qualität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es caro, pero de buena calidad.",
+    "de": "Es ist teuer, aber von guter Qualität."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-008",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la marca",
+   "mark": "la",
+   "de": "die Marke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No me importa la marca.",
+    "de": "Die Marke ist mir nicht wichtig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-009",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la manga",
+   "mark": "la",
+   "de": "der Ärmel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Busco una camisa de manga corta.",
+    "de": "Ich suche ein kurzärmeliges Hemd."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-010",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el botón",
+   "mark": "el",
+   "de": "der Knopf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se me ha caído un botón.",
+    "de": "Mir ist ein Knopf abgegangen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-011",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cremallera",
+   "mark": "la",
+   "de": "der Reißverschluss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No puedo subir la cremallera.",
+    "de": "Ich bekomme den Reißverschluss nicht zu."
+   },
+   "region": "In Lateinamerika meist: *el cierre*",
+   "checked": false
+  },
+  {
+   "id": "ropa2-012",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la corbata",
+   "mark": "la",
+   "de": "die Krawatte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Odia llevar corbata.",
+    "de": "Er hasst es, Krawatte zu tragen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-013",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la bufanda",
+   "mark": "la",
+   "de": "der Schal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ponte la bufanda, hace frío.",
+    "de": "Zieh den Schal an, es ist kalt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-014",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el guante",
+   "mark": "el",
+   "de": "der Handschuh",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido un guante.",
+    "de": "Ich habe einen Handschuh verloren."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-015",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el anillo",
+   "mark": "el",
+   "de": "der Ring",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le regaló un anillo.",
+    "de": "Er schenkte ihr einen Ring."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-016",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pendiente",
+   "mark": "el",
+   "de": "der Ohrring",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevas unos pendientes muy bonitos.",
+    "de": "Du trägst sehr hübsche Ohrringe."
+   },
+   "region": "In Lateinamerika: *el arete*, *el aro*",
+   "checked": false
+  },
+  {
+   "id": "ropa2-017",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el collar",
+   "mark": "el",
+   "de": "die Halskette, das Halsband",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El collar era de mi abuela.",
+    "de": "Die Kette gehörte meiner Oma."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-018",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "adj",
+   "es": "elegante",
+   "mark": null,
+   "de": "elegant",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vas muy elegante hoy.",
+    "de": "Du bist heute sehr elegant angezogen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-019",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "adj",
+   "es": "suave",
+   "mark": null,
+   "de": "weich, sanft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene las manos muy suaves.",
+    "de": "Sie hat sehr weiche Hände."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "ropa2-020",
+   "pack": "ropa2",
+   "level": "B1",
+   "type": "adj",
+   "es": "usado",
+   "mark": "o",
+   "de": "gebraucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compro muchas cosas usadas.",
+    "de": "Ich kaufe viele gebrauchte Sachen."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "id": "b2-11",
+ "level": "B2",
+ "n": 11,
+ "title": "Verben des Werdens: ponerse, volverse, hacerse, quedarse",
+ "short": "werden",
+ "rule": [
+  "Für „werden“ hat Spanisch kein einzelnes Verb. Es kommt darauf an, was sich ändert und wie lange.",
+  "*Ponerse* mit Adjektiv: kurz und oft unwillkürlich, Gefühle, Aussehen, Gesundheit. *Me puse rojo*, *se ha puesto enferma*.",
+  "*Volverse*: eine tiefe, dauerhafte Änderung des Wesens, oft negativ. *Se ha vuelto muy desconfiado*.",
+  "*Hacerse*: durch eigenes Zutun oder langsame Entwicklung, bei Beruf, Überzeugung, Alter, Reichtum. *Se hizo médica*, *se hicieron ricos*, *nos hacemos mayores*.",
+  "*Quedarse*: ein Zustand als Folge von etwas, oft ein Verlust. *Se quedó ciego*, *me quedé sin trabajo*, *nos quedamos sorprendidos*.",
+  "*Llegar a ser*: nach langem Weg etwas erreichen. *Llegó a ser presidenta*. *Convertirse en* mit Substantiv: sich verwandeln in. *El pueblo se convirtió en una ciudad*."
+ ],
+ "hero": {
+  "es": "Se [puso] nervioso y se [quedó] sin palabras.",
+  "de": "Er wurde nervös und brachte kein Wort mehr heraus."
+ },
+ "tables": [
+  {
+   "title": "Welches „werden“?",
+   "head": [
+    "Verb",
+    "Änderung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "*ponerse*",
+     "kurz, Gefühl",
+     "*me pongo triste*"
+    ],
+    [
+     "*volverse*",
+     "Wesen, dauerhaft",
+     "*se volvió loco*"
+    ],
+    [
+     "*hacerse*",
+     "eigenes Zutun",
+     "*se hizo famosa*"
+    ],
+    [
+     "*quedarse*",
+     "Folge, Verlust",
+     "*se quedó solo*"
+    ],
+    [
+     "*convertirse en*",
+     "Verwandlung",
+     "*se convirtió en hielo*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Für eine kurze Gefühlsregung nimmst du *ponerse*, nicht *hacerse*.",
+  "wrong": "Cuando la vi, me hice nervioso.",
+  "right": "Cuando la vi, me [puse] nervioso."
+ },
+ "examples": [
+  {
+   "es": "Cada vez que habla en público, se pon[e] roja.",
+   "de": "Jedes Mal, wenn sie öffentlich spricht, wird sie rot."
+  },
+  {
+   "es": "Con los años se [ha vuelto] más tranquilo.",
+   "de": "Mit den Jahren ist er ruhiger geworden."
+  },
+  {
+   "es": "Mi prima quiere [hacerse] vegetariana.",
+   "de": "Meine Cousine will Vegetarierin werden."
+  },
+  {
+   "es": "Nos quedam[os] sin gasolina.",
+   "de": "Uns ging das Benzin aus."
+  },
+  {
+   "es": "El agua se convirt[ió] en hielo.",
+   "de": "Das Wasser wurde zu Eis."
+  },
+  {
+   "es": "Llegó a [ser] una gran actriz.",
+   "de": "Sie wurde eine große Schauspielerin."
+  },
+  {
+   "es": "Se está haciendo tarde.",
+   "de": "Es wird spät."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b2-11-01",
+   "t": "choice",
+   "q": "Cuando le dije la verdad, ___ muy triste.",
+   "de": "Als ich ihm die Wahrheit sagte, wurde er sehr traurig.",
+   "options": [
+    "se puso",
+    "se hizo",
+    "se convirtió"
+   ],
+   "answer": 0,
+   "why": "Ein plötzliches Gefühl steht mit *ponerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-02",
+   "t": "choice",
+   "q": "Tras el accidente, mi tío ___ ciego.",
+   "de": "Nach dem Unfall wurde mein Onkel blind.",
+   "options": [
+    "se quedó",
+    "se puso",
+    "llegó a ser"
+   ],
+   "answer": 0,
+   "why": "Eine bleibende Folge steht mit *quedarse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-03",
+   "t": "choice",
+   "q": "Estudió mucho y ___ abogada.",
+   "de": "Sie lernte viel und wurde Anwältin.",
+   "options": [
+    "se hizo",
+    "se puso",
+    "se quedó"
+   ],
+   "answer": 0,
+   "why": "Ein Beruf durch eigenes Zutun: *hacerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-04",
+   "t": "choice",
+   "q": "Desde que tiene dinero, ___ muy arrogante.",
+   "de": "Seit er Geld hat, ist er sehr arrogant geworden.",
+   "options": [
+    "se ha vuelto",
+    "se ha quedado",
+    "se ha convertido"
+   ],
+   "answer": 0,
+   "why": "Eine Änderung des Wesens steht mit *volverse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-05",
+   "t": "choice",
+   "q": "La oruga ___ en mariposa.",
+   "de": "Die Raupe wurde zum Schmetterling.",
+   "options": [
+    "se convirtió",
+    "se puso",
+    "se hizo"
+   ],
+   "answer": 0,
+   "why": "Eine Verwandlung in etwas: *convertirse en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-06",
+   "t": "choice",
+   "q": "Vámonos ya, se está ___ de noche.",
+   "de": "Lass uns gehen, es wird schon dunkel.",
+   "options": [
+    "haciendo",
+    "poniendo",
+    "quedando"
+   ],
+   "answer": 0,
+   "why": "Bei Tageszeiten steht *hacerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-07",
+   "t": "gap",
+   "q": "Siempre me ___ nervioso antes de un examen. (ponerse)",
+   "de": "Vor einer Prüfung werde ich immer nervös.",
+   "answers": [
+    "pongo"
+   ],
+   "why": "Eine kurze Gefühlsregung: *ponerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-08",
+   "t": "gap",
+   "q": "La fábrica cerró y mi padre se ___ sin trabajo. (quedarse)",
+   "de": "Die Fabrik schloss, und mein Vater wurde arbeitslos.",
+   "answers": [
+    "quedó"
+   ],
+   "why": "Ein Verlust steht mit *quedarse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-09",
+   "t": "gap",
+   "q": "Con esa canción, el grupo se ___ muy famoso en los años ochenta. (hacerse)",
+   "de": "Mit diesem Lied wurde die Band in den Achtzigern sehr berühmt.",
+   "answers": [
+    "hizo"
+   ],
+   "why": "Eine Entwicklung steht mit *hacerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-10",
+   "t": "gap",
+   "q": "Este barrio se ha ___ en una zona muy cara. (convertirse)",
+   "de": "Dieses Viertel ist zu einer sehr teuren Gegend geworden.",
+   "answers": [
+    "convertido"
+   ],
+   "why": "Eine Verwandlung in etwas: *convertirse en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-11",
+   "t": "gap",
+   "q": "¿Te has ___ loco? Eso es peligrosísimo. (volverse)",
+   "de": "Bist du verrückt geworden? Das ist höchst gefährlich.",
+   "answers": [
+    "vuelto"
+   ],
+   "why": "*Volver* hat das Partizip *vuelto*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-12",
+   "t": "gap",
+   "q": "Empezó de camarero y llegó a ___ director del hotel. (ser)",
+   "de": "Er fing als Kellner an und wurde Direktor des Hotels.",
+   "answers": [
+    "ser"
+   ],
+   "why": "„Es bis zu etwas bringen“ heißt *llegar a ser*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-13",
+   "t": "order",
+   "de": "Sie wurde rot, als sie ihn sah.",
+   "answers": [
+    "Se puso roja cuando lo vio.",
+    "Cuando lo vio, se puso roja."
+   ],
+   "extra": [
+    "hizo"
+   ],
+   "why": "Eine kurze Reaktion steht mit *ponerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-14",
+   "t": "order",
+   "de": "Wir werden alle älter.",
+   "answers": [
+    "Todos nos hacemos mayores.",
+    "Nos hacemos todos mayores.",
+    "Nos hacemos mayores todos."
+   ],
+   "extra": [
+    "ponemos"
+   ],
+   "why": "Eine langsame Entwicklung steht mit *hacerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-15",
+   "t": "order",
+   "de": "Meine Oma ist allein zurückgeblieben.",
+   "answers": [
+    "Mi abuela se ha quedado sola.",
+    "Se ha quedado sola mi abuela."
+   ],
+   "extra": [
+    "puesto"
+   ],
+   "why": "Ein Verlust steht mit *quedarse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-16",
+   "t": "order",
+   "de": "Er ist sehr misstrauisch geworden.",
+   "answers": [
+    "Se ha vuelto muy desconfiado."
+   ],
+   "extra": [
+    "quedado"
+   ],
+   "why": "Eine Änderung des Wesens steht mit *volverse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-17",
+   "t": "order",
+   "de": "Der Traum wurde zum Albtraum.",
+   "answers": [
+    "El sueño se convirtió en una pesadilla."
+   ],
+   "extra": [
+    "puso"
+   ],
+   "why": "Eine Verwandlung in etwas: *convertirse en*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-18",
+   "t": "translate",
+   "de": "Ich werde nervös.",
+   "answers": [
+    "Me pongo nervioso.",
+    "Yo me pongo nervioso.",
+    "Me pongo nerviosa.",
+    "Yo me pongo nerviosa.",
+    "Me estoy poniendo nervioso.",
+    "Yo me estoy poniendo nervioso.",
+    "Me estoy poniendo nerviosa.",
+    "Yo me estoy poniendo nerviosa.",
+    "Estoy poniéndome nervioso.",
+    "Estoy poniéndome nerviosa."
+   ],
+   "why": "Eine kurze Gefühlsregung: *ponerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-19",
+   "t": "translate",
+   "de": "Sie wurde Ärztin.",
+   "answers": [
+    "Se hizo médica.",
+    "Ella se hizo médica.",
+    "Se hizo doctora.",
+    "Ella se hizo doctora.",
+    "Se hizo médico.",
+    "Ella se hizo médico.",
+    "Llegó a ser médica.",
+    "Ella llegó a ser médica.",
+    "Llegó a ser doctora.",
+    "Ella llegó a ser doctora.",
+    "Se convirtió en médica.",
+    "Se convirtió en doctora.",
+    "Se ha hecho médica.",
+    "Ella se ha hecho médica.",
+    "Llegó a ser médico."
+   ],
+   "why": "Ein Beruf durch eigenes Zutun: *hacerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-20",
+   "t": "translate",
+   "de": "Er wurde krank.",
+   "answers": [
+    "Se puso enfermo.",
+    "Él se puso enfermo.",
+    "Se puso malo.",
+    "Él se puso malo.",
+    "Cayó enfermo.",
+    "Él cayó enfermo.",
+    "Enfermó.",
+    "Él enfermó.",
+    "Se ha puesto enfermo.",
+    "Él se ha puesto enfermo.",
+    "Se ha puesto malo.",
+    "Él se ha puesto malo.",
+    "Ha enfermado.",
+    "Ha caído enfermo."
+   ],
+   "why": "Die Gesundheit steht mit *ponerse*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-21",
+   "t": "translate",
+   "de": "Wir haben kein Brot mehr. (mit quedarse sin)",
+   "answers": [
+    "Nos hemos quedado sin pan.",
+    "Nosotros nos hemos quedado sin pan.",
+    "Nosotras nos hemos quedado sin pan.",
+    "Nos quedamos sin pan.",
+    "Nosotros nos quedamos sin pan.",
+    "Nosotras nos quedamos sin pan.",
+    "Ya nos hemos quedado sin pan.",
+    "Nos hemos quedado ya sin pan."
+   ],
+   "why": "Ein Verlust steht mit *quedarse sin*.",
+   "checked": true
+  },
+  {
+   "id": "b2-11-22",
+   "t": "translate",
+   "de": "Das Dorf wurde zu einer Stadt.",
+   "answers": [
+    "El pueblo se convirtió en una ciudad.",
+    "El pueblo se transformó en una ciudad.",
+    "El pueblo se convirtió en ciudad.",
+    "El pueblo se transformó en ciudad.",
+    "El pueblo se ha convertido en una ciudad.",
+    "El pueblo llegó a ser una ciudad.",
+    "El pueblo pasó a ser una ciudad.",
+    "El pueblo se ha convertido en ciudad.",
+    "El pueblo se ha transformado en una ciudad."
+   ],
+   "why": "Eine Verwandlung in etwas: *convertirse en*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Está triste desde que oyó la noticia.",
+   "task": "Beginne mit: Cuando oyó la noticia, …",
+   "to": "Cuando oyó la noticia, se puso triste."
+  },
+  {
+   "from": "Ya no tiene amigos.",
+   "task": "Sag es mit quedarse sin.",
+   "to": "Se ha quedado sin amigos."
+  }
+ ],
+ "speak": {
+  "pattern": "De joven … Con los años me he vuelto … Me pongo … cuando …",
+  "de": "Erzähl, wie du dich in den letzten Jahren verändert hast.",
+  "examples": [
+   "De joven quería hacerme periodista. Con los años me he vuelto más paciente. Me pongo contenta cuando puedo dormir hasta tarde.",
+   "De joven salía todas las noches. Con los años me he vuelto más tranquilo. Me pongo nervioso cuando hay mucho ruido.",
+   "De joven tenía el pelo largo. Con los años me he vuelto más práctica. Me pongo triste cuando se acaba el verano."
+  ]
+ },
+ "checked": true
+}

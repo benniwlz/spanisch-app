@@ -1,0 +1,423 @@
+{
+ "id": "b1-13",
+ "level": "B1",
+ "n": 13,
+ "title": "ser und estar mit Bedeutungswechsel",
+ "short": "ser listo, estar listo",
+ "rule": [
+  "Manche Adjektive bedeuten mit *ser* etwas anderes als mit *estar*. *Ser* nennt eine Eigenschaft, *estar* einen Zustand.",
+  "Merke dir die Paare: *ser listo* klug, *estar listo* fertig, bereit. *Ser malo* böse oder schlecht, *estar malo* krank oder verdorben. *Ser rico* reich, *estar rico* lecker. Sprichst du allgemein über ein Essen, geht für lecker auch *ser*: *La tortilla española es muy rica*.",
+  "*Ser aburrido* langweilig sein, *estar aburrido* sich langweilen. *Ser verde* grün sein, *estar verde* unreif sein. *Ser vivo* aufgeweckt sein, *estar vivo* am Leben sein.",
+  "*Ser bueno* heißt gut oder gutherzig. *Estar bueno* sagst du bei Essen: Es schmeckt. Bei Menschen heißt es „gut aussehen, heiß sein“. Sei damit vorsichtig.",
+  "Bei anderen Adjektiven zeigt *estar* einen Eindruck oder eine Veränderung: *Es guapo*, er ist hübsch. *Hoy está muy guapo*, heute sieht er sehr gut aus.",
+  "Für das Befinden stehen *bien* und *mal* mit *estar*, nie mit *ser*: *Estoy bien*."
+ ],
+ "hero": {
+  "es": "Mi hija [es] muy lista, pero nunca [está] lista a tiempo.",
+  "de": "Meine Tochter ist sehr klug, aber nie rechtzeitig fertig."
+ },
+ "tables": [
+  {
+   "title": "Zwei Bedeutungen",
+   "head": [
+    "Adjektiv",
+    "mit ser",
+    "mit estar"
+   ],
+   "rows": [
+    [
+     "*listo*",
+     "klug",
+     "fertig, bereit"
+    ],
+    [
+     "*malo*",
+     "böse, schlecht",
+     "krank, verdorben"
+    ],
+    [
+     "*rico*",
+     "reich",
+     "lecker"
+    ],
+    [
+     "*aburrido*",
+     "langweilig",
+     "gelangweilt"
+    ],
+    [
+     "*verde*",
+     "grün",
+     "unreif"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Wer sich langweilt, ist nicht langweilig.",
+  "wrong": "Hoy no hay nada que hacer. Soy aburrida.",
+  "right": "Hoy no hay nada que hacer. [Estoy] aburrida."
+ },
+ "examples": [
+  {
+   "es": "La sopa [está] muy rica.",
+   "de": "Die Suppe schmeckt sehr gut."
+  },
+  {
+   "es": "Su familia [es] muy rica.",
+   "de": "Ihre Familie ist sehr reich."
+  },
+  {
+   "es": "¿[Estás] listo? Nos vamos.",
+   "de": "Bist du fertig? Wir gehen."
+  },
+  {
+   "es": "Este plátano [está] verde.",
+   "de": "Diese Banane ist noch unreif."
+  },
+  {
+   "es": "La leche [está] mala.",
+   "de": "Die Milch ist schlecht geworden."
+  },
+  {
+   "es": "El lobo del cuento [es] malo.",
+   "de": "Der Wolf im Märchen ist böse."
+  },
+  {
+   "es": "¡Qué guapa [estás] hoy!",
+   "de": "Du siehst heute aber hübsch aus!"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-13-01",
+   "t": "choice",
+   "q": "No veas esa película, ___ muy aburrida.",
+   "de": "Schau dir diesen Film nicht an, er ist sehr langweilig.",
+   "options": [
+    "es",
+    "está",
+    "tiene"
+   ],
+   "answer": 0,
+   "why": "Eine Eigenschaft des Films steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-02",
+   "t": "choice",
+   "q": "Los niños ___ aburridos, quieren salir.",
+   "de": "Die Kinder langweilen sich, sie wollen raus.",
+   "options": [
+    "están",
+    "son",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Ein Zustand steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-03",
+   "t": "choice",
+   "q": "Hoy Pedro no viene, ___ malo.",
+   "de": "Heute kommt Pedro nicht, er ist krank.",
+   "options": [
+    "está",
+    "es",
+    "tiene"
+   ],
+   "answer": 0,
+   "why": "Krank heißt *estar malo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-04",
+   "t": "choice",
+   "q": "¿Ya ___ listos para salir? (vosotros)",
+   "de": "Seid ihr schon fertig zum Losgehen?",
+   "options": [
+    "estáis",
+    "sois",
+    "habéis"
+   ],
+   "answer": 0,
+   "why": "Bereit heißt *estar listo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-05",
+   "t": "choice",
+   "q": "La tortilla ___ muy rica hoy. ¿Me pones un poco más?",
+   "de": "Die Tortilla schmeckt heute sehr gut. Gibst du mir noch etwas?",
+   "options": [
+    "está",
+    "es",
+    "hace"
+   ],
+   "answer": 0,
+   "why": "Lecker heißt *estar rico*, wenn du gerade probierst.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-06",
+   "t": "choice",
+   "q": "Fumar ___ malo para la salud.",
+   "de": "Rauchen ist schlecht für die Gesundheit.",
+   "options": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Eine allgemeine Eigenschaft steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-07",
+   "t": "gap",
+   "q": "Ana resuelve todo muy rápido, ___ muy lista.",
+   "de": "Ana löst alles sehr schnell, sie ist sehr klug.",
+   "answers": [
+    "es"
+   ],
+   "why": "Klug heißt *ser lista*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-08",
+   "t": "gap",
+   "q": "No comas esas peras, ___ verdes todavía. (ser o estar)",
+   "de": "Iss diese Birnen nicht, sie sind noch unreif.",
+   "answers": [
+    "están"
+   ],
+   "why": "Unreif heißt *estar verde*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-09",
+   "t": "gap",
+   "q": "Los ojos de mi abuelo ___ verdes.",
+   "de": "Die Augen meines Opas sind grün.",
+   "answers": [
+    "son"
+   ],
+   "why": "Die Farbe steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-10",
+   "t": "gap",
+   "q": "No tires esa planta, todavía ___ viva. (ser o estar)",
+   "de": "Wirf diese Pflanze nicht weg, sie lebt noch.",
+   "answers": [
+    "está"
+   ],
+   "why": "Am Leben heißt *estar vivo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-11",
+   "t": "gap",
+   "q": "No comas el pescado, creo que ___ malo.",
+   "de": "Iss den Fisch nicht, ich glaube, er ist verdorben.",
+   "answers": [
+    "está"
+   ],
+   "why": "Verdorben heißt *estar malo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-12",
+   "t": "gap",
+   "q": "Los dueños de esta empresa ___ muy ricos, tienen tres casas.",
+   "de": "Die Besitzer dieser Firma sind sehr reich, sie haben drei Häuser.",
+   "answers": [
+    "son"
+   ],
+   "why": "Reich heißt *ser rico*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-13",
+   "t": "order",
+   "de": "Das Essen ist fertig.",
+   "answers": [
+    "La comida está lista.",
+    "Está lista la comida."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Fertig heißt *estar listo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-14",
+   "t": "order",
+   "de": "Unser Lehrer ist ein bisschen langweilig.",
+   "answers": [
+    "Nuestro profesor es un poco aburrido."
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "Eine Eigenschaft steht mit *ser*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-15",
+   "t": "order",
+   "de": "Heute siehst du sehr hübsch aus.",
+   "answers": [
+    "Hoy estás muy guapa.",
+    "Estás muy guapa hoy.",
+    "Estás hoy muy guapa."
+   ],
+   "extra": [
+    "eres"
+   ],
+   "why": "Ein Eindruck von heute steht mit *estar*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-16",
+   "t": "order",
+   "de": "Sein Hund ist noch am Leben.",
+   "answers": [
+    "Su perro todavía está vivo.",
+    "Su perro está vivo todavía.",
+    "Todavía está vivo su perro.",
+    "Su perro está todavía vivo."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Am Leben heißt *estar vivo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-17",
+   "t": "order",
+   "de": "Mein Bruder ist nicht böse.",
+   "answers": [
+    "Mi hermano no es malo."
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "Böse heißt *ser malo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-18",
+   "t": "translate",
+   "de": "Bist du fertig? (zu einer Freundin)",
+   "answers": [
+    "¿Estás lista?",
+    "¿Tú estás lista?",
+    "¿Has terminado?",
+    "¿Tú has terminado?",
+    "¿Ya estás lista?",
+    "¿Ya has terminado?",
+    "¿Estás ya lista?",
+    "¿Estás lista ya?",
+    "¿Estás preparada?",
+    "¿Ya estás preparada?",
+    "¿Has acabado?",
+    "¿Ya has acabado?"
+   ],
+   "why": "Fertig heißt *estar listo*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-19",
+   "t": "translate",
+   "de": "Mir ist langweilig. (eine Frau spricht)",
+   "answers": [
+    "Estoy aburrida.",
+    "Yo estoy aburrida.",
+    "Me aburro.",
+    "Yo me aburro.",
+    "Me estoy aburriendo.",
+    "Yo me estoy aburriendo.",
+    "Estoy aburriéndome."
+   ],
+   "why": "Sich langweilen heißt *estar aburrido*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-20",
+   "t": "translate",
+   "de": "Dieser Wein schmeckt sehr gut.",
+   "answers": [
+    "Este vino está muy rico.",
+    "Este vino está muy bueno.",
+    "Este vino está buenísimo.",
+    "Este vino sabe muy bien.",
+    "Este vino está riquísimo."
+   ],
+   "why": "Schmecken heißt *estar rico* oder *estar bueno*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-21",
+   "t": "translate",
+   "de": "Sie ist sehr klug.",
+   "answers": [
+    "Es muy lista.",
+    "Ella es muy lista.",
+    "Es muy inteligente.",
+    "Ella es muy inteligente."
+   ],
+   "why": "Klug heißt *ser lista*.",
+   "checked": true
+  },
+  {
+   "id": "b1-13-22",
+   "t": "translate",
+   "de": "Die Tomaten sind noch unreif.",
+   "answers": [
+    "Los tomates todavía están verdes.",
+    "Los tomates aún están verdes.",
+    "Los tomates están todavía verdes.",
+    "Los tomates están aún verdes.",
+    "Los tomates están verdes todavía.",
+    "Los tomates están verdes aún.",
+    "Todavía están verdes los tomates.",
+    "Aún están verdes los tomates.",
+    "Los tomates todavía no están maduros.",
+    "Los tomates aún no están maduros.",
+    "Los tomates no están maduros todavía.",
+    "Los tomates no están maduros aún.",
+    "Todavía no están maduros los tomates.",
+    "Los tomates siguen verdes."
+   ],
+   "why": "Unreif heißt *estar verde*.",
+   "checked": true
+  }
+ ],
+ "transform": [
+  {
+   "from": "Marta sabe resolver cualquier problema.",
+   "task": "Beschreib Marta mit *lista*.",
+   "to": "Marta es muy lista."
+  },
+  {
+   "from": "Ya tengo la maleta y el abrigo, podemos irnos.",
+   "task": "Sag mit *listo* oder *lista*, dass du so weit bist.",
+   "to": "Ya estoy listo."
+  }
+ ],
+ "speak": {
+  "pattern": "… es …, pero hoy está … Yo estoy …",
+  "de": "Beschreib jemanden, den du kennst: Wie ist die Person sonst, wie ist sie heute? Und wie geht es dir?",
+  "examples": [
+   "Mi hermano es muy tranquilo, pero hoy está nervioso porque tiene un examen. Yo estoy aburrida en casa.",
+   "Mi jefa es muy alegre, pero hoy está seria. Yo estoy listo para irme.",
+   "Mi hija es muy activa, pero hoy está mala y no quiere jugar. Yo estoy bastante cansado."
+  ]
+ },
+ "checked": true
+}
