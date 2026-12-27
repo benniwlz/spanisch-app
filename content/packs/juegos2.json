@@ -1,0 +1,362 @@
+{
+ "id": "juegos2",
+ "title": "Spielen und Abschalten",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B2",
+ "order": 46,
+ "version": 1,
+ "speak": {
+  "q": "¿Jugar es solo cosa de niños?",
+  "de": "Erzähl, was du spielst oder früher gespielt hast.",
+  "words": [
+   "el juego de mesa",
+   "hacer trampas",
+   "el pasatiempo"
+  ],
+  "model": "Para mí, jugar no tiene edad. Los domingos quedamos cuatro amigos para probar un juego de mesa nuevo. Uno siempre intenta hacer trampas y todos lo sabemos. Es mi pasatiempo favorito porque, durante unas horas, nadie mira el móvil. Gane quien gane, luego cenamos juntos.",
+  "modelDe": "Für mich hat Spielen kein Alter. Sonntags treffen wir uns zu viert, um ein neues Brettspiel auszuprobieren. Einer versucht immer zu schummeln, und wir wissen es alle. Es ist mein liebster Zeitvertreib, weil ein paar Stunden lang niemand aufs Handy schaut. Egal, wer gewinnt, danach essen wir zusammen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "juegos2-001",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el juego de mesa",
+   "mark": "el",
+   "de": "das Brettspiel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compramos un juego de mesa nuevo.",
+    "de": "Wir kauften ein neues Brettspiel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-002",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pasatiempo",
+   "mark": "el",
+   "de": "der Zeitvertreib",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los crucigramas son mi pasatiempo.",
+    "de": "Kreuzworträtsel sind mein Zeitvertreib."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-003",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la baraja",
+   "mark": "la",
+   "de": "das Kartenspiel, die Spielkarten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta un rey en la baraja.",
+    "de": "Im Kartenspiel fehlt ein König."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-004",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el dado",
+   "mark": "el",
+   "de": "der Würfel zum Spielen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tira el dado.",
+    "de": "Würfle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-005",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ficha",
+   "mark": "la",
+   "de": "die Spielfigur, der Chip, die Karteikarte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mueve tu ficha.",
+    "de": "Zieh mit deiner Figur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-006",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ajedrez",
+   "mark": "el",
+   "de": "das Schach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela me enseñó a jugar al ajedrez.",
+    "de": "Meine Oma brachte mir Schach bei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-007",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rompecabezas",
+   "mark": "el",
+   "de": "das Puzzle, das Rätsel",
+   "hint": "Mehrzahl gleich. Puzzle in Spanien meist: el puzle",
+   "forms": null,
+   "example": {
+    "es": "El rompecabezas tiene mil piezas.",
+    "de": "Das Puzzle hat tausend Teile."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-008",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el crucigrama",
+   "mark": "el",
+   "de": "das Kreuzworträtsel",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Hago el crucigrama en el tren.",
+    "de": "Ich löse das Kreuzworträtsel im Zug."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-009",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la adivinanza",
+   "mark": "la",
+   "de": "das Rätsel, das Ratespiel",
+   "hint": "Kurzes Rätsel zum Raten. Puzzle oder Denkaufgabe: el rompecabezas",
+   "forms": null,
+   "example": {
+    "es": "Te digo una adivinanza.",
+    "de": "Ich stelle dir ein Rätsel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-010",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el videojuego",
+   "mark": "el",
+   "de": "das Videospiel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Diseña videojuegos.",
+    "de": "Er entwirft Videospiele."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-011",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el sorteo",
+   "mark": "el",
+   "de": "die Verlosung, die Ziehung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sorteo es en Navidad.",
+    "de": "Die Ziehung ist an Weihnachten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-012",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la lotería",
+   "mark": "la",
+   "de": "die Lotterie, das Lotto",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nunca me ha tocado la lotería.",
+    "de": "Ich habe nie im Lotto gewonnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-013",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la apuesta",
+   "mark": "la",
+   "de": "die Wette",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido la apuesta.",
+    "de": "Ich habe die Wette verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-014",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "apostar",
+   "mark": "ar",
+   "de": "wetten",
+   "hint": "Unregelmäßig: yo apuesto",
+   "forms": null,
+   "example": {
+    "es": "Apuesto a que viene tarde.",
+    "de": "Ich wette, dass er zu spät kommt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-015",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "adivinar",
+   "mark": "ar",
+   "de": "raten, erraten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Adivina quién ha llamado.",
+    "de": "Rate, wer angerufen hat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-016",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "entretenerse",
+   "mark": "erse",
+   "de": "sich die Zeit vertreiben",
+   "hint": "Unregelmäßig wie tener",
+   "forms": null,
+   "example": {
+    "es": "Se entretienen con poco.",
+    "de": "Sie brauchen nicht viel, um sich die Zeit zu vertreiben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-017",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "hacer trampas",
+   "mark": null,
+   "de": "schummeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No vale hacer trampas.",
+    "de": "Schummeln gilt nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-018",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "trasnochar",
+   "mark": "ar",
+   "de": "die Nacht durchmachen, lange aufbleiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya no me gusta trasnochar.",
+    "de": "Ich bleibe nicht mehr gern so lange auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "juegos2-019",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "verb",
+   "es": "hacer punto",
+   "mark": null,
+   "de": "stricken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo hace punto.",
+    "de": "Mein Opa strickt."
+   },
+   "region": "In Lateinamerika meist: *tejer*",
+   "checked": true
+  },
+  {
+   "id": "juegos2-020",
+   "pack": "juegos2",
+   "level": "B2",
+   "type": "adj",
+   "es": "entretenido",
+   "mark": "o",
+   "de": "unterhaltsam, kurzweilig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un juego muy entretenido.",
+    "de": "Das ist ein sehr unterhaltsames Spiel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "b1-h3",
+ "level": "B1",
+ "kind": "hoeren",
+ "title": "Un mensaje en el contestador",
+ "de": "Eine Sprachnachricht mit einer Planänderung.",
+ "lines": [
+  {
+   "es": "Hola, Mario, soy Teresa. Te llamo por lo del sábado, porque ha habido un cambio.",
+   "de": "Hallo, Mario, hier ist Teresa. Ich rufe wegen Samstag an, denn es gibt eine Änderung."
+  },
+  {
+   "es": "Habíamos quedado a las nueve en la estación, pero han cancelado ese tren por la huelga.",
+   "de": "Wir hatten uns für neun am Bahnhof verabredet, aber dieser Zug wurde wegen des Streiks gestrichen."
+  },
+  {
+   "es": "He hablado con Bea y dice que puede llevarnos en coche. Nos recogerá a las diez delante de tu casa.",
+   "de": "Ich habe mit Bea gesprochen, und sie sagt, sie kann uns im Auto mitnehmen. Sie holt uns um zehn vor deinem Haus ab."
+  },
+  {
+   "es": "Trae ropa de abrigo, que en la sierra va a hacer mucho frío. De la comida me encargo yo.",
+   "de": "Bring warme Kleidung mit, denn in den Bergen wird es sehr kalt. Um das Essen kümmere ich mich."
+  },
+  {
+   "es": "Si no puedes, avísame antes de esta noche. ¡Un abrazo!",
+   "de": "Wenn du nicht kannst, sag mir vor heute Abend Bescheid. Liebe Grüße!"
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué no van en tren?",
+   "options": [
+    "Es demasiado caro",
+    "Hay huelga",
+    "Mario llegó tarde"
+   ],
+   "answer": 1,
+   "why": "*Han cancelado ese tren por la huelga.*"
+  },
+  {
+   "q": "¿Dónde se encuentran ahora?",
+   "options": [
+    "En la estación",
+    "En casa de Bea",
+    "Delante de la casa de Mario"
+   ],
+   "answer": 2,
+   "why": "*Nos recogerá a las diez delante de tu casa.* Die Nachricht geht an Mario."
+  },
+  {
+   "q": "¿Qué tiene que llevar Mario?",
+   "options": [
+    "Ropa de abrigo",
+    "La comida",
+    "Los billetes"
+   ],
+   "answer": 0,
+   "why": "*Ropa de abrigo* ist warme Kleidung. Das Essen bringt Teresa mit."
+  }
+ ],
+ "checked": false
+}

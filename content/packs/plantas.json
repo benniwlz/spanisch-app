@@ -13,10 +13,10 @@
    "la semilla",
    "la maceta"
   ],
-  "model": "Tengo un balcón pequeño, pero lleno de macetas. En primavera planto semillas de albahaca y tomates. En agosto hay que regar todos los días. Una vez me fui de vacaciones y se secó casi todo.",
+  "model": "Tengo un balcón pequeño, pero lleno de macetas. En primavera siembro albahaca y tomates. En agosto hay que regar todos los días. Una vez me fui de vacaciones y se secó casi todo.",
   "modelDe": "Ich habe einen kleinen Balkon, aber er ist voller Blumentöpfe. Im Frühling säe ich Basilikum und Tomaten. Im August muss man jeden Tag gießen. Einmal fuhr ich in den Urlaub, und fast alles vertrocknete."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "plantas-001",
@@ -33,7 +33,7 @@
     "de": "Sie schenkte mir eine Zimmerpflanze."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-002",
@@ -50,7 +50,7 @@
     "de": "Im Herbst fallen die Blätter."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-003",
@@ -67,7 +67,7 @@
     "de": "Der Vogel sitzt auf dem Ast."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-004",
@@ -84,7 +84,7 @@
     "de": "Der Baum hat sehr tiefe Wurzeln."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-005",
@@ -97,11 +97,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "Planta las semillas en marzo.",
-    "de": "Pflanz die Samen im März."
+    "es": "Siembra las semillas en marzo.",
+    "de": "Säe die Samen im März aus."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-006",
@@ -118,7 +118,7 @@
     "de": "Die Blumentöpfe stehen auf dem Balkon."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-007",
@@ -135,7 +135,7 @@
     "de": "Ich gieße die Pflanzen abends."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-008",
@@ -152,7 +152,7 @@
     "de": "Wir pflanzten einen Olivenbaum im Garten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-009",
@@ -169,7 +169,7 @@
     "de": "Die Blumen sind vertrocknet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-010",
@@ -183,10 +183,10 @@
    "forms": null,
    "example": {
     "es": "No pises el césped.",
-    "de": "Betritt nicht den Rasen."
+    "de": "Betritt den Rasen nicht."
    },
    "region": "In Lateinamerika meist: *el pasto*, *la grama*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-011",
@@ -203,7 +203,7 @@
     "de": "Mein Opa hat einen Gemüsegarten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-012",
@@ -220,7 +220,7 @@
     "de": "Er kaufte ihr eine rote Rose."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-013",
@@ -237,7 +237,7 @@
     "de": "In Kastilien gibt es Sonnenblumenfelder."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-014",
@@ -254,7 +254,7 @@
     "de": "Dieser Olivenbaum ist hundert Jahre alt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-015",
@@ -271,7 +271,7 @@
     "de": "In der Nähe ist ein Kiefernwald."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-016",
@@ -281,14 +281,14 @@
    "es": "la seta",
    "mark": "la",
    "de": "der Pilz",
-   "hint": "Zum Essen aus dem Laden: el champiñón",
+   "hint": "Der Champignon: el champiñón",
    "forms": null,
    "example": {
     "es": "En octubre buscamos setas.",
     "de": "Im Oktober suchen wir Pilze."
    },
    "region": "In Lateinamerika meist: *el hongo*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-017",
@@ -305,7 +305,7 @@
     "de": "Ein Schmetterling flog durchs Fenster."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-018",
@@ -322,7 +322,7 @@
     "de": "In der Badewanne ist eine Spinne."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-019",
@@ -339,7 +339,7 @@
     "de": "Im Sommer gibt es viele Fliegen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "plantas-020",
@@ -356,7 +356,7 @@
     "de": "In der Küche sind Ameisen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

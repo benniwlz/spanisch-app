@@ -1,0 +1,362 @@
+{
+ "id": "profesiones2",
+ "title": "Berufe und Branchen",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B1",
+ "order": 36,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué querías ser de pequeño?",
+  "de": "Erzähl von deinem Traumberuf früher und heute.",
+  "words": [
+   "el sector",
+   "la enseñanza",
+   "la vocación"
+  ],
+  "model": "De pequeña quería ser bombera, porque me gustaban los camiones grandes. Después me interesó la medicina. Ahora me dedico a la enseñanza. No es un sector fácil, pero creo que es mi vocación.",
+  "modelDe": "Als Kind wollte ich Feuerwehrfrau werden, weil mir die großen Lastwagen gefielen. Später interessierte mich die Medizin. Heute arbeite ich als Lehrerin. Es ist keine leichte Branche, aber ich glaube, es ist meine Berufung."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "profesiones2-001",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el oficio",
+   "mark": "el",
+   "de": "das Handwerk, der Beruf",
+   "hint": "Vor allem Handwerk und Praktisches. Beruf allgemein: la profesión",
+   "forms": null,
+   "example": {
+    "es": "Aprendió el oficio de su padre.",
+    "de": "Er lernte das Handwerk seines Vaters."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-002",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sector",
+   "mark": "el",
+   "de": "die Branche, der Bereich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja en el sector turístico.",
+    "de": "Er arbeitet in der Tourismusbranche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-003",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vocación",
+   "mark": "la",
+   "de": "die Berufung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es médica por vocación.",
+    "de": "Sie ist Ärztin aus Berufung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-004",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el mecánico",
+   "mark": "el",
+   "de": "der Mechaniker",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El mecánico encontró el problema.",
+    "de": "Der Mechaniker fand das Problem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-005",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el electricista",
+   "mark": null,
+   "de": "der Elektriker",
+   "hint": "Die Elektrikerin: la electricista",
+   "forms": null,
+   "example": {
+    "es": "El electricista cambió el enchufe.",
+    "de": "Der Elektriker tauschte die Steckdose aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-006",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el carpintero",
+   "mark": "el",
+   "de": "der Tischler",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El carpintero nos hizo una mesa.",
+    "de": "Der Tischler baute uns einen Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-007",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el albañil",
+   "mark": null,
+   "de": "der Maurer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los albañiles empiezan a las ocho.",
+    "de": "Die Maurer fangen um acht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-008",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el panadero",
+   "mark": "el",
+   "de": "der Bäcker",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El panadero se levanta a las tres.",
+    "de": "Der Bäcker steht um drei auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-009",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el jardinero",
+   "mark": "el",
+   "de": "der Gärtner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El jardinero corta el césped.",
+    "de": "Der Gärtner mäht den Rasen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-010",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el bibliotecario",
+   "mark": "el",
+   "de": "der Bibliothekar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bibliotecario me recomendó este libro.",
+    "de": "Der Bibliothekar empfahl mir dieses Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-011",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el juez",
+   "mark": "el",
+   "de": "der Richter",
+   "hint": "Mehrzahl: jueces. Die Richterin: la jueza",
+   "forms": null,
+   "example": {
+    "es": "El juez no le creyó.",
+    "de": "Der Richter glaubte ihm nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-012",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el científico",
+   "mark": "el",
+   "de": "der Wissenschaftler",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los científicos buscan una solución.",
+    "de": "Die Wissenschaftler suchen eine Lösung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-013",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el traductor",
+   "mark": "el",
+   "de": "der Übersetzer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El traductor habla cinco lenguas.",
+    "de": "Der Übersetzer spricht fünf Sprachen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-014",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el repartidor",
+   "mark": "el",
+   "de": "der Lieferbote",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El repartidor dejó el paquete aquí.",
+    "de": "Der Lieferbote ließ das Paket hier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-015",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el autónomo",
+   "mark": "el",
+   "de": "der Selbstständige",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja como autónomo.",
+    "de": "Er arbeitet als Selbstständiger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-016",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el taller",
+   "mark": "el",
+   "de": "die Werkstatt, der Workshop",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El coche está en el taller.",
+    "de": "Das Auto ist in der Werkstatt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-017",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el almacén",
+   "mark": "el",
+   "de": "das Lager, die Lagerhalle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja en un almacén.",
+    "de": "Er arbeitet in einem Lager."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-018",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el obrero",
+   "mark": "el",
+   "de": "der Arbeiter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los obreros piden mejores sueldos.",
+    "de": "Die Arbeiter fordern bessere Löhne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-019",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la enseñanza",
+   "mark": "la",
+   "de": "das Unterrichten, das Bildungswesen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La enseñanza pública es gratuita.",
+    "de": "Der Unterricht an öffentlichen Schulen ist kostenlos."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones2-020",
+   "pack": "profesiones2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sindicato",
+   "mark": "el",
+   "de": "die Gewerkschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sindicato pide un aumento.",
+    "de": "Die Gewerkschaft fordert eine Lohnerhöhung."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

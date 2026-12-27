@@ -1,0 +1,362 @@
+{
+ "id": "mundo",
+ "title": "Die Welt im Wandel",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 25,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué noticia internacional te ha preocupado últimamente?",
+  "de": "Fass eine Nachricht zusammen und sag, was sie bei dir auslöst.",
+  "words": [
+   "el conflicto",
+   "la población civil",
+   "la ayuda humanitaria"
+  ],
+  "model": "Me preocupan los conflictos que duran años y de los que ya nadie habla. La población civil lo pierde todo: su casa, su trabajo, su escuela. La ayuda humanitaria llega tarde y nunca es suficiente. Ojalá los países ricos se comprometieran más.",
+  "modelDe": "Mir machen die Konflikte Sorgen, die Jahre dauern und über die niemand mehr spricht. Die Zivilbevölkerung verliert alles: das Haus, die Arbeit, die Schule. Die humanitäre Hilfe kommt spät und reicht nie. Wenn sich die reichen Länder doch nur mehr engagieren würden!"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "mundo-001",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el conflicto",
+   "mark": "el",
+   "de": "der Konflikt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El conflicto sigue sin solución.",
+    "de": "Der Konflikt ist weiter ungelöst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-002",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ejército",
+   "mark": "el",
+   "de": "die Armee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ejército ayudó tras la inundación.",
+    "de": "Die Armee half nach der Überschwemmung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-003",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el soldado",
+   "mark": null,
+   "de": "der Soldat",
+   "hint": "Die Soldatin: la soldado",
+   "forms": null,
+   "example": {
+    "es": "El soldado volvió a casa.",
+    "de": "Der Soldat kehrte nach Hause zurück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-004",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el arma",
+   "mark": "el",
+   "de": "die Waffe",
+   "hint": "Weiblich, aber el vor betontem a: las armas",
+   "forms": null,
+   "example": {
+    "es": "Entregaron las armas.",
+    "de": "Sie gaben die Waffen ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-005",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la población civil",
+   "mark": "la",
+   "de": "die Zivilbevölkerung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Protegen a la población civil.",
+    "de": "Sie schützen die Zivilbevölkerung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-006",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ayuda humanitaria",
+   "mark": "la",
+   "de": "die humanitäre Hilfe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ayuda humanitaria no llega.",
+    "de": "Die humanitäre Hilfe kommt nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-007",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hambruna",
+   "mark": "la",
+   "de": "die Hungersnot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La hambruna afecta a miles de personas.",
+    "de": "Die Hungersnot betrifft tausende Menschen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-008",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "los derechos humanos",
+   "mark": "los",
+   "de": "die Menschenrechte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Defienden los derechos humanos.",
+    "de": "Sie verteidigen die Menschenrechte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-009",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dictadura",
+   "mark": "la",
+   "de": "die Diktatur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La dictadura terminó en 1975.",
+    "de": "Die Diktatur endete 1975."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-010",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el golpe de Estado",
+   "mark": "el",
+   "de": "der Staatsstreich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El golpe de Estado fracasó.",
+    "de": "Der Staatsstreich scheiterte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-011",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tregua",
+   "mark": "la",
+   "de": "die Waffenruhe",
+   "hint": "Zeitlich begrenzte Pause. Auch: el alto el fuego",
+   "forms": null,
+   "example": {
+    "es": "La tregua duró dos semanas.",
+    "de": "Die Waffenruhe hielt zwei Wochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-012",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el exilio",
+   "mark": "el",
+   "de": "das Exil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivió veinte años en el exilio.",
+    "de": "Er lebte zwanzig Jahre im Exil."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-013",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el testimonio",
+   "mark": "el",
+   "de": "die Zeugenaussage, das Zeugnis",
+   "hint": "Aussage oder Beleg, nicht das Schulzeugnis: las notas",
+   "forms": null,
+   "example": {
+    "es": "Su testimonio es muy valioso.",
+    "de": "Ihre Aussage ist sehr wertvoll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-014",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la potencia",
+   "mark": "la",
+   "de": "die Macht, die Leistung",
+   "hint": "Staaten und Motoren",
+   "forms": null,
+   "example": {
+    "es": "Es una potencia mundial.",
+    "de": "Es ist eine Weltmacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-015",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "verb",
+   "es": "invadir",
+   "mark": "ir",
+   "de": "einmarschieren in, überfallen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Invadieron el país vecino.",
+    "de": "Sie marschierten im Nachbarland ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-016",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "verb",
+   "es": "defender",
+   "mark": "er",
+   "de": "verteidigen",
+   "hint": "Unregelmäßig: yo defiendo",
+   "forms": null,
+   "example": {
+    "es": "Defendió a su hermana.",
+    "de": "Er verteidigte seine Schwester."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-017",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "verb",
+   "es": "atacar",
+   "mark": "ar",
+   "de": "angreifen",
+   "hint": "Schreibung: ataqué",
+   "forms": null,
+   "example": {
+    "es": "Atacaron la ciudad de noche.",
+    "de": "Sie griffen die Stadt nachts an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-018",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "verb",
+   "es": "comprometerse",
+   "mark": "erse",
+   "de": "sich verpflichten, sich engagieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se comprometió a ayudar.",
+    "de": "Sie verpflichtete sich zu helfen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-019",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "verb",
+   "es": "desplazar",
+   "mark": "ar",
+   "de": "vertreiben, verschieben",
+   "hint": "Schreibung: desplacé",
+   "forms": null,
+   "example": {
+    "es": "La guerra desplazó a millones.",
+    "de": "Der Krieg vertrieb Millionen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mundo-020",
+   "pack": "mundo",
+   "level": "B2",
+   "type": "adj",
+   "es": "humanitario",
+   "mark": "o",
+   "de": "humanitär",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una crisis humanitaria.",
+    "de": "Es ist eine humanitäre Krise."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

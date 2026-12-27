@@ -1,0 +1,362 @@
+{
+ "id": "digital2",
+ "title": "Digitales Leben",
+ "topic": "Technik, Internet, Medien",
+ "level": "B2",
+ "order": 5,
+ "version": 1,
+ "speak": {
+  "q": "¿Te preocupa lo que las empresas saben de ti?",
+  "de": "Sag, wie du mit deinen Daten umgehst und was sich ändern sollte.",
+  "words": [
+   "la privacidad",
+   "el algoritmo",
+   "el consentimiento"
+  ],
+  "model": "Me preocupa bastante mi privacidad. Muchas aplicaciones recogen datos sin que nos demos cuenta. Los algoritmos deciden qué noticias vemos y eso influye en nuestra opinión. Ojalá las empresas pidieran nuestro consentimiento de forma más clara.",
+  "modelDe": "Meine Privatsphäre macht mir ziemliche Sorgen. Viele Apps sammeln Daten, ohne dass wir es merken. Algorithmen entscheiden, welche Nachrichten wir sehen, und das beeinflusst unsere Meinung. Ich wünschte, die Firmen würden uns klarer um unsere Zustimmung bitten."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "digital2-001",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la privacidad",
+   "mark": "la",
+   "de": "die Privatsphäre",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Respetan nuestra privacidad.",
+    "de": "Sie respektieren unsere Privatsphäre."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-002",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el algoritmo",
+   "mark": "el",
+   "de": "der Algorithmus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El algoritmo elige los vídeos.",
+    "de": "Der Algorithmus wählt die Videos aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-003",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la inteligencia artificial",
+   "mark": "la",
+   "de": "die künstliche Intelligenz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La inteligencia artificial avanza rápido.",
+    "de": "Die künstliche Intelligenz entwickelt sich schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-004",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el consentimiento",
+   "mark": "el",
+   "de": "die Einwilligung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesitan tu consentimiento.",
+    "de": "Sie brauchen deine Einwilligung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-005",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la huella digital",
+   "mark": "la",
+   "de": "der Fingerabdruck, die digitale Spur",
+   "hint": "Fingerabdruck auch: la huella dactilar, am Handy meist nur: la huella",
+   "forms": null,
+   "example": {
+    "es": "Desbloqueo el móvil con la huella digital.",
+    "de": "Ich entsperre das Handy mit dem Fingerabdruck."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-006",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la estafa",
+   "mark": "la",
+   "de": "der Betrug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una estafa muy conocida.",
+    "de": "Das ist ein sehr bekannter Betrug."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-007",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bulo",
+   "mark": "el",
+   "de": "die Falschmeldung",
+   "hint": "Vor allem in Spanien",
+   "forms": null,
+   "example": {
+    "es": "No difundas bulos.",
+    "de": "Verbreite keine Falschmeldungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-008",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el seguidor",
+   "mark": "el",
+   "de": "der Follower, der Anhänger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene un millón de seguidores.",
+    "de": "Sie hat eine Million Follower."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-009",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mando a distancia",
+   "mark": "el",
+   "de": "die Fernbedienung",
+   "hint": "Im Alltag meist kurz: el mando",
+   "forms": null,
+   "example": {
+    "es": "¿Has visto el mando a distancia?",
+    "de": "Hast du die Fernbedienung gesehen?"
+   },
+   "region": "In Lateinamerika meist: *el control remoto*",
+   "checked": true
+  },
+  {
+   "id": "digital2-010",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el avance",
+   "mark": "el",
+   "de": "der Fortschritt, der Vorstoß",
+   "hint": "Ein Schritt nach vorn, oft in Technik und Forschung. Beim Lernen: el progreso",
+   "forms": null,
+   "example": {
+    "es": "Es un gran avance técnico.",
+    "de": "Das ist ein großer technischer Fortschritt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-011",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dependencia",
+   "mark": "la",
+   "de": "die Abhängigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La dependencia del móvil preocupa.",
+    "de": "Die Abhängigkeit vom Handy macht Sorgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-012",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ajuste",
+   "mark": "el",
+   "de": "die Einstellung, die Anpassung",
+   "hint": "Am Gerät: los ajustes",
+   "forms": null,
+   "example": {
+    "es": "Cámbialo en los ajustes.",
+    "de": "Ändere es in den Einstellungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-013",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "difundir",
+   "mark": "ir",
+   "de": "verbreiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La noticia se difundió rápidamente.",
+    "de": "Die Nachricht verbreitete sich schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-014",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "bloquear",
+   "mark": "ar",
+   "de": "sperren, blockieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He bloqueado ese número.",
+    "de": "Ich habe diese Nummer gesperrt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-015",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "navegar",
+   "mark": "ar",
+   "de": "surfen, segeln",
+   "hint": "Schreibung: navegué",
+   "forms": null,
+   "example": {
+    "es": "Se pasa horas navegando por internet.",
+    "de": "Er surft stundenlang im Internet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-016",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "almacenar",
+   "mark": "ar",
+   "de": "speichern, lagern",
+   "hint": "Große Mengen, auch Waren. Eine Datei speichern: guardar",
+   "forms": null,
+   "example": {
+    "es": "Almacenan los datos durante años.",
+    "de": "Sie speichern die Daten jahrelang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-017",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "rastrear",
+   "mark": "ar",
+   "de": "verfolgen, aufspüren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pueden rastrear tu ubicación.",
+    "de": "Sie können deinen Standort verfolgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-018",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "verb",
+   "es": "sustraer",
+   "mark": "er",
+   "de": "entwenden",
+   "hint": "Unregelmäßig wie traer: yo sustraigo. Förmlich. Im Alltag: robar",
+   "forms": null,
+   "example": {
+    "es": "Sustrajeron miles de contraseñas.",
+    "de": "Es wurden tausende Passwörter entwendet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-019",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "adj",
+   "es": "adictivo",
+   "mark": "o",
+   "de": "süchtig machend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este juego es muy adictivo.",
+    "de": "Dieses Spiel macht sehr süchtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "digital2-020",
+   "pack": "digital2",
+   "level": "B2",
+   "type": "adj",
+   "es": "inalámbrico",
+   "mark": "o",
+   "de": "kabellos",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Uso un ratón inalámbrico.",
+    "de": "Ich benutze eine kabellose Maus."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

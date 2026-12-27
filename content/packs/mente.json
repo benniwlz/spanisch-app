@@ -1,0 +1,362 @@
+{
+ "id": "mente",
+ "title": "Psyche und Wohlbefinden",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "B2",
+ "order": 10,
+ "version": 1,
+ "speak": {
+  "q": "¿Se habla lo suficiente de la salud mental?",
+  "de": "Sag, was sich im Umgang mit seelischer Gesundheit verändert hat oder ändern sollte.",
+  "words": [
+   "la salud mental",
+   "la terapia",
+   "superar"
+  ],
+  "model": "Antes casi nadie hablaba de salud mental, pero eso está cambiando. Hoy muchas personas cuentan abiertamente que van a terapia. Aun así, las listas de espera son demasiado largas. Nadie debería tener que superar una depresión sin ayuda.",
+  "modelDe": "Früher sprach fast niemand über seelische Gesundheit, aber das ändert sich. Heute erzählen viele offen, dass sie eine Therapie machen. Trotzdem sind die Wartelisten viel zu lang. Niemand sollte eine Depression ohne Hilfe überwinden müssen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "mente-001",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la salud mental",
+   "mark": "la",
+   "de": "die seelische Gesundheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La salud mental es fundamental.",
+    "de": "Die seelische Gesundheit ist enorm wichtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-002",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la terapia",
+   "mark": "la",
+   "de": "die Therapie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La terapia le ayuda mucho.",
+    "de": "Die Therapie hilft ihm sehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-003",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ansiedad",
+   "mark": "la",
+   "de": "die innere Unruhe, die Angstzustände",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los exámenes le dan ansiedad.",
+    "de": "Prüfungen lösen bei ihr starke innere Unruhe aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-004",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la depresión",
+   "mark": "la",
+   "de": "die Depression",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sufrió una depresión hace años.",
+    "de": "Er hatte vor Jahren eine Depression."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-005",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "el insomnio",
+   "mark": "el",
+   "de": "die Schlaflosigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El café empeora el insomnio.",
+    "de": "Kaffee verschlimmert die Schlaflosigkeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-006",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la autoestima",
+   "mark": "la",
+   "de": "das Selbstwertgefühl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene la autoestima muy baja.",
+    "de": "Er hat ein sehr geringes Selbstwertgefühl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-007",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bienestar",
+   "mark": "el",
+   "de": "das Wohlbefinden, der Wohlstand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Caminar aumenta el bienestar.",
+    "de": "Gehen steigert das Wohlbefinden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-008",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "el envejecimiento",
+   "mark": "el",
+   "de": "das Altern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El envejecimiento es natural.",
+    "de": "Das Altern ist natürlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-009",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la adicción",
+   "mark": "la",
+   "de": "die Sucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Superó su adicción al tabaco.",
+    "de": "Er überwand seine Tabaksucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-010",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la recaída",
+   "mark": "la",
+   "de": "der Rückfall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuvo una recaída en marzo.",
+    "de": "Sie hatte im März einen Rückfall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-011",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fuerza de voluntad",
+   "mark": "la",
+   "de": "die Willenskraft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes mucha fuerza de voluntad.",
+    "de": "Du hast viel Willenskraft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-012",
+   "pack": "mente",
+   "level": "B2",
+   "type": "noun",
+   "es": "el psicólogo",
+   "mark": "el",
+   "de": "der Psychologe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El psicólogo la escuchó con calma.",
+    "de": "Der Psychologe hörte ihr ruhig zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-013",
+   "pack": "mente",
+   "level": "B2",
+   "type": "verb",
+   "es": "superar",
+   "mark": "ar",
+   "de": "überwinden, übertreffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha superado una época difícil.",
+    "de": "Sie hat eine schwere Zeit überstanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-014",
+   "pack": "mente",
+   "level": "B2",
+   "type": "verb",
+   "es": "sufrir",
+   "mark": "ir",
+   "de": "leiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sufre mucho por su hija.",
+    "de": "Er leidet sehr wegen seiner Tochter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-015",
+   "pack": "mente",
+   "level": "B2",
+   "type": "verb",
+   "es": "aliviar",
+   "mark": "ar",
+   "de": "lindern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este té alivia el dolor.",
+    "de": "Dieser Tee lindert den Schmerz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-016",
+   "pack": "mente",
+   "level": "B2",
+   "type": "verb",
+   "es": "prevenir",
+   "mark": "ir",
+   "de": "vorbeugen",
+   "hint": "Unregelmäßig wie venir: yo prevengo",
+   "forms": null,
+   "example": {
+    "es": "El deporte previene muchas enfermedades.",
+    "de": "Sport beugt vielen Krankheiten vor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-017",
+   "pack": "mente",
+   "level": "B2",
+   "type": "verb",
+   "es": "meditar",
+   "mark": "ar",
+   "de": "meditieren, nachdenken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Medita diez minutos cada mañana.",
+    "de": "Sie meditiert jeden Morgen zehn Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-018",
+   "pack": "mente",
+   "level": "B2",
+   "type": "adj",
+   "es": "crónico",
+   "mark": "o",
+   "de": "chronisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una enfermedad crónica.",
+    "de": "Das ist eine chronische Krankheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-019",
+   "pack": "mente",
+   "level": "B2",
+   "type": "adj",
+   "es": "saludable",
+   "mark": null,
+   "de": "gesund, der Gesundheit förderlich",
+   "hint": "Von Personen meist sano. Auch: una vida sana",
+   "forms": null,
+   "example": {
+    "es": "Llevan una vida saludable.",
+    "de": "Sie führen ein gesundes Leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "mente-020",
+   "pack": "mente",
+   "level": "B2",
+   "type": "adj",
+   "es": "vulnerable",
+   "mark": null,
+   "de": "verletzlich, schutzbedürftig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Protegen a las personas vulnerables.",
+    "de": "Sie schützen schutzbedürftige Menschen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "frases3",
+ "title": "Redewendungen für Fortgeschrittene",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B2",
+ "order": 21,
+ "version": 1,
+ "speak": {
+  "q": "¿Has tenido alguna vez un día en el que todo te saliera mal?",
+  "de": "Erzähl von so einem Tag und benutze Redewendungen.",
+  "words": [
+   "ser la gota que colma el vaso",
+   "quedarse en blanco",
+   "pasarlo mal"
+  ],
+  "model": "El martes fue un desastre. Perdí el autobús, llegué tarde a una presentación y me quedé en blanco delante de todos. Al volver a casa, me di cuenta de que había olvidado las llaves. Eso fue la gota que colmó el vaso. Lo pasé mal, pero ahora me río.",
+  "modelDe": "Der Dienstag war eine Katastrophe. Ich verpasste den Bus, kam zu spät zu einer Präsentation und hatte vor allen einen Blackout. Als ich nach Hause kam, merkte ich, dass ich die Schlüssel vergessen hatte. Das brachte das Fass zum Überlaufen. Es ging mir schlecht, aber heute lache ich darüber."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "frases3-001",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ser la gota que colma el vaso",
+   "mark": null,
+   "de": "das Fass zum Überlaufen bringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue la gota que colmó el vaso.",
+    "de": "Das brachte das Fass zum Überlaufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-002",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "quedarse en blanco",
+   "mark": null,
+   "de": "einen Blackout haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me quedé en blanco en el examen.",
+    "de": "Ich hatte in der Prüfung einen Blackout."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-003",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "pasarlo mal",
+   "mark": null,
+   "de": "eine schwere Zeit durchmachen, sich elend fühlen",
+   "hint": "Gegenteil: pasarlo bien",
+   "forms": null,
+   "example": {
+    "es": "Lo pasó mal durante meses.",
+    "de": "Ihm ging es monatelang schlecht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-004",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "dar en el clavo",
+   "mark": null,
+   "de": "den Nagel auf den Kopf treffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Has dado en el clavo.",
+    "de": "Du hast den Nagel auf den Kopf getroffen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-005",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ir al grano",
+   "mark": null,
+   "de": "zur Sache kommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tengo tiempo, ve al grano.",
+    "de": "Ich habe keine Zeit, komm zur Sache."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-006",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "no tener pelos en la lengua",
+   "mark": null,
+   "de": "kein Blatt vor den Mund nehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela no tiene pelos en la lengua.",
+    "de": "Meine Oma nimmt kein Blatt vor den Mund."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-007",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ser pan comido",
+   "mark": null,
+   "de": "kinderleicht sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El examen fue pan comido.",
+    "de": "Die Prüfung war kinderleicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-008",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "estar hecho polvo",
+   "mark": null,
+   "de": "fix und fertig sein",
+   "hint": "Weiblich: hecha",
+   "forms": null,
+   "example": {
+    "es": "Hoy estoy hecho polvo.",
+    "de": "Heute bin ich fix und fertig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-009",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ponerse las pilas",
+   "mark": null,
+   "de": "sich ins Zeug legen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes que ponerte las pilas.",
+    "de": "Du musst dich ins Zeug legen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-010",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "hacerse el tonto",
+   "mark": null,
+   "de": "sich dumm stellen",
+   "hint": "Weiblich: hacerse la tonta",
+   "forms": null,
+   "example": {
+    "es": "No te hagas el tonto.",
+    "de": "Stell dich nicht dumm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-011",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "dejar plantado",
+   "mark": null,
+   "de": "versetzen, sitzen lassen",
+   "hint": "Person: me dejó plantado, plantada",
+   "forms": null,
+   "example": {
+    "es": "Me dejó plantada en el cine.",
+    "de": "Er versetzte mich vor dem Kino."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-012",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "tirar la toalla",
+   "mark": null,
+   "de": "das Handtuch werfen, aufgeben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tires la toalla ahora.",
+    "de": "Wirf jetzt nicht das Handtuch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-013",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "hacer la vista gorda",
+   "mark": null,
+   "de": "ein Auge zudrücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El profesor hizo la vista gorda.",
+    "de": "Der Lehrer drückte ein Auge zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-014",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "estar en las nubes",
+   "mark": null,
+   "de": "mit den Gedanken woanders sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy estás en las nubes.",
+    "de": "Du bist heute mit den Gedanken woanders."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-015",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "no pegar ojo",
+   "mark": null,
+   "de": "kein Auge zutun",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No he pegado ojo en toda la noche.",
+    "de": "Ich habe die ganze Nacht kein Auge zugetan."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-016",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ser uña y carne",
+   "mark": null,
+   "de": "unzertrennlich sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las dos son uña y carne.",
+    "de": "Die beiden sind unzertrennlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-017",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "hacer falta",
+   "mark": null,
+   "de": "nötig sein",
+   "hint": "Auch Mehrzahl: hacen falta",
+   "forms": null,
+   "example": {
+    "es": "No hace falta que vengas.",
+    "de": "Du musst nicht kommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-018",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "salirse con la suya",
+   "mark": null,
+   "de": "seinen Willen durchsetzen",
+   "hint": "Passt sich an: me salgo con la mía, te sales con la tuya",
+   "forms": null,
+   "example": {
+    "es": "Siempre se sale con la suya.",
+    "de": "Sie setzt immer ihren Willen durch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-019",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "echar la culpa",
+   "mark": null,
+   "de": "die Schuld geben",
+   "hint": "Mit a und de: echarle a alguien la culpa de algo",
+   "forms": null,
+   "example": {
+    "es": "Siempre me echan la culpa.",
+    "de": "Man gibt immer mir die Schuld."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases3-020",
+   "pack": "frases3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a duras penas",
+   "mark": null,
+   "de": "mit Mühe und Not",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegamos a duras penas.",
+    "de": "Wir kamen mit Mühe und Not an."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

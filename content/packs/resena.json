@@ -1,0 +1,362 @@
+{
+ "id": "resena",
+ "title": "Restaurantkritik",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B2",
+ "order": 33,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo fue tu última cena en un restaurante?",
+  "de": "Beschreib Essen, Bedienung und Atmosphäre wie in einer Bewertung.",
+  "words": [
+   "el comensal",
+   "la atención",
+   "estar para chuparse los dedos"
+  ],
+  "model": "Fuimos a un local pequeño cerca del puerto, con sitio para veinte comensales. La atención fue excelente: nos explicaron cada plato sin prisa. El pulpo estaba para chuparse los dedos. Lo único que no me convenció fue el postre, que llegó tibio.",
+  "modelDe": "Wir gingen in ein kleines Lokal am Hafen mit Platz für zwanzig Gäste. Die Bedienung war ausgezeichnet: Man erklärte uns jedes Gericht in Ruhe. Die Krake war zum Fingerlecken. Nur die Nachspeise überzeugte mich nicht, sie kam lauwarm."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "resena-001",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el comensal",
+   "mark": null,
+   "de": "der Gast am Tisch",
+   "hint": "Weiblich: la comensal",
+   "forms": null,
+   "example": {
+    "es": "Cada comensal paga lo suyo.",
+    "de": "Jeder Gast zahlt seinen Teil."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-002",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "la atención",
+   "mark": "la",
+   "de": "die Aufmerksamkeit, die Bedienung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La atención fue excelente.",
+    "de": "Die Bedienung war ausgezeichnet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-003",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pulpo",
+   "mark": "el",
+   "de": "die Krake",
+   "hint": "Tintenfisch: el calamar, la sepia",
+   "forms": null,
+   "example": {
+    "es": "Pedimos pulpo a la gallega.",
+    "de": "Wir bestellten Krake auf galicische Art."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-004",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mejillón",
+   "mark": "el",
+   "de": "die Miesmuschel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los mejillones están muy frescos.",
+    "de": "Die Miesmuscheln sind sehr frisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-005",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bacalao",
+   "mark": "el",
+   "de": "der Kabeljau, der Stockfisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bacalao lleva tomate.",
+    "de": "Der Kabeljau ist mit Tomate zubereitet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-006",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "la merluza",
+   "mark": "la",
+   "de": "der Seehecht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La merluza es muy suave.",
+    "de": "Der Seehecht schmeckt sehr mild."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-007",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el solomillo",
+   "mark": "el",
+   "de": "das Filetstück, das Lendenstück",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un solomillo poco hecho, por favor.",
+    "de": "Ein Filet, blutig, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-008",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "la guarnición",
+   "mark": "la",
+   "de": "die Beilage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De guarnición hay verduras.",
+    "de": "Als Beilage gibt es Gemüse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-009",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mantel",
+   "mark": "el",
+   "de": "die Tischdecke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He manchado el mantel.",
+    "de": "Ich habe die Tischdecke beschmutzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-010",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "la copa",
+   "mark": "la",
+   "de": "das Weinglas, der Drink, der Pokal",
+   "hint": "Wasserglas: el vaso",
+   "forms": null,
+   "example": {
+    "es": "Una copa de vino tinto, por favor.",
+    "de": "Ein Glas Rotwein, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-011",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "el aperitivo",
+   "mark": "el",
+   "de": "der Aperitif, das Häppchen vor dem Essen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tomamos el aperitivo en la plaza.",
+    "de": "Wir nahmen den Aperitif auf dem Platz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-012",
+   "pack": "resena",
+   "level": "B2",
+   "type": "noun",
+   "es": "la degustación",
+   "mark": "la",
+   "de": "die Verkostung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La degustación incluye cinco quesos.",
+    "de": "Die Verkostung umfasst fünf Käsesorten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-013",
+   "pack": "resena",
+   "level": "B2",
+   "type": "verb",
+   "es": "atender",
+   "mark": "er",
+   "de": "bedienen, sich kümmern um",
+   "hint": "Unregelmäßig: yo atiendo",
+   "forms": null,
+   "example": {
+    "es": "¿Ya le atienden?",
+    "de": "Werden Sie schon bedient?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-014",
+   "pack": "resena",
+   "level": "B2",
+   "type": "verb",
+   "es": "saciar",
+   "mark": "ar",
+   "de": "sättigen, stillen",
+   "hint": "Förmlich. Im Alltag: llenar",
+   "forms": null,
+   "example": {
+    "es": "Este plato sacia mucho.",
+    "de": "Dieses Gericht macht sehr satt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-015",
+   "pack": "resena",
+   "level": "B2",
+   "type": "verb",
+   "es": "emborracharse",
+   "mark": "arse",
+   "de": "sich betrinken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No quiero emborracharme.",
+    "de": "Ich will mich nicht betrinken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-016",
+   "pack": "resena",
+   "level": "B2",
+   "type": "verb",
+   "es": "repetir plato",
+   "mark": null,
+   "de": "nachnehmen, noch einen Teller nehmen",
+   "hint": "Am Tisch meist kurz: repetir. Unregelmäßig wie pedir",
+   "forms": null,
+   "example": {
+    "es": "¿Quieres repetir plato?",
+    "de": "Möchtest du noch einen Teller?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-017",
+   "pack": "resena",
+   "level": "B2",
+   "type": "adj",
+   "es": "tibio",
+   "mark": "o",
+   "de": "lauwarm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sopa está tibia.",
+    "de": "Die Suppe ist lauwarm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-018",
+   "pack": "resena",
+   "level": "B2",
+   "type": "adj",
+   "es": "jugoso",
+   "mark": "o",
+   "de": "saftig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La carne estaba muy jugosa.",
+    "de": "Das Fleisch war sehr saftig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-019",
+   "pack": "resena",
+   "level": "B2",
+   "type": "phrase",
+   "es": "estar para chuparse los dedos",
+   "mark": null,
+   "de": "zum Fingerlecken sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz está para chuparse los dedos.",
+    "de": "Der Reis ist zum Fingerlecken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "resena-020",
+   "pack": "resena",
+   "level": "B2",
+   "type": "phrase",
+   "es": "ponerse las botas",
+   "mark": null,
+   "de": "sich den Bauch vollschlagen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos pusimos las botas en la boda.",
+    "de": "Auf der Hochzeit schlugen wir uns den Bauch voll."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -16,7 +16,7 @@
   "model": "El mes que viene empiezo un curso de cocina. A finales de marzo viene mi prima y vamos a pintar el salón. Dentro de medio año quiero hacer un viaje largo, pero todavía no sé adónde.",
   "modelDe": "Nächsten Monat fange ich einen Kochkurs an. Ende März kommt meine Cousine, und wir streichen das Wohnzimmer. In einem halben Jahr möchte ich eine lange Reise machen, aber ich weiß noch nicht, wohin."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "tiempo2-001",
@@ -33,7 +33,7 @@
     "de": "Der Zug fährt in einer Stunde."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-002",
@@ -50,7 +50,7 @@
     "de": "Ich ziehe nächsten Monat um."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-003",
@@ -67,7 +67,7 @@
     "de": "Letzte Woche war ich krank."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-004",
@@ -84,7 +84,7 @@
     "de": "Wir haben uns vor zwei Jahren kennengelernt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-005",
@@ -101,7 +101,7 @@
     "de": "Wir kommen übermorgen zurück."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-006",
@@ -118,7 +118,7 @@
     "de": "Er kam vorgestern Abend an."
    },
    "region": "In Lateinamerika oft: *antier*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-007",
@@ -135,7 +135,7 @@
     "de": "Letzte Nacht habe ich sehr schlecht geschlafen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-008",
@@ -144,7 +144,7 @@
    "type": "phrase",
    "es": "a principios de",
    "mark": null,
-   "de": "Anfang, zu Beginn des Zeitraums",
+   "de": "Anfang eines Zeitraums",
    "hint": null,
    "forms": null,
    "example": {
@@ -152,7 +152,7 @@
     "de": "Sie kommt Anfang Mai zurück."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-009",
@@ -169,7 +169,7 @@
     "de": "Mitte Juli schließen wir."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-010",
@@ -186,7 +186,7 @@
     "de": "Sie heiraten Ende des Jahres."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-011",
@@ -203,7 +203,7 @@
     "de": "Die Burg ist aus dem zwölften Jahrhundert."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-012",
@@ -220,7 +220,7 @@
     "de": "Sie lebte ein Jahrzehnt in Peru."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-013",
@@ -230,14 +230,14 @@
    "es": "la época",
    "mark": "la",
    "de": "die Epoche, die Zeit",
-   "hint": null,
+   "hint": "Als Zeitabschnitt. Zeit allgemein: el tiempo",
    "forms": null,
    "example": {
     "es": "En aquella época no había móviles.",
     "de": "Damals gab es keine Handys."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-014",
@@ -254,7 +254,7 @@
     "de": "Warte eine Weile."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-015",
@@ -271,7 +271,7 @@
     "de": "Niemand kennt die Zukunft."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-016",
@@ -288,7 +288,7 @@
     "de": "Er spricht nie über seine Vergangenheit."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-017",
@@ -301,11 +301,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "El avión llegó a tiempo.",
-    "de": "Das Flugzeug kam pünktlich an."
+    "es": "Llegamos a tiempo para coger el tren.",
+    "de": "Wir kamen rechtzeitig, um den Zug zu nehmen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-018",
@@ -322,7 +322,7 @@
     "de": "Vorerst wohne ich bei meinen Eltern."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-019",
@@ -339,7 +339,7 @@
     "de": "Heutzutage haben es alle eilig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "tiempo2-020",
@@ -356,7 +356,7 @@
     "de": "Nach und nach verstehe ich mehr."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

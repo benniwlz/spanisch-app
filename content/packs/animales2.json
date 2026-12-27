@@ -1,0 +1,362 @@
+{
+ "id": "animales2",
+ "title": "Tiere draußen",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B1",
+ "order": 43,
+ "version": 1,
+ "speak": {
+  "q": "¿Has tenido alguna vez un encuentro con un animal?",
+  "de": "Erzähl von einem Erlebnis mit einem Tier.",
+  "words": [
+   "el lobo",
+   "el nido",
+   "morder"
+  ],
+  "model": "Una mañana encontramos un nido con tres pájaros pequeños en el balcón. Durante semanas los observamos desde la ventana. No es tan emocionante como ver un lobo, pero al menos no muerden. Un día el nido estaba vacío.",
+  "modelDe": "Eines Morgens fanden wir auf dem Balkon ein Nest mit drei kleinen Vögeln. Wochenlang beobachteten wir sie vom Fenster aus. Das ist nicht so aufregend wie ein Wolf, aber wenigstens beißen sie nicht. Eines Tages war das Nest leer."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "animales2-001",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el lobo",
+   "mark": "el",
+   "de": "der Wolf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En Asturias hay lobos.",
+    "de": "In Asturien gibt es Wölfe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-002",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el zorro",
+   "mark": "el",
+   "de": "der Fuchs",
+   "hint": "Weiblich, la zorra, auch derbes Schimpfwort",
+   "forms": null,
+   "example": {
+    "es": "Un zorro cruzó la carretera.",
+    "de": "Ein Fuchs lief über die Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-003",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el oso",
+   "mark": "el",
+   "de": "der Bär",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El oso duerme en invierno.",
+    "de": "Der Bär schläft im Winter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-004",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el jabalí",
+   "mark": "el",
+   "de": "das Wildschwein",
+   "hint": "Mehrzahl: jabalíes",
+   "forms": null,
+   "example": {
+    "es": "Un jabalí entró en el jardín.",
+    "de": "Ein Wildschwein kam in den Garten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-005",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ciervo",
+   "mark": "el",
+   "de": "der Hirsch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vimos un ciervo entre los árboles.",
+    "de": "Wir sahen einen Hirsch zwischen den Bäumen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-006",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el burro",
+   "mark": "el",
+   "de": "der Esel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El burro no quería andar.",
+    "de": "Der Esel wollte nicht laufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-007",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cabra",
+   "mark": "la",
+   "de": "die Ziege",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este queso es de cabra.",
+    "de": "Dieser Käse ist aus Ziegenmilch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-008",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el gallo",
+   "mark": "el",
+   "de": "der Hahn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gallo canta a las cinco.",
+    "de": "Der Hahn kräht um fünf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-009",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el pato",
+   "mark": "el",
+   "de": "die Ente",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay patos en el lago.",
+    "de": "Auf dem See sind Enten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-010",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la gaviota",
+   "mark": "la",
+   "de": "die Möwe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una gaviota me robó el bocadillo.",
+    "de": "Eine Möwe stahl mir das Brötchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-011",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el águila",
+   "mark": "el",
+   "de": "der Adler",
+   "hint": "Weiblich, aber el vor betontem a: las águilas",
+   "forms": null,
+   "example": {
+    "es": "El águila vuela muy alto.",
+    "de": "Der Adler fliegt sehr hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-012",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el búho",
+   "mark": "el",
+   "de": "die Eule, der Uhu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por la noche se oye un búho.",
+    "de": "Nachts hört man eine Eule."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-013",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la serpiente",
+   "mark": "la",
+   "de": "die Schlange",
+   "hint": "Beim Warten: la cola",
+   "forms": null,
+   "example": {
+    "es": "La serpiente no es peligrosa.",
+    "de": "Die Schlange ist nicht gefährlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-014",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rana",
+   "mark": "la",
+   "de": "der Frosch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En el río hay ranas.",
+    "de": "Im Fluss gibt es Frösche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-015",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tortuga",
+   "mark": "la",
+   "de": "die Schildkröte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tortuga tiene cincuenta años.",
+    "de": "Die Schildkröte ist fünfzig Jahre alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-016",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el delfín",
+   "mark": "el",
+   "de": "der Delfin",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vimos delfines desde el barco.",
+    "de": "Wir sahen vom Schiff aus Delfine."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-017",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el nido",
+   "mark": "el",
+   "de": "das Nest",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un nido en el tejado.",
+    "de": "Auf dem Dach ist ein Nest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-018",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pluma",
+   "mark": "la",
+   "de": "die Feder, der Füller",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Encontré una pluma blanca.",
+    "de": "Ich fand eine weiße Feder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-019",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "verb",
+   "es": "morder",
+   "mark": "er",
+   "de": "beißen",
+   "hint": "Unregelmäßig: muerde",
+   "forms": null,
+   "example": {
+    "es": "Tranquilo, el perro no muerde.",
+    "de": "Keine Sorge, der Hund beißt nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales2-020",
+   "pack": "animales2",
+   "level": "B1",
+   "type": "verb",
+   "es": "volar",
+   "mark": "ar",
+   "de": "fliegen",
+   "hint": "Unregelmäßig: yo vuelo",
+   "forms": null,
+   "example": {
+    "es": "Volamos a Málaga el sábado.",
+    "de": "Wir fliegen am Samstag nach Málaga."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

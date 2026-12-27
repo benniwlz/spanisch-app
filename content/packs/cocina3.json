@@ -1,0 +1,362 @@
+{
+ "id": "cocina3",
+ "title": "Rund ums gute Essen",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B2",
+ "order": 6,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué plato de tu tierra le recomendarías a alguien de fuera?",
+  "de": "Beschreib ein typisches Gericht deiner Gegend und wann man es isst.",
+  "words": [
+   "elaborar",
+   "el paladar",
+   "exquisito"
+  ],
+  "model": "Le recomendaría unas lentejas con salchichas, un plato exquisito de mi región. Se elabora con pocos ingredientes, pero necesita tiempo. Se come sobre todo en invierno. Quizá no guste a todos los paladares, pero a mí me recuerda a mi infancia.",
+  "modelDe": "Ich würde Linsen mit Würstchen empfehlen, ein köstliches Gericht aus meiner Region. Es wird aus wenigen Zutaten zubereitet, braucht aber Zeit. Man isst es vor allem im Winter. Vielleicht trifft es nicht jeden Geschmack, aber mich erinnert es an meine Kindheit."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "cocina3-001",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "elaborar",
+   "mark": "ar",
+   "de": "zubereiten, herstellen, ausarbeiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Elaboran el queso a mano.",
+    "de": "Sie stellen den Käse von Hand her."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-002",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "saborear",
+   "mark": "ar",
+   "de": "genießen, auskosten",
+   "hint": "Bewusst schmecken, auskosten. Allgemein genießen: disfrutar",
+   "forms": null,
+   "example": {
+    "es": "Saborea cada bocado.",
+    "de": "Genieß jeden Bissen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-003",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "masticar",
+   "mark": "ar",
+   "de": "kauen",
+   "hint": "Schreibung: mastiqué",
+   "forms": null,
+   "example": {
+    "es": "Mastica despacio.",
+    "de": "Kau langsam."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-004",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "tragar",
+   "mark": "ar",
+   "de": "schlucken",
+   "hint": "Schreibung: tragué",
+   "forms": null,
+   "example": {
+    "es": "Me cuesta tragar.",
+    "de": "Das Schlucken fällt mir schwer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-005",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "condimentar",
+   "mark": "ar",
+   "de": "würzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Condimenta la carne antes de asarla.",
+    "de": "Würz das Fleisch vor dem Braten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-006",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "hornear",
+   "mark": "ar",
+   "de": "im Ofen backen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Horneamos pan los domingos.",
+    "de": "Sonntags backen wir Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-007",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "escurrir",
+   "mark": "ir",
+   "de": "abtropfen lassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escurre bien la pasta.",
+    "de": "Lass die Nudeln gut abtropfen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-008",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "ayunar",
+   "mark": "ar",
+   "de": "fasten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ayuna un día a la semana.",
+    "de": "Er fastet einen Tag pro Woche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-009",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el paladar",
+   "mark": "el",
+   "de": "der Gaumen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene un paladar muy fino.",
+    "de": "Sie hat einen sehr feinen Gaumen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-010",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bocado",
+   "mark": "el",
+   "de": "der Bissen, der Happen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No he probado bocado hoy.",
+    "de": "Ich habe heute noch keinen Bissen gegessen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-011",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la gastronomía",
+   "mark": "la",
+   "de": "die Kochkunst, die Küche (einer Region)",
+   "hint": "Das Gaststättengewerbe heißt la hostelería",
+   "forms": null,
+   "example": {
+    "es": "La gastronomía vasca es famosa.",
+    "de": "Die baskische Küche ist berühmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-012",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la bodega",
+   "mark": "la",
+   "de": "der Weinkeller, die Kellerei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Visitamos una bodega en La Rioja.",
+    "de": "Wir besuchten eine Kellerei in La Rioja."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-013",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cosecha",
+   "mark": "la",
+   "de": "die Ernte, der Jahrgang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cosecha fue muy buena.",
+    "de": "Die Ernte war sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-014",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el embutido",
+   "mark": "el",
+   "de": "die Wurst, die Wurstware",
+   "hint": "Oft Mehrzahl: los embutidos",
+   "forms": null,
+   "example": {
+    "es": "No come embutidos.",
+    "de": "Sie isst keine Wurst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-015",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la marinada (gelb: la; Beispielsatz: La marinada lleva limón y ajo.)",
+   "mark": "la",
+   "de": "die Marinade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El marinado lleva limón y ajo.",
+    "de": "In der Marinade sind Zitrone und Knoblauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-016",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la merienda",
+   "mark": "la",
+   "de": "die Zwischenmahlzeit am Nachmittag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De merienda comemos pan con chocolate.",
+    "de": "Nachmittags essen wir Brot mit Schokolade."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-017",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "adj",
+   "es": "crujiente",
+   "mark": null,
+   "de": "knusprig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pan está crujiente.",
+    "de": "Das Brot ist knusprig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-018",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "adj",
+   "es": "agridulce",
+   "mark": null,
+   "de": "süßsauer, bittersüß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Prefiero la salsa agridulce.",
+    "de": "Ich mag lieber die süßsaure Soße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-019",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "adj",
+   "es": "exquisito",
+   "mark": "o",
+   "de": "köstlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El postre estaba exquisito.",
+    "de": "Der Nachtisch war köstlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cocina3-020",
+   "pack": "cocina3",
+   "level": "B2",
+   "type": "adj",
+   "es": "empalagoso",
+   "mark": "o",
+   "de": "übermäßig süß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tarta es demasiado empalagosa.",
+    "de": "Die Torte ist viel zu süß."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

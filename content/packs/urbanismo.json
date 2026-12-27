@@ -1,0 +1,362 @@
+{
+ "id": "urbanismo",
+ "title": "Stadt der Zukunft",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B2",
+ "order": 39,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo sería la ciudad perfecta?",
+  "de": "Entwirf deine ideale Stadt.",
+  "words": [
+   "el urbanismo",
+   "accesible",
+   "el vecindario"
+  ],
+  "model": "En la ciudad perfecta todo estaría a quince minutos andando: la escuela, el médico, el mercado. El urbanismo pensaría primero en las personas y no en los coches. Todos los edificios serían accesibles y todo el vecindario se encontraría en el parque. Y habría bancos para sentarse, muchos bancos.",
+  "modelDe": "In der perfekten Stadt wäre alles in fünfzehn Minuten zu Fuß erreichbar: Schule, Arzt, Markt. Die Stadtplanung würde zuerst an die Menschen denken und nicht an die Autos. Alle Gebäude wären barrierefrei, und die ganze Nachbarschaft würde sich im Park treffen. Und es gäbe Bänke zum Sitzen, viele Bänke."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "urbanismo-001",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el urbanismo",
+   "mark": "el",
+   "de": "die Stadtplanung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El urbanismo ha cambiado el barrio.",
+    "de": "Die Stadtplanung hat das Viertel verändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-002",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el vecindario",
+   "mark": "el",
+   "de": "die Nachbarschaft",
+   "hint": "Meint die Nachbarn. Das Viertel: el barrio",
+   "forms": null,
+   "example": {
+    "es": "Todo el vecindario lo sabe.",
+    "de": "Die ganze Nachbarschaft weiß es."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-003",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la infraestructura",
+   "mark": "la",
+   "de": "die Infrastruktur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta infraestructura en el campo.",
+    "de": "Auf dem Land fehlt Infrastruktur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-004",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el transporte público",
+   "mark": "el",
+   "de": "die öffentlichen Verkehrsmittel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Uso el transporte público.",
+    "de": "Ich nutze öffentliche Verkehrsmittel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-005",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el abono transporte",
+   "mark": "el",
+   "de": "die Monatskarte",
+   "hint": "Vor allem in Madrid. Allgemein: el abono mensual",
+   "forms": null,
+   "example": {
+    "es": "El abono transporte cuesta veinte euros.",
+    "de": "Die Monatskarte kostet zwanzig Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-006",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hora punta",
+   "mark": "la",
+   "de": "die Hauptverkehrszeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Evito la hora punta.",
+    "de": "Ich meide die Hauptverkehrszeit."
+   },
+   "region": "In Lateinamerika: *la hora pico*",
+   "checked": true
+  },
+  {
+   "id": "urbanismo-007",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la zona verde",
+   "mark": "la",
+   "de": "die Grünfläche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay pocas zonas verdes.",
+    "de": "Es gibt wenige Grünflächen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-008",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la periferia",
+   "mark": "la",
+   "de": "der Stadtrand",
+   "hint": "Im Alltag: las afueras",
+   "forms": null,
+   "example": {
+    "es": "Viven en la periferia de Madrid.",
+    "de": "Sie leben am Stadtrand von Madrid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-009",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el polígono industrial",
+   "mark": "el",
+   "de": "das Gewerbegebiet",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tienda está en un polígono industrial.",
+    "de": "Der Laden ist in einem Gewerbegebiet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-010",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alcantarillado",
+   "mark": "el",
+   "de": "die Kanalisation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El alcantarillado es del siglo XIX.",
+    "de": "Die Kanalisation ist aus dem neunzehnten Jahrhundert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-011",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la farola",
+   "mark": "la",
+   "de": "die Straßenlaterne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La farola no se enciende.",
+    "de": "Die Straßenlaterne geht nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-012",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bullicio",
+   "mark": "el",
+   "de": "das rege Treiben, der Trubel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta el bullicio del mercado.",
+    "de": "Ich mag den Trubel auf dem Markt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-013",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la muralla",
+   "mark": "la",
+   "de": "die Stadtmauer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La muralla rodea el casco antiguo.",
+    "de": "Die Stadtmauer umgibt die Altstadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-014",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el solar",
+   "mark": "el",
+   "de": "das Baugrundstück",
+   "hint": "Als Adjektiv: Sonnen-",
+   "forms": null,
+   "example": {
+    "es": "En ese solar van a construir pisos.",
+    "de": "Auf dem Grundstück entstehen Wohnungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-015",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "derribar",
+   "mark": "ar",
+   "de": "abreißen, umstoßen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Derribaron el cine viejo.",
+    "de": "Man riss das alte Kino ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-016",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "restaurar",
+   "mark": "ar",
+   "de": "restaurieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Están restaurando la catedral.",
+    "de": "Die Kathedrale wird restauriert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-017",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "transitar",
+   "mark": "ar",
+   "de": "verkehren, sich fortbewegen",
+   "hint": "Förmlich",
+   "forms": null,
+   "example": {
+    "es": "Por aquí transitan miles de coches.",
+    "de": "Hier fahren tausende Autos durch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-018",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "accesible",
+   "mark": null,
+   "de": "barrierefrei, zugänglich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La entrada es accesible.",
+    "de": "Der Eingang ist barrierefrei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-019",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "urbano",
+   "mark": "o",
+   "de": "städtisch, Stadt-",
+   "hint": "Zur Stadt gehörig. Von der Stadtverwaltung: municipal",
+   "forms": null,
+   "example": {
+    "es": "El autobús urbano pasa cada diez minutos.",
+    "de": "Der Stadtbus fährt alle zehn Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "urbanismo-020",
+   "pack": "urbanismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "abandonado",
+   "mark": "o",
+   "de": "verlassen, verwahrlost",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una fábrica abandonada.",
+    "de": "Das ist eine verlassene Fabrik."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

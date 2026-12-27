@@ -1,0 +1,70 @@
+{
+ "id": "a2-h1",
+ "level": "A2",
+ "kind": "hoeren",
+ "title": "En la consulta",
+ "de": "Ein Patient spricht mit der Ärztin.",
+ "lines": [
+  {
+   "es": "Doctora: Buenos días. ¿Qué le pasa?",
+   "de": "Guten Morgen. Was fehlt Ihnen?"
+  },
+  {
+   "es": "Paciente: Me duele mucho la garganta y anoche tuve fiebre.",
+   "de": "Mir tut der Hals sehr weh, und letzte Nacht hatte ich Fieber."
+  },
+  {
+   "es": "Doctora: ¿Desde cuándo se encuentra mal?",
+   "de": "Seit wann fühlen Sie sich schlecht?"
+  },
+  {
+   "es": "Paciente: Desde el domingo. Estuve en la montaña y pasé mucho frío.",
+   "de": "Seit Sonntag. Ich war in den Bergen und habe sehr gefroren."
+  },
+  {
+   "es": "Doctora: A ver... No es grave. Tiene que beber mucha agua y descansar tres días.",
+   "de": "Mal sehen … Es ist nichts Schlimmes. Sie müssen viel Wasser trinken und sich drei Tage ausruhen."
+  },
+  {
+   "es": "Paciente: ¿Puedo ir a trabajar?",
+   "de": "Kann ich zur Arbeit gehen?"
+  },
+  {
+   "es": "Doctora: Mejor no. Si el jueves sigue con fiebre, vuelva a verme.",
+   "de": "Lieber nicht. Wenn Sie am Donnerstag noch Fieber haben, kommen Sie wieder zu mir."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Desde cuándo está enfermo?",
+   "options": [
+    "Desde ayer",
+    "Desde el domingo",
+    "Desde el jueves"
+   ],
+   "answer": 1,
+   "why": "*Desde el domingo.* Am Donnerstag soll er wiederkommen, falls er noch Fieber hat."
+  },
+  {
+   "q": "¿Qué hizo el fin de semana?",
+   "options": [
+    "Fue a la montaña",
+    "Fue a la playa",
+    "Trabajó"
+   ],
+   "answer": 0,
+   "why": "*Estuve en la montaña y pasé mucho frío.*"
+  },
+  {
+   "q": "¿Qué recomienda la doctora?",
+   "options": [
+    "Ir a trabajar",
+    "Hacer deporte",
+    "Beber agua y descansar"
+   ],
+   "answer": 2,
+   "why": "*Tiene que beber mucha agua y descansar tres días.*"
+  }
+ ],
+ "checked": false
+}

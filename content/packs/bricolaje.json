@@ -1,0 +1,362 @@
+{
+ "id": "bricolaje",
+ "title": "Haus und Handwerk",
+ "topic": "Alltag und Zuhause",
+ "level": "B2",
+ "order": 32,
+ "version": 1,
+ "speak": {
+  "q": "¿Reparas las cosas tú mismo o llamas a alguien?",
+  "de": "Erzähl von einer Reparatur oder einem Umbau, der gut oder schlecht ausging.",
+  "words": [
+   "el manitas",
+   "lijar",
+   "la chapuza"
+  ],
+  "model": "No soy ningún manitas, pero me gusta intentarlo. El invierno pasado lijé y barnicé una mesa vieja de mi abuela, y quedó preciosa. En cambio, cuando intenté poner una estantería, fue una chapuza. Tuve que tapar seis agujeros en la pared.",
+  "modelDe": "Ich bin kein Heimwerker, aber ich probiere es gern. Letzten Winter schliff und lackierte ich einen alten Tisch meiner Oma, und er wurde wunderschön. Als ich aber ein Regal anbringen wollte, wurde es Pfusch. Ich musste sechs Löcher in der Wand schließen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "bricolaje-001",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el manitas",
+   "mark": null,
+   "de": "der geschickte Heimwerker",
+   "hint": "Umgangssprachlich. Weiblich: la manitas",
+   "forms": null,
+   "example": {
+    "es": "Mi vecino es un manitas.",
+    "de": "Mein Nachbar ist handwerklich sehr geschickt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-002",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la chapuza",
+   "mark": "la",
+   "de": "der Pfusch, die schlampige Arbeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta reparación es una chapuza.",
+    "de": "Diese Reparatur ist Pfusch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-003",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bricolaje",
+   "mark": "el",
+   "de": "das Heimwerken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bricolaje me relaja.",
+    "de": "Heimwerken entspannt mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-004",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el agujero",
+   "mark": "el",
+   "de": "das Loch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un agujero en la pared.",
+    "de": "In der Wand ist ein Loch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-005",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la grieta",
+   "mark": "la",
+   "de": "der Riss, der Spalt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha salido una grieta en el techo.",
+    "de": "In der Decke ist ein Riss entstanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-006",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la humedad",
+   "mark": "la",
+   "de": "die Feuchtigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay humedad en el sótano.",
+    "de": "Im Keller ist es feucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-007",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el moho",
+   "mark": "el",
+   "de": "der Schimmel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha salido moho en el baño.",
+    "de": "Im Bad hat sich Schimmel gebildet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-008",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ladrillo",
+   "mark": "el",
+   "de": "der Ziegelstein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El muro es de ladrillo.",
+    "de": "Die Mauer ist aus Ziegeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-009",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el azulejo",
+   "mark": "el",
+   "de": "die Fliese",
+   "hint": "An der Wand. Am Boden: la baldosa",
+   "forms": null,
+   "example": {
+    "es": "Los azulejos son azules y blancos.",
+    "de": "Die Fliesen sind blau und weiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-010",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cristal",
+   "mark": "el",
+   "de": "das Glas, die Scheibe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cristal está sucio.",
+    "de": "Die Scheibe ist schmutzig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-011",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cuerda",
+   "mark": "la",
+   "de": "das Seil, die Schnur, die Saite",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ata la caja con una cuerda.",
+    "de": "Bind die Kiste mit einer Schnur zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-012",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pila",
+   "mark": "la",
+   "de": "die Batterie",
+   "hint": "Im Handy oder Auto: la batería",
+   "forms": null,
+   "example": {
+    "es": "Hay que cambiar las pilas.",
+    "de": "Man muss die Batterien wechseln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-013",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cartón",
+   "mark": "el",
+   "de": "die Pappe, der Karton",
+   "hint": "Als Schachtel: la caja (de cartón)",
+   "forms": null,
+   "example": {
+    "es": "Necesito cajas de cartón.",
+    "de": "Ich brauche Pappkartons."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-014",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cinta adhesiva",
+   "mark": "la",
+   "de": "das Klebeband",
+   "hint": "Im Alltag: el celo",
+   "forms": null,
+   "example": {
+    "es": "Pégalo con cinta adhesiva.",
+    "de": "Kleb es mit Klebeband fest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-015",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "lijar",
+   "mark": "ar",
+   "de": "schleifen, schmirgeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lija la madera antes de pintar.",
+    "de": "Schleif das Holz vor dem Streichen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-016",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "atar",
+   "mark": "ar",
+   "de": "binden, festbinden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Átate los zapatos.",
+    "de": "Bind dir die Schuhe zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-017",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "tapar",
+   "mark": "ar",
+   "de": "zudecken, verschließen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tapa la olla.",
+    "de": "Deck den Topf zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-018",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "desmontar",
+   "mark": "ar",
+   "de": "auseinanderbauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desmontamos el armario.",
+    "de": "Wir bauten den Schrank auseinander."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-019",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "montar",
+   "mark": "ar",
+   "de": "aufbauen, reiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Montamos la cama en una hora.",
+    "de": "Wir bauten das Bett in einer Stunde auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bricolaje-020",
+   "pack": "bricolaje",
+   "level": "B2",
+   "type": "verb",
+   "es": "renovar",
+   "mark": "ar",
+   "de": "renovieren, erneuern",
+   "hint": "Unregelmäßig: yo renuevo. Wohnung renovieren meist: reformar",
+   "forms": null,
+   "example": {
+    "es": "Tengo que renovar el pasaporte.",
+    "de": "Ich muss den Pass erneuern."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "a2-l2",
+ "level": "A2",
+ "kind": "lesen",
+ "title": "Un año sin coche",
+ "de": "Ein Mann berichtet von einem Versuch.",
+ "lines": [
+  {
+   "es": "Hace un año vendí el coche. Mis amigos no lo entendieron: «¿Y cómo vas a hacer la compra?»",
+   "de": "Vor einem Jahr verkaufte ich das Auto. Meine Freunde verstanden es nicht: „Und wie willst du einkaufen?“"
+  },
+  {
+   "es": "Al principio fue difícil. Llegaba tarde al trabajo y odiaba esperar el autobús cuando llovía.",
+   "de": "Am Anfang war es schwierig. Ich kam zu spät zur Arbeit und hasste es, bei Regen auf den Bus zu warten."
+  },
+  {
+   "es": "Después compré una bicicleta y empecé a conocer mi barrio. Ahora compro en tiendas pequeñas y hablo con la gente.",
+   "de": "Dann kaufte ich ein Fahrrad und lernte allmählich mein Viertel kennen. Jetzt kaufe ich in kleinen Läden ein und spreche mit den Leuten."
+  },
+  {
+   "es": "He ahorrado más de dos mil euros. Y he adelgazado cinco kilos sin estar a dieta.",
+   "de": "Ich habe mehr als zweitausend Euro gespart. Und ich habe ohne Diät fünf Kilo abgenommen."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué era difícil al principio?",
+   "options": [
+    "Esperar el autobús con lluvia",
+    "Vender el coche",
+    "Montar en bicicleta"
+   ],
+   "answer": 0,
+   "why": "*Odiaba esperar el autobús cuando llovía.*"
+  },
+  {
+   "q": "¿Dónde compra ahora?",
+   "options": [
+    "En un centro comercial",
+    "En internet",
+    "En tiendas pequeñas"
+   ],
+   "answer": 2,
+   "why": "*Ahora compro en tiendas pequeñas.*"
+  },
+  {
+   "q": "¿Qué ha cambiado en su cuerpo?",
+   "options": [
+    "Ha engordado",
+    "Pesa cinco kilos menos",
+    "Está enfermo"
+   ],
+   "answer": 1,
+   "why": "*He adelgazado cinco kilos.* *Adelgazar* heißt abnehmen."
+  }
+ ],
+ "checked": false
+}

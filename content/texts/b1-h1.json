@@ -1,0 +1,70 @@
+{
+ "id": "b1-h1",
+ "level": "B1",
+ "kind": "hoeren",
+ "title": "La entrevista",
+ "de": "Ein Vorstellungsgespräch in einem Hotel.",
+ "lines": [
+  {
+   "es": "Directora: Veo que ha trabajado tres años en recepción. ¿Por qué dejó ese hotel?",
+   "de": "Ich sehe, dass Sie drei Jahre an der Rezeption gearbeitet haben. Warum haben Sie dieses Hotel verlassen?"
+  },
+  {
+   "es": "Óscar: Porque cerraron en invierno y yo buscaba un trabajo para todo el año.",
+   "de": "Weil sie im Winter schlossen und ich eine Arbeit für das ganze Jahr suchte."
+  },
+  {
+   "es": "Directora: Aquí tendría que trabajar dos fines de semana al mes. ¿Es un problema?",
+   "de": "Hier müssten Sie zwei Wochenenden im Monat arbeiten. Ist das ein Problem?"
+  },
+  {
+   "es": "Óscar: No, siempre que lo sepa con antelación.",
+   "de": "Nein, sofern ich es rechtzeitig weiß."
+  },
+  {
+   "es": "Directora: ¿Qué haría si un cliente se quejara del ruido a las tres de la mañana?",
+   "de": "Was würden Sie tun, wenn sich ein Gast um drei Uhr morgens über Lärm beschwert?"
+  },
+  {
+   "es": "Óscar: Primero le pediría disculpas y le ofrecería otra habitación. Después hablaría con los que hacen ruido.",
+   "de": "Zuerst würde ich mich entschuldigen und ihm ein anderes Zimmer anbieten. Danach würde ich mit denen sprechen, die Lärm machen."
+  },
+  {
+   "es": "Directora: Me gusta su respuesta. Le llamaremos antes del viernes.",
+   "de": "Ihre Antwort gefällt mir. Wir rufen Sie vor Freitag an."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué dejó Óscar el otro hotel?",
+   "options": [
+    "Ganaba poco",
+    "No abría todo el año",
+    "No le gustaba el jefe"
+   ],
+   "answer": 1,
+   "why": "*Cerraron en invierno y yo buscaba un trabajo para todo el año.*"
+  },
+  {
+   "q": "¿Qué pide Óscar sobre los fines de semana?",
+   "options": [
+    "No trabajar nunca",
+    "Cobrar más",
+    "Saberlo antes"
+   ],
+   "answer": 2,
+   "why": "*Con antelación* heißt im Voraus."
+  },
+  {
+   "q": "¿Qué haría primero con el cliente?",
+   "options": [
+    "Pedirle disculpas",
+    "Llamar a la policía",
+    "Devolverle el dinero"
+   ],
+   "answer": 0,
+   "why": "*Primero le pediría disculpas.* Mit den Verursachern spricht er danach."
+  }
+ ],
+ "checked": false
+}

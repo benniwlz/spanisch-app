@@ -1,0 +1,362 @@
+{
+ "id": "ciencia",
+ "title": "Forschung und Wissen",
+ "topic": "Technik, Internet, Medien",
+ "level": "B2",
+ "order": 23,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué invento ha cambiado más nuestra vida?",
+  "de": "Nenn eine Erfindung und erkläre, warum sie so wichtig ist.",
+  "words": [
+   "el invento",
+   "el hallazgo",
+   "a gran escala"
+  ],
+  "model": "Para mí, el invento más importante es la lavadora. No parece tan espectacular como un cohete, pero ahorró a las mujeres miles de horas de trabajo. Cuando se empezó a fabricar a gran escala, cambió la sociedad entera. Hay hallazgos pequeños con efectos enormes.",
+  "modelDe": "Für mich ist die wichtigste Erfindung die Waschmaschine. Sie wirkt nicht so spektakulär wie eine Rakete, ersparte Frauen aber tausende Arbeitsstunden. Als man sie in großem Maßstab herstellte, veränderte sie die ganze Gesellschaft. Es gibt kleine Entdeckungen mit riesigen Folgen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "ciencia-001",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ciencia",
+   "mark": "la",
+   "de": "die Wissenschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ciencia necesita tiempo.",
+    "de": "Wissenschaft braucht Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-002",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el invento",
+   "mark": "el",
+   "de": "die Erfindung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El invento funcionó a la primera.",
+    "de": "Die Erfindung funktionierte auf Anhieb."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-003",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el hallazgo",
+   "mark": "el",
+   "de": "der Fund, die Entdeckung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue un hallazgo inesperado.",
+    "de": "Das war ein unerwarteter Fund."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-004",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el descubrimiento",
+   "mark": "el",
+   "de": "die Entdeckung",
+   "hint": "Einzelner Fund, auch Forschungsergebnis: el hallazgo",
+   "forms": null,
+   "example": {
+    "es": "El descubrimiento salvó muchas vidas.",
+    "de": "Die Entdeckung rettete viele Leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-005",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el laboratorio",
+   "mark": "el",
+   "de": "das Labor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pasa el día en el laboratorio.",
+    "de": "Sie verbringt den Tag im Labor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-006",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el experimento",
+   "mark": "el",
+   "de": "das Experiment",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El experimento salió mal.",
+    "de": "Das Experiment ging schief."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-007",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la prueba científica",
+   "mark": "la",
+   "de": "der wissenschaftliche Beweis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hay ninguna prueba científica.",
+    "de": "Es gibt keinen wissenschaftlichen Beweis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-008",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hipótesis",
+   "mark": "la",
+   "de": "die Hypothese",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "Es solo una hipótesis.",
+    "de": "Das ist nur eine Hypothese."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-009",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el dato",
+   "mark": "el",
+   "de": "die Angabe, die Information",
+   "hint": "Mehrzahl: los datos, die Daten",
+   "forms": null,
+   "example": {
+    "es": "Es un dato interesante.",
+    "de": "Das ist eine interessante Information."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-010",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la encuesta",
+   "mark": "la",
+   "de": "die Umfrage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Según la encuesta, los jóvenes duermen poco.",
+    "de": "Laut der Umfrage schlafen junge Leute wenig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-011",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cohete",
+   "mark": "el",
+   "de": "die Rakete",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cohete despegó sin problemas.",
+    "de": "Die Rakete startete ohne Probleme."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-012",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el espacio",
+   "mark": "el",
+   "de": "der Weltraum, der Raum, der Platz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los astronautas pasan meses en el espacio.",
+    "de": "Die Astronauten verbringen Monate im Weltraum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-013",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el planeta",
+   "mark": "el",
+   "de": "der Planet",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "El planeta más grande es Júpiter.",
+    "de": "Der größte Planet ist Jupiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-014",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el universo",
+   "mark": "el",
+   "de": "das Universum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El universo sigue creciendo.",
+    "de": "Das Universum dehnt sich weiter aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-015",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la célula",
+   "mark": "la",
+   "de": "die Zelle",
+   "hint": "Im Gefängnis: la celda",
+   "forms": null,
+   "example": {
+    "es": "Observan una célula enferma.",
+    "de": "Sie beobachten eine kranke Zelle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-016",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "verb",
+   "es": "inventar",
+   "mark": "ar",
+   "de": "erfinden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quién inventó la fregona?",
+    "de": "Wer hat den Wischmopp erfunden?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-017",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "verb",
+   "es": "analizar",
+   "mark": "ar",
+   "de": "analysieren",
+   "hint": "Schreibung: analicé",
+   "forms": null,
+   "example": {
+    "es": "Analizan el agua cada mes.",
+    "de": "Sie analysieren das Wasser jeden Monat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-018",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "verb",
+   "es": "deducir",
+   "mark": "ir",
+   "de": "folgern, schließen",
+   "hint": "Unregelmäßig: yo deduzco",
+   "forms": null,
+   "example": {
+    "es": "De eso deduzco que no viene.",
+    "de": "Daraus schließe ich, dass er nicht kommt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-019",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a gran escala",
+   "mark": null,
+   "de": "in großem Maßstab",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo fabrican a gran escala.",
+    "de": "Sie stellen es in großem Maßstab her."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciencia-020",
+   "pack": "ciencia",
+   "level": "B2",
+   "type": "adj",
+   "es": "innovador",
+   "mark": null,
+   "de": "innovativ",
+   "hint": "Weiblich: innovadora",
+   "forms": null,
+   "example": {
+    "es": "Es una empresa innovadora.",
+    "de": "Das ist eine innovative Firma."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

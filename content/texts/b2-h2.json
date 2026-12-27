@@ -1,0 +1,74 @@
+{
+ "id": "b2-h2",
+ "level": "B2",
+ "kind": "hoeren",
+ "title": "La herencia",
+ "de": "Zwei Geschwister sprechen über das Haus ihrer Mutter.",
+ "lines": [
+  {
+   "es": "Andrés: He hablado con la inmobiliaria. Nos darían ciento ochenta mil euros por la casa de mamá.",
+   "de": "Ich habe mit dem Maklerbüro gesprochen. Wir bekämen hundertachtzigtausend Euro für Mamas Haus."
+  },
+  {
+   "es": "Rosa: ¿Has hablado con ellos sin decirme nada?",
+   "de": "Du hast mit ihnen gesprochen, ohne mir etwas zu sagen?"
+  },
+  {
+   "es": "Andrés: Solo quería saber cuánto vale. No he firmado nada.",
+   "de": "Ich wollte nur wissen, was es wert ist. Ich habe nichts unterschrieben."
+  },
+  {
+   "es": "Rosa: Me habría gustado que me lo consultaras. Para mí no es solo una casa.",
+   "de": "Ich hätte mir gewünscht, dass du mich fragst. Für mich ist es nicht nur ein Haus."
+  },
+  {
+   "es": "Andrés: Ya lo sé, pero vacía se estropea. Cada invierno hay una gotera nueva.",
+   "de": "Das weiß ich, aber leer verfällt es. Jeden Winter gibt es ein neues Leck im Dach."
+  },
+  {
+   "es": "Rosa: ¿Y si la alquiláramos? Con ese dinero podríamos arreglar el tejado.",
+   "de": "Und wenn wir es vermieten? Mit dem Geld könnten wir das Dach reparieren."
+  },
+  {
+   "es": "Andrés: Podría ser, con tal de que no me toque a mí ocuparme de los inquilinos.",
+   "de": "Das ginge, solange ich mich nicht um die Mieter kümmern muss."
+  },
+  {
+   "es": "Rosa: Trato hecho. De eso me encargo yo.",
+   "de": "Abgemacht. Darum kümmere ich mich."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué le molesta a Rosa?",
+   "options": [
+    "El precio de la casa",
+    "Que Andrés no le consultara",
+    "Que haya goteras"
+   ],
+   "answer": 1,
+   "why": "*Me habría gustado que me lo consultaras.*"
+  },
+  {
+   "q": "¿Por qué quiere vender Andrés?",
+   "options": [
+    "Porque la casa vacía se estropea",
+    "Porque necesita dinero",
+    "Porque no le gusta el pueblo"
+   ],
+   "answer": 0,
+   "why": "*Vacía se estropea.* Von eigenen Geldsorgen sagt er nichts."
+  },
+  {
+   "q": "¿Qué acuerdan al final?",
+   "options": [
+    "Venderla",
+    "Dejarla vacía",
+    "Alquilarla, y Rosa se ocupa"
+   ],
+   "answer": 2,
+   "why": "*Trato hecho* heißt abgemacht. Rosa kümmert sich um die Mieter."
+  }
+ ],
+ "checked": false
+}

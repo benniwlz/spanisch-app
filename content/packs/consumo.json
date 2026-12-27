@@ -1,0 +1,362 @@
+{
+ "id": "consumo",
+ "title": "Kaufen und Konsum",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B2",
+ "order": 17,
+ "version": 1,
+ "speak": {
+  "q": "¿Compras más de lo que necesitas?",
+  "de": "Denk über dein eigenes Kaufverhalten nach.",
+  "words": [
+   "por impulso",
+   "el capricho",
+   "de segunda mano"
+  ],
+  "model": "Reconozco que a veces compro por impulso, sobre todo cuando estoy cansada. Después me arrepiento, porque son caprichos que casi no uso. Últimamente compro más cosas de segunda mano. Así gasto menos y los objetos tienen una segunda vida.",
+  "modelDe": "Ich gebe zu, dass ich manchmal spontan kaufe, vor allem wenn ich müde bin. Danach bereue ich es, weil es Spielereien sind, die ich kaum benutze. In letzter Zeit kaufe ich mehr Gebrauchtes. So gebe ich weniger aus, und die Dinge bekommen ein zweites Leben."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "consumo-001",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "phrase",
+   "es": "por impulso",
+   "mark": null,
+   "de": "spontan, aus einem Impuls",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo compré por impulso.",
+    "de": "Ich kaufte es spontan."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-002",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de segunda mano",
+   "mark": null,
+   "de": "gebraucht, aus zweiter Hand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compró un coche de segunda mano.",
+    "de": "Sie kaufte ein gebrauchtes Auto."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-003",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el capricho",
+   "mark": "el",
+   "de": "die Laune, der kleine Luxus",
+   "hint": "Stimmung: el humor",
+   "forms": null,
+   "example": {
+    "es": "Me he dado un capricho.",
+    "de": "Ich habe mir etwas gegönnt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-004",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el consumidor",
+   "mark": "el",
+   "de": "der Verbraucher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ley protege al consumidor.",
+    "de": "Das Gesetz schützt den Verbraucher."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-005",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la garantía",
+   "mark": "la",
+   "de": "die Garantie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene dos años de garantía.",
+    "de": "Es hat zwei Jahre Garantie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-006",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la reclamación",
+   "mark": "la",
+   "de": "die Reklamation, die Beschwerde",
+   "hint": "Offiziell, bei Firma oder Amt. Allgemein: la queja",
+   "forms": null,
+   "example": {
+    "es": "Puse una reclamación.",
+    "de": "Ich reichte eine Beschwerde ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-007",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la devolución",
+   "mark": "la",
+   "de": "die Rückgabe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No aceptan devoluciones.",
+    "de": "Sie nehmen nichts zurück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-008",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ganga",
+   "mark": "la",
+   "de": "das Schnäppchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este abrigo fue una ganga.",
+    "de": "Dieser Mantel war ein Schnäppchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-009",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la mercancía",
+   "mark": "la",
+   "de": "die Ware",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La mercancía llega por barco.",
+    "de": "Die Ware kommt mit dem Schiff."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-010",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el derroche",
+   "mark": "el",
+   "de": "die Geldverschwendung",
+   "hint": "Auch bei Wasser oder Energie. Ungenutzt lassen, wegwerfen: el desperdicio",
+   "forms": null,
+   "example": {
+    "es": "La fiesta fue un derroche.",
+    "de": "Das Fest war reine Geldverschwendung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-011",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el poder adquisitivo",
+   "mark": "el",
+   "de": "die Kaufkraft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El poder adquisitivo ha bajado.",
+    "de": "Die Kaufkraft ist gesunken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-012",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la acción",
+   "mark": "la",
+   "de": "die Aktie, die Handlung",
+   "hint": "Aktien werden an der Börse gehandelt: la Bolsa",
+   "forms": null,
+   "example": {
+    "es": "Compró acciones de una empresa eléctrica.",
+    "de": "Er kaufte Aktien eines Stromkonzerns."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-013",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la inversión",
+   "mark": "la",
+   "de": "die Investition",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una buena inversión.",
+    "de": "Das ist eine gute Investition."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-014",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "verb",
+   "es": "regatear",
+   "mark": "ar",
+   "de": "feilschen, handeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí se puede regatear.",
+    "de": "Hier kann man handeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-015",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "verb",
+   "es": "endeudarse",
+   "mark": "arse",
+   "de": "sich verschulden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se endeudaron para comprar la casa.",
+    "de": "Sie verschuldeten sich für das Haus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-016",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "verb",
+   "es": "estafar",
+   "mark": "ar",
+   "de": "betrügen (um Geld)",
+   "hint": "Allgemein täuschen: engañar",
+   "forms": null,
+   "example": {
+    "es": "Lo estafaron por internet.",
+    "de": "Er wurde im Internet betrogen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-017",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "verb",
+   "es": "abastecer",
+   "mark": "er",
+   "de": "versorgen, beliefern",
+   "hint": "Unregelmäßig: yo abastezco",
+   "forms": null,
+   "example": {
+    "es": "El mercado abastece a la ciudad.",
+    "de": "Der Markt versorgt die Stadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-018",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "adj",
+   "es": "tacaño",
+   "mark": "o",
+   "de": "geizig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No seas tacaño.",
+    "de": "Sei nicht geizig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-019",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "adj",
+   "es": "asequible",
+   "mark": null,
+   "de": "erschwinglich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Busco algo más asequible.",
+    "de": "Ich suche etwas Erschwinglicheres."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "consumo-020",
+   "pack": "consumo",
+   "level": "B2",
+   "type": "adj",
+   "es": "superfluo",
+   "mark": "o",
+   "de": "überflüssig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Evito los gastos superfluos.",
+    "de": "Ich vermeide überflüssige Ausgaben."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

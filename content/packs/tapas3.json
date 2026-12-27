@@ -1,0 +1,362 @@
+{
+ "id": "tapas3",
+ "title": "Essen und Kultur",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B2",
+ "order": 42,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué papel tiene la comida en tu vida social?",
+  "de": "Erzähl, wie bei euch gegessen und gefeiert wird.",
+  "words": [
+   "el banquete",
+   "el chiste",
+   "abundante"
+  ],
+  "model": "En mi familia todo se celebra comiendo. No hacen falta grandes banquetes: basta una mesa larga y comida abundante. Mi tío siempre cuenta los mismos chistes y mi madre se queja de que nadie repite. Lo que comemos importa menos que el hecho de estar juntos.",
+  "modelDe": "In meiner Familie wird alles mit Essen gefeiert. Es braucht keine großen Festessen: Ein langer Tisch und reichlich Essen genügen. Mein Onkel erzählt immer dieselben Witze, und meine Mutter beschwert sich, dass niemand nachnimmt. Was wir essen, ist weniger wichtig als das Zusammensein."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "tapas3-001",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el banquete",
+   "mark": "el",
+   "de": "das Festessen, das Bankett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El banquete terminó de madrugada.",
+    "de": "Das Festessen endete in den frühen Morgenstunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-002",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el chiste",
+   "mark": "el",
+   "de": "der Witz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No entendí el chiste.",
+    "de": "Ich habe den Witz nicht verstanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-003",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el brindis",
+   "mark": "el",
+   "de": "der Trinkspruch",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "Hizo un brindis por los novios.",
+    "de": "Er brachte einen Trinkspruch auf das Brautpaar aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-004",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el anfitrión",
+   "mark": "el",
+   "de": "der Gastgeber",
+   "hint": "Die Gastgeberin: la anfitriona",
+   "forms": null,
+   "example": {
+    "es": "El anfitrión abrió otra botella.",
+    "de": "Der Gastgeber öffnete noch eine Flasche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-005",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la barra",
+   "mark": "la",
+   "de": "die Theke, die Stange",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Comemos algo en la barra.",
+    "de": "Wir essen etwas an der Theke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-006",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pincho",
+   "mark": "el",
+   "de": "der kleine Happen, der Spieß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este pincho lleva anchoa.",
+    "de": "Auf diesem Happen ist Sardelle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-007",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la anchoa",
+   "mark": "la",
+   "de": "die Sardelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No me gustan las anchoas.",
+    "de": "Ich mag keine Sardellen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-008",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la croqueta",
+   "mark": "la",
+   "de": "die Krokette",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las croquetas son de jamón.",
+    "de": "Die Kroketten sind mit Schinken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-009",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el chorizo",
+   "mark": "el",
+   "de": "die Paprikawurst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El chorizo pica un poco.",
+    "de": "Die Paprikawurst ist etwas scharf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-010",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la aceitera",
+   "mark": "la",
+   "de": "das Ölkännchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La aceitera está vacía.",
+    "de": "Das Ölkännchen ist leer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-011",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pimentón",
+   "mark": "el",
+   "de": "das Paprikapulver",
+   "hint": "Das Gemüse: el pimiento",
+   "forms": null,
+   "example": {
+    "es": "Echa una pizca de pimentón.",
+    "de": "Gib eine Prise Paprikapulver dazu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-012",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el azafrán",
+   "mark": "el",
+   "de": "der Safran",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz lleva azafrán.",
+    "de": "In den Reis kommt Safran."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-013",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el caldo",
+   "mark": "el",
+   "de": "die Brühe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un caldo caliente me sienta bien.",
+    "de": "Eine heiße Brühe tut mir gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-014",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el hojaldre",
+   "mark": "el",
+   "de": "der Blätterteig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tarta es de hojaldre.",
+    "de": "Der Kuchen ist aus Blätterteig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-015",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la resaca",
+   "mark": "la",
+   "de": "der Kater nach dem Trinken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una resaca terrible.",
+    "de": "Ich habe einen schrecklichen Kater."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-016",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "verb",
+   "es": "apetecer",
+   "mark": "er",
+   "de": "Lust haben auf",
+   "hint": "Wie gustar: me apetece",
+   "forms": null,
+   "example": {
+    "es": "¿Te apetece un café?",
+    "de": "Hast du Lust auf einen Kaffee?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-017",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "verb",
+   "es": "sentar bien",
+   "mark": null,
+   "de": "guttun, gut stehen",
+   "hint": "Unregelmäßig: me sienta bien. Kleidung auch: quedar bien",
+   "forms": null,
+   "example": {
+    "es": "Me sentó bien el paseo.",
+    "de": "Der Spaziergang tat mir gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-018",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "verb",
+   "es": "empapar",
+   "mark": "ar",
+   "de": "durchnässen, tränken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Empapa el pan en leche.",
+    "de": "Tränk das Brot in Milch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-019",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "adj",
+   "es": "abundante",
+   "mark": null,
+   "de": "reichlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cena fue abundante.",
+    "de": "Das Abendessen war reichlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tapas3-020",
+   "pack": "tapas3",
+   "level": "B2",
+   "type": "adj",
+   "es": "goloso",
+   "mark": "o",
+   "de": "naschhaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy muy golosa.",
+    "de": "Ich bin eine Naschkatze."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

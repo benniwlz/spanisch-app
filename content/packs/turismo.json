@@ -1,0 +1,362 @@
+{
+ "id": "turismo",
+ "title": "Tourismus und seine Folgen",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B2",
+ "order": 14,
+ "version": 1,
+ "speak": {
+  "q": "¿El turismo ayuda o perjudica a las ciudades?",
+  "de": "Nenn Vorteile und Probleme des Tourismus.",
+  "words": [
+   "la masificación",
+   "la fuente de ingresos",
+   "perjudicar"
+  ],
+  "model": "El turismo es una fuente de ingresos importante para muchas ciudades. Sin embargo, la masificación perjudica a los vecinos: suben los alquileres y desaparecen las tiendas de siempre. Quizá habría que limitar los pisos turísticos y repartir mejor las visitas durante el año.",
+  "modelDe": "Tourismus ist für viele Städte eine wichtige Einnahmequelle. Die Überfüllung schadet jedoch den Bewohnern: Die Mieten steigen, und die alteingesessenen Läden verschwinden. Vielleicht müsste man die Ferienwohnungen begrenzen und die Besuche besser über das Jahr verteilen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "turismo-001",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la masificación",
+   "mark": "la",
+   "de": "die Überfüllung, der Massenandrang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La masificación molesta a los vecinos.",
+    "de": "Der Massenandrang stört die Anwohner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-002",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fuente de ingresos",
+   "mark": "la",
+   "de": "die Einnahmequelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es su única fuente de ingresos.",
+    "de": "Es ist ihre einzige Einnahmequelle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-003",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el patrimonio",
+   "mark": "el",
+   "de": "das Erbe, das Vermögen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El acueducto es patrimonio de la humanidad.",
+    "de": "Der Aquädukt ist Weltkulturerbe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-004",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "las ruinas",
+   "mark": "las",
+   "de": "die Ruinen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Visitamos las ruinas romanas.",
+    "de": "Wir besuchten die römischen Ruinen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-005",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el monumento",
+   "mark": "el",
+   "de": "das Denkmal, das Bauwerk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es el monumento más visitado.",
+    "de": "Es ist das meistbesuchte Bauwerk."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-006",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mirador",
+   "mark": "el",
+   "de": "der Aussichtspunkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desde el mirador se ve todo.",
+    "de": "Vom Aussichtspunkt sieht man alles."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-007",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la artesanía",
+   "mark": "la",
+   "de": "das Kunsthandwerk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compramos artesanía local.",
+    "de": "Wir kauften Kunsthandwerk aus der Gegend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-008",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la temporada baja",
+   "mark": "la",
+   "de": "die Nebensaison",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En temporada baja todo es más barato.",
+    "de": "In der Nebensaison ist alles billiger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-009",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el crucero",
+   "mark": "el",
+   "de": "die Kreuzfahrt, das Kreuzfahrtschiff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El crucero llega a las ocho.",
+    "de": "Das Kreuzfahrtschiff kommt um acht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-010",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el archipiélago",
+   "mark": "el",
+   "de": "die Inselgruppe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Canarias es un archipiélago.",
+    "de": "Die Kanaren sind eine Inselgruppe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-011",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hospitalidad",
+   "mark": "la",
+   "de": "die Gastfreundschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos sorprendió su hospitalidad.",
+    "de": "Ihre Gastfreundschaft überraschte uns."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-012",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "noun",
+   "es": "el choque cultural",
+   "mark": "el",
+   "de": "der Kulturschock",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Al principio fue un choque cultural.",
+    "de": "Am Anfang war es ein Kulturschock."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-013",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "perjudicar",
+   "mark": "ar",
+   "de": "schaden",
+   "hint": "Schreibung: perjudiqué",
+   "forms": null,
+   "example": {
+    "es": "El ruido perjudica la salud.",
+    "de": "Lärm schadet der Gesundheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-014",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "beneficiar",
+   "mark": "ar",
+   "de": "nützen, zugutekommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La medida beneficia a todos.",
+    "de": "Die Maßnahme kommt allen zugute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-015",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "limitar",
+   "mark": "ar",
+   "de": "begrenzen, einschränken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Limitan el número de visitas.",
+    "de": "Sie begrenzen die Zahl der Besuche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-016",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "atraer",
+   "mark": "er",
+   "de": "anziehen",
+   "hint": "Unregelmäßig wie traer: yo atraigo. Kleidung: ponerse",
+   "forms": null,
+   "example": {
+    "es": "La ciudad atrae a muchos jóvenes.",
+    "de": "Die Stadt zieht viele junge Leute an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-017",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "verb",
+   "es": "fascinar",
+   "mark": "ar",
+   "de": "faszinieren",
+   "hint": "Wie gustar: me fascina",
+   "forms": null,
+   "example": {
+    "es": "Me fascina esta ciudad.",
+    "de": "Diese Stadt fasziniert mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-018",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "remoto",
+   "mark": "o",
+   "de": "abgelegen, entlegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Viven en un pueblo remoto.",
+    "de": "Sie leben in einem abgelegenen Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-019",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "pintoresco",
+   "mark": "o",
+   "de": "malerisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un puerto muy pintoresco.",
+    "de": "Das ist ein sehr malerischer Hafen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "turismo-020",
+   "pack": "turismo",
+   "level": "B2",
+   "type": "adj",
+   "es": "concurrido",
+   "mark": "o",
+   "de": "gut besucht, belebt",
+   "hint": "Mit vielen Menschen. Lebhafte Stimmung: animado",
+   "forms": null,
+   "example": {
+    "es": "La plaza está muy concurrida.",
+    "de": "Der Platz ist sehr belebt."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

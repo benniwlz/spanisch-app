@@ -1,0 +1,362 @@
+{
+ "id": "nutricion",
+ "title": "Ernährung bewusst",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B2",
+ "order": 13,
+ "version": 1,
+ "speak": {
+  "q": "¿Crees que comemos peor que nuestros abuelos?",
+  "de": "Vergleiche Ernährung früher und heute.",
+  "words": [
+   "los alimentos procesados",
+   "el envase",
+   "la dieta equilibrada"
+  ],
+  "model": "Creo que nuestros abuelos comían de forma más sencilla. Hoy compramos demasiados alimentos procesados, a menudo en envases de plástico. Por otra parte, ahora sabemos más sobre la importancia de una dieta equilibrada. El problema es la falta de tiempo para cocinar.",
+  "modelDe": "Ich glaube, unsere Großeltern aßen einfacher. Heute kaufen wir zu viele verarbeitete Lebensmittel, oft in Plastikverpackungen. Andererseits wissen wir jetzt mehr darüber, wie wichtig eine ausgewogene Ernährung ist. Das Problem ist die fehlende Zeit zum Kochen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "nutricion-001",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alimento",
+   "mark": "el",
+   "de": "das Lebensmittel, die Nahrung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz es un alimento básico.",
+    "de": "Reis ist ein Grundnahrungsmittel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-002",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "los alimentos procesados",
+   "mark": "los",
+   "de": "die verarbeiteten Lebensmittel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Evito los alimentos procesados.",
+    "de": "Ich meide verarbeitete Lebensmittel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-003",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dieta equilibrada",
+   "mark": "la",
+   "de": "die ausgewogene Ernährung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una dieta equilibrada incluye verdura.",
+    "de": "Zu einer ausgewogenen Ernährung gehört Gemüse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-004",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "el envase",
+   "mark": "el",
+   "de": "die Verpackung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tira el envase al contenedor amarillo.",
+    "de": "Wirf die Verpackung in den gelben Container."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-005",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la etiqueta",
+   "mark": "la",
+   "de": "das Etikett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lee siempre la etiqueta.",
+    "de": "Lies immer das Etikett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-006",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fecha de caducidad",
+   "mark": "la",
+   "de": "das Verfallsdatum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mira la fecha de caducidad.",
+    "de": "Schau auf das Verfallsdatum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-007",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la grasa",
+   "mark": "la",
+   "de": "das Fett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene muy poca grasa.",
+    "de": "Es hat sehr wenig Fett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-008",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la proteína",
+   "mark": "la",
+   "de": "das Protein, das Eiweiß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las legumbres tienen mucha proteína.",
+    "de": "Hülsenfrüchte haben viel Eiweiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-009",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "las legumbres",
+   "mark": "las",
+   "de": "die Hülsenfrüchte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Comemos legumbres dos veces por semana.",
+    "de": "Wir essen zweimal pro Woche Hülsenfrüchte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-010",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "los frutos secos",
+   "mark": "los",
+   "de": "die Nüsse und Trockenfrüchte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es alérgica a los frutos secos.",
+    "de": "Sie ist gegen Nüsse allergisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-011",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fibra",
+   "mark": "la",
+   "de": "der Ballaststoff, die Faser",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pan integral tiene mucha fibra.",
+    "de": "Vollkornbrot hat viele Ballaststoffe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-012",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "el hambre",
+   "mark": "el",
+   "de": "der Hunger",
+   "hint": "Weiblich, aber el vor betontem a: mucha hambre",
+   "forms": null,
+   "example": {
+    "es": "Tengo un hambre terrible.",
+    "de": "Ich habe schrecklichen Hunger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-013",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "la comida basura",
+   "mark": "la",
+   "de": "das Junkfood",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Come demasiada comida basura.",
+    "de": "Er isst zu viel Junkfood."
+   },
+   "region": "In Lateinamerika meist: *la comida chatarra*",
+   "checked": true
+  },
+  {
+   "id": "nutricion-014",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desperdicio",
+   "mark": "el",
+   "de": "die Verschwendung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un desperdicio de comida.",
+    "de": "Das ist Lebensmittelverschwendung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-015",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "verb",
+   "es": "alimentar",
+   "mark": "ar",
+   "de": "ernähren, füttern",
+   "hint": "Tieren zu fressen geben auch: dar de comer",
+   "forms": null,
+   "example": {
+    "es": "Alimenta a toda la familia.",
+    "de": "Sie ernährt die ganze Familie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-016",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "verb",
+   "es": "abusar de",
+   "mark": null,
+   "de": "zu viel nehmen von, missbrauchen",
+   "hint": "Bei Personen: ausnutzen oder sexuell missbrauchen",
+   "forms": null,
+   "example": {
+    "es": "No abuses de la sal.",
+    "de": "Nimm nicht zu viel Salz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-017",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "verb",
+   "es": "digerir",
+   "mark": "ir",
+   "de": "verdauen",
+   "hint": "Unregelmäßig: yo digiero",
+   "forms": null,
+   "example": {
+    "es": "Digiero mal la leche.",
+    "de": "Ich vertrage Milch schlecht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-018",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "verb",
+   "es": "desperdiciar",
+   "mark": "ar",
+   "de": "verschwenden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No desperdicies la comida.",
+    "de": "Verschwende kein Essen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-019",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "adj",
+   "es": "integral",
+   "mark": null,
+   "de": "Vollkorn-, ganzheitlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Prefiero el arroz integral.",
+    "de": "Mir ist Naturreis lieber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "nutricion-020",
+   "pack": "nutricion",
+   "level": "B2",
+   "type": "adj",
+   "es": "nutritivo",
+   "mark": "o",
+   "de": "nahrhaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un desayuno muy nutritivo.",
+    "de": "Das ist ein sehr nahrhaftes Frühstück."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

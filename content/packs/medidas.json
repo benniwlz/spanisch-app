@@ -1,0 +1,362 @@
+{
+ "id": "medidas",
+ "title": "Maße und Mengen",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "B1",
+ "order": 44,
+ "version": 1,
+ "speak": {
+  "q": "¿Puedes describir un objeto sin decir su nombre?",
+  "de": "Beschreib einen Gegenstand: Größe, Form, Material, Gewicht.",
+  "words": [
+   "redondo",
+   "el tamaño",
+   "ligero"
+  ],
+  "model": "Es un objeto redondo y bastante ligero. Tiene el tamaño de un plato, pero es mucho más alto. Normalmente es de madera o de metal y está hueco por dentro. Muchos músicos lo tocan con las manos. Es un tambor.",
+  "modelDe": "Es ist ein runder und ziemlich leichter Gegenstand. Er hat die Größe eines Tellers, ist aber viel höher. Normalerweise ist er aus Holz oder Metall und innen hohl. Viele Musiker spielen ihn mit den Händen. Es ist eine Trommel."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "medidas-001",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tamaño",
+   "mark": "el",
+   "de": "die Größe",
+   "hint": "Bei Kleidung: la talla",
+   "forms": null,
+   "example": {
+    "es": "¿De qué tamaño es la mesa?",
+    "de": "Wie groß ist der Tisch?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-002",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la forma",
+   "mark": "la",
+   "de": "die Form, die Art und Weise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene forma de estrella.",
+    "de": "Es ist sternförmig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-003",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "redondo",
+   "mark": "o",
+   "de": "rund",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Queremos una mesa redonda.",
+    "de": "Wir möchten einen runden Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-004",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "cuadrado",
+   "mark": "o",
+   "de": "quadratisch, viereckig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La plaza es cuadrada.",
+    "de": "Der Platz ist quadratisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-005",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "ligero",
+   "mark": "o",
+   "de": "leicht an Gewicht",
+   "hint": "Einfach: fácil",
+   "forms": null,
+   "example": {
+    "es": "Esta maleta es muy ligera.",
+    "de": "Dieser Koffer ist sehr leicht."
+   },
+   "region": "In Lateinamerika meist: *liviano*",
+   "checked": true
+  },
+  {
+   "id": "medidas-006",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "largo",
+   "mark": "o",
+   "de": "lang",
+   "hint": "Nicht verwechseln mit englisch „large“. Groß: grande",
+   "forms": null,
+   "example": {
+    "es": "Fue un viaje muy largo.",
+    "de": "Es war eine sehr lange Reise."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-007",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "corto",
+   "mark": "o",
+   "de": "kurz",
+   "hint": "Bei Zeit oft: breve",
+   "forms": null,
+   "example": {
+    "es": "El vestido es demasiado corto.",
+    "de": "Das Kleid ist zu kurz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-008",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adj",
+   "es": "profundo",
+   "mark": "o",
+   "de": "tief",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El lago es muy profundo.",
+    "de": "Der See ist sehr tief."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-009",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la altura",
+   "mark": "la",
+   "de": "die Höhe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La torre tiene cien metros de altura.",
+    "de": "Der Turm ist hundert Meter hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-010",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la distancia",
+   "mark": "la",
+   "de": "die Entfernung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué distancia hay hasta el pueblo?",
+    "de": "Wie weit ist es bis zum Dorf?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-011",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la velocidad",
+   "mark": "la",
+   "de": "die Geschwindigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren va a mucha velocidad.",
+    "de": "Der Zug fährt sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-012",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cantidad",
+   "mark": "la",
+   "de": "die Menge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compró una gran cantidad de comida.",
+    "de": "Sie kaufte eine große Menge Essen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-013",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la mayoría",
+   "mark": "la",
+   "de": "die Mehrheit, die meisten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La mayoría de mis amigos trabajan.",
+    "de": "Die meisten meiner Freunde arbeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-014",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cuarta parte",
+   "mark": "la",
+   "de": "das Viertel als Anteil",
+   "hint": "Auch: un cuarto. Stadtviertel: el barrio",
+   "forms": null,
+   "example": {
+    "es": "Falta la cuarta parte.",
+    "de": "Ein Viertel fehlt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-015",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el doble",
+   "mark": "el",
+   "de": "das Doppelte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este cuesta el doble.",
+    "de": "Dieser kostet das Doppelte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-016",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "noun",
+   "es": "el promedio",
+   "mark": "el",
+   "de": "der Durchschnitt",
+   "hint": "In Spanien häufiger: la media, de media",
+   "forms": null,
+   "example": {
+    "es": "Duermo un promedio de siete horas.",
+    "de": "Ich schlafe durchschnittlich sieben Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-017",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "adv",
+   "es": "aproximadamente",
+   "mark": null,
+   "de": "ungefähr",
+   "hint": "Im Gespräch auch: más o menos",
+   "forms": null,
+   "example": {
+    "es": "Son aproximadamente veinte kilómetros.",
+    "de": "Es sind ungefähr zwanzig Kilometer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-018",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "verb",
+   "es": "medir",
+   "mark": "ir",
+   "de": "messen, groß sein",
+   "hint": "Unregelmäßig: yo mido",
+   "forms": null,
+   "example": {
+    "es": "¿Cuánto mides?",
+    "de": "Wie groß bist du?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-019",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "verb",
+   "es": "sumar",
+   "mark": "ar",
+   "de": "addieren, zusammenzählen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Suma todos los números.",
+    "de": "Zähl alle Zahlen zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medidas-020",
+   "pack": "medidas",
+   "level": "B1",
+   "type": "verb",
+   "es": "sobrar",
+   "mark": "ar",
+   "de": "übrig bleiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha sobrado mucha comida.",
+    "de": "Es ist viel Essen übrig geblieben."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

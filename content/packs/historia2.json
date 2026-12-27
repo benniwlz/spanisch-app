@@ -1,0 +1,362 @@
+{
+ "id": "historia2",
+ "title": "Geschichte und Wandel",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 47,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué época de la historia te gustaría visitar?",
+  "de": "Begründe, was dich an dieser Zeit reizt und was nicht.",
+  "words": [
+   "la Edad Media",
+   "el acontecimiento",
+   "la esclavitud"
+  ],
+  "model": "Me gustaría pasar un día en la Granada de la Edad Media, cuando convivían varias culturas. Me interesaría más la vida diaria que los grandes acontecimientos: qué se comía, de qué se hablaba en el mercado. Eso sí, volvería por la noche, porque no echo de menos ni las guerras ni la esclavitud.",
+  "modelDe": "Ich würde gern einen Tag im Granada des Mittelalters verbringen, als mehrere Kulturen zusammenlebten. Mich würde der Alltag mehr interessieren als die großen Ereignisse: was man aß, worüber man auf dem Markt sprach. Abends käme ich allerdings zurück, denn weder die Kriege noch die Sklaverei fehlen mir."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "historia2-001",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la Edad Media",
+   "mark": "la",
+   "de": "das Mittelalter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El puente es de la Edad Media.",
+    "de": "Die Brücke stammt aus dem Mittelalter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-002",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el acontecimiento",
+   "mark": "el",
+   "de": "das bedeutende Ereignis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue un acontecimiento histórico.",
+    "de": "Das war ein historisches Ereignis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-003",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la esclavitud",
+   "mark": "la",
+   "de": "die Sklaverei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La esclavitud duró siglos.",
+    "de": "Die Sklaverei dauerte Jahrhunderte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-004",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la revolución",
+   "mark": "la",
+   "de": "die Revolution",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La revolución empezó en la capital.",
+    "de": "Die Revolution begann in der Hauptstadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-005",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el imperio",
+   "mark": "el",
+   "de": "das Reich, das Imperium",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El imperio se derrumbó.",
+    "de": "Das Reich brach zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-006",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la monarquía",
+   "mark": "la",
+   "de": "die Monarchie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "España es una monarquía parlamentaria.",
+    "de": "Spanien ist eine parlamentarische Monarchie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-007",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la república",
+   "mark": "la",
+   "de": "die Republik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La Segunda República empezó en 1931.",
+    "de": "Die Zweite Republik begann 1931."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-008",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la posguerra",
+   "mark": "la",
+   "de": "die Nachkriegszeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela creció en la posguerra.",
+    "de": "Meine Oma wuchs in der Nachkriegszeit auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-009",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la batalla",
+   "mark": "la",
+   "de": "die Schlacht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La batalla duró tres días.",
+    "de": "Die Schlacht dauerte drei Tage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-010",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la conquista",
+   "mark": "la",
+   "de": "die Eroberung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La conquista cambió el continente.",
+    "de": "Die Eroberung veränderte den Kontinent."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-011",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la colonia",
+   "mark": "la",
+   "de": "die Kolonie, das Kölnischwasser",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una colonia española.",
+    "de": "Es war eine spanische Kolonie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-012",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la monja",
+   "mark": "la",
+   "de": "die Nonne",
+   "hint": "Der Mönch: el monje",
+   "forms": null,
+   "example": {
+    "es": "La monja cuidaba el jardín.",
+    "de": "Die Nonne pflegte den Garten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-013",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el arqueólogo",
+   "mark": "el",
+   "de": "der Archäologe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arqueólogo encontró una moneda.",
+    "de": "Der Archäologe fand eine Münze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-014",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la huella",
+   "mark": "la",
+   "de": "die Spur, der Abdruck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay huellas en la arena.",
+    "de": "Im Sand sind Spuren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-015",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "conquistar",
+   "mark": "ar",
+   "de": "erobern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los romanos conquistaron Hispania.",
+    "de": "Die Römer eroberten Hispanien."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-016",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "fundar",
+   "mark": "ar",
+   "de": "gründen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los romanos fundaron Mérida.",
+    "de": "Die Römer gründeten Mérida."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-017",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "perseguir",
+   "mark": "ir",
+   "de": "verfolgen",
+   "hint": "Unregelmäßig wie seguir",
+   "forms": null,
+   "example": {
+    "es": "Los persiguieron por sus ideas.",
+    "de": "Sie wurden wegen ihrer Ideen verfolgt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-018",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "someter",
+   "mark": "er",
+   "de": "unterwerfen, unterziehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sometieron a los pueblos vecinos.",
+    "de": "Sie unterwarfen die Nachbarvölker."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-019",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "conmemorar",
+   "mark": "ar",
+   "de": "gedenken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Conmemoran el fin de la guerra.",
+    "de": "Man gedenkt des Kriegsendes."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "historia2-020",
+   "pack": "historia2",
+   "level": "B2",
+   "type": "adj",
+   "es": "medieval",
+   "mark": null,
+   "de": "mittelalterlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un pueblo medieval.",
+    "de": "Das ist ein mittelalterliches Dorf."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

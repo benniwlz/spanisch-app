@@ -1,0 +1,362 @@
+{
+ "id": "ciudad2",
+ "title": "Unterwegs in der Stadt",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B1",
+ "order": 48,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo ha cambiado tu ciudad o tu pueblo?",
+  "de": "Vergleiche früher und heute.",
+  "words": [
+   "el rascacielos",
+   "peatonal",
+   "el callejón"
+  ],
+  "model": "Antes el centro estaba lleno de coches. Ahora muchas calles son peatonales y hay más terrazas. Han construido un rascacielos cerca de la estación que no me gusta nada. Pero todavía quedan callejones antiguos con mucho encanto.",
+  "modelDe": "Früher war die Innenstadt voller Autos. Jetzt sind viele Straßen Fußgängerzonen, und es gibt mehr Terrassen. In der Nähe des Bahnhofs hat man einen Wolkenkratzer gebaut, der mir gar nicht gefällt. Aber es gibt noch alte Gassen mit viel Charme."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "ciudad2-001",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la acera",
+   "mark": "la",
+   "de": "der Gehweg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No aparques en la acera.",
+    "de": "Park nicht auf dem Gehweg."
+   },
+   "region": "In Lateinamerika meist: *la vereda*, *la banqueta*",
+   "checked": true
+  },
+  {
+   "id": "ciudad2-002",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el peatón",
+   "mark": "el",
+   "de": "der Fußgänger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El peatón tiene preferencia.",
+    "de": "Der Fußgänger hat Vorrang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-003",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el paso de peatones",
+   "mark": "el",
+   "de": "der Fußgängerüberweg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cruza por el paso de peatones.",
+    "de": "Geh über den Fußgängerüberweg."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-004",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "adj",
+   "es": "peatonal",
+   "mark": null,
+   "de": "Fußgänger-, für Fußgänger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una calle peatonal.",
+    "de": "Das ist eine Fußgängerzone."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-005",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el carril bici",
+   "mark": "el",
+   "de": "der Radweg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta un carril bici.",
+    "de": "Es fehlt ein Radweg."
+   },
+   "region": "In Lateinamerika meist: *la ciclovía*",
+   "checked": true
+  },
+  {
+   "id": "ciudad2-006",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la rotonda",
+   "mark": "la",
+   "de": "der Kreisverkehr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En la rotonda, la segunda salida.",
+    "de": "Im Kreisverkehr die zweite Ausfahrt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-007",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la avenida",
+   "mark": "la",
+   "de": "die breite Straße, die Allee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hotel está en la avenida principal.",
+    "de": "Das Hotel ist an der Hauptstraße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-008",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el callejón",
+   "mark": "el",
+   "de": "die Gasse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bar está en un callejón.",
+    "de": "Die Bar ist in einer Gasse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-009",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el casco antiguo",
+   "mark": "el",
+   "de": "die Altstadt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivimos en el casco antiguo.",
+    "de": "Wir wohnen in der Altstadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-010",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rascacielos",
+   "mark": "el",
+   "de": "der Wolkenkratzer",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "En el norte de Madrid hay varios rascacielos.",
+    "de": "Im Norden von Madrid gibt es mehrere Wolkenkratzer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-011",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la torre",
+   "mark": "la",
+   "de": "der Turm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Subimos a la torre.",
+    "de": "Wir stiegen auf den Turm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-012",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el castillo",
+   "mark": "el",
+   "de": "die Burg, das Schloss",
+   "hint": "Prachtbau: el palacio",
+   "forms": null,
+   "example": {
+    "es": "El castillo se ve desde lejos.",
+    "de": "Die Burg sieht man von Weitem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-013",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el palacio",
+   "mark": "el",
+   "de": "der Palast, das Schloss",
+   "hint": "Mit Mauern und Türmen: el castillo",
+   "forms": null,
+   "example": {
+    "es": "Visitamos el Palacio Real.",
+    "de": "Wir besichtigten den Königspalast."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-014",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la catedral",
+   "mark": "la",
+   "de": "die Kathedrale",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La catedral abre a las diez.",
+    "de": "Die Kathedrale öffnet um zehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-015",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la estatua",
+   "mark": "la",
+   "de": "die Statue",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quedamos junto a la estatua.",
+    "de": "Wir treffen uns an der Statue."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-016",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el quiosco",
+   "mark": "el",
+   "de": "der Kiosk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El quiosco vende periódicos alemanes.",
+    "de": "Der Kiosk verkauft deutsche Zeitungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-017",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la juguetería",
+   "mark": "la",
+   "de": "der Spielzeugladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La juguetería cierra a las ocho.",
+    "de": "Der Spielzeugladen schließt um acht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-018",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la papelería",
+   "mark": "la",
+   "de": "das Schreibwarengeschäft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compro los cuadernos en la papelería.",
+    "de": "Ich kaufe die Hefte im Schreibwarengeschäft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-019",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ferretería",
+   "mark": "la",
+   "de": "der Eisenwarenladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En la ferretería tienen tornillos.",
+    "de": "Im Eisenwarenladen haben sie Schrauben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad2-020",
+   "pack": "ciudad2",
+   "level": "B1",
+   "type": "verb",
+   "es": "construir",
+   "mark": "ir",
+   "de": "bauen",
+   "hint": "Unregelmäßig: yo construyo",
+   "forms": null,
+   "example": {
+    "es": "Están construyendo un hospital nuevo.",
+    "de": "Man baut ein neues Krankenhaus."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

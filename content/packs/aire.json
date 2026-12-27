@@ -1,0 +1,362 @@
+{
+ "id": "aire",
+ "title": "Draußen unterwegs",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B1",
+ "order": 33,
+ "version": 1,
+ "speak": {
+  "q": "¿Prefieres camping, casa rural u hotel?",
+  "de": "Sag, wie du gern übernachtest, und erzähl von einer Reise in die Natur.",
+  "words": [
+   "la acampada",
+   "el sendero",
+   "la cima"
+  ],
+  "model": "Prefiero ir de acampada, porque me gusta despertarme en plena naturaleza. El verano pasado hicimos una ruta de cuatro días por los Pirineos. El sendero era difícil, pero desde la cima había una vista increíble.",
+  "modelDe": "Ich gehe lieber zelten, weil ich gern mitten in der Natur aufwache. Letzten Sommer machten wir eine viertägige Tour durch die Pyrenäen. Der Pfad war schwierig, aber vom Gipfel hatte man eine unglaubliche Aussicht."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "aire-001",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la acampada",
+   "mark": "la",
+   "de": "das Zelten, das Campen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vamos de acampada en julio.",
+    "de": "Wir gehen im Juli zelten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-002",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la hoguera",
+   "mark": "la",
+   "de": "das Lagerfeuer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cantamos alrededor de la hoguera.",
+    "de": "Wir sangen am Lagerfeuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-003",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la linterna",
+   "mark": "la",
+   "de": "die Taschenlampe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lleva una linterna.",
+    "de": "Nimm eine Taschenlampe mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-004",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sendero",
+   "mark": "el",
+   "de": "der Pfad, der Wanderweg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sendero sube hasta el lago.",
+    "de": "Der Pfad führt zum See hinauf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-005",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la caminata",
+   "mark": "la",
+   "de": "die Wanderung, der lange Marsch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una caminata de cinco horas.",
+    "de": "Es war eine fünfstündige Wanderung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-006",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el excursionista",
+   "mark": null,
+   "de": "der Wanderer",
+   "hint": "Die Wanderin: la excursionista",
+   "forms": null,
+   "example": {
+    "es": "Un excursionista nos enseñó el camino.",
+    "de": "Ein Wanderer zeigte uns den Weg."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-007",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la brújula",
+   "mark": "la",
+   "de": "der Kompass",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La brújula señala el norte.",
+    "de": "Der Kompass zeigt nach Norden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-008",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cima",
+   "mark": "la",
+   "de": "der Gipfel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegamos a la cima a las doce.",
+    "de": "Wir kamen um zwölf auf dem Gipfel an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-009",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la bajada",
+   "mark": "la",
+   "de": "der Abstieg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La bajada es más difícil.",
+    "de": "Der Abstieg ist schwieriger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-010",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la subida",
+   "mark": "la",
+   "de": "der Aufstieg, der Anstieg",
+   "hint": "Im Beruf: el ascenso",
+   "forms": null,
+   "example": {
+    "es": "La subida dura tres horas.",
+    "de": "Der Aufstieg dauert drei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-011",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cascada",
+   "mark": "la",
+   "de": "der Wasserfall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos bañamos debajo de la cascada.",
+    "de": "Wir badeten unter dem Wasserfall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-012",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la casa rural",
+   "mark": "la",
+   "de": "das Ferienhaus auf dem Land",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Alquilamos una casa rural en Asturias.",
+    "de": "Wir mieten ein Ferienhaus in Asturien."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-013",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el peregrino",
+   "mark": "el",
+   "de": "der Pilger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Muchos peregrinos llegan a Santiago.",
+    "de": "Viele Pilger kommen nach Santiago."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-014",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el refugio",
+   "mark": "el",
+   "de": "die Schutzhütte, die Zuflucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El refugio está cerrado en invierno.",
+    "de": "Die Schutzhütte ist im Winter geschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-015",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la sombrilla",
+   "mark": "la",
+   "de": "der Sonnenschirm",
+   "hint": "Gegen Regen: el paraguas",
+   "forms": null,
+   "example": {
+    "es": "He olvidado la sombrilla.",
+    "de": "Ich habe den Sonnenschirm vergessen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-016",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "la marea",
+   "mark": "la",
+   "de": "die Gezeiten, Ebbe und Flut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La marea está baja.",
+    "de": "Es ist Ebbe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-017",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el acantilado",
+   "mark": "el",
+   "de": "die Steilküste, die Klippe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desde el acantilado se ve el faro.",
+    "de": "Von der Klippe aus sieht man den Leuchtturm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-018",
+   "pack": "aire",
+   "level": "B1",
+   "type": "verb",
+   "es": "bucear",
+   "mark": "ar",
+   "de": "tauchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aprendí a bucear en Menorca.",
+    "de": "Ich lernte auf Menorca tauchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-019",
+   "pack": "aire",
+   "level": "B1",
+   "type": "noun",
+   "es": "el faro",
+   "mark": "el",
+   "de": "der Leuchtturm, der Scheinwerfer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El faro todavía funciona.",
+    "de": "Der Leuchtturm ist noch in Betrieb."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aire-020",
+   "pack": "aire",
+   "level": "B1",
+   "type": "verb",
+   "es": "perderse",
+   "mark": "erse",
+   "de": "sich verlaufen, verloren gehen",
+   "hint": "Unregelmäßig: yo me pierdo",
+   "forms": null,
+   "example": {
+    "es": "Nos perdimos en el bosque.",
+    "de": "Wir verliefen uns im Wald."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

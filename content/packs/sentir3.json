@@ -1,0 +1,362 @@
+{
+ "id": "sentir3",
+ "title": "Feine Gefühle",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B2",
+ "order": 15,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué cosas te sacan de quicio y cómo te calmas?",
+  "de": "Erzähl, was dich aufregt und was dir hilft.",
+  "words": [
+   "sacar de quicio",
+   "calmarse",
+   "la nostalgia"
+  ],
+  "model": "Me saca de quicio que la gente hable por teléfono en voz alta en el tren. Cuando noto que me enfado, me pongo música antigua. Me da un poco de nostalgia, pero consigo calmarme enseguida. No merece la pena perder los nervios por eso.",
+  "modelDe": "Mich bringt es auf die Palme, wenn Leute im Zug laut telefonieren. Wenn ich merke, dass ich wütend werde, höre ich alte Musik. Das macht mich etwas wehmütig, aber ich beruhige mich sofort. Es lohnt sich nicht, deswegen die Nerven zu verlieren."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "sentir3-001",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "sacar de quicio",
+   "mark": null,
+   "de": "auf die Palme bringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sus preguntas me sacan de quicio.",
+    "de": "Seine Fragen bringen mich auf die Palme."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-002",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "perder los nervios",
+   "mark": null,
+   "de": "die Nerven verlieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdí los nervios y grité.",
+    "de": "Ich verlor die Nerven und schrie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-003",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "estar de mal humor",
+   "mark": null,
+   "de": "schlechte Laune haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy está de mal humor.",
+    "de": "Heute hat er schlechte Laune."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-004",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "calmarse",
+   "mark": "arse",
+   "de": "sich beruhigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cálmate, no pasa nada.",
+    "de": "Beruhige dich, alles ist gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-005",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "conmover",
+   "mark": "er",
+   "de": "rühren, bewegen",
+   "hint": "Unregelmäßig: me conmueve",
+   "forms": null,
+   "example": {
+    "es": "Su carta me conmovió.",
+    "de": "Ihr Brief hat mich gerührt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-006",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "desesperarse",
+   "mark": "arse",
+   "de": "verzweifeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No te desesperes, lo conseguirás.",
+    "de": "Verzweifle nicht, du schaffst es."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-007",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "asombrar",
+   "mark": "ar",
+   "de": "erstaunen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me asombra su memoria.",
+    "de": "Ihr Gedächtnis erstaunt mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-008",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "aguantar",
+   "mark": "ar",
+   "de": "aushalten, ertragen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No aguanto más este calor.",
+    "de": "Ich halte diese Hitze nicht mehr aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-009",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "avergonzarse",
+   "mark": "arse",
+   "de": "sich schämen",
+   "hint": "Unregelmäßig: me avergüenzo",
+   "forms": null,
+   "example": {
+    "es": "No tienes que avergonzarte.",
+    "de": "Du musst dich nicht schämen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-010",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "verb",
+   "es": "resignarse",
+   "mark": "arse",
+   "de": "sich abfinden",
+   "hint": "Mit a",
+   "forms": null,
+   "example": {
+    "es": "No me resigno a perder.",
+    "de": "Ich finde mich nicht damit ab zu verlieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-011",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la nostalgia",
+   "mark": "la",
+   "de": "die Wehmut, die Nostalgie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siente nostalgia de su pueblo.",
+    "de": "Sie sehnt sich nach ihrem Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-012",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el entusiasmo",
+   "mark": "el",
+   "de": "die Begeisterung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja con mucho entusiasmo.",
+    "de": "Er arbeitet mit viel Begeisterung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-013",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la angustia",
+   "mark": "la",
+   "de": "die Beklemmung, die quälende Angst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pasamos horas de angustia.",
+    "de": "Wir verbrachten bange Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-014",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alivio",
+   "mark": "el",
+   "de": "die Erleichterung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Qué alivio!",
+    "de": "Was für eine Erleichterung!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-015",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la compasión",
+   "mark": "la",
+   "de": "das Mitgefühl, das Mitleid",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No quiero tu compasión.",
+    "de": "Ich will dein Mitleid nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-016",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desprecio",
+   "mark": "el",
+   "de": "die Verachtung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La miró con desprecio.",
+    "de": "Er sah sie mit Verachtung an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-017",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el asco",
+   "mark": "el",
+   "de": "der Ekel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las cucarachas me dan asco.",
+    "de": "Ich ekle mich vor Kakerlaken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-018",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "adj",
+   "es": "abrumado",
+   "mark": "o",
+   "de": "überwältigt, überfordert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me siento abrumada por el trabajo.",
+    "de": "Ich fühle mich von der Arbeit überfordert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-019",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "adj",
+   "es": "indiferente",
+   "mark": null,
+   "de": "gleichgültig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le es indiferente el resultado.",
+    "de": "Das Ergebnis ist ihm gleichgültig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sentir3-020",
+   "pack": "sentir3",
+   "level": "B2",
+   "type": "adj",
+   "es": "harto",
+   "mark": "o",
+   "de": "überdrüssig, leid",
+   "hint": "Meist mit estar und de: estar harto de",
+   "forms": null,
+   "example": {
+    "es": "Estoy harta, me voy.",
+    "de": "Mir reicht es, ich gehe."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

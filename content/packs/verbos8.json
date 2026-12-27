@@ -1,0 +1,362 @@
+{
+ "id": "verbos8",
+ "title": "Verben für Fortgeschrittene 2",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B2",
+ "order": 31,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te cuesta más: empezar algo o terminarlo?",
+  "de": "Erzähl von einem Vorhaben, das du abgebrochen oder zu Ende gebracht hast.",
+  "words": [
+   "abandonar",
+   "empeñarse en",
+   "proseguir"
+  ],
+  "model": "A mí me cuesta más terminar. He abandonado muchos proyectos cuando llegaba la parte aburrida. El año pasado, sin embargo, me empeñé en escribir la historia de mi familia. Hubo semanas en las que no quería proseguir, pero en diciembre el libro estaba impreso.",
+  "modelDe": "Mir fällt das Beenden schwerer. Ich habe viele Projekte aufgegeben, wenn der langweilige Teil kam. Letztes Jahr setzte ich mir aber in den Kopf, die Geschichte meiner Familie zu schreiben. Es gab Wochen, in denen ich nicht weitermachen wollte, doch im Dezember war das Buch gedruckt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos8-001",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "abandonar",
+   "mark": "ar",
+   "de": "verlassen, aufgeben",
+   "hint": "Sich geschlagen geben: rendirse",
+   "forms": null,
+   "example": {
+    "es": "Abandonó los estudios.",
+    "de": "Er gab das Studium auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-002",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "proseguir",
+   "mark": "ir",
+   "de": "fortfahren, fortsetzen",
+   "hint": "Förmlich. Unregelmäßig wie seguir. Im Alltag: seguir",
+   "forms": null,
+   "example": {
+    "es": "Prosiguieron el viaje a pie.",
+    "de": "Sie setzten die Reise zu Fuß fort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-003",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "empeñarse en",
+   "mark": "arse",
+   "de": "sich in den Kopf setzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se empeñó en venir.",
+    "de": "Er bestand darauf mitzukommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-004",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "averiguar",
+   "mark": "ar",
+   "de": "herausfinden",
+   "hint": "Schreibung: averigüé",
+   "forms": null,
+   "example": {
+    "es": "Averigua a qué hora abren.",
+    "de": "Finde heraus, wann sie öffnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-005",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "enterarse",
+   "mark": "arse",
+   "de": "erfahren, mitbekommen",
+   "hint": "Mit de",
+   "forms": null,
+   "example": {
+    "es": "Me enteré por la radio.",
+    "de": "Ich erfuhr es aus dem Radio."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-006",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "atribuir",
+   "mark": "ir",
+   "de": "zuschreiben",
+   "hint": "Unregelmäßig: yo atribuyo",
+   "forms": null,
+   "example": {
+    "es": "Atribuyen el cuadro a Goya.",
+    "de": "Man schreibt das Bild Goya zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-007",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "involucrarse",
+   "mark": "arse",
+   "de": "sich einbringen, sich engagieren",
+   "hint": "Mit en",
+   "forms": null,
+   "example": {
+    "es": "Se involucra mucho en el barrio.",
+    "de": "Sie bringt sich sehr im Viertel ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-008",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "asegurar",
+   "mark": "ar",
+   "de": "versichern, sichern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me aseguró que vendría.",
+    "de": "Er versicherte mir, dass er kommt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-009",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "acostumbrar a",
+   "mark": "ar",
+   "de": "gewöhnlich tun, zu tun pflegen",
+   "hint": "Förmlicher als soler. Sich gewöhnen: acostumbrarse a",
+   "forms": null,
+   "example": {
+    "es": "Acostumbra a cenar tarde.",
+    "de": "Er isst gewöhnlich spät zu Abend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-010",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "soler",
+   "mark": "er",
+   "de": "gewöhnlich tun",
+   "hint": "Mit Infinitiv ohne a. Unregelmäßig: yo suelo",
+   "forms": null,
+   "example": {
+    "es": "Suelo levantarme a las siete.",
+    "de": "Ich stehe gewöhnlich um sieben auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-011",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "acertar",
+   "mark": "ar",
+   "de": "richtig raten, treffen",
+   "hint": "Unregelmäßig: yo acierto",
+   "forms": null,
+   "example": {
+    "es": "Has acertado la respuesta.",
+    "de": "Du hast richtig geantwortet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-012",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "agotar",
+   "mark": "ar",
+   "de": "erschöpfen, aufbrauchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las entradas están agotadas.",
+    "de": "Die Karten sind ausverkauft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-013",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "arriesgar",
+   "mark": "ar",
+   "de": "riskieren",
+   "hint": "Schreibung: arriesgué",
+   "forms": null,
+   "example": {
+    "es": "No quiero arriesgar nada.",
+    "de": "Ich will nichts riskieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-014",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "desarrollarse",
+   "mark": "arse",
+   "de": "sich entwickeln, sich abspielen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La historia se desarrolla en Cuba.",
+    "de": "Die Geschichte spielt in Kuba."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-015",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "estropear",
+   "mark": "ar",
+   "de": "kaputt machen, verderben",
+   "hint": "Zerbrechen: romper",
+   "forms": null,
+   "example": {
+    "es": "La lluvia estropeó la fiesta.",
+    "de": "Der Regen verdarb das Fest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-016",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "evolucionar",
+   "mark": "ar",
+   "de": "sich weiterentwickeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La lengua evoluciona siempre.",
+    "de": "Die Sprache entwickelt sich ständig weiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-017",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "exagerar",
+   "mark": "ar",
+   "de": "übertreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No exageres.",
+    "de": "Übertreib nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-018",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "pretender",
+   "mark": "er",
+   "de": "beabsichtigen, anstreben",
+   "hint": "Falscher Freund zu Englisch pretend. Vortäuschen: fingir",
+   "forms": null,
+   "example": {
+    "es": "No pretendo convencerte.",
+    "de": "Ich will dich nicht überzeugen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-019",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "procurar",
+   "mark": "ar",
+   "de": "sich bemühen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Procura llegar a tiempo.",
+    "de": "Bemüh dich, rechtzeitig zu kommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos8-020",
+   "pack": "verbos8",
+   "level": "B2",
+   "type": "verb",
+   "es": "solucionar",
+   "mark": "ar",
+   "de": "lösen, beheben",
+   "hint": "Auch: resolver",
+   "forms": null,
+   "example": {
+    "es": "Ya está solucionado.",
+    "de": "Es ist schon gelöst."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

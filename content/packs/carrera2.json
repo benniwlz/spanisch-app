@@ -1,0 +1,362 @@
+{
+ "id": "carrera2",
+ "title": "Karriere und Bewerbung",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B2",
+ "order": 4,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué valoras más en un trabajo: el sueldo, el ambiente o la libertad?",
+  "de": "Wäge ab und begründe deine Prioritäten.",
+  "words": [
+   "conciliar",
+   "la remuneración",
+   "exigente"
+  ],
+  "model": "La remuneración es importante, pero no lo es todo. Para mí es fundamental poder conciliar el trabajo con la vida privada. No me importa que el puesto sea exigente. Si tuviera que elegir, preferiría ganar menos y tener más tiempo.",
+  "modelDe": "Die Bezahlung ist wichtig, aber nicht alles. Für mich ist es wesentlich, Arbeit und Privatleben vereinbaren zu können. Die Stelle darf ruhig anspruchsvoll sein. Wenn ich wählen müsste, würde ich lieber weniger verdienen und mehr Zeit haben."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "carrera2-001",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la trayectoria profesional",
+   "mark": "la",
+   "de": "der berufliche Werdegang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene una trayectoria profesional impresionante.",
+    "de": "Sie hat einen beeindruckenden Werdegang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-002",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la remuneración",
+   "mark": "la",
+   "de": "die Vergütung",
+   "hint": "Im Alltag: el sueldo",
+   "forms": null,
+   "example": {
+    "es": "La remuneración depende de la experiencia.",
+    "de": "Die Vergütung hängt von der Erfahrung ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-003",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la vacante",
+   "mark": "la",
+   "de": "die freie Stelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una vacante en contabilidad.",
+    "de": "In der Buchhaltung gibt es eine freie Stelle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-004",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la plantilla",
+   "mark": "la",
+   "de": "die Belegschaft, die Vorlage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La plantilla ha crecido mucho.",
+    "de": "Die Belegschaft ist stark gewachsen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-005",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rendimiento",
+   "mark": "el",
+   "de": "die Leistung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su rendimiento ha mejorado.",
+    "de": "Ihre Leistung hat sich verbessert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-006",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el despido",
+   "mark": "el",
+   "de": "die Kündigung durch den Arbeitgeber",
+   "hint": "Selbst kündigen: dejar el trabajo, förmlich: dimitir",
+   "forms": null,
+   "example": {
+    "es": "Protestan contra los despidos.",
+    "de": "Sie protestieren gegen die Kündigungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-007",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desempleo",
+   "mark": "el",
+   "de": "die Arbeitslosigkeit",
+   "hint": "Im Alltag: el paro",
+   "forms": null,
+   "example": {
+    "es": "El desempleo ha bajado.",
+    "de": "Die Arbeitslosigkeit ist gesunken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-008",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la baja por maternidad",
+   "mark": "la",
+   "de": "der Mutterschutz",
+   "hint": "Amtlich in Spanien: el permiso por nacimiento",
+   "forms": null,
+   "example": {
+    "es": "Está de baja por maternidad.",
+    "de": "Sie ist im Mutterschutz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-009",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la nómina",
+   "mark": "la",
+   "de": "die Gehaltsabrechnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me piden las tres últimas nóminas.",
+    "de": "Man verlangt meine letzten drei Gehaltsabrechnungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-010",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fecha límite",
+   "mark": "la",
+   "de": "der letzte Termin, der Abgabetermin",
+   "hint": "Der letzte Tag. Der Zeitraum: el plazo",
+   "forms": null,
+   "example": {
+    "es": "La fecha límite es el lunes.",
+    "de": "Der letzte Termin ist der Montag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-011",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el recurso",
+   "mark": "el",
+   "de": "das Mittel, die Ressource",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hay suficientes recursos.",
+    "de": "Es gibt nicht genug Mittel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-012",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la valía",
+   "mark": "la",
+   "de": "der Wert, das Können",
+   "hint": "Von Personen",
+   "forms": null,
+   "example": {
+    "es": "Ha demostrado su valía.",
+    "de": "Sie hat gezeigt, was sie kann."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-013",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "verb",
+   "es": "conciliar",
+   "mark": "ar",
+   "de": "vereinbaren, in Einklang bringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es difícil conciliar trabajo y familia.",
+    "de": "Es ist schwierig, Arbeit und Familie zu vereinbaren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-014",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "verb",
+   "es": "ascender",
+   "mark": "er",
+   "de": "befördert werden, aufsteigen",
+   "hint": "Unregelmäßig: yo asciendo",
+   "forms": null,
+   "example": {
+    "es": "Ha ascendido a directora.",
+    "de": "Sie ist zur Direktorin befördert worden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-015",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "verb",
+   "es": "delegar",
+   "mark": "ar",
+   "de": "delegieren",
+   "hint": "Schreibung: delegué",
+   "forms": null,
+   "example": {
+    "es": "Le cuesta delegar tareas.",
+    "de": "Es fällt ihm schwer, Aufgaben abzugeben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-016",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "verb",
+   "es": "supervisar",
+   "mark": "ar",
+   "de": "beaufsichtigen, überwachen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Supervisa a un equipo de diez.",
+    "de": "Sie leitet ein Team von zehn Leuten an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-017",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "verb",
+   "es": "postularse",
+   "mark": "arse",
+   "de": "sich bewerben",
+   "hint": "In Spanien vor allem für Ämter. Um eine Stelle: presentarse a un puesto, solicitar un puesto",
+   "forms": null,
+   "example": {
+    "es": "Se postuló para el cargo.",
+    "de": "Er bewarb sich um das Amt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-018",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "adj",
+   "es": "cualificado",
+   "mark": "o",
+   "de": "qualifiziert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Buscan personal cualificado.",
+    "de": "Sie suchen qualifiziertes Personal."
+   },
+   "region": "In Lateinamerika meist: *calificado*",
+   "checked": true
+  },
+  {
+   "id": "carrera2-019",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "adj",
+   "es": "exigente",
+   "mark": null,
+   "de": "anspruchsvoll, fordernd",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una jefa exigente, pero justa.",
+    "de": "Sie ist eine fordernde, aber gerechte Chefin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "carrera2-020",
+   "pack": "carrera2",
+   "level": "B2",
+   "type": "adj",
+   "es": "rentable",
+   "mark": null,
+   "de": "rentabel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El negocio ya no es rentable.",
+    "de": "Das Geschäft ist nicht mehr rentabel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

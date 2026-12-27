@@ -1,0 +1,362 @@
+{
+ "id": "justicia2",
+ "title": "Recht und Verbrechen",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 20,
+ "version": 1,
+ "speak": {
+  "q": "¿Crees que la cárcel sirve para algo?",
+  "de": "Sag, was Strafen deiner Meinung nach bewirken sollen.",
+  "words": [
+   "la condena",
+   "cometer",
+   "reinsertarse"
+  ],
+  "model": "Quien comete un delito grave tiene que asumir las consecuencias. Pero una condena larga no basta si después nadie ayuda a esa persona a reinsertarse. En algunos países los presos estudian y trabajan, y vuelven menos a la cárcel. A mí ese modelo me convence más.",
+  "modelDe": "Wer eine schwere Straftat begeht, muss die Folgen tragen. Aber eine lange Strafe reicht nicht, wenn danach niemand diesem Menschen hilft, wieder in die Gesellschaft zu finden. In manchen Ländern lernen und arbeiten die Gefangenen und kommen seltener wieder ins Gefängnis. Mich überzeugt dieses Modell mehr."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "justicia2-001",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el juicio",
+   "mark": "el",
+   "de": "der Prozess, das Urteilsvermögen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El juicio empieza el lunes.",
+    "de": "Der Prozess beginnt am Montag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-002",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la condena",
+   "mark": "la",
+   "de": "die Verurteilung, die Strafe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cumple una condena de tres años.",
+    "de": "Er verbüßt eine Strafe von drei Jahren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-003",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el acusado",
+   "mark": "el",
+   "de": "der Angeklagte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El acusado no quiso hablar.",
+    "de": "Der Angeklagte wollte nicht sprechen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-004",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el fiscal",
+   "mark": null,
+   "de": "der Staatsanwalt",
+   "hint": "Die Staatsanwältin: la fiscal",
+   "forms": null,
+   "example": {
+    "es": "El fiscal pide cinco años.",
+    "de": "Der Staatsanwalt fordert fünf Jahre."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-005",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el sospechoso",
+   "mark": "el",
+   "de": "der Verdächtige",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han detenido a un sospechoso.",
+    "de": "Man hat einen Verdächtigen festgenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-006",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el preso",
+   "mark": "el",
+   "de": "der Häftling",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los presos trabajan en el taller.",
+    "de": "Die Häftlinge arbeiten in der Werkstatt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-007",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el asesino",
+   "mark": "el",
+   "de": "der Mörder",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nunca encontraron al asesino.",
+    "de": "Man fand den Mörder nie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-008",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el asesinato",
+   "mark": "el",
+   "de": "der Mord",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La novela empieza con un asesinato.",
+    "de": "Der Roman beginnt mit einem Mord."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-009",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el atraco",
+   "mark": "el",
+   "de": "der Raubüberfall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hubo un atraco en el banco.",
+    "de": "Es gab einen Raubüberfall auf die Bank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-010",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el secuestro",
+   "mark": "el",
+   "de": "die Entführung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El secuestro duró dos días.",
+    "de": "Die Entführung dauerte zwei Tage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-011",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la coartada",
+   "mark": "la",
+   "de": "das Alibi",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene una coartada perfecta.",
+    "de": "Er hat ein perfektes Alibi."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-012",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la huida",
+   "mark": "la",
+   "de": "die Flucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La huida fue muy corta.",
+    "de": "Die Flucht war sehr kurz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-013",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pena de muerte",
+   "mark": "la",
+   "de": "die Todesstrafe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La pena de muerte no existe en España.",
+    "de": "Die Todesstrafe gibt es in Spanien nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-014",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "cometer",
+   "mark": "er",
+   "de": "begehen",
+   "hint": "Fehler oder Straftaten",
+   "forms": null,
+   "example": {
+    "es": "Cometió un error grave.",
+    "de": "Er beging einen schweren Fehler."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-015",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "condenar",
+   "mark": "ar",
+   "de": "verurteilen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo condenaron a dos años.",
+    "de": "Er wurde zu zwei Jahren verurteilt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-016",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "acusar",
+   "mark": "ar",
+   "de": "beschuldigen, anklagen",
+   "hint": "Mit de",
+   "forms": null,
+   "example": {
+    "es": "Me acusó de mentir.",
+    "de": "Sie beschuldigte mich zu lügen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-017",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "confesar",
+   "mark": "ar",
+   "de": "gestehen",
+   "hint": "Unregelmäßig: yo confieso",
+   "forms": null,
+   "example": {
+    "es": "Confesó todo a la policía.",
+    "de": "Er gestand der Polizei alles."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-018",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "reinsertarse",
+   "mark": "arse",
+   "de": "sich wieder eingliedern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le costó reinsertarse.",
+    "de": "Die Wiedereingliederung fiel ihm schwer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-019",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "amenazar",
+   "mark": "ar",
+   "de": "bedrohen, drohen",
+   "hint": "Schreibung: amenacé",
+   "forms": null,
+   "example": {
+    "es": "Lo amenazaron por teléfono.",
+    "de": "Er wurde am Telefon bedroht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "justicia2-020",
+   "pack": "justicia2",
+   "level": "B2",
+   "type": "adj",
+   "es": "ilegal",
+   "mark": null,
+   "de": "illegal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es ilegal grabar sin permiso.",
+    "de": "Es ist illegal, ohne Erlaubnis zu filmen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

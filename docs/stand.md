@@ -1,6 +1,6 @@
 # Stand
 
-**Aktuell:** Online unter https://benniwlz.github.io/spanisch-app/. Alle 56 Lektionen (A1 bis B2) und 200 Verben fertig und gegengelesen, dazu 70 Pakete mit 1.400 Karten. In Arbeit: 80 weitere Pakete (B1, B2). Danach Hör- und Lesetexte, Gesamttest.
+**Aktuell:** Online unter https://benniwlz.github.io/spanisch-app/. Alle 56 Lektionen, 200 Verben und 150 Pakete mit 3.000 Karten (A1 bis B2) fertig und gegengelesen. In Arbeit: 24 Hör- und Lesetexte, danach Sichtprüfung und Gesamttest.
 
 ## Etappen
 
@@ -13,8 +13,8 @@
 
 ## Geprüfte Inhalte
 
-- Pakete: saludos, restaurante, verbos-basicos, conectores, rutina
-- Lektionen: noch keine
+- Pakete: alle 150, jede Karte einzeln von einer zweiten, unabhängigen Prüfung gelesen
+- Lektionen: alle 56 mit 1.201 Übungen
 - Verben: alle 200, Formen verglichen, je zwei Beispielsätze gegengelesen
 
 ## Offen für die Person

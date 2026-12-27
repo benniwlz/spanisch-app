@@ -1,0 +1,58 @@
+{
+ "id": "b2-l1",
+ "level": "B2",
+ "kind": "lesen",
+ "title": "Elogio de la lentitud",
+ "de": "Eine Kolumne über das Warten.",
+ "lines": [
+  {
+   "es": "El otro día, en la cola del banco, conté a catorce personas. Trece miraban el móvil. La decimocuarta era yo, y si no lo miraba era porque me lo había dejado en casa.",
+   "de": "Neulich zählte ich in der Schlange bei der Bank vierzehn Personen. Dreizehn schauten aufs Handy. Die vierzehnte war ich, und ich schaute nur deshalb nicht, weil ich es zu Hause vergessen hatte."
+  },
+  {
+   "es": "Los primeros cinco minutos fueron horribles. Después ocurrió algo curioso: empecé a fijarme en las cosas. Una niña contaba las baldosas. Un señor ensayaba en voz baja lo que iba a decir en la ventanilla.",
+   "de": "Die ersten fünf Minuten waren schrecklich. Dann geschah etwas Merkwürdiges: Ich begann, auf die Dinge zu achten. Ein Mädchen zählte die Bodenfliesen. Ein Mann probte leise, was er am Schalter sagen wollte."
+  },
+  {
+   "es": "No pretendo dar lecciones. Al llegar a casa, lo primero que hice fue mirar los mensajes. Pero me pregunto cuántas ideas habremos perdido por no aburrirnos nunca.",
+   "de": "Ich will niemanden belehren. Zu Hause sah ich als Erstes nach meinen Nachrichten. Aber ich frage mich, wie viele Ideen uns wohl entgangen sind, weil wir uns nie langweilen."
+  },
+  {
+   "es": "Quizá habría que defender el derecho a no hacer nada. Aunque sea en la cola del banco. Aunque sea un cuarto de hora.",
+   "de": "Vielleicht sollte man das Recht aufs Nichtstun verteidigen. Und sei es in der Schlange bei der Bank. Und sei es eine Viertelstunde."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué no miraba el móvil la persona que escribe?",
+   "options": [
+    "Está en contra de los móviles",
+    "Se lo había dejado en casa",
+    "No tenía batería"
+   ],
+   "answer": 1,
+   "why": "*Me lo había dejado en casa.* Es war Zufall, kein Vorsatz."
+  },
+  {
+   "q": "¿Qué hizo al llegar a casa?",
+   "options": [
+    "Mirar los mensajes",
+    "Apagar el móvil",
+    "Escribir una carta"
+   ],
+   "answer": 0,
+   "why": "*Lo primero que hice fue mirar los mensajes.* Das nimmt dem Text das Belehrende."
+  },
+  {
+   "q": "¿Cuál es la idea principal?",
+   "options": [
+    "Los bancos son lentos",
+    "Los niños no deben tener móvil",
+    "El aburrimiento puede ser útil"
+   ],
+   "answer": 2,
+   "why": "Wer sich nie langweilt, verliert womöglich Ideen: *cuántas ideas habremos perdido por no aburrirnos nunca*."
+  }
+ ],
+ "checked": false
+}

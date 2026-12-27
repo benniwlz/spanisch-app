@@ -1,0 +1,362 @@
+{
+ "id": "imprevistos",
+ "title": "Zwischenfälle zu Hause",
+ "topic": "Alltag und Zuhause",
+ "level": "B2",
+ "order": 41,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué harías si se fuera la luz durante tres días?",
+  "de": "Überlege, wie du ohne Strom zurechtkommen würdest.",
+  "words": [
+   "el apagón",
+   "la vela",
+   "a oscuras"
+  ],
+  "model": "Durante el último apagón estuve dos horas a oscuras y ya me pareció mucho. Si durara tres días, primero buscaría velas y pilas. Comeríamos lo que hubiera en la nevera antes de que se estropeara. Seguro que hablaría más con los vecinos que en todo el año.",
+  "modelDe": "Beim letzten Stromausfall saß ich zwei Stunden im Dunkeln, und das kam mir schon lang vor. Wenn er drei Tage dauern würde, würde ich zuerst Kerzen und Batterien suchen. Wir würden essen, was im Kühlschrank ist, bevor es verdirbt. Ich würde bestimmt mehr mit den Nachbarn reden als im ganzen Jahr."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "imprevistos-001",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el apagón",
+   "mark": "el",
+   "de": "der Stromausfall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El apagón duró dos horas.",
+    "de": "Der Stromausfall dauerte zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-002",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a oscuras",
+   "mark": null,
+   "de": "im Dunkeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos quedamos a oscuras.",
+    "de": "Wir saßen plötzlich im Dunkeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-003",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la vela",
+   "mark": "la",
+   "de": "die Kerze, das Segel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Enciende una vela.",
+    "de": "Zünde eine Kerze an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-004",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cerilla",
+   "mark": "la",
+   "de": "das Streichholz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No quedan cerillas.",
+    "de": "Es sind keine Streichhölzer mehr da."
+   },
+   "region": "In Lateinamerika meist: *el fósforo*, *el cerillo*",
+   "checked": true
+  },
+  {
+   "id": "imprevistos-005",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mechero",
+   "mark": "el",
+   "de": "das Feuerzeug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienes un mechero?",
+    "de": "Hast du ein Feuerzeug?"
+   },
+   "region": "In Lateinamerika meist: *el encendedor*",
+   "checked": true
+  },
+  {
+   "id": "imprevistos-006",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la llama",
+   "mark": "la",
+   "de": "die Flamme",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La llama es azul.",
+    "de": "Die Flamme ist blau."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-007",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el humo",
+   "mark": "el",
+   "de": "der Rauch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sale humo de la cocina.",
+    "de": "Aus der Küche kommt Rauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-008",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el extintor",
+   "mark": "el",
+   "de": "der Feuerlöscher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El extintor está junto a la puerta.",
+    "de": "Der Feuerlöscher ist neben der Tür."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-009",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fuga",
+   "mark": "la",
+   "de": "das Leck, die Flucht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una fuga de agua.",
+    "de": "Es gibt ein Wasserleck."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-010",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el escape de gas",
+   "mark": "el",
+   "de": "das Gasleck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Evacuaron el edificio por un escape de gas.",
+    "de": "Das Gebäude wurde wegen eines Gaslecks geräumt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-011",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la alarma",
+   "mark": "la",
+   "de": "der Alarm, die Alarmanlage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La alarma sonó de noche.",
+    "de": "Der Alarm ging nachts los."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-012",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cerrajero",
+   "mark": "el",
+   "de": "der Schlüsseldienst, der Schlosser",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cerrajero cobró cien euros.",
+    "de": "Der Schlüsseldienst nahm hundert Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-013",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el repuesto",
+   "mark": "el",
+   "de": "das Ersatzteil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya no venden ese repuesto.",
+    "de": "Dieses Ersatzteil wird nicht mehr verkauft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-014",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "verb",
+   "es": "quemarse",
+   "mark": "arse",
+   "de": "sich verbrennen, anbrennen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se ha quemado el arroz.",
+    "de": "Der Reis ist angebrannt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-015",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "verb",
+   "es": "incendiar",
+   "mark": "ar",
+   "de": "in Brand setzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Alguien incendió el contenedor.",
+    "de": "Jemand setzte den Container in Brand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-016",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "verb",
+   "es": "gotear",
+   "mark": "ar",
+   "de": "tropfen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El grifo gotea toda la noche.",
+    "de": "Der Wasserhahn tropft die ganze Nacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-017",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "verb",
+   "es": "inundarse",
+   "mark": "arse",
+   "de": "überflutet werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se inundó el garaje.",
+    "de": "Die Garage wurde überflutet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-018",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el fusible",
+   "mark": "el",
+   "de": "die Sicherung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha saltado el fusible.",
+    "de": "Die Sicherung ist herausgesprungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-019",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "verb",
+   "es": "sobresaltarse",
+   "mark": "arse",
+   "de": "zusammenzucken, hochschrecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se sobresaltó con el ruido.",
+    "de": "Bei dem Geräusch zuckte sie zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "imprevistos-020",
+   "pack": "imprevistos",
+   "level": "B2",
+   "type": "adj",
+   "es": "averiado",
+   "mark": "o",
+   "de": "kaputt, außer Betrieb",
+   "hint": "Für Geräte und Fahrzeuge. Zerbrochen: roto",
+   "forms": null,
+   "example": {
+    "es": "El ascensor está averiado.",
+    "de": "Der Aufzug ist außer Betrieb."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

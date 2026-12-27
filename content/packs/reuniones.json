@@ -1,0 +1,362 @@
+{
+ "id": "reuniones",
+ "title": "Besprechen und Planen",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B1",
+ "order": 50,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo debería ser una buena reunión?",
+  "de": "Sag, was eine gute Besprechung ausmacht.",
+  "words": [
+   "el orden del día",
+   "el acta",
+   "conciso"
+  ],
+  "model": "Una buena reunión empieza puntual y tiene un orden del día claro. Cada persona prepara su tema y habla de forma concisa. Al final alguien redacta el acta. Las peores reuniones son las que podrían ser un correo.",
+  "modelDe": "Eine gute Besprechung beginnt pünktlich und hat eine klare Tagesordnung. Jeder bereitet sein Thema vor und fasst sich kurz. Am Ende schreibt jemand das Protokoll. Die schlimmsten Besprechungen sind die, die auch eine E-Mail sein könnten."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "reuniones-001",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el orden del día",
+   "mark": "el",
+   "de": "die Tagesordnung",
+   "hint": "Männlich. La orden: der Befehl",
+   "forms": null,
+   "example": {
+    "es": "¿Qué hay en el orden del día?",
+    "de": "Was steht auf der Tagesordnung?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-002",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el acta",
+   "mark": "el",
+   "de": "das Protokoll",
+   "hint": "Weiblich, aber el vor betontem a: las actas",
+   "forms": null,
+   "example": {
+    "es": "¿Quién redacta el acta?",
+    "de": "Wer schreibt das Protokoll?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-003",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la agenda",
+   "mark": "la",
+   "de": "der Terminkalender",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo apunto en la agenda.",
+    "de": "Ich trage es in den Kalender ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-004",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "apuntar",
+   "mark": "ar",
+   "de": "notieren, aufschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Apunta mi número.",
+    "de": "Schreib dir meine Nummer auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-005",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "convocar",
+   "mark": "ar",
+   "de": "einberufen",
+   "hint": "Schreibung: convoqué",
+   "forms": null,
+   "example": {
+    "es": "Han convocado una reunión urgente.",
+    "de": "Man hat eine dringende Besprechung einberufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-006",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "asistir",
+   "mark": "ir",
+   "de": "teilnehmen, anwesend sein",
+   "hint": "Mit a. Aktiv mitmachen: participar en",
+   "forms": null,
+   "example": {
+    "es": "No puedo asistir a la reunión.",
+    "de": "Ich kann an der Besprechung nicht teilnehmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-007",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "aclarar",
+   "mark": "ar",
+   "de": "klären, klarstellen",
+   "hint": "Ein Problem lösen: resolver",
+   "forms": null,
+   "example": {
+    "es": "Quiero aclarar un punto.",
+    "de": "Ich möchte einen Punkt klarstellen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-008",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "avisar",
+   "mark": "ar",
+   "de": "Bescheid sagen, benachrichtigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Avísame cuando llegues.",
+    "de": "Sag mir Bescheid, wenn du ankommst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-009",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "gestionar",
+   "mark": "ar",
+   "de": "verwalten, sich kümmern um",
+   "hint": "Zuständig sein für: encargarse de",
+   "forms": null,
+   "example": {
+    "es": "Gestiona todos los viajes.",
+    "de": "Sie kümmert sich um alle Reisen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-010",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "colaborar",
+   "mark": "ar",
+   "de": "zusammenarbeiten, mitarbeiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Colaboramos con una empresa polaca.",
+    "de": "Wir arbeiten mit einer polnischen Firma zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-011",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la presentación",
+   "mark": "la",
+   "de": "die Präsentation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La presentación dura diez minutos.",
+    "de": "Die Präsentation dauert zehn Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-012",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el gráfico",
+   "mark": "el",
+   "de": "die Grafik, das Diagramm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gráfico no se entiende.",
+    "de": "Die Grafik versteht man nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-013",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la videollamada",
+   "mark": "la",
+   "de": "der Videoanruf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una videollamada a las once.",
+    "de": "Ich habe um elf einen Videoanruf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-014",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el becario",
+   "mark": "el",
+   "de": "der Praktikant",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El becario empieza en octubre.",
+    "de": "Der Praktikant fängt im Oktober an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-015",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el objetivo",
+   "mark": "el",
+   "de": "das Ziel, der Zweck",
+   "hint": "Beim Rennen: la meta. Einer Reise: el destino",
+   "forms": null,
+   "example": {
+    "es": "Hemos cumplido el objetivo.",
+    "de": "Wir haben das Ziel erreicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-016",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la prioridad",
+   "mark": "la",
+   "de": "die Priorität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi prioridad es la seguridad.",
+    "de": "Meine Priorität ist die Sicherheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-017",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el malentendido",
+   "mark": "el",
+   "de": "das Missverständnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo fue un malentendido.",
+    "de": "Es war nur ein Missverständnis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-018",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "urgente",
+   "mark": null,
+   "de": "dringend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un asunto urgente.",
+    "de": "Es ist eine dringende Angelegenheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-019",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "conciso",
+   "mark": "o",
+   "de": "knapp, kurz und klar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribe de forma concisa.",
+    "de": "Schreib kurz und klar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "reuniones-020",
+   "pack": "reuniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "puntual",
+   "mark": null,
+   "de": "pünktlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sé puntual, por favor.",
+    "de": "Sei bitte pünktlich."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

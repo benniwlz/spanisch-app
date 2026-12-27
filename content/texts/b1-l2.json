@@ -1,0 +1,58 @@
+{
+ "id": "b1-l2",
+ "level": "B1",
+ "kind": "lesen",
+ "title": "Carta al director",
+ "de": "Ein Leserbrief über Lärm in der Altstadt.",
+ "lines": [
+  {
+   "es": "Vivo en el casco antiguo desde hace treinta años. Siempre me ha gustado el ambiente, pero desde que abrieron cuatro bares nuevos en mi calle, no duermo.",
+   "de": "Ich lebe seit dreißig Jahren in der Altstadt. Die Stimmung hat mir immer gefallen, aber seit in meiner Straße vier neue Bars geöffnet haben, schlafe ich nicht."
+  },
+  {
+   "es": "No estoy en contra de los turistas. Entiendo que traen trabajo. Lo que no entiendo es que las terrazas estén abiertas hasta las dos entre semana.",
+   "de": "Ich bin nicht gegen Touristen. Ich verstehe, dass sie Arbeit bringen. Was ich nicht verstehe, ist, dass die Terrassen unter der Woche bis zwei Uhr geöffnet sind."
+  },
+  {
+   "es": "He hablado con los dueños y han sido amables, pero dicen que cumplen la ley. En el ayuntamiento me aconsejaron que cerrara las ventanas.",
+   "de": "Ich habe mit den Besitzern gesprochen, und sie waren freundlich, sagen aber, dass sie sich ans Gesetz halten. Im Rathaus riet man mir, die Fenster zu schließen."
+  },
+  {
+   "es": "Solo pido que cierren a las doce de domingo a jueves. No me parece demasiado.",
+   "de": "Ich bitte nur darum, dass sie von Sonntag bis Donnerstag um zwölf schließen. Das scheint mir nicht zu viel verlangt."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué le molesta a la persona que escribe?",
+   "options": [
+    "Los turistas en general",
+    "El ruido por la noche entre semana",
+    "Los precios de los bares"
+   ],
+   "answer": 1,
+   "why": "Sie sagt ausdrücklich: *No estoy en contra de los turistas.* Es geht um die Öffnungszeiten."
+  },
+  {
+   "q": "¿Qué dicen los dueños de los bares?",
+   "options": [
+    "Que cumplen la ley",
+    "Que van a cerrar",
+    "Que no hay ruido"
+   ],
+   "answer": 0,
+   "why": "*Dicen que cumplen la ley.*"
+  },
+  {
+   "q": "¿Qué propone?",
+   "options": [
+    "Cerrar los cuatro bares",
+    "Prohibir las terrazas",
+    "Cerrar a las doce de domingo a jueves"
+   ],
+   "answer": 2,
+   "why": "Am Wochenende dürften die Bars nach diesem Vorschlag länger öffnen."
+  }
+ ],
+ "checked": false
+}

@@ -1,0 +1,362 @@
+{
+ "id": "recetas2",
+ "title": "Kochen wie zu Hause",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "B1",
+ "order": 32,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué plato sabes hacer bien?",
+  "de": "Erklär ein einfaches Rezept Schritt für Schritt.",
+  "words": [
+   "batir",
+   "a fuego lento",
+   "la especia"
+  ],
+  "model": "Sé hacer una buena tortilla. Primero corto las patatas en trozos pequeños. Las frío a fuego lento con cebolla. Después bato los huevos, lo mezclo todo y lo echo en la sartén. No lleva especias, solo sal.",
+  "modelDe": "Ich kann eine gute Tortilla machen. Zuerst schneide ich die Kartoffeln in kleine Stücke. Ich brate sie bei schwacher Hitze mit Zwiebeln. Dann verquirle ich die Eier, mische alles und gebe es in die Pfanne. Gewürze kommen nicht hinein, nur Salz."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "recetas2-001",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "rallar",
+   "mark": "ar",
+   "de": "reiben, raspeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ralla un poco de queso.",
+    "de": "Reib ein bisschen Käse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-002",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "triturar",
+   "mark": "ar",
+   "de": "pürieren, zerkleinern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tritura los tomates con el ajo.",
+    "de": "Pürier die Tomaten mit dem Knoblauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-003",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "remover",
+   "mark": "er",
+   "de": "umrühren",
+   "hint": "Unregelmäßig: yo remuevo",
+   "forms": null,
+   "example": {
+    "es": "Remueve la salsa sin parar.",
+    "de": "Rühr die Soße ständig um."
+   },
+   "region": "In Lateinamerika meist: *revolver*",
+   "checked": true
+  },
+  {
+   "id": "recetas2-004",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "batir",
+   "mark": "ir",
+   "de": "schlagen, verquirlen",
+   "hint": "Eier oder Sahne. Jemanden schlagen: pegar",
+   "forms": null,
+   "example": {
+    "es": "Bate tres huevos.",
+    "de": "Verquirl drei Eier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-005",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "asar",
+   "mark": "ar",
+   "de": "braten im Ofen, grillen",
+   "hint": "In der Pfanne: freír",
+   "forms": null,
+   "example": {
+    "es": "Asamos pimientos en el horno.",
+    "de": "Wir braten Paprika im Ofen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-006",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "servir",
+   "mark": "ir",
+   "de": "servieren, dienen",
+   "hint": "Unregelmäßig: yo sirvo",
+   "forms": null,
+   "example": {
+    "es": "Sirve la sopa muy caliente.",
+    "de": "Servier die Suppe sehr heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-007",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "enfriarse",
+   "mark": "arse",
+   "de": "abkühlen, kalt werden",
+   "hint": "Mit Akzent: se enfría",
+   "forms": null,
+   "example": {
+    "es": "Se te enfría el café.",
+    "de": "Dein Kaffee wird kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-008",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "verb",
+   "es": "congelar",
+   "mark": "ar",
+   "de": "einfrieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He congelado el pan.",
+    "de": "Ich habe das Brot eingefroren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-009",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "a fuego lento",
+   "mark": null,
+   "de": "bei schwacher Hitze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz se hace a fuego lento.",
+    "de": "Der Reis gart bei schwacher Hitze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-010",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la masa",
+   "mark": "la",
+   "de": "der Teig, die Masse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La masa tiene que descansar.",
+    "de": "Der Teig muss ruhen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-011",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la levadura",
+   "mark": "la",
+   "de": "die Hefe, das Backpulver",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La masa lleva levadura.",
+    "de": "In den Teig kommt Hefe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-012",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el bol",
+   "mark": "el",
+   "de": "die Schüssel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pon todo en un bol grande.",
+    "de": "Gib alles in eine große Schüssel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-013",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cucharada",
+   "mark": "la",
+   "de": "der Esslöffel als Menge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Añade dos cucharadas de aceite.",
+    "de": "Gib zwei Esslöffel Öl dazu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-014",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pizca",
+   "mark": "la",
+   "de": "die Prise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una pizca de sal es suficiente.",
+    "de": "Eine Prise Salz reicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-015",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la especia",
+   "mark": "la",
+   "de": "das Gewürz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta sopa lleva muchas especias.",
+    "de": "In dieser Suppe sind viele Gewürze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-016",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el perejil",
+   "mark": "el",
+   "de": "die Petersilie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Echa perejil al final.",
+    "de": "Gib am Schluss Petersilie dazu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-017",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la canela",
+   "mark": "la",
+   "de": "der Zimt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz con leche lleva canela.",
+    "de": "In den Milchreis kommt Zimt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "recetas2-018",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la nata",
+   "mark": "la",
+   "de": "die Sahne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quieres nata con las fresas?",
+    "de": "Möchtest du Sahne zu den Erdbeeren?"
+   },
+   "region": "In Lateinamerika meist: *la crema*",
+   "checked": true
+  },
+  {
+   "id": "recetas2-019",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la batidora",
+   "mark": "la",
+   "de": "der Mixer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La batidora no funciona.",
+    "de": "Der Mixer funktioniert nicht."
+   },
+   "region": "In Lateinamerika meist: *la licuadora*",
+   "checked": true
+  },
+  {
+   "id": "recetas2-020",
+   "pack": "recetas2",
+   "level": "B1",
+   "type": "adj",
+   "es": "soso",
+   "mark": "o",
+   "de": "fade, ohne Salz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sopa está sosa.",
+    "de": "Die Suppe ist fade."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

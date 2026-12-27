@@ -1,0 +1,362 @@
+{
+ "id": "amistad",
+ "title": "Freundschaft und Liebe",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B1",
+ "order": 39,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo conociste a tu mejor amigo o amiga?",
+  "de": "Erzähl von einer wichtigen Freundschaft.",
+  "words": [
+   "la confianza",
+   "caer bien",
+   "apoyar"
+  ],
+  "model": "Conocí a Lucía en un curso de baile. Me cayó bien desde el primer día y nos hicimos amigas durante un viaje. Tengo mucha confianza en ella y siempre me apoya cuando algo va mal.",
+  "modelDe": "Ich lernte Lucía in einem Tanzkurs kennen. Sie war mir vom ersten Tag an sympathisch, und auf einer Reise wurden wir Freundinnen. Ich vertraue ihr sehr, und sie unterstützt mich immer, wenn etwas schiefgeht."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "amistad-001",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "adj",
+   "es": "fiel",
+   "mark": null,
+   "de": "treu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un amigo muy fiel.",
+    "de": "Er ist ein sehr treuer Freund."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-002",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "noun",
+   "es": "la confianza",
+   "mark": "la",
+   "de": "das Vertrauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo confianza en ti.",
+    "de": "Ich habe Vertrauen zu dir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-003",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "fiarse",
+   "mark": "arse",
+   "de": "trauen, vertrauen",
+   "hint": "Mit de. Mit Akzent: me fío. Tiefer: confiar en",
+   "forms": null,
+   "example": {
+    "es": "No me fío de él.",
+    "de": "Ich traue ihm nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-004",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "apoyar",
+   "mark": "ar",
+   "de": "unterstützen, anlehnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis padres me apoyan en todo.",
+    "de": "Meine Eltern unterstützen mich in allem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-005",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "noun",
+   "es": "el apoyo",
+   "mark": "el",
+   "de": "die Unterstützung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Gracias por tu apoyo.",
+    "de": "Danke für deine Unterstützung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-006",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "ligar",
+   "mark": "ar",
+   "de": "flirten, anbandeln",
+   "hint": "Umgangssprachlich. Schreibung: ligué",
+   "forms": null,
+   "example": {
+    "es": "Ligaron en una fiesta.",
+    "de": "Sie haben auf einer Party miteinander angebandelt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-007",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "adj",
+   "es": "enamorado",
+   "mark": "o",
+   "de": "verliebt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Están muy enamorados.",
+    "de": "Sie sind sehr verliebt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-008",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "reconciliarse",
+   "mark": "arse",
+   "de": "sich versöhnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se reconciliaron ayer.",
+    "de": "Sie versöhnten sich gestern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-009",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "noun",
+   "es": "la media naranja",
+   "mark": "la",
+   "de": "die bessere Hälfte, der Traumpartner",
+   "hint": "Wörtlich: die halbe Orange",
+   "forms": null,
+   "example": {
+    "es": "Todavía busca su media naranja.",
+    "de": "Er sucht noch seine bessere Hälfte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-010",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "besar",
+   "mark": "ar",
+   "de": "küssen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Besó a su abuela.",
+    "de": "Er küsste seine Oma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-011",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "phrase",
+   "es": "caer bien",
+   "mark": null,
+   "de": "sympathisch sein",
+   "hint": "Unsympathisch sein: caer mal",
+   "forms": null,
+   "example": {
+    "es": "Tu hermano me cae bien.",
+    "de": "Dein Bruder ist mir sympathisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-012",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "pelearse",
+   "mark": "arse",
+   "de": "sich streiten, sich prügeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los hermanos se pelean mucho.",
+    "de": "Die Geschwister streiten sich viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-013",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "perdonar",
+   "mark": "ar",
+   "de": "verzeihen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me ha perdonado la mentira.",
+    "de": "Sie hat mir die Lüge verziehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-014",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "noun",
+   "es": "el conocido",
+   "mark": "el",
+   "de": "der Bekannte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un conocido de mi madre.",
+    "de": "Er ist ein Bekannter meiner Mutter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-015",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "adj",
+   "es": "leal",
+   "mark": null,
+   "de": "loyal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siempre fue leal a sus amigos.",
+    "de": "Er war seinen Freunden gegenüber immer loyal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-016",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "mentir",
+   "mark": "ir",
+   "de": "lügen",
+   "hint": "Unregelmäßig: yo miento",
+   "forms": null,
+   "example": {
+    "es": "No me mientas.",
+    "de": "Lüg mich nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-017",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "noun",
+   "es": "la promesa",
+   "mark": "la",
+   "de": "das Versprechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cumplió su promesa.",
+    "de": "Sie hielt ihr Versprechen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-018",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "prometer",
+   "mark": "er",
+   "de": "versprechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me lo prometiste.",
+    "de": "Du hast es mir versprochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-019",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "verb",
+   "es": "convivir",
+   "mark": "ir",
+   "de": "zusammenleben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Convivimos desde hace un año.",
+    "de": "Wir leben seit einem Jahr zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "amistad-020",
+   "pack": "amistad",
+   "level": "B1",
+   "type": "phrase",
+   "es": "salir con alguien",
+   "mark": null,
+   "de": "mit jemandem ausgehen, zusammen sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sale con un chico de Cádiz.",
+    "de": "Sie ist mit einem Jungen aus Cádiz zusammen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

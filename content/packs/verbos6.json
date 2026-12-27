@@ -1,0 +1,362 @@
+{
+ "id": "verbos6",
+ "title": "Wichtige Verben 6",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B1",
+ "order": 41,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué has aprendido de un error?",
+  "de": "Erzähl von einem Fehler und was du seitdem anders machst.",
+  "words": [
+   "arrepentirse",
+   "reaccionar",
+   "aprovechar"
+  ],
+  "model": "Hace años dejé un curso de italiano después de dos semanas. Ahora me arrepiento, porque era una buena ocasión. Reaccioné así por miedo a hablar. Desde entonces intento aprovechar cada oportunidad.",
+  "modelDe": "Vor Jahren brach ich einen Italienischkurs nach zwei Wochen ab. Heute bereue ich es, denn es war eine gute Gelegenheit. Ich reagierte so aus Angst vor dem Sprechen. Seitdem versuche ich, jede Gelegenheit zu nutzen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos6-001",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "arrepentirse",
+   "mark": "irse",
+   "de": "bereuen",
+   "hint": "Mit de. Unregelmäßig: me arrepiento",
+   "forms": null,
+   "example": {
+    "es": "No me arrepiento de nada.",
+    "de": "Ich bereue nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-002",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "reaccionar",
+   "mark": "ar",
+   "de": "reagieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No supe cómo reaccionar.",
+    "de": "Ich wusste nicht, wie ich reagieren sollte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-003",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "aprovechar",
+   "mark": "ar",
+   "de": "nutzen, ausnutzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aprovecha el buen tiempo.",
+    "de": "Nutz das gute Wetter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-004",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "esconder",
+   "mark": "er",
+   "de": "verstecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde has escondido las llaves?",
+    "de": "Wo hast du die Schlüssel versteckt?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-005",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "tocar",
+   "mark": "ar",
+   "de": "berühren, an der Reihe sein",
+   "hint": "Instrument: spielen",
+   "forms": null,
+   "example": {
+    "es": "No toques la pintura.",
+    "de": "Fass die Farbe nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-006",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "empujar",
+   "mark": "ar",
+   "de": "schieben, stoßen",
+   "hint": "Auf Türen: drücken",
+   "forms": null,
+   "example": {
+    "es": "Empuja la puerta con fuerza.",
+    "de": "Drück fest gegen die Tür."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-007",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "levantar",
+   "mark": "ar",
+   "de": "hochheben",
+   "hint": "Aufstehen: levantarse",
+   "forms": null,
+   "example": {
+    "es": "No puedo levantar esta caja.",
+    "de": "Ich kann diese Kiste nicht hochheben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-008",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "señalar",
+   "mark": "ar",
+   "de": "zeigen auf, hinweisen auf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Señaló la casa con el dedo.",
+    "de": "Er zeigte mit dem Finger auf das Haus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-009",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "alcanzar",
+   "mark": "ar",
+   "de": "erreichen, reichen",
+   "hint": "Ein Ziel, eine Höhe oder mit der Hand. Etwas schaffen: conseguir, lograr. Schreibung: alcancé",
+   "forms": null,
+   "example": {
+    "es": "No alcanzo el último libro.",
+    "de": "Ich komme an das letzte Buch nicht heran."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-010",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "rodear",
+   "mark": "ar",
+   "de": "umgeben, umringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un muro rodea el jardín.",
+    "de": "Eine Mauer umgibt den Garten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-011",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "contener",
+   "mark": "er",
+   "de": "enthalten",
+   "hint": "Unregelmäßig wie tener: contiene",
+   "forms": null,
+   "example": {
+    "es": "Este zumo no contiene azúcar.",
+    "de": "Dieser Saft enthält keinen Zucker."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-012",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "consistir en",
+   "mark": "ir",
+   "de": "bestehen in",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿En qué consiste el trabajo?",
+    "de": "Worin besteht die Arbeit?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-013",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "referirse a",
+   "mark": "irse",
+   "de": "sich beziehen auf, meinen",
+   "hint": "Jemanden oder etwas meinen. Eine Meinung haben: opinar. Unregelmäßig: me refiero",
+   "forms": null,
+   "example": {
+    "es": "No me refiero a ti.",
+    "de": "Ich meine nicht dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-014",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "mencionar",
+   "mark": "ar",
+   "de": "erwähnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie mencionó el precio.",
+    "de": "Niemand erwähnte den Preis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-015",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "describir",
+   "mark": "ir",
+   "de": "beschreiben",
+   "hint": "Partizip: descrito",
+   "forms": null,
+   "example": {
+    "es": "Describe tu habitación.",
+    "de": "Beschreib dein Zimmer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-016",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "comparar",
+   "mark": "ar",
+   "de": "vergleichen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siempre comparo los precios.",
+    "de": "Ich vergleiche immer die Preise."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-017",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "sustituir",
+   "mark": "ir",
+   "de": "ersetzen, vertreten",
+   "hint": "Unregelmäßig: yo sustituyo",
+   "forms": null,
+   "example": {
+    "es": "Sustituye a una compañera enferma.",
+    "de": "Sie vertritt eine kranke Kollegin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-018",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "confundir",
+   "mark": "ir",
+   "de": "verwechseln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siempre me confunden con mi hermano.",
+    "de": "Man verwechselt mich immer mit meinem Bruder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-019",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "atreverse",
+   "mark": "erse",
+   "de": "sich trauen",
+   "hint": "Mit a: atreverse a",
+   "forms": null,
+   "example": {
+    "es": "No me atrevo a preguntar.",
+    "de": "Ich traue mich nicht zu fragen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos6-020",
+   "pack": "verbos6",
+   "level": "B1",
+   "type": "verb",
+   "es": "gritar",
+   "mark": "ar",
+   "de": "schreien",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hace falta gritar.",
+    "de": "Du musst nicht schreien."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

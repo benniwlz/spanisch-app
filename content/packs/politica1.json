@@ -13,10 +13,10 @@
    "el gobierno",
    "la ley"
   ],
-  "model": "Me interesa la política, aunque no soy de ningún partido. Leo las noticias y siempre voy a votar. Me gustaría que el gobierno escuchara más a los jóvenes y que las leyes fueran más fáciles de entender.",
-  "modelDe": "Ich interessiere mich für Politik, auch wenn ich keiner Partei angehöre. Ich lese die Nachrichten und gehe immer wählen. Ich fände es gut, wenn die Regierung mehr auf junge Leute hören würde und die Gesetze leichter zu verstehen wären."
+  "model": "Me interesa la política, aunque no soy de ningún partido. Leo las noticias y siempre voy a votar. Me gustaría ver a más jóvenes en el gobierno. También creo que las leyes deberían ser más fáciles de entender.",
+  "modelDe": "Ich interessiere mich für Politik, auch wenn ich keiner Partei angehöre. Ich lese die Nachrichten und gehe immer wählen. Ich würde gern mehr junge Leute in der Regierung sehen. Außerdem finde ich, dass die Gesetze leichter zu verstehen sein sollten."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "politica1-001",
@@ -33,7 +33,7 @@
     "de": "Er redet viel über Politik."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-002",
@@ -50,7 +50,7 @@
     "de": "Die Regierung bereitet ein neues Gesetz vor."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-003",
@@ -67,7 +67,7 @@
     "de": "Der Präsident sprach zehn Minuten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-004",
@@ -84,7 +84,7 @@
     "de": "Der König lebt in Madrid."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-005",
@@ -101,7 +101,7 @@
     "de": "Der Minister besuchte die Schule."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-006",
@@ -118,7 +118,7 @@
     "de": "Die Wahlen sind im Mai."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-007",
@@ -135,7 +135,7 @@
     "de": "Ich habe 2019 zum ersten Mal gewählt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-008",
@@ -152,7 +152,7 @@
     "de": "Jede Stimme zählt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-009",
@@ -169,7 +169,7 @@
     "de": "Sie hat eine sehr schöne Stimme."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-010",
@@ -186,7 +186,7 @@
     "de": "Sie gründeten eine neue Partei."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-011",
@@ -203,7 +203,7 @@
     "de": "Das Gesetz ändert sich im Januar."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-012",
@@ -213,14 +213,14 @@
    "es": "el derecho",
    "mark": "el",
    "de": "das Recht",
-   "hint": "Als Adjektiv: rechts, gerade",
+   "hint": "Als Adjektiv: rechte (Seite, Hand), gerade. Rechts: a la derecha",
    "forms": null,
    "example": {
     "es": "Tienes derecho a saberlo.",
     "de": "Du hast ein Recht, es zu wissen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-013",
@@ -237,7 +237,7 @@
     "de": "Die Bürger fordern mehr Busse."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-014",
@@ -254,7 +254,7 @@
     "de": "Die Gesellschaft hat sich sehr verändert."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-015",
@@ -271,7 +271,7 @@
     "de": "Spanien ist seit 1978 eine Demokratie."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-016",
@@ -288,7 +288,7 @@
     "de": "Sie kämpfen für die Freiheit."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-017",
@@ -305,7 +305,7 @@
     "de": "Morgen gibt es eine Demonstration."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-018",
@@ -321,8 +321,8 @@
     "es": "Los conductores están en huelga.",
     "de": "Die Fahrer streiken."
    },
-   "region": "In Lateinamerika meist: *el paro*",
-   "checked": false
+   "region": "In Lateinamerika auch: *el paro*",
+   "checked": true
   },
   {
    "id": "politica1-019",
@@ -339,7 +339,7 @@
     "de": "Meine Urgroßmutter erlebte den Krieg."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "politica1-020",
@@ -356,7 +356,7 @@
     "de": "Ich möchte in Frieden leben."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

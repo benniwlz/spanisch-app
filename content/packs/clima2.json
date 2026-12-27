@@ -1,0 +1,362 @@
+{
+ "id": "clima2",
+ "title": "Klima und Energie",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B2",
+ "order": 8,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué estarías dispuesto a cambiar por el clima?",
+  "de": "Sag, was du ändern würdest und wo deine Grenze liegt.",
+  "words": [
+   "la huella de carbono",
+   "el consumo",
+   "reducir"
+  ],
+  "model": "Estaría dispuesta a volar mucho menos, porque es lo que más aumenta mi huella de carbono. También intento reducir el consumo de carne. De lo que no podría prescindir es de la calefacción en invierno. Creo que los gobiernos deberían hacer más.",
+  "modelDe": "Ich wäre bereit, viel weniger zu fliegen, weil das meinen CO₂-Fußabdruck am stärksten vergrößert. Ich versuche auch, weniger Fleisch zu essen. Worauf ich nicht verzichten könnte, ist die Heizung im Winter. Ich finde, die Regierungen sollten mehr tun."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "clima2-001",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la huella de carbono",
+   "mark": "la",
+   "de": "der CO₂-Fußabdruck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reducen su huella de carbono.",
+    "de": "Sie verringern ihren CO₂-Fußabdruck."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-002",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el consumo",
+   "mark": "el",
+   "de": "der Verbrauch, der Konsum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El consumo de agua ha bajado.",
+    "de": "Der Wasserverbrauch ist gesunken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-003",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ola de calor",
+   "mark": "la",
+   "de": "die Hitzewelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se espera otra ola de calor.",
+    "de": "Es wird eine weitere Hitzewelle erwartet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-004",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el granizo",
+   "mark": "el",
+   "de": "der Hagel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El granizo rompió el cristal.",
+    "de": "Der Hagel zerschlug die Scheibe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-005",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la helada",
+   "mark": "la",
+   "de": "der Frost",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La helada dañó los almendros.",
+    "de": "Der Frost schadete den Mandelbäumen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-006",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el glaciar",
+   "mark": "el",
+   "de": "der Gletscher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El glaciar pierde hielo cada año.",
+    "de": "Der Gletscher verliert jedes Jahr Eis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-007",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el volcán",
+   "mark": "el",
+   "de": "der Vulkan",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El volcán sigue activo.",
+    "de": "Der Vulkan ist weiterhin aktiv."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-008",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el combustible",
+   "mark": "el",
+   "de": "der Brennstoff, der Treibstoff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El combustible es cada vez más caro.",
+    "de": "Der Treibstoff wird immer teurer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-009",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el petróleo",
+   "mark": "el",
+   "de": "das Erdöl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dependen del petróleo.",
+    "de": "Sie sind vom Erdöl abhängig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-010",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la placa solar",
+   "mark": "la",
+   "de": "das Solarmodul",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han instalado placas solares.",
+    "de": "Sie haben Solarmodule installiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-011",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el molino de viento",
+   "mark": "el",
+   "de": "die Windmühle",
+   "hint": "Zur Stromerzeugung: el aerogenerador",
+   "forms": null,
+   "example": {
+    "es": "Los molinos de viento de La Mancha son famosos.",
+    "de": "Die Windmühlen der Mancha sind berühmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-012",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "los residuos",
+   "mark": "los",
+   "de": "der Abfall, die Abfälle",
+   "hint": "Im Haushalt: la basura",
+   "forms": null,
+   "example": {
+    "es": "Separan los residuos en casa.",
+    "de": "Sie trennen zu Hause den Abfall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-013",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la capa de ozono",
+   "mark": "la",
+   "de": "die Ozonschicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La capa de ozono se recupera.",
+    "de": "Die Ozonschicht erholt sich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-014",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ecosistema",
+   "mark": "el",
+   "de": "das Ökosystem",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Es un ecosistema muy frágil.",
+    "de": "Das ist ein sehr empfindliches Ökosystem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-015",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "verb",
+   "es": "reducir",
+   "mark": "ir",
+   "de": "verringern, senken",
+   "hint": "Unregelmäßig: yo reduzco. Von selbst abnehmen: disminuir",
+   "forms": null,
+   "example": {
+    "es": "Queremos reducir el plástico.",
+    "de": "Wir wollen weniger Plastik verwenden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-016",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "verb",
+   "es": "derretirse",
+   "mark": "irse",
+   "de": "schmelzen",
+   "hint": "Unregelmäßig: se derrite",
+   "forms": null,
+   "example": {
+    "es": "El hielo se derrite muy rápido.",
+    "de": "Das Eis schmilzt sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-017",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "verb",
+   "es": "extinguirse",
+   "mark": "irse",
+   "de": "aussterben, erlöschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esa especie se extinguió hace siglos.",
+    "de": "Diese Art starb vor Jahrhunderten aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-018",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "verb",
+   "es": "talar",
+   "mark": "ar",
+   "de": "fällen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Talaron miles de árboles.",
+    "de": "Sie fällten tausende Bäume."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-019",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "adj",
+   "es": "dañino",
+   "mark": "o",
+   "de": "schädlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es dañino para la piel.",
+    "de": "Es ist schädlich für die Haut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clima2-020",
+   "pack": "clima2",
+   "level": "B2",
+   "type": "adj",
+   "es": "respetuoso",
+   "mark": "o",
+   "de": "respektvoll",
+   "hint": "Umweltfreundlich: respetuoso con el medio ambiente",
+   "forms": null,
+   "example": {
+    "es": "Sé respetuoso con la naturaleza.",
+    "de": "Geh respektvoll mit der Natur um."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

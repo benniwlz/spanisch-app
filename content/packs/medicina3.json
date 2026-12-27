@@ -1,0 +1,362 @@
+{
+ "id": "medicina3",
+ "title": "Medizin und Pflege",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "B2",
+ "order": 28,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo debería ser la atención médica ideal?",
+  "de": "Beschreib, was ein gutes Gesundheitssystem ausmacht.",
+  "words": [
+   "la sanidad pública",
+   "el diagnóstico",
+   "la prevención"
+  ],
+  "model": "En España la sanidad pública funciona bastante bien, pero faltan médicos. A veces hay que esperar semanas para tener un diagnóstico. Yo invertiría más en prevención: es más barato y evita mucho dolor. También es importante que los pacientes se sientan escuchados.",
+  "modelDe": "In Spanien funktioniert das öffentliche Gesundheitswesen recht gut, aber es fehlen Ärzte. Manchmal wartet man wochenlang auf eine Diagnose. Ich würde mehr in Vorbeugung investieren: Das ist billiger und erspart viel Schmerz. Wichtig ist auch, dass man den Patienten zuhört."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "medicina3-001",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sanidad pública",
+   "mark": "la",
+   "de": "das öffentliche Gesundheitswesen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sanidad pública necesita médicos.",
+    "de": "Das öffentliche Gesundheitswesen braucht Ärzte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-002",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el diagnóstico",
+   "mark": "el",
+   "de": "die Diagnose",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El diagnóstico fue un alivio.",
+    "de": "Die Diagnose war eine Erleichterung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-003",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la prevención",
+   "mark": "la",
+   "de": "die Vorbeugung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La prevención empieza en la escuela.",
+    "de": "Vorbeugung beginnt in der Schule."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-004",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el centro de salud",
+   "mark": "el",
+   "de": "das Gesundheitszentrum",
+   "hint": "Dort arbeiten in Spanien die Hausärzte",
+   "forms": null,
+   "example": {
+    "es": "Pide cita en el centro de salud.",
+    "de": "Lass dir im Gesundheitszentrum einen Termin geben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-005",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el médico de cabecera",
+   "mark": "el",
+   "de": "der Hausarzt",
+   "hint": "Auch: el médico de familia",
+   "forms": null,
+   "example": {
+    "es": "Mi médico de cabecera me conoce bien.",
+    "de": "Mein Hausarzt kennt mich gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-006",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la lista de espera",
+   "mark": "la",
+   "de": "die Warteliste",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La lista de espera es larguísima.",
+    "de": "Die Warteliste ist sehr lang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-007",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el efecto secundario",
+   "mark": "el",
+   "de": "die Nebenwirkung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tiene efectos secundarios.",
+    "de": "Es hat keine Nebenwirkungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-008",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el prospecto",
+   "mark": "el",
+   "de": "der Beipackzettel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He leído el prospecto entero.",
+    "de": "Ich habe den ganzen Beipackzettel gelesen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-009",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dosis",
+   "mark": "la",
+   "de": "die Dosis",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "No aumentes la dosis.",
+    "de": "Erhöh die Dosis nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-010",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cáncer",
+   "mark": "el",
+   "de": "der Krebs",
+   "hint": "Das Tier: el cangrejo",
+   "forms": null,
+   "example": {
+    "es": "Superó un cáncer de mama.",
+    "de": "Sie überstand Brustkrebs."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-011",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el derrame cerebral",
+   "mark": "el",
+   "de": "der Schlaganfall",
+   "hint": "Wörtlich: Hirnblutung. Für jeden Schlaganfall: el ictus",
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo tuvo un derrame cerebral.",
+    "de": "Mein Opa hatte einen Schlaganfall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-012",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tensión arterial",
+   "mark": "la",
+   "de": "der Blutdruck",
+   "hint": "Kurz: la tensión",
+   "forms": null,
+   "example": {
+    "es": "Tengo la tensión arterial alta.",
+    "de": "Ich habe hohen Blutdruck."
+   },
+   "region": "In Lateinamerika: *la presión*",
+   "checked": true
+  },
+  {
+   "id": "medicina3-013",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la donación de órganos",
+   "mark": "la",
+   "de": "die Organspende",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "España es líder en donación de órganos.",
+    "de": "Spanien ist führend bei der Organspende."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-014",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el trasplante",
+   "mark": "el",
+   "de": "die Transplantation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El trasplante le salvó la vida.",
+    "de": "Die Transplantation rettete ihm das Leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-015",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cuidador",
+   "mark": "el",
+   "de": "der Pfleger, der Betreuer",
+   "hint": "Zu Hause oder im Heim. Im Krankenhaus: el enfermero",
+   "forms": null,
+   "example": {
+    "es": "Buscamos un cuidador para mi padre.",
+    "de": "Wir suchen einen Pfleger für meinen Vater."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-016",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hinchazón",
+   "mark": "la",
+   "de": "die Schwellung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La hinchazón baja con hielo.",
+    "de": "Mit Eis geht die Schwellung zurück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-017",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "sangrar",
+   "mark": "ar",
+   "de": "bluten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le sangra la nariz.",
+    "de": "Ihm blutet die Nase."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-018",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "hincharse",
+   "mark": "arse",
+   "de": "anschwellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se me hinchan los pies.",
+    "de": "Mir schwellen die Füße an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-019",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "verb",
+   "es": "diagnosticar",
+   "mark": "ar",
+   "de": "diagnostizieren",
+   "hint": "Schreibung: diagnostiqué",
+   "forms": null,
+   "example": {
+    "es": "Le diagnosticaron una alergia.",
+    "de": "Bei ihr wurde eine Allergie festgestellt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "medicina3-020",
+   "pack": "medicina3",
+   "level": "B2",
+   "type": "adj",
+   "es": "contagioso",
+   "mark": "o",
+   "de": "ansteckend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La gripe es muy contagiosa.",
+    "de": "Die Grippe ist sehr ansteckend."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

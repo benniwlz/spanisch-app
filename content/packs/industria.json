@@ -1,0 +1,362 @@
+{
+ "id": "industria",
+ "title": "Produktion und Handel",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B2",
+ "order": 45,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué trabajos van a desaparecer y cuáles van a nacer?",
+  "de": "Wage eine Prognose und begründe sie.",
+  "words": [
+   "la automatización",
+   "la maquinaria",
+   "repetitivo"
+  ],
+  "model": "Creo que la automatización cambiará sobre todo los trabajos repetitivos. En las fábricas la maquinaria ya hace casi todo. En cambio, cuidar a personas mayores o educar a niños no es tan fácil de automatizar. Habrá profesiones que hoy ni imaginamos, así que lo más útil es saber aprender.",
+  "modelDe": "Ich glaube, die Automatisierung wird vor allem eintönige Arbeiten verändern. In den Fabriken machen die Maschinen schon fast alles. Die Pflege älterer Menschen oder die Erziehung von Kindern lässt sich dagegen nicht so leicht automatisieren. Es wird Berufe geben, die wir uns heute nicht einmal vorstellen, deshalb ist es am nützlichsten, zu wissen, wie man lernt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "industria-001",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la automatización",
+   "mark": "la",
+   "de": "die Automatisierung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La automatización ahorra tiempo.",
+    "de": "Automatisierung spart Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-002",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la maquinaria",
+   "mark": "la",
+   "de": "die Maschinen, der Maschinenpark",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La maquinaria es nueva.",
+    "de": "Die Maschinen sind neu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-003",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cadena de montaje",
+   "mark": "la",
+   "de": "das Fließband",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajó en una cadena de montaje.",
+    "de": "Er arbeitete am Fließband."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-004",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la materia prima",
+   "mark": "la",
+   "de": "der Rohstoff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La materia prima viene de Chile.",
+    "de": "Der Rohstoff kommt aus Chile."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-005",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el comercio",
+   "mark": "el",
+   "de": "der Handel, das Geschäft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El comercio local sufre.",
+    "de": "Der örtliche Handel leidet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-006",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el marketing",
+   "mark": "el",
+   "de": "das Marketing",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estudia marketing en Valencia.",
+    "de": "Sie studiert Marketing in Valencia."
+   },
+   "region": "In Lateinamerika meist: *la mercadotecnia*, *el mercadeo*",
+   "checked": true
+  },
+  {
+   "id": "industria-007",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el sector servicios",
+   "mark": "el",
+   "de": "der Dienstleistungssektor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja en el sector servicios.",
+    "de": "Sie arbeitet im Dienstleistungssektor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-008",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ganancia",
+   "mark": "la",
+   "de": "der Ertrag, der Gewinn",
+   "hint": "In der Firma meist: el beneficio",
+   "forms": null,
+   "example": {
+    "es": "La ganancia es mínima.",
+    "de": "Der Gewinn ist minimal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-009",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la contabilidad",
+   "mark": "la",
+   "de": "die Buchhaltung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lleva la contabilidad de la empresa.",
+    "de": "Sie macht die Buchhaltung der Firma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-010",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el contable",
+   "mark": null,
+   "de": "der Buchhalter",
+   "hint": "Die Buchhalterin: la contable",
+   "forms": null,
+   "example": {
+    "es": "El contable revisa las facturas.",
+    "de": "Der Buchhalter prüft die Rechnungen."
+   },
+   "region": "In Lateinamerika: *el contador*",
+   "checked": true
+  },
+  {
+   "id": "industria-011",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la gerencia",
+   "mark": "la",
+   "de": "die Geschäftsführung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La gerencia no ha contestado.",
+    "de": "Die Geschäftsführung hat nicht geantwortet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-012",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el directivo",
+   "mark": "el",
+   "de": "die Führungskraft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los directivos se reúnen hoy.",
+    "de": "Die Führungskräfte treffen sich heute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-013",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el comerciante",
+   "mark": null,
+   "de": "der Händler",
+   "hint": "Die Händlerin: la comerciante",
+   "forms": null,
+   "example": {
+    "es": "El comerciante cerró su tienda.",
+    "de": "Der Händler schloss seinen Laden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-014",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la agricultura",
+   "mark": "la",
+   "de": "die Landwirtschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La agricultura necesita lluvia.",
+    "de": "Die Landwirtschaft braucht Regen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-015",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ganado",
+   "mark": "el",
+   "de": "das Vieh",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ganado pasa el verano en la montaña.",
+    "de": "Das Vieh verbringt den Sommer in den Bergen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-016",
+   "pack": "industria",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pesca",
+   "mark": "la",
+   "de": "der Fischfang, die Fischerei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pueblo vive de la pesca.",
+    "de": "Das Dorf lebt vom Fischfang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-017",
+   "pack": "industria",
+   "level": "B2",
+   "type": "verb",
+   "es": "fabricar",
+   "mark": "ar",
+   "de": "herstellen",
+   "hint": "Schreibung: fabriqué",
+   "forms": null,
+   "example": {
+    "es": "Fabrican juguetes de madera.",
+    "de": "Sie stellen Holzspielzeug her."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-018",
+   "pack": "industria",
+   "level": "B2",
+   "type": "verb",
+   "es": "abaratar",
+   "mark": "ar",
+   "de": "verbilligen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quieren abaratar los costes.",
+    "de": "Sie wollen die Kosten senken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-019",
+   "pack": "industria",
+   "level": "B2",
+   "type": "verb",
+   "es": "encarecer",
+   "mark": "er",
+   "de": "verteuern",
+   "hint": "Unregelmäßig: yo encarezco",
+   "forms": null,
+   "example": {
+    "es": "El transporte encarece el producto.",
+    "de": "Der Transport verteuert das Produkt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "industria-020",
+   "pack": "industria",
+   "level": "B2",
+   "type": "adj",
+   "es": "repetitivo",
+   "mark": "o",
+   "de": "eintönig, sich wiederholend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un trabajo repetitivo.",
+    "de": "Das ist eine eintönige Arbeit."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

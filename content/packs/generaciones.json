@@ -1,0 +1,362 @@
+{
+ "id": "generaciones",
+ "title": "Generationen",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B2",
+ "order": 38,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te gustaría aprender de la generación de tus abuelos?",
+  "de": "Erzähl von den Unterschieden zwischen den Generationen.",
+  "words": [
+   "la generación",
+   "la sabiduría",
+   "el antepasado"
+  ],
+  "model": "De la generación de mis abuelos me gustaría aprender la paciencia. Ellos no tiraban nada y sabían esperar. A cambio, yo les enseño a usar el móvil. Mi abuela conoce historias de nuestros antepasados que nadie ha escrito. Algún día quiero grabarlas para que no se pierdan.",
+  "modelDe": "Von der Generation meiner Großeltern würde ich gern Geduld lernen. Sie warfen nichts weg und konnten warten. Dafür bringe ich ihnen bei, das Handy zu benutzen. Meine Oma kennt Geschichten unserer Vorfahren, die niemand aufgeschrieben hat. Eines Tages will ich sie aufnehmen, damit sie nicht verloren gehen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "generaciones-001",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la generación",
+   "mark": "la",
+   "de": "die Generation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es otra generación.",
+    "de": "Das ist eine andere Generation."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-002",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el antepasado",
+   "mark": "el",
+   "de": "der Vorfahr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis antepasados eran pescadores.",
+    "de": "Meine Vorfahren waren Fischer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-003",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el descendiente",
+   "mark": null,
+   "de": "der Nachkomme",
+   "hint": "Weiblich: la descendiente",
+   "forms": null,
+   "example": {
+    "es": "No tuvo descendientes.",
+    "de": "Er hatte keine Nachkommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-004",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sabiduría",
+   "mark": "la",
+   "de": "die Weisheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Habla con mucha sabiduría.",
+    "de": "Sie spricht mit viel Weisheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-005",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el anciano",
+   "mark": "el",
+   "de": "der alte Mann, der Greis",
+   "hint": "Respektvoller: la persona mayor",
+   "forms": null,
+   "example": {
+    "es": "El anciano sonrió.",
+    "de": "Der alte Mann lächelte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-006",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la residencia de mayores",
+   "mark": "la",
+   "de": "das Seniorenheim",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vive en una residencia de mayores.",
+    "de": "Sie wohnt in einem Seniorenheim."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-007",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la herencia",
+   "mark": "la",
+   "de": "das Erbe",
+   "hint": "Von Verstorbenen. Kulturerbe: el patrimonio",
+   "forms": null,
+   "example": {
+    "es": "La herencia los separó.",
+    "de": "Das Erbe entzweite sie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-008",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el testamento",
+   "mark": "el",
+   "de": "das Testament",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No dejó testamento.",
+    "de": "Er hinterließ kein Testament."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-009",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el entierro",
+   "mark": "el",
+   "de": "die Beerdigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El entierro fue el viernes.",
+    "de": "Die Beerdigung war am Freitag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-010",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el luto",
+   "mark": "el",
+   "de": "die Trauer um Verstorbene",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La familia está de luto.",
+    "de": "Die Familie ist in Trauer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-011",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "el huérfano",
+   "mark": "el",
+   "de": "die Waise, das Waisenkind",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quedó huérfano a los seis años.",
+    "de": "Er wurde mit sechs Jahren Waise."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-012",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la madurez",
+   "mark": "la",
+   "de": "die Reife",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Actuó con mucha madurez.",
+    "de": "Sie handelte sehr reif."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-013",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la natalidad",
+   "mark": "la",
+   "de": "die Geburtenrate",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La natalidad sigue bajando.",
+    "de": "Die Geburtenrate sinkt weiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-014",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "noun",
+   "es": "la esperanza de vida",
+   "mark": "la",
+   "de": "die Lebenserwartung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La esperanza de vida es alta.",
+    "de": "Die Lebenserwartung ist hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-015",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "verb",
+   "es": "madurar",
+   "mark": "ar",
+   "de": "reifen, reif werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha madurado mucho este año.",
+    "de": "Sie ist dieses Jahr sehr gereift."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-016",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "verb",
+   "es": "enterrar",
+   "mark": "ar",
+   "de": "begraben, vergraben",
+   "hint": "Unregelmäßig: yo entierro",
+   "forms": null,
+   "example": {
+    "es": "El perro enterró el hueso.",
+    "de": "Der Hund vergrub den Knochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-017",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "verb",
+   "es": "fallecer",
+   "mark": "er",
+   "de": "versterben",
+   "hint": "Höflicher als morir. Unregelmäßig: yo fallezco",
+   "forms": null,
+   "example": {
+    "es": "Falleció en su casa.",
+    "de": "Er verstarb zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-018",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "verb",
+   "es": "perdurar",
+   "mark": "ar",
+   "de": "fortbestehen, andauern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tradición perdura.",
+    "de": "Die Tradition besteht fort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-019",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "adj",
+   "es": "anticuado",
+   "mark": "o",
+   "de": "altmodisch, veraltet",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una idea anticuada.",
+    "de": "Das ist eine veraltete Vorstellung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "generaciones-020",
+   "pack": "generaciones",
+   "level": "B2",
+   "type": "adj",
+   "es": "materno",
+   "mark": "o",
+   "de": "mütterlicherseits, Mutter-",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es mi abuelo materno.",
+    "de": "Er ist mein Großvater mütterlicherseits."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

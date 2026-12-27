@@ -1,0 +1,362 @@
+{
+ "id": "convivir",
+ "title": "Zusammenleben",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B1",
+ "order": 46,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué se podría mejorar en tu barrio?",
+  "de": "Nenn ein Problem in deiner Umgebung und eine mögliche Lösung.",
+  "words": [
+   "la igualdad",
+   "el voluntario",
+   "la solución"
+  ],
+  "model": "En mi barrio viven muchas personas mayores que están solas. Una solución sería crear un grupo de voluntarios para acompañarlas. También falta un parque accesible. La igualdad empieza por poder moverse sin problemas.",
+  "modelDe": "In meinem Viertel leben viele ältere Menschen, die allein sind. Eine Lösung wäre eine Gruppe von Freiwilligen, die ihnen Gesellschaft leisten. Es fehlt auch ein barrierefreier Park. Gleichheit beginnt damit, dass man sich ohne Probleme bewegen kann."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "convivir-001",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la igualdad",
+   "mark": "la",
+   "de": "die Gleichheit, die Gleichberechtigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Luchan por la igualdad.",
+    "de": "Sie kämpfen für Gleichberechtigung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-002",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la desigualdad",
+   "mark": "la",
+   "de": "die Ungleichheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La desigualdad sigue creciendo.",
+    "de": "Die Ungleichheit wächst weiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-003",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la justicia",
+   "mark": "la",
+   "de": "die Gerechtigkeit, die Justiz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo piden justicia.",
+    "de": "Sie fordern nur Gerechtigkeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-004",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el voluntario",
+   "mark": "el",
+   "de": "der Freiwillige",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un voluntario le lee el periódico.",
+    "de": "Ein Freiwilliger liest ihr die Zeitung vor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-005",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la solución",
+   "mark": "la",
+   "de": "die Lösung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No es una solución fácil.",
+    "de": "Das ist keine einfache Lösung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-006",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el inmigrante",
+   "mark": null,
+   "de": "der Einwanderer",
+   "hint": "Die Einwanderin: la inmigrante",
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo fue inmigrante en Alemania.",
+    "de": "Mein Opa war Einwanderer in Deutschland."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-007",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el refugiado",
+   "mark": "el",
+   "de": "der Flüchtling",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El país acoge a muchos refugiados.",
+    "de": "Das Land nimmt viele Flüchtlinge auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-008",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "verb",
+   "es": "emigrar",
+   "mark": "ar",
+   "de": "auswandern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Emigraron a Argentina en 1950.",
+    "de": "Sie wanderten 1950 nach Argentinien aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-009",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la minoría",
+   "mark": "la",
+   "de": "die Minderheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es la lengua de una minoría.",
+    "de": "Es ist die Sprache einer Minderheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-010",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la discapacidad",
+   "mark": "la",
+   "de": "die Behinderung",
+   "hint": "Mensch mit Behinderung: persona con discapacidad",
+   "forms": null,
+   "example": {
+    "es": "Trabaja con personas con discapacidad.",
+    "de": "Sie arbeitet mit Menschen mit Behinderung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-011",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la religión",
+   "mark": "la",
+   "de": "die Religion",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hablan de religión.",
+    "de": "Sie sprechen nicht über Religion."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-012",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la población",
+   "mark": "la",
+   "de": "die Bevölkerung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La población está envejeciendo.",
+    "de": "Die Bevölkerung altert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-013",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el habitante",
+   "mark": null,
+   "de": "der Einwohner",
+   "hint": "Die Einwohnerin: la habitante",
+   "forms": null,
+   "example": {
+    "es": "El pueblo tiene doscientos habitantes.",
+    "de": "Das Dorf hat zweihundert Einwohner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-014",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "la violencia",
+   "mark": "la",
+   "de": "die Gewalt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Están en contra de la violencia.",
+    "de": "Sie sind gegen Gewalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-015",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "noun",
+   "es": "el racismo",
+   "mark": "el",
+   "de": "der Rassismus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hablamos en clase sobre el racismo.",
+    "de": "Wir sprachen im Unterricht über Rassismus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-016",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "verb",
+   "es": "luchar",
+   "mark": "ar",
+   "de": "kämpfen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lucharon por sus derechos.",
+    "de": "Sie kämpften für ihre Rechte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-017",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "verb",
+   "es": "apoyarse",
+   "mark": "arse",
+   "de": "sich gegenseitig unterstützen, sich stützen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los vecinos se apoyan mucho.",
+    "de": "Die Nachbarn unterstützen sich sehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-018",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "verb",
+   "es": "donar",
+   "mark": "ar",
+   "de": "spenden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Donamos ropa y libros.",
+    "de": "Wir spenden Kleidung und Bücher."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-019",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "adj",
+   "es": "solidario",
+   "mark": "o",
+   "de": "solidarisch, hilfsbereit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La gente fue muy solidaria.",
+    "de": "Die Leute waren sehr hilfsbereit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "convivir-020",
+   "pack": "convivir",
+   "level": "B1",
+   "type": "adj",
+   "es": "público",
+   "mark": "o",
+   "de": "öffentlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un edificio público.",
+    "de": "Das ist ein öffentliches Gebäude."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

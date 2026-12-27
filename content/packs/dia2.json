@@ -1,0 +1,362 @@
+{
+ "id": "dia2",
+ "title": "Kleine Dinge des Alltags",
+ "topic": "Alltag und Zuhause",
+ "level": "B2",
+ "order": 12,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué pequeño hábito te hace la vida más fácil?",
+  "de": "Erzähl von einer Gewohnheit oder einem Trick im Alltag.",
+  "words": [
+   "deshacerse de",
+   "el trasto",
+   "apañarse"
+  ],
+  "model": "Cada domingo me deshago de una cosa que no uso. Al principio me parecía una tontería, pero la casa está mucho más despejada. Antes el garaje estaba lleno de trastos. Me apaño con mucho menos de lo que pensaba.",
+  "modelDe": "Jeden Sonntag trenne ich mich von einer Sache, die ich nicht benutze. Anfangs kam mir das albern vor, aber die Wohnung ist jetzt viel aufgeräumter. Früher war die Garage voller Krempel. Ich komme mit viel weniger aus, als ich dachte."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "dia2-001",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "deshacerse de",
+   "mark": "se",
+   "de": "loswerden, sich trennen von",
+   "hint": "Unregelmäßig wie hacer",
+   "forms": null,
+   "example": {
+    "es": "Me deshice de los muebles viejos.",
+    "de": "Ich trennte mich von den alten Möbeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-002",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "apañarse",
+   "mark": "arse",
+   "de": "zurechtkommen",
+   "hint": "Umgangssprachlich, Spanien",
+   "forms": null,
+   "example": {
+    "es": "Me apaño bien sola.",
+    "de": "Ich komme allein gut zurecht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-003",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "enredarse",
+   "mark": "arse",
+   "de": "sich verheddern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los cables se han enredado.",
+    "de": "Die Kabel haben sich verheddert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-004",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "encoger",
+   "mark": "er",
+   "de": "einlaufen, schrumpfen",
+   "hint": "Schreibung: encojo",
+   "forms": null,
+   "example": {
+    "es": "El jersey ha encogido.",
+    "de": "Der Pullover ist eingelaufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-005",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "remendar",
+   "mark": "ar",
+   "de": "flicken",
+   "hint": "Unregelmäßig: yo remiendo",
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo remendaba los pantalones.",
+    "de": "Mein Opa flickte die Hosen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-006",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "coser",
+   "mark": "er",
+   "de": "nähen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No sé coser un botón.",
+    "de": "Ich kann keinen Knopf annähen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-007",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "derramar",
+   "mark": "ar",
+   "de": "verschütten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Derramé el café en la mesa.",
+    "de": "Ich verschüttete den Kaffee auf dem Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-008",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "tropezar",
+   "mark": "ar",
+   "de": "stolpern",
+   "hint": "Mit con. Unregelmäßig: yo tropiezo",
+   "forms": null,
+   "example": {
+    "es": "Tropecé con la alfombra.",
+    "de": "Ich stolperte über den Teppich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-009",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "resbalar",
+   "mark": "ar",
+   "de": "ausrutschen, rutschig sein",
+   "hint": "Bei Personen oft: resbalarse",
+   "forms": null,
+   "example": {
+    "es": "Cuidado, el suelo resbala.",
+    "de": "Vorsicht, der Boden ist rutschig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-010",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "verb",
+   "es": "encajar",
+   "mark": "ar",
+   "de": "hineinpassen, passen",
+   "hint": "Für Teile und Formen. Kleidung: quedar bien",
+   "forms": null,
+   "example": {
+    "es": "Esta pieza no encaja aquí.",
+    "de": "Dieses Teil passt hier nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-011",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el trasto",
+   "mark": "el",
+   "de": "das alte Zeug, das Gerümpel",
+   "hint": "Meist Mehrzahl: los trastos",
+   "forms": null,
+   "example": {
+    "es": "El trastero está lleno de trastos.",
+    "de": "Der Abstellraum ist voller Gerümpel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-012",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la aguja",
+   "mark": "la",
+   "de": "die Nadel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito aguja e hilo.",
+    "de": "Ich brauche Nadel und Faden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-013",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el hilo",
+   "mark": "el",
+   "de": "der Faden",
+   "hint": "Beim Reden: perder el hilo",
+   "forms": null,
+   "example": {
+    "es": "He perdido el hilo.",
+    "de": "Ich habe den Faden verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-014",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la percha",
+   "mark": "la",
+   "de": "der Kleiderbügel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cuelga el abrigo en una percha.",
+    "de": "Häng den Mantel auf einen Bügel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-015",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cesta",
+   "mark": "la",
+   "de": "der Korb",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pon la ropa en la cesta.",
+    "de": "Leg die Wäsche in den Korb."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-016",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cerradura",
+   "mark": "la",
+   "de": "das Türschloss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos cambiado la cerradura.",
+    "de": "Wir haben das Schloss ausgewechselt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-017",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el fregadero",
+   "mark": "el",
+   "de": "die Spüle",
+   "hint": "Im Bad: el lavabo",
+   "forms": null,
+   "example": {
+    "es": "El fregadero está lleno.",
+    "de": "Die Spüle ist voll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-018",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la bandeja",
+   "mark": "la",
+   "de": "das Tablett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trajo el desayuno en una bandeja.",
+    "de": "Er brachte das Frühstück auf einem Tablett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-019",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el olor",
+   "mark": "el",
+   "de": "der Geruch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta el olor a pan.",
+    "de": "Ich mag den Geruch von Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dia2-020",
+   "pack": "dia2",
+   "level": "B2",
+   "type": "adj",
+   "es": "imprescindible",
+   "mark": null,
+   "de": "unverzichtbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ascensor es imprescindible para ella.",
+    "de": "Der Aufzug ist für sie unverzichtbar."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

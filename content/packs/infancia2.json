@@ -16,7 +16,7 @@
   "model": "En mi casa teníamos que cenar todos juntos y no podíamos ver la tele entre semana. Si no obedecíamos, mis padres nos castigaban sin postre. Hoy creo que eran estrictos, pero justos.",
   "modelDe": "Bei uns mussten wir alle zusammen zu Abend essen und durften unter der Woche nicht fernsehen. Wenn wir nicht gehorchten, bekamen wir zur Strafe keinen Nachtisch. Heute finde ich, sie waren streng, aber gerecht."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "infancia2-001",
@@ -33,7 +33,7 @@
     "de": "Erziehung beginnt zu Hause."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-002",
@@ -50,7 +50,7 @@
     "de": "Sie erziehen ihre Kinder sehr liebevoll."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-003",
@@ -67,7 +67,7 @@
     "de": "Der Hund gehorcht mir nicht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-004",
@@ -84,7 +84,7 @@
     "de": "Sie bekam Hausarrest."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-005",
@@ -101,7 +101,7 @@
     "de": "Mein Opa war sehr streng."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-006",
@@ -118,7 +118,7 @@
     "de": "Das ist nicht gerecht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-007",
@@ -135,7 +135,7 @@
     "de": "Er ist ein sehr frecher Junge."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-008",
@@ -152,7 +152,7 @@
     "de": "Der Kleine ist sehr verwöhnt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-009",
@@ -169,7 +169,7 @@
     "de": "Ich bringe das Kind in die Kita."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-010",
@@ -186,7 +186,7 @@
     "de": "Räum dein Spielzeug auf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-011",
@@ -203,7 +203,7 @@
     "de": "Mir tut das Handgelenk weh."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-012",
@@ -220,7 +220,7 @@
     "de": "Jeden Abend lese ich ihm ein Märchen vor."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-013",
@@ -237,7 +237,7 @@
     "de": "Die Kinder warten an der Schaukel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-014",
@@ -254,7 +254,7 @@
     "de": "Man muss ihm die Windel wechseln."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-015",
@@ -264,14 +264,14 @@
    "es": "el embarazo",
    "mark": "el",
    "de": "die Schwangerschaft",
-   "hint": "Falscher Freund: nichts Peinliches",
+   "hint": "Falscher Freund: nicht wie Englisch embarrassed. Peinlich: embarazoso",
    "forms": null,
    "example": {
     "es": "El embarazo va muy bien.",
     "de": "Die Schwangerschaft verläuft sehr gut."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-016",
@@ -288,7 +288,7 @@
     "de": "Die Geburt dauerte sechs Stunden."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-017",
@@ -305,7 +305,7 @@
     "de": "Schreib dein Geburtsdatum auf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-018",
@@ -322,7 +322,7 @@
     "de": "Wir suchen einen Babysitter für Freitag."
    },
    "region": "In Lateinamerika meist: *la niñera*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-019",
@@ -339,24 +339,24 @@
     "de": "Meine Mutter passt auf die Kinder auf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "infancia2-020",
    "pack": "infancia2",
    "level": "B1",
    "type": "verb",
-   "es": "crecer juntos",
-   "mark": null,
-   "de": "zusammen aufwachsen",
-   "hint": null,
+   "es": "regañar",
+   "mark": "ar",
+   "de": "ausschimpfen, schimpfen mit",
+   "hint": "Auch: reñir",
    "forms": null,
    "example": {
-    "es": "Mis primos y yo crecimos juntos.",
-    "de": "Meine Cousins und ich sind zusammen aufgewachsen."
+    "es": "Mi madre me regañó por llegar tarde.",
+    "de": "Meine Mutter schimpfte mit mir, weil ich zu spät kam."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

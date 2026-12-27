@@ -1,0 +1,362 @@
+{
+ "id": "debate",
+ "title": "Diskutieren und Streiten",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B2",
+ "order": 2,
+ "version": 1,
+ "speak": {
+  "q": "¿Deberían los museos ser gratuitos para todos?",
+  "de": "Vertritt eine Meinung und geh auf ein Gegenargument ein.",
+  "words": [
+   "sostener",
+   "rebatir",
+   "matizar"
+  ],
+  "model": "Sostengo que los museos deberían ser gratuitos, porque la cultura es un derecho. Es cierto que mantenerlos cuesta mucho, pero ese argumento se puede rebatir: ya los pagamos con los impuestos. Eso sí, quiero matizar que las exposiciones especiales podrían tener un precio.",
+  "modelDe": "Ich vertrete die Ansicht, dass Museen kostenlos sein sollten, weil Kultur ein Recht ist. Natürlich kostet ihr Unterhalt viel, aber dieses Argument lässt sich widerlegen: Wir bezahlen sie schon mit den Steuern. Einschränkend möchte ich sagen, dass Sonderausstellungen etwas kosten könnten."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "debate-001",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "sostener",
+   "mark": "er",
+   "de": "behaupten, stützen",
+   "hint": "Unregelmäßig wie tener: yo sostengo",
+   "forms": null,
+   "example": {
+    "es": "Sostiene que es inocente.",
+    "de": "Er behauptet, unschuldig zu sein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-002",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "rebatir",
+   "mark": "ir",
+   "de": "widerlegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie pudo rebatir sus datos.",
+    "de": "Niemand konnte ihre Angaben widerlegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-003",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "matizar",
+   "mark": "ar",
+   "de": "präzisieren, differenzieren",
+   "hint": "Schreibung: maticé",
+   "forms": null,
+   "example": {
+    "es": "Quisiera matizar lo que he dicho.",
+    "de": "Ich möchte genauer sagen, was ich meinte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-004",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "insistir en",
+   "mark": null,
+   "de": "beharren auf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Insiste en pagar la cuenta.",
+    "de": "Er besteht darauf, die Rechnung zu zahlen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-005",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "subrayar",
+   "mark": "ar",
+   "de": "unterstreichen, betonen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero subrayar un aspecto.",
+    "de": "Ich möchte einen Aspekt betonen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-006",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "cuestionar",
+   "mark": "ar",
+   "de": "infrage stellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cuestionan los resultados.",
+    "de": "Sie stellen die Ergebnisse infrage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-007",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "contradecir",
+   "mark": "ir",
+   "de": "widersprechen",
+   "hint": "Unregelmäßig wie decir: yo contradigo",
+   "forms": null,
+   "example": {
+    "es": "No me gusta que me contradigan.",
+    "de": "Ich mag es nicht, wenn man mir widerspricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-008",
+   "pack": "debate",
+   "level": "B2",
+   "type": "verb",
+   "es": "interrumpir",
+   "mark": "ir",
+   "de": "unterbrechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdona que te interrumpa.",
+    "de": "Entschuldige, dass ich dich unterbreche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-009",
+   "pack": "debate",
+   "level": "B2",
+   "type": "noun",
+   "es": "el prejuicio",
+   "mark": "el",
+   "de": "das Vorurteil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tenemos muchos prejuicios sin saberlo.",
+    "de": "Wir haben viele Vorurteile, ohne es zu wissen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-010",
+   "pack": "debate",
+   "level": "B2",
+   "type": "noun",
+   "es": "la postura",
+   "mark": "la",
+   "de": "die Haltung, der Standpunkt",
+   "hint": "Körper und Meinung. Blickwinkel: el punto de vista",
+   "forms": null,
+   "example": {
+    "es": "Su postura no ha cambiado.",
+    "de": "Ihre Haltung hat sich nicht geändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-011",
+   "pack": "debate",
+   "level": "B2",
+   "type": "noun",
+   "es": "el planteamiento",
+   "mark": "el",
+   "de": "der Ansatz, die Herangehensweise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El planteamiento me parece correcto.",
+    "de": "Der Ansatz scheint mir richtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-012",
+   "pack": "debate",
+   "level": "B2",
+   "type": "noun",
+   "es": "el fondo del asunto",
+   "mark": "el",
+   "de": "der Kern der Sache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vayamos al fondo del asunto.",
+    "de": "Kommen wir zum Kern der Sache."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-013",
+   "pack": "debate",
+   "level": "B2",
+   "type": "noun",
+   "es": "la polémica",
+   "mark": "la",
+   "de": "die Kontroverse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ley ha creado mucha polémica.",
+    "de": "Das Gesetz hat eine große Kontroverse ausgelöst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-014",
+   "pack": "debate",
+   "level": "B2",
+   "type": "adj",
+   "es": "contundente",
+   "mark": null,
+   "de": "schlagend, deutlich",
+   "hint": "Beweise, Antworten",
+   "forms": null,
+   "example": {
+    "es": "Fue una respuesta contundente.",
+    "de": "Das war eine deutliche Antwort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-015",
+   "pack": "debate",
+   "level": "B2",
+   "type": "adj",
+   "es": "tajante",
+   "mark": null,
+   "de": "kategorisch, entschieden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su no fue tajante.",
+    "de": "Ihr Nein war entschieden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-016",
+   "pack": "debate",
+   "level": "B2",
+   "type": "adj",
+   "es": "coherente",
+   "mark": null,
+   "de": "schlüssig, konsequent",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que ser coherente.",
+    "de": "Man muss konsequent sein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-017",
+   "pack": "debate",
+   "level": "B2",
+   "type": "adj",
+   "es": "discutible",
+   "mark": null,
+   "de": "strittig, fragwürdig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una decisión discutible.",
+    "de": "Das ist eine fragwürdige Entscheidung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-018",
+   "pack": "debate",
+   "level": "B2",
+   "type": "phrase",
+   "es": "dar por hecho",
+   "mark": null,
+   "de": "für selbstverständlich halten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dio por hecho que iríamos.",
+    "de": "Er nahm als selbstverständlich an, dass wir kommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-019",
+   "pack": "debate",
+   "level": "B2",
+   "type": "phrase",
+   "es": "poner en duda",
+   "mark": null,
+   "de": "anzweifeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie pone en duda su talento.",
+    "de": "Niemand zweifelt ihr Talent an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "debate-020",
+   "pack": "debate",
+   "level": "B2",
+   "type": "phrase",
+   "es": "llevar la contraria",
+   "mark": null,
+   "de": "aus Prinzip widersprechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le encanta llevar la contraria.",
+    "de": "Er widerspricht für sein Leben gern."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

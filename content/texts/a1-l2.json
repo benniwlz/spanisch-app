@@ -1,0 +1,58 @@
+{
+ "id": "a1-l2",
+ "level": "A1",
+ "kind": "lesen",
+ "title": "Un día normal",
+ "de": "Ein gewöhnlicher Tag von Javier.",
+ "lines": [
+  {
+   "es": "Javier es cocinero. Se levanta a las diez porque trabaja por la noche.",
+   "de": "Javier ist Koch. Er steht um zehn auf, weil er abends arbeitet."
+  },
+  {
+   "es": "Desayuna café y pan con tomate. Después va al mercado y compra pescado y verdura.",
+   "de": "Er frühstückt Kaffee und Brot mit Tomate. Danach geht er auf den Markt und kauft Fisch und Gemüse."
+  },
+  {
+   "es": "Empieza a trabajar a las seis de la tarde. El restaurante es pequeño y tiene solo ocho mesas.",
+   "de": "Er fängt um sechs Uhr abends an zu arbeiten. Das Restaurant ist klein und hat nur acht Tische."
+  },
+  {
+   "es": "Vuelve a casa a la una y se acuesta muy tarde. Los lunes no trabaja.",
+   "de": "Er kommt um eins nach Hause und geht sehr spät ins Bett. Montags arbeitet er nicht."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué se levanta a las diez?",
+   "options": [
+    "Porque es domingo",
+    "Porque trabaja por la noche",
+    "Porque está enfermo"
+   ],
+   "answer": 1,
+   "why": "*Se levanta a las diez porque trabaja por la noche.*"
+  },
+  {
+   "q": "¿Qué compra en el mercado?",
+   "options": [
+    "Pescado y verdura",
+    "Carne y fruta",
+    "Pan y tomate"
+   ],
+   "answer": 0,
+   "why": "Brot mit Tomate frühstückt er zu Hause."
+  },
+  {
+   "q": "¿Qué día está libre?",
+   "options": [
+    "El domingo",
+    "El lunes",
+    "El martes"
+   ],
+   "answer": 1,
+   "why": "*Los lunes* heißt jeden Montag."
+  }
+ ],
+ "checked": false
+}

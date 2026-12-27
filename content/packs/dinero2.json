@@ -1,0 +1,362 @@
+{
+ "id": "dinero2",
+ "title": "Geld und Bank",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "B1",
+ "order": 35,
+ "version": 1,
+ "speak": {
+  "q": "¿Se te da bien ahorrar?",
+  "de": "Erzähl, wofür du sparst oder wofür du gern Geld ausgibst.",
+  "words": [
+   "el ahorro",
+   "permitirse",
+   "económico"
+  ],
+  "model": "Intento ahorrar un poco cada mes, pero no siempre lo consigo. Este año quiero permitirme un viaje a Granada con mis ahorros. Busco un hotel económico y como menos fuera de casa.",
+  "modelDe": "Ich versuche, jeden Monat ein bisschen zu sparen, aber es gelingt mir nicht immer. Dieses Jahr möchte ich mir von meinen Ersparnissen eine Reise nach Granada leisten. Ich suche ein günstiges Hotel und gehe seltener essen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "dinero2-001",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "verb",
+   "es": "invertir",
+   "mark": "ir",
+   "de": "investieren",
+   "hint": "Unregelmäßig: yo invierto",
+   "forms": null,
+   "example": {
+    "es": "Han invertido mucho en la empresa.",
+    "de": "Sie haben viel in die Firma investiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-002",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el recibo",
+   "mark": "el",
+   "de": "die Quittung, die Abrechnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Guarda el recibo.",
+    "de": "Heb die Quittung auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-003",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "verb",
+   "es": "permitirse",
+   "mark": "irse",
+   "de": "sich leisten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No puedo permitirme un coche.",
+    "de": "Ich kann mir kein Auto leisten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-004",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el préstamo",
+   "mark": "el",
+   "de": "das Darlehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pidieron un préstamo al banco.",
+    "de": "Sie nahmen bei der Bank ein Darlehen auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-005",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la hipoteca",
+   "mark": "la",
+   "de": "die Hypothek",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pagan la hipoteca desde hace años.",
+    "de": "Sie zahlen seit Jahren die Hypothek ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-006",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el interés",
+   "mark": "el",
+   "de": "der Zins, das Interesse",
+   "hint": "Zinsen: los intereses",
+   "forms": null,
+   "example": {
+    "es": "Los intereses son muy altos.",
+    "de": "Die Zinsen sind sehr hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-007",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "verb",
+   "es": "domiciliar",
+   "mark": "ar",
+   "de": "per Lastschrift abbuchen lassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He domiciliado el alquiler.",
+    "de": "Ich lasse die Miete per Lastschrift abbuchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-008",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "verb",
+   "es": "valer",
+   "mark": "er",
+   "de": "kosten, wert sein",
+   "hint": "Kosten auch: costar. Unregelmäßig: yo valgo",
+   "forms": null,
+   "example": {
+    "es": "¿Cuánto vale esta lámpara?",
+    "de": "Was kostet diese Lampe?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-009",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la transferencia",
+   "mark": "la",
+   "de": "die Überweisung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te hago una transferencia.",
+    "de": "Ich mache dir eine Überweisung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-010",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la riqueza",
+   "mark": "la",
+   "de": "der Reichtum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La riqueza no lo es todo.",
+    "de": "Reichtum ist nicht alles."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-011",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pobreza",
+   "mark": "la",
+   "de": "die Armut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Luchan contra la pobreza.",
+    "de": "Sie kämpfen gegen die Armut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-012",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la beneficencia",
+   "mark": "la",
+   "de": "die Wohltätigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dona dinero a la beneficencia.",
+    "de": "Sie spendet Geld für wohltätige Zwecke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-013",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la calderilla",
+   "mark": "la",
+   "de": "das Kleingeld",
+   "hint": "Wechselgeld: el cambio, la vuelta",
+   "forms": null,
+   "example": {
+    "es": "Solo llevo calderilla.",
+    "de": "Ich habe nur Kleingeld dabei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-014",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la hucha",
+   "mark": "la",
+   "de": "die Spardose, das Sparschwein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Rompió la hucha para comprarlo.",
+    "de": "Er schlachtete das Sparschwein, um es zu kaufen."
+   },
+   "region": "In Lateinamerika meist: *la alcancía*",
+   "checked": true
+  },
+  {
+   "id": "dinero2-015",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ahorro",
+   "mark": "el",
+   "de": "das Sparen, die Ersparnis",
+   "hint": "Mehrzahl: los ahorros, die Ersparnisse",
+   "forms": null,
+   "example": {
+    "es": "He gastado todos mis ahorros.",
+    "de": "Ich habe alle meine Ersparnisse ausgegeben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-016",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "adj",
+   "es": "gratuito",
+   "mark": "o",
+   "de": "kostenlos",
+   "hint": "Auch: gratis",
+   "forms": null,
+   "example": {
+    "es": "La entrada es gratuita.",
+    "de": "Der Eintritt ist kostenlos."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-017",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "adj",
+   "es": "económico",
+   "mark": "o",
+   "de": "günstig, wirtschaftlich",
+   "hint": "Günstig auch: barato",
+   "forms": null,
+   "example": {
+    "es": "Es un hotel muy económico.",
+    "de": "Das ist ein sehr günstiges Hotel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-018",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "adj",
+   "es": "millonario",
+   "mark": "o",
+   "de": "Millionär, millionenschwer",
+   "hint": "Als Substantiv: der Millionär",
+   "forms": null,
+   "example": {
+    "es": "Su tío es millonario.",
+    "de": "Ihr Onkel ist Millionär."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-019",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar sin blanca",
+   "mark": null,
+   "de": "blank sein, kein Geld haben",
+   "hint": "Umgangssprachlich",
+   "forms": null,
+   "example": {
+    "es": "A final de mes estoy sin blanca.",
+    "de": "Am Monatsende bin ich blank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero2-020",
+   "pack": "dinero2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "costar un ojo de la cara",
+   "mark": null,
+   "de": "ein Vermögen kosten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El piso cuesta un ojo de la cara.",
+    "de": "Die Wohnung kostet ein Vermögen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

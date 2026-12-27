@@ -1,0 +1,362 @@
+{
+ "id": "estado",
+ "title": "Staat und Institutionen",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 3,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué cambiarías si fueras alcalde o alcaldesa de tu ciudad?",
+  "de": "Beschreib zwei Maßnahmen und begründe sie.",
+  "words": [
+   "la medida",
+   "el alcalde",
+   "la oposición"
+  ],
+  "model": "Si fuera alcaldesa, tomaría dos medidas. Primero, el transporte público sería gratuito para los jóvenes. Segundo, reformaría edificios vacíos para crear viviendas. Seguro que la oposición estaría en contra, pero intentaría llegar a un acuerdo.",
+  "modelDe": "Wenn ich Bürgermeisterin wäre, würde ich zwei Maßnahmen ergreifen. Erstens wäre der Nahverkehr für junge Leute kostenlos. Zweitens würde ich leere Gebäude sanieren, um Wohnungen zu schaffen. Die Opposition wäre sicher dagegen, aber ich würde versuchen, eine Einigung zu erreichen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "estado-001",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alcalde",
+   "mark": "el",
+   "de": "der Bürgermeister",
+   "hint": "Die Bürgermeisterin: la alcaldesa",
+   "forms": null,
+   "example": {
+    "es": "El alcalde inauguró el parque.",
+    "de": "Der Bürgermeister weihte den Park ein."
+   },
+   "region": "In Lateinamerika je nach Land: *el intendente*",
+   "checked": true
+  },
+  {
+   "id": "estado-002",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la medida",
+   "mark": "la",
+   "de": "die Maßnahme, das Maß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Son medidas muy duras.",
+    "de": "Das sind sehr harte Maßnahmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-003",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la oposición",
+   "mark": "la",
+   "de": "die Opposition",
+   "hint": "Mehrzahl, oposiciones: Auswahlprüfung für Beamte",
+   "forms": null,
+   "example": {
+    "es": "La oposición votó en contra.",
+    "de": "Die Opposition stimmte dagegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-004",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el parlamento",
+   "mark": "el",
+   "de": "das Parlament",
+   "hint": "In Spanien: las Cortes Generales, also Congreso und Senado",
+   "forms": null,
+   "example": {
+    "es": "El parlamento debate la reforma.",
+    "de": "Das Parlament debattiert über die Reform."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-005",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el diputado",
+   "mark": "el",
+   "de": "der Abgeordnete",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El diputado presentó su dimisión.",
+    "de": "Der Abgeordnete reichte seinen Rücktritt ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-006",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dimisión",
+   "mark": "la",
+   "de": "der Rücktritt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Piden la dimisión del ministro.",
+    "de": "Sie fordern den Rücktritt des Ministers."
+   },
+   "region": "In Lateinamerika meist: *la renuncia*",
+   "checked": true
+  },
+  {
+   "id": "estado-007",
+   "pack": "estado",
+   "level": "B2",
+   "type": "verb",
+   "es": "dimitir",
+   "mark": "ir",
+   "de": "zurücktreten",
+   "hint": "Vom Amt",
+   "forms": null,
+   "example": {
+    "es": "El ministro dimitió ayer.",
+    "de": "Der Minister trat gestern zurück."
+   },
+   "region": "In Lateinamerika meist: *renunciar*",
+   "checked": true
+  },
+  {
+   "id": "estado-008",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la campaña electoral",
+   "mark": "la",
+   "de": "der Wahlkampf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La campaña electoral dura dos semanas.",
+    "de": "Der Wahlkampf dauert zwei Wochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-009",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el poder",
+   "mark": "el",
+   "de": "die Macht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lleva diez años en el poder.",
+    "de": "Er ist seit zehn Jahren an der Macht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-010",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la constitución",
+   "mark": "la",
+   "de": "die Verfassung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La Constitución es de 1978.",
+    "de": "Die Verfassung ist von 1978."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-011",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el tribunal",
+   "mark": "el",
+   "de": "das Gericht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tribunal decidirá en otoño.",
+    "de": "Das Gericht entscheidet im Herbst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-012",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sentencia",
+   "mark": "la",
+   "de": "das Urteil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No están de acuerdo con la sentencia.",
+    "de": "Sie sind mit dem Urteil nicht einverstanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-013",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la comunidad autónoma",
+   "mark": "la",
+   "de": "die autonome Region",
+   "hint": "Spanien hat siebzehn",
+   "forms": null,
+   "example": {
+    "es": "Galicia es una comunidad autónoma.",
+    "de": "Galicien ist eine autonome Region."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-014",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la Unión Europea",
+   "mark": "la",
+   "de": "die Europäische Union",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Suecia entró en la Unión Europea en 1995.",
+    "de": "Schweden trat 1995 der Europäischen Union bei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-015",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "el tratado",
+   "mark": "el",
+   "de": "der Vertrag zwischen Staaten",
+   "hint": "Unter Personen: el contrato",
+   "forms": null,
+   "example": {
+    "es": "Firmaron un tratado de paz.",
+    "de": "Sie unterzeichneten einen Friedensvertrag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-016",
+   "pack": "estado",
+   "level": "B2",
+   "type": "noun",
+   "es": "la corrupción",
+   "mark": "la",
+   "de": "die Korruption",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Prometen acabar con la corrupción.",
+    "de": "Sie versprechen, die Korruption zu beenden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-017",
+   "pack": "estado",
+   "level": "B2",
+   "type": "verb",
+   "es": "gobernar",
+   "mark": "ar",
+   "de": "regieren",
+   "hint": "Unregelmäßig: yo gobierno",
+   "forms": null,
+   "example": {
+    "es": "Gobiernan tres partidos juntos.",
+    "de": "Drei Parteien regieren zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-018",
+   "pack": "estado",
+   "level": "B2",
+   "type": "verb",
+   "es": "imponer",
+   "mark": "er",
+   "de": "auferlegen, durchsetzen",
+   "hint": "Unregelmäßig wie poner",
+   "forms": null,
+   "example": {
+    "es": "No quiero imponer mi opinión.",
+    "de": "Ich will meine Meinung nicht aufzwingen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-019",
+   "pack": "estado",
+   "level": "B2",
+   "type": "adj",
+   "es": "vigente",
+   "mark": null,
+   "de": "gültig, in Kraft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ley sigue vigente.",
+    "de": "Das Gesetz ist weiterhin in Kraft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estado-020",
+   "pack": "estado",
+   "level": "B2",
+   "type": "adj",
+   "es": "municipal",
+   "mark": null,
+   "de": "städtisch, Gemeinde-",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nado en la piscina municipal.",
+    "de": "Ich schwimme im städtischen Schwimmbad."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

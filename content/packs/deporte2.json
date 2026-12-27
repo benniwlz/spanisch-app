@@ -16,7 +16,7 @@
   "model": "Hace un año corrí mi primera media maratón. Entrené durante meses y al final casi no podía más. Cuando vi la meta, me olvidé del cansancio. No gané nada, pero fue uno de los mejores días del año.",
   "modelDe": "Vor einem Jahr lief ich meinen ersten Halbmarathon. Ich trainierte monatelang, und am Ende konnte ich fast nicht mehr. Als ich das Ziel sah, vergaß ich die Müdigkeit. Ich gewann nichts, aber es war einer der besten Tage des Jahres."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "deporte2-001",
@@ -33,7 +33,7 @@
     "de": "Er kam als Dritter ins Ziel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-002",
@@ -50,7 +50,7 @@
     "de": "Sie feierten den Sieg auf dem Platz."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-003",
@@ -67,7 +67,7 @@
     "de": "Es war eine sehr harte Niederlage."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-004",
@@ -77,14 +77,14 @@
    "es": "el rival",
    "mark": null,
    "de": "der Gegner",
-   "hint": null,
+   "hint": "Die Gegnerin: la rival",
    "forms": null,
    "example": {
     "es": "El rival era mucho mejor.",
     "de": "Der Gegner war viel besser."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-005",
@@ -101,7 +101,7 @@
     "de": "Der Schiedsrichter sah es nicht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-006",
@@ -118,7 +118,7 @@
     "de": "Er ist Tabellenführer der Liga."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-007",
@@ -135,7 +135,7 @@
     "de": "Das Stadion war voll."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-008",
@@ -152,7 +152,7 @@
     "de": "Die Fans sangen das ganze Spiel über."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-009",
@@ -165,11 +165,11 @@
    "hint": "Treffer: el gol",
    "forms": null,
    "example": {
-    "es": "El balón dio en la portería.",
-    "de": "Der Ball traf das Tor."
+    "es": "El balón no entró en la portería.",
+    "de": "Der Ball ging nicht ins Tor."
    },
    "region": "In Lateinamerika meist: *el arco*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-010",
@@ -186,7 +186,7 @@
     "de": "Sie schoss zwei Tore."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-011",
@@ -203,7 +203,7 @@
     "de": "Ich habe den Schläger zu Hause vergessen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-012",
@@ -220,7 +220,7 @@
     "de": "Wir reservieren einen Padelplatz."
    },
    "region": "In Lateinamerika für Spielfeld: *la cancha*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-013",
@@ -237,7 +237,7 @@
     "de": "Sie gewann die Silbermedaille."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-014",
@@ -254,7 +254,7 @@
     "de": "Dienstags gehe ich klettern."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-015",
@@ -271,7 +271,7 @@
     "de": "Wir ruderten bis zur Insel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-016",
@@ -288,7 +288,7 @@
     "de": "Ich habe spät Rad fahren gelernt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-017",
@@ -305,7 +305,7 @@
     "de": "Im Winter laufen wir auf dem See Schlittschuh."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-018",
@@ -315,14 +315,14 @@
    "es": "estirarse",
    "mark": "arse",
    "de": "sich dehnen, sich strecken",
-   "hint": null,
+   "hint": "Dehnen beim Sport meist ohne se: estirar",
    "forms": null,
    "example": {
-    "es": "Hay que estirarse después de correr.",
-    "de": "Nach dem Laufen muss man sich dehnen."
+    "es": "Me estiro en la cama antes de levantarme.",
+    "de": "Ich strecke mich im Bett, bevor ich aufstehe."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-019",
@@ -331,7 +331,7 @@
    "type": "verb",
    "es": "lesionarse",
    "mark": "arse",
-   "de": "sich verletzen, beim Sport",
+   "de": "sich beim Sport verletzen",
    "hint": null,
    "forms": null,
    "example": {
@@ -339,24 +339,24 @@
     "de": "Er verletzte sich im ersten Spiel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "deporte2-020",
    "pack": "deporte2",
    "level": "B1",
    "type": "noun",
-   "es": "la agujeta",
-   "mark": "la",
+   "es": "las agujetas",
+   "mark": "las",
    "de": "der Muskelkater",
-   "hint": "Fast immer Mehrzahl: tener agujetas",
+   "hint": "Im Spanischen Mehrzahl: tener agujetas",
    "forms": null,
    "example": {
     "es": "Hoy tengo agujetas en las piernas.",
     "de": "Heute habe ich Muskelkater in den Beinen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

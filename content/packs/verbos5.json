@@ -16,7 +16,7 @@
   "model": "Cuando nació mi hija, todo cambió. Tuve que resolver muchos problemas nuevos y dormía muy poco. Poco a poco la casa se convirtió en un lugar más alegre. Ahora mi tiempo libre depende de ella, pero no me quejo.",
   "modelDe": "Als meine Tochter geboren wurde, änderte sich alles. Ich musste viele neue Probleme lösen und schlief sehr wenig. Nach und nach wurde das Haus zu einem fröhlicheren Ort. Jetzt hängt meine Freizeit von ihr ab, aber ich beklage mich nicht."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "verbos5-001",
@@ -33,7 +33,7 @@
     "de": "Wir haben das Problem schon gelöst."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-002",
@@ -50,7 +50,7 @@
     "de": "Es hängt vom Wetter ab."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-003",
@@ -67,7 +67,7 @@
     "de": "Die Garage wurde zu einer Werkstatt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-004",
@@ -84,7 +84,7 @@
     "de": "Stell dir ein Haus am Meer vor."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-005",
@@ -93,7 +93,7 @@
    "type": "verb",
    "es": "presentarse",
    "mark": "arse",
-   "de": "sich vorstellen, mit Namen",
+   "de": "sich mit Namen vorstellen",
    "hint": "In Gedanken: imaginarse",
    "forms": null,
    "example": {
@@ -101,7 +101,7 @@
     "de": "Ich stellte mich den neuen Nachbarn vor."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-006",
@@ -118,7 +118,7 @@
     "de": "Ich nehme an, du weißt es schon."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-007",
@@ -128,14 +128,14 @@
    "es": "reconocer",
    "mark": "er",
    "de": "wiedererkennen, zugeben",
-   "hint": "Unregelmäßig: yo reconozco",
+   "hint": "Unregelmäßig: yo reconozco. Zugeben auch: admitir",
    "forms": null,
    "example": {
     "es": "No te he reconocido con gafas.",
     "de": "Ich habe dich mit Brille nicht erkannt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-008",
@@ -145,14 +145,14 @@
    "es": "admitir",
    "mark": "ir",
    "de": "zugeben, zulassen",
-   "hint": null,
+   "hint": "Zugeben auch: reconocer",
    "forms": null,
    "example": {
     "es": "Admitió su error.",
     "de": "Er gab seinen Fehler zu."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-009",
@@ -169,7 +169,7 @@
     "de": "Er leugnet alles."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-010",
@@ -186,7 +186,7 @@
     "de": "Du hast viel Geduld bewiesen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-011",
@@ -203,7 +203,7 @@
     "de": "Sieh nach, ob die Tür zu ist."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-012",
@@ -220,7 +220,7 @@
     "de": "Er tut so, als ob er mich nicht sieht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-013",
@@ -237,7 +237,7 @@
     "de": "Sie haben eine nützliche App erstellt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-014",
@@ -254,7 +254,7 @@
     "de": "Sie entwickeln Spiele für Kinder."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-015",
@@ -271,7 +271,7 @@
     "de": "Ich nahm an einem Kochwettbewerb teil."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-016",
@@ -288,7 +288,7 @@
     "de": "Dieses Haus gehört meiner Familie."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-017",
@@ -298,14 +298,14 @@
    "es": "ocultar",
    "mark": "ar",
    "de": "verbergen",
-   "hint": null,
+   "hint": "Gegenstände verstecken meist: esconder",
    "forms": null,
    "example": {
     "es": "No me ocultes nada.",
     "de": "Verheimliche mir nichts."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-018",
@@ -322,7 +322,7 @@
     "de": "Wir entdeckten einen wunderschönen Strand."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-019",
@@ -335,11 +335,11 @@
    "hint": "Auch: elegir. Schreibung: yo escojo",
    "forms": null,
    "example": {
-    "es": "Escoge el color que quieras.",
-    "de": "Such dir die Farbe aus, die du willst."
+    "es": "Escoge un número del uno al diez.",
+    "de": "Wähl eine Zahl von eins bis zehn aus."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos5-020",
@@ -356,7 +356,7 @@
     "de": "Lass das Seil nicht los."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

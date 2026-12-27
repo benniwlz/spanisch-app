@@ -1,0 +1,362 @@
+{
+ "id": "campus",
+ "title": "An der Uni",
+ "topic": "Schule, Studium, Lernen",
+ "level": "B1",
+ "order": 45,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo te preparas para un examen importante?",
+  "de": "Erzähl, wie du lernst und wie du mit Nervosität umgehst.",
+  "words": [
+   "los apuntes",
+   "la prueba",
+   "agobiarse"
+  ],
+  "model": "Empiezo a estudiar tres semanas antes. Primero leo mis apuntes y hago un resumen de cada tema. La noche anterior a la prueba no estudio, porque me agobio. Prefiero salir a andar y acostarme temprano.",
+  "modelDe": "Ich fange drei Wochen vorher an zu lernen. Zuerst lese ich meine Mitschriften und fasse jedes Thema zusammen. Am Abend vor der Prüfung lerne ich nicht, weil ich mich sonst verrückt mache. Ich gehe lieber spazieren und früh ins Bett."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "campus-001",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el semestre",
+   "mark": "el",
+   "de": "das Semester",
+   "hint": "An spanischen Unis oft: el cuatrimestre",
+   "forms": null,
+   "example": {
+    "es": "El semestre empieza en febrero.",
+    "de": "Das Semester beginnt im Februar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-002",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la facultad",
+   "mark": "la",
+   "de": "die Fakultät",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quedamos en la facultad a las diez.",
+    "de": "Wir treffen uns um zehn an der Fakultät."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-003",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el catedrático",
+   "mark": "el",
+   "de": "der ordentliche Professor",
+   "hint": "Lehrer und Dozent allgemein: el profesor",
+   "forms": null,
+   "example": {
+    "es": "El catedrático se jubila este año.",
+    "de": "Der Professor geht dieses Jahr in Rente."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-004",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "los apuntes",
+   "mark": "los",
+   "de": "die Mitschrift, die Notizen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me dejas tus apuntes?",
+    "de": "Leihst du mir deine Mitschrift?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-005",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el resumen",
+   "mark": "el",
+   "de": "die Zusammenfassung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribid un resumen del texto.",
+    "de": "Schreibt eine Zusammenfassung des Textes."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-006",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la prueba",
+   "mark": "la",
+   "de": "die Prüfung, die Probe, der Beweis",
+   "hint": "Einzelner Test oder Teil einer Prüfung. Große Prüfung, Klausur: el examen",
+   "forms": null,
+   "example": {
+    "es": "La prueba oral es el martes.",
+    "de": "Die mündliche Prüfung ist am Dienstag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-007",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la investigación",
+   "mark": "la",
+   "de": "die Forschung, die Ermittlung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La investigación necesita más dinero.",
+    "de": "Die Forschung braucht mehr Geld."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-008",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el trabajo de fin de grado",
+   "mark": "el",
+   "de": "die Bachelorarbeit",
+   "hint": "Kurz: el TFG",
+   "forms": null,
+   "example": {
+    "es": "Estoy escribiendo el trabajo de fin de grado.",
+    "de": "Ich schreibe gerade meine Bachelorarbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-009",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la residencia de estudiantes",
+   "mark": "la",
+   "de": "das Studentenwohnheim",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivía en una residencia de estudiantes.",
+    "de": "Er wohnte in einem Studentenwohnheim."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-010",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la matrícula",
+   "mark": "la",
+   "de": "die Einschreibung, das Autokennzeichen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La matrícula se paga en septiembre.",
+    "de": "Die Einschreibegebühr zahlt man im September."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-011",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el aula",
+   "mark": "el",
+   "de": "der Unterrichtsraum",
+   "hint": "Weiblich, aber el vor betontem a: las aulas",
+   "forms": null,
+   "example": {
+    "es": "El aula está en la segunda planta.",
+    "de": "Der Unterrichtsraum ist im zweiten Stock."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-012",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pizarra",
+   "mark": "la",
+   "de": "die Tafel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribe la palabra en la pizarra.",
+    "de": "Schreib das Wort an die Tafel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-013",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tiza",
+   "mark": "la",
+   "de": "die Kreide",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya no usamos tiza.",
+    "de": "Wir benutzen keine Kreide mehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-014",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "el recreo",
+   "mark": "el",
+   "de": "die Schulpause",
+   "hint": "Bei der Arbeit: el descanso",
+   "forms": null,
+   "example": {
+    "es": "En el recreo jugábamos al fútbol.",
+    "de": "In der Pause spielten wir Fußball."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-015",
+   "pack": "campus",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tutoría",
+   "mark": "la",
+   "de": "die Sprechstunde, die Betreuung",
+   "hint": "An Schule und Uni. Beim Arzt: la consulta",
+   "forms": null,
+   "example": {
+    "es": "Tengo una tutoría con la profesora.",
+    "de": "Ich habe eine Sprechstunde bei der Dozentin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-016",
+   "pack": "campus",
+   "level": "B1",
+   "type": "verb",
+   "es": "agobiarse",
+   "mark": "arse",
+   "de": "sich gestresst fühlen, sich überfordert fühlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No te agobies, hay tiempo.",
+    "de": "Mach dich nicht verrückt, es ist Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-017",
+   "pack": "campus",
+   "level": "B1",
+   "type": "verb",
+   "es": "copiar",
+   "mark": "ar",
+   "de": "abschreiben, kopieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos pillaron copiando.",
+    "de": "Man erwischte uns beim Abschreiben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-018",
+   "pack": "campus",
+   "level": "B1",
+   "type": "verb",
+   "es": "investigar",
+   "mark": "ar",
+   "de": "forschen, untersuchen",
+   "hint": "Schreibung: investigué",
+   "forms": null,
+   "example": {
+    "es": "La policía investiga el caso.",
+    "de": "Die Polizei untersucht den Fall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-019",
+   "pack": "campus",
+   "level": "B1",
+   "type": "verb",
+   "es": "faltar a clase",
+   "mark": "ar",
+   "de": "im Unterricht fehlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nunca falto a clase.",
+    "de": "Ich fehle nie im Unterricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campus-020",
+   "pack": "campus",
+   "level": "B1",
+   "type": "adj",
+   "es": "obligatorio",
+   "mark": "o",
+   "de": "verpflichtend, Pflicht-",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una asignatura obligatoria.",
+    "de": "Es ist ein Pflichtfach."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

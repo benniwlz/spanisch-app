@@ -1,0 +1,362 @@
+{
+ "id": "verbos7",
+ "title": "Verben für Fortgeschrittene 1",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B2",
+ "order": 1,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué decisión de tu pasado cambiarías si pudieras?",
+  "de": "Überlege, welche Entscheidung du heute anders treffen würdest.",
+  "words": [
+   "plantearse",
+   "afrontar",
+   "impedir"
+  ],
+  "model": "Si pudiera volver atrás, me plantearía estudiar en el extranjero. En aquel momento el miedo me lo impidió. Ahora intento afrontar los cambios con más calma y probar las cosas antes de decir que no.",
+  "modelDe": "Wenn ich zurückkönnte, würde ich überlegen, im Ausland zu studieren. Damals hinderte mich die Angst daran. Heute versuche ich, Veränderungen ruhiger anzugehen und Dinge auszuprobieren, bevor ich Nein sage."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos7-001",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "plantearse",
+   "mark": "arse",
+   "de": "in Erwägung ziehen, sich überlegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos planteamos vender la casa.",
+    "de": "Wir überlegen, das Haus zu verkaufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-002",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "afrontar",
+   "mark": "ar",
+   "de": "sich stellen, angehen",
+   "hint": "Ohne a. Mit a: enfrentarse a",
+   "forms": null,
+   "example": {
+    "es": "Tiene que afrontar sus problemas.",
+    "de": "Er muss sich seinen Problemen stellen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-003",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "alegar",
+   "mark": "ar",
+   "de": "anführen, vorbringen",
+   "hint": "Schreibung: alegué",
+   "forms": null,
+   "example": {
+    "es": "Alegó que no lo sabía.",
+    "de": "Er brachte vor, es nicht gewusst zu haben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-004",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "abordar",
+   "mark": "ar",
+   "de": "anpacken, ansprechen",
+   "hint": "Von Themen und Problemen",
+   "forms": null,
+   "example": {
+    "es": "El libro aborda un tema difícil.",
+    "de": "Das Buch greift ein schwieriges Thema auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-005",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "acudir",
+   "mark": "ir",
+   "de": "hingehen, erscheinen",
+   "hint": "Mit a. Förmlicher als ir",
+   "forms": null,
+   "example": {
+    "es": "Acudieron miles de personas.",
+    "de": "Tausende Menschen erschienen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-006",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "adquirir",
+   "mark": "ir",
+   "de": "erwerben",
+   "hint": "Unregelmäßig: yo adquiero",
+   "forms": null,
+   "example": {
+    "es": "Adquirió mucha experiencia allí.",
+    "de": "Sie erwarb dort viel Erfahrung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-007",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "carecer de",
+   "mark": null,
+   "de": "nicht haben, entbehren",
+   "hint": "Unregelmäßig: yo carezco",
+   "forms": null,
+   "example": {
+    "es": "El pueblo carece de médico.",
+    "de": "Das Dorf hat keinen Arzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-008",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "desempeñar",
+   "mark": "ar",
+   "de": "ausüben, spielen",
+   "hint": "Amt oder Rolle: desempeñar un papel",
+   "forms": null,
+   "example": {
+    "es": "Desempeña un papel importante.",
+    "de": "Sie spielt eine wichtige Rolle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-009",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "disponer de",
+   "mark": null,
+   "de": "verfügen über",
+   "hint": "Unregelmäßig wie poner",
+   "forms": null,
+   "example": {
+    "es": "No disponemos de más tiempo.",
+    "de": "Wir haben nicht mehr Zeit zur Verfügung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-010",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "enfrentarse a",
+   "mark": null,
+   "de": "konfrontiert sein mit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se enfrentan a una situación nueva.",
+    "de": "Sie stehen vor einer neuen Situation."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-011",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "fomentar",
+   "mark": "ar",
+   "de": "fördern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fomentan la lectura en las escuelas.",
+    "de": "Sie fördern das Lesen in den Schulen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-012",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "impedir",
+   "mark": "ir",
+   "de": "verhindern",
+   "hint": "Unregelmäßig: yo impido",
+   "forms": null,
+   "example": {
+    "es": "La lluvia nos impidió salir.",
+    "de": "Der Regen hinderte uns daran, hinauszugehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-013",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "incluir",
+   "mark": "ir",
+   "de": "einschließen, beinhalten",
+   "hint": "Unregelmäßig: incluye",
+   "forms": null,
+   "example": {
+    "es": "El precio incluye el desayuno.",
+    "de": "Der Preis beinhaltet das Frühstück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-014",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "influir en",
+   "mark": "ir",
+   "de": "beeinflussen",
+   "hint": "Unregelmäßig: influye",
+   "forms": null,
+   "example": {
+    "es": "El clima influye en el humor.",
+    "de": "Das Klima beeinflusst die Laune."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-015",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "otorgar",
+   "mark": "ar",
+   "de": "verleihen, gewähren",
+   "hint": "Schreibung: otorgué",
+   "forms": null,
+   "example": {
+    "es": "Le otorgaron un premio.",
+    "de": "Man verlieh ihr einen Preis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-016",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "padecer",
+   "mark": "er",
+   "de": "leiden an",
+   "hint": "Unregelmäßig: yo padezco. Auch: sufrir",
+   "forms": null,
+   "example": {
+    "es": "Padece una enfermedad rara.",
+    "de": "Er leidet an einer seltenen Krankheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-017",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "percibir",
+   "mark": "ir",
+   "de": "wahrnehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Percibí un olor extraño.",
+    "de": "Ich nahm einen seltsamen Geruch wahr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-018",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "prescindir de",
+   "mark": null,
+   "de": "verzichten auf, auskommen ohne",
+   "hint": "Ohne etwas auskommen. Etwas aufgeben: renunciar a",
+   "forms": null,
+   "example": {
+    "es": "No puedo prescindir del café.",
+    "de": "Ich kann nicht auf Kaffee verzichten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-019",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "surgir",
+   "mark": "ir",
+   "de": "entstehen, auftauchen",
+   "hint": "Probleme, Fragen, Ideen. Personen und Dinge: aparecer. Schreibung: surjo",
+   "forms": null,
+   "example": {
+    "es": "Ha surgido un problema.",
+    "de": "Es ist ein Problem aufgetaucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos7-020",
+   "pack": "verbos7",
+   "level": "B2",
+   "type": "verb",
+   "es": "suscitar",
+   "mark": "ar",
+   "de": "hervorrufen, auslösen",
+   "hint": "Gefühle oder Debatten",
+   "forms": null,
+   "example": {
+    "es": "La noticia suscitó mucho interés.",
+    "de": "Die Nachricht weckte großes Interesse."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

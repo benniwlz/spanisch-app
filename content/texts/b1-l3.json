@@ -1,0 +1,58 @@
+{
+ "id": "b1-l3",
+ "level": "B1",
+ "kind": "lesen",
+ "title": "El último tren",
+ "de": "Eine kurze Geschichte.",
+ "lines": [
+  {
+   "es": "Cuando Clara llegó al andén, el último tren ya había salido. Eran las once y cuarto, llovía y no tenía batería en el móvil.",
+   "de": "Als Clara auf den Bahnsteig kam, war der letzte Zug schon abgefahren. Es war Viertel nach elf, es regnete, und ihr Handy hatte keinen Akku mehr."
+  },
+  {
+   "es": "En la sala de espera había un hombre mayor con un termo. «¿Usted también lo ha perdido?», preguntó ella. «No», contestó él, «yo trabajaba aquí. Vengo todas las noches».",
+   "de": "Im Wartesaal saß ein älterer Mann mit einer Thermoskanne. „Haben Sie ihn auch verpasst?“, fragte sie. „Nein“, antwortete er, „ich habe hier gearbeitet. Ich komme jede Nacht.“"
+  },
+  {
+   "es": "Le ofreció una taza de té y le contó cómo era la estación cuando paraban treinta trenes al día. Clara se olvidó del frío.",
+   "de": "Er bot ihr eine Tasse Tee an und erzählte ihr, wie der Bahnhof war, als hier dreißig Züge am Tag hielten. Clara vergaß die Kälte."
+  },
+  {
+   "es": "A medianoche, el hombre se levantó y sacó unas llaves. «Mi coche está fuera. ¿A dónde la llevo?»",
+   "de": "Um Mitternacht stand der Mann auf und holte Schlüssel hervor. „Mein Auto steht draußen. Wohin darf ich Sie bringen?“"
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué no podía llamar Clara?",
+   "options": [
+    "Había perdido el móvil",
+    "No tenía batería",
+    "No había nadie en casa"
+   ],
+   "answer": 1,
+   "why": "*No tenía batería en el móvil.*"
+  },
+  {
+   "q": "¿Por qué va el hombre a la estación?",
+   "options": [
+    "Trabajó allí y vuelve cada noche",
+    "Espera a su mujer",
+    "Ha perdido el tren"
+   ],
+   "answer": 0,
+   "why": "*Yo trabajaba aquí. Vengo todas las noches.*"
+  },
+  {
+   "q": "¿Cómo termina la historia?",
+   "options": [
+    "Clara duerme en la estación",
+    "Llega otro tren",
+    "El hombre se ofrece a llevarla"
+   ],
+   "answer": 2,
+   "why": "*¿A dónde la llevo?* Das *la* ist die höfliche Anrede: Sie."
+  }
+ ],
+ "checked": false
+}

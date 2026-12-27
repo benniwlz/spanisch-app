@@ -1,0 +1,362 @@
+{
+ "id": "futuro2",
+ "title": "Technik von morgen",
+ "topic": "Technik, Internet, Medien",
+ "level": "B2",
+ "order": 50,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué tecnología te gustaría que existiera dentro de veinte años?",
+  "de": "Beschreib eine Erfindung der Zukunft und ihre Folgen.",
+  "words": [
+   "el robot",
+   "capaz",
+   "el temor"
+  ],
+  "model": "Me gustaría que hubiera un robot capaz de limpiar los mares sin dañar a los animales. No necesito coches que vuelen. También sería útil un traductor que respetara los matices. Mi temor es que dependamos tanto de las pantallas que olvidemos cosas sencillas, como orientarnos sin un mapa.",
+  "modelDe": "Ich fände es schön, wenn es einen Roboter gäbe, der die Meere reinigen kann, ohne Tieren zu schaden. Ich brauche keine fliegenden Autos. Nützlich wäre auch ein Übersetzer, der Feinheiten bewahrt. Meine Befürchtung ist, dass wir so sehr von Bildschirmen abhängen, dass wir Einfaches verlernen, etwa uns ohne Karte zurechtzufinden."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "futuro2-001",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el robot",
+   "mark": "el",
+   "de": "der Roboter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El robot friega el suelo.",
+    "de": "Der Roboter wischt den Boden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-002",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tecnología",
+   "mark": "la",
+   "de": "die Technologie, die Technik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tecnología cambia cada año.",
+    "de": "Die Technik ändert sich jedes Jahr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-003",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el temor",
+   "mark": "el",
+   "de": "die Befürchtung",
+   "hint": "Stärker und alltäglicher: el miedo",
+   "forms": null,
+   "example": {
+    "es": "Mi temor es perder el trabajo.",
+    "de": "Meine Befürchtung ist, die Arbeit zu verlieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-004",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el satélite",
+   "mark": "el",
+   "de": "der Satellit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El satélite envía fotos cada hora.",
+    "de": "Der Satellit schickt stündlich Fotos."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-005",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el sensor",
+   "mark": "el",
+   "de": "der Sensor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sensor detecta el humo.",
+    "de": "Der Sensor erkennt Rauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-006",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el microchip",
+   "mark": "el",
+   "de": "der Mikrochip",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El perro lleva un microchip.",
+    "de": "Der Hund hat einen Mikrochip."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-007",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la realidad virtual",
+   "mark": "la",
+   "de": "die virtuelle Realität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Entrenan con realidad virtual.",
+    "de": "Sie trainieren mit virtueller Realität."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-008",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el reconocimiento facial",
+   "mark": "el",
+   "de": "die Gesichtserkennung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El reconocimiento facial no siempre acierta.",
+    "de": "Die Gesichtserkennung liegt nicht immer richtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-009",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el motor",
+   "mark": "el",
+   "de": "der Motor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El motor no hace ruido.",
+    "de": "Der Motor macht keinen Lärm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-010",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el manual",
+   "mark": "el",
+   "de": "das Handbuch, die Anleitung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie lee el manual.",
+    "de": "Niemand liest die Anleitung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-011",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tecla",
+   "mark": "la",
+   "de": "die Taste",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pulsa cualquier tecla.",
+    "de": "Drück eine beliebige Taste."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-012",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la máquina",
+   "mark": "la",
+   "de": "die Maschine, das Gerät",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La máquina de café no funciona.",
+    "de": "Die Kaffeemaschine funktioniert nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-013",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la señal",
+   "mark": "la",
+   "de": "das Signal, der Empfang, das Zeichen",
+   "hint": "Handyempfang in Spanien meist: la cobertura",
+   "forms": null,
+   "example": {
+    "es": "Aquí no hay señal.",
+    "de": "Hier gibt es keinen Empfang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-014",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "verb",
+   "es": "pulsar",
+   "mark": "ar",
+   "de": "drücken, antippen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pulsa el botón verde.",
+    "de": "Drück den grünen Knopf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-015",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "verb",
+   "es": "detectar",
+   "mark": "ar",
+   "de": "erkennen, feststellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Detectaron el error a tiempo.",
+    "de": "Man bemerkte den Fehler rechtzeitig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-016",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "verb",
+   "es": "programar",
+   "mark": "ar",
+   "de": "programmieren, planen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aprendió a programar sola.",
+    "de": "Sie lernte allein programmieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-017",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "verb",
+   "es": "conectar",
+   "mark": "ar",
+   "de": "verbinden, anschließen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Conecta el cable al ordenador.",
+    "de": "Schließ das Kabel an den Computer an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-018",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "verb",
+   "es": "orientarse",
+   "mark": "arse",
+   "de": "sich zurechtfinden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me oriento bien en el bosque.",
+    "de": "Ich finde mich im Wald gut zurecht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-019",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "adj",
+   "es": "capaz",
+   "mark": null,
+   "de": "fähig",
+   "hint": "Mehrzahl: capaces",
+   "forms": null,
+   "example": {
+    "es": "Es capaz de todo.",
+    "de": "Er ist zu allem fähig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "futuro2-020",
+   "pack": "futuro2",
+   "level": "B2",
+   "type": "adj",
+   "es": "obsoleto",
+   "mark": "o",
+   "de": "veraltet, überholt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este modelo ya está obsoleto.",
+    "de": "Dieses Modell ist schon veraltet."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

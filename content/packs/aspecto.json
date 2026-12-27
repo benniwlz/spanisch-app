@@ -1,0 +1,362 @@
+{
+ "id": "aspecto",
+ "title": "Aussehen und Auftreten",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B2",
+ "order": 16,
+ "version": 1,
+ "speak": {
+  "q": "¿Te fías de la primera impresión?",
+  "de": "Beschreib jemanden, der anders war, als du zuerst dachtest.",
+  "words": [
+   "a primera vista",
+   "la apariencia",
+   "engañar"
+  ],
+  "model": "A primera vista, mi profesor de piano parecía una persona fría. Tenía el ceño fruncido y casi no sonreía. Pero las apariencias engañan: después de unas clases descubrí a un hombre bondadoso y muy divertido. Desde entonces tardo más en juzgar a la gente.",
+  "modelDe": "Auf den ersten Blick wirkte mein Klavierlehrer kühl. Er runzelte die Stirn und lächelte kaum. Aber der Schein trügt: Nach ein paar Stunden entdeckte ich einen gütigen und sehr lustigen Mann. Seitdem lasse ich mir mehr Zeit, bevor ich über Leute urteile."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "aspecto-001",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a primera vista",
+   "mark": null,
+   "de": "auf den ersten Blick",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A primera vista parece fácil.",
+    "de": "Auf den ersten Blick wirkt es einfach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-002",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la apariencia",
+   "mark": "la",
+   "de": "das Aussehen, der Anschein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las apariencias engañan.",
+    "de": "Der Schein trügt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-003",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "verb",
+   "es": "engañar",
+   "mark": "ar",
+   "de": "täuschen, betrügen",
+   "hint": "Um Geld betrügen: estafar",
+   "forms": null,
+   "example": {
+    "es": "No me engañas con esa sonrisa.",
+    "de": "Mit diesem Lächeln täuschst du mich nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-004",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "verb",
+   "es": "juzgar",
+   "mark": "ar",
+   "de": "beurteilen, richten",
+   "hint": "Schreibung: juzgué",
+   "forms": null,
+   "example": {
+    "es": "No juzgues un libro por la portada.",
+    "de": "Beurteile ein Buch nicht nach dem Einband."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-005",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "verb",
+   "es": "envejecer",
+   "mark": "er",
+   "de": "altern, älter werden",
+   "hint": "Unregelmäßig: yo envejezco",
+   "forms": null,
+   "example": {
+    "es": "Ha envejecido mucho.",
+    "de": "Er ist sehr gealtert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-006",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "verb",
+   "es": "aparentar",
+   "mark": "ar",
+   "de": "wirken, vorgeben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No aparenta sesenta años.",
+    "de": "Man sieht ihr die sechzig Jahre nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-007",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la arruga",
+   "mark": "la",
+   "de": "die Falte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene arrugas de tanto reír.",
+    "de": "Sie hat Lachfalten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-008",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cicatriz",
+   "mark": "la",
+   "de": "die Narbe",
+   "hint": "Mehrzahl: cicatrices",
+   "forms": null,
+   "example": {
+    "es": "Tiene una cicatriz en la frente.",
+    "de": "Er hat eine Narbe auf der Stirn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-009",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "el lunar",
+   "mark": "el",
+   "de": "das Muttermal",
+   "hint": "Als Muster: de lunares, gepunktet",
+   "forms": null,
+   "example": {
+    "es": "Tiene un lunar en la mejilla.",
+    "de": "Sie hat ein Muttermal auf der Wange."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-010",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la mejilla",
+   "mark": "la",
+   "de": "die Wange",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le dio un beso en la mejilla.",
+    "de": "Er gab ihr einen Kuss auf die Wange."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-011",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ceja",
+   "mark": "la",
+   "de": "die Augenbraue",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Levantó una ceja.",
+    "de": "Sie zog eine Augenbraue hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-012",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "el bigote",
+   "mark": "el",
+   "de": "der Schnurrbart",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se ha dejado bigote.",
+    "de": "Er hat sich einen Schnurrbart wachsen lassen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-013",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "el gesto",
+   "mark": "el",
+   "de": "die Geste, der Gesichtsausdruck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue un gesto muy bonito.",
+    "de": "Das war eine sehr schöne Geste."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-014",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "noun",
+   "es": "la mirada",
+   "mark": "la",
+   "de": "der Blick",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene una mirada muy dulce.",
+    "de": "Sie hat einen sehr sanften Blick."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-015",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "calvo",
+   "mark": "o",
+   "de": "kahl, glatzköpfig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi tío es calvo.",
+    "de": "Mein Onkel hat eine Glatze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-016",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "robusto",
+   "mark": "o",
+   "de": "kräftig gebaut, robust",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un hombre robusto.",
+    "de": "Er ist ein kräftig gebauter Mann."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-017",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "bondadoso",
+   "mark": "o",
+   "de": "gütig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Era una mujer bondadosa.",
+    "de": "Sie war eine gütige Frau."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-018",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "encantador",
+   "mark": null,
+   "de": "bezaubernd, reizend",
+   "hint": "Weiblich: encantadora",
+   "forms": null,
+   "example": {
+    "es": "Tu abuelo es encantador.",
+    "de": "Dein Opa ist reizend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-019",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "torpe",
+   "mark": null,
+   "de": "ungeschickt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy muy torpe con las manos.",
+    "de": "Ich bin handwerklich sehr ungeschickt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aspecto-020",
+   "pack": "aspecto",
+   "level": "B2",
+   "type": "adj",
+   "es": "pálido",
+   "mark": "o",
+   "de": "blass",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estás muy pálida, siéntate.",
+    "de": "Du bist sehr blass, setz dich."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

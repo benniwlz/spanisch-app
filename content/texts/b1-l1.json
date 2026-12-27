@@ -1,0 +1,58 @@
+{
+ "id": "b1-l1",
+ "level": "B1",
+ "kind": "lesen",
+ "title": "La biblioteca de los objetos",
+ "de": "Ein Zeitungsartikel über eine ungewöhnliche Leihstelle.",
+ "lines": [
+  {
+   "es": "En un barrio de Zaragoza hay una biblioteca donde no se prestan libros, sino objetos: taladros, tiendas de campaña, máquinas de coser e incluso disfraces.",
+   "de": "In einem Viertel von Zaragoza gibt es eine Bibliothek, in der keine Bücher verliehen werden, sondern Gegenstände: Bohrmaschinen, Zelte, Nähmaschinen und sogar Kostüme."
+  },
+  {
+   "es": "La idea surgió cuando Pilar, una vecina jubilada, se dio cuenta de que en su edificio había once taladros. «La mayoría se usa una vez al año», explica.",
+   "de": "Die Idee entstand, als Pilar, eine Nachbarin im Ruhestand, merkte, dass es in ihrem Haus elf Bohrmaschinen gab. „Die meisten werden einmal im Jahr benutzt“, erklärt sie."
+  },
+  {
+   "es": "Para ser socio hay que pagar veinte euros al año o ayudar dos horas al mes. Casi todos eligen la segunda opción.",
+   "de": "Um Mitglied zu werden, zahlt man zwanzig Euro im Jahr oder hilft zwei Stunden im Monat. Fast alle wählen die zweite Möglichkeit."
+  },
+  {
+   "es": "«Mucha gente viene por un martillo y se queda a tomar café», dice Pilar. «Eso no lo habíamos previsto, pero es lo mejor del proyecto.»",
+   "de": "„Viele kommen wegen eines Hammers und bleiben auf einen Kaffee“, sagt Pilar. „Das hatten wir nicht vorhergesehen, aber es ist das Beste an dem Projekt.“"
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué se puede pedir prestado allí?",
+   "options": [
+    "Solo libros",
+    "Herramientas y otros objetos",
+    "Dinero"
+   ],
+   "answer": 1,
+   "why": "*No se prestan libros, sino objetos.* *Sino* heißt sondern."
+  },
+  {
+   "q": "¿Cómo se hace socia la mayoría?",
+   "options": [
+    "Paga veinte euros",
+    "Regala un objeto",
+    "Ayuda dos horas al mes"
+   ],
+   "answer": 2,
+   "why": "*Casi todos eligen la segunda opción*, also mithelfen statt zahlen."
+  },
+  {
+   "q": "¿Qué es lo mejor del proyecto, según Pilar?",
+   "options": [
+    "Que la gente se conoce",
+    "Que se ahorra espacio",
+    "Que es gratis"
+   ],
+   "answer": 0,
+   "why": "Viele kommen wegen eines Werkzeugs und bleiben *a tomar café*."
+  }
+ ],
+ "checked": false
+}

@@ -1,0 +1,362 @@
+{
+ "id": "viajar3",
+ "title": "Reisen mit Hindernissen",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B2",
+ "order": 7,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué harías si te quedaras tirado en un aeropuerto?",
+  "de": "Schildere eine Reisepanne oder denk dir eine aus.",
+  "words": [
+   "el contratiempo",
+   "reclamar",
+   "la indemnización"
+  ],
+  "model": "Una vez cancelaron nuestro vuelo por la niebla y nos quedamos tirados toda la noche. En lugar de enfadarnos, jugamos a las cartas con otros viajeros. Al volver a casa, reclamé y me pagaron una indemnización. Aquel contratiempo acabó siendo una buena anécdota.",
+  "modelDe": "Einmal wurde unser Flug wegen Nebels gestrichen, und wir saßen die ganze Nacht fest. Statt uns zu ärgern, spielten wir mit anderen Reisenden Karten. Zu Hause reklamierte ich und bekam eine Entschädigung. Aus dem Zwischenfall wurde am Ende eine gute Anekdote."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "viajar3-001",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el contratiempo",
+   "mark": "el",
+   "de": "der Zwischenfall, die unerwartete Schwierigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegamos sin contratiempos.",
+    "de": "Wir kamen ohne Zwischenfälle an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-002",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la indemnización",
+   "mark": "la",
+   "de": "die Entschädigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La compañía pagó una indemnización.",
+    "de": "Die Gesellschaft zahlte eine Entschädigung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-003",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el reembolso",
+   "mark": "el",
+   "de": "die Rückerstattung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He pedido el reembolso.",
+    "de": "Ich habe die Rückerstattung verlangt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-004",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la travesía",
+   "mark": "la",
+   "de": "die Überfahrt, die Durchquerung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La travesía en ferry dura dos horas.",
+    "de": "Die Überfahrt mit der Fähre dauert zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-005",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el trayecto",
+   "mark": "el",
+   "de": "die Strecke, die Fahrt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leyó durante todo el trayecto.",
+    "de": "Sie las während der ganzen Fahrt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-006",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el transbordo",
+   "mark": "el",
+   "de": "das Umsteigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que hacer transbordo en Atocha.",
+    "de": "Man muss in Atocha umsteigen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-007",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desvío",
+   "mark": "el",
+   "de": "die Umleitung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un desvío por obras.",
+    "de": "Wegen Bauarbeiten gibt es eine Umleitung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-008",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la señal de tráfico",
+   "mark": "la",
+   "de": "das Verkehrsschild",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No vi la señal de tráfico.",
+    "de": "Ich habe das Verkehrsschild nicht gesehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-009",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el arcén",
+   "mark": "el",
+   "de": "der Seitenstreifen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Paramos en el arcén.",
+    "de": "Wir hielten auf dem Seitenstreifen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-010",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tripulación",
+   "mark": "la",
+   "de": "die Besatzung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tripulación fue muy atenta.",
+    "de": "Die Besatzung war sehr aufmerksam."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-011",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la escapada",
+   "mark": "la",
+   "de": "der Kurztrip",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hicimos una escapada a Lisboa.",
+    "de": "Wir machten einen Kurztrip nach Lissabon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-012",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el casco histórico",
+   "mark": "el",
+   "de": "der historische Stadtkern",
+   "hint": "Auch: el casco antiguo",
+   "forms": null,
+   "example": {
+    "es": "El casco histórico es patrimonio mundial.",
+    "de": "Der historische Stadtkern ist Weltkulturerbe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-013",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la afluencia",
+   "mark": "la",
+   "de": "der Andrang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En agosto hay mucha afluencia de turistas.",
+    "de": "Im August ist der Touristenandrang groß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-014",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "verb",
+   "es": "quedarse tirado",
+   "mark": null,
+   "de": "liegen bleiben, festsitzen",
+   "hint": "Umgangssprachlich",
+   "forms": null,
+   "example": {
+    "es": "Nos quedamos tirados en la autopista.",
+    "de": "Wir blieben auf der Autobahn liegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-015",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "verb",
+   "es": "reclamar",
+   "mark": "ar",
+   "de": "reklamieren, einfordern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reclama en el mostrador.",
+    "de": "Reklamier am Schalter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-016",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "verb",
+   "es": "embarcar",
+   "mark": "ar",
+   "de": "an Bord gehen",
+   "hint": "Schreibung: embarqué",
+   "forms": null,
+   "example": {
+    "es": "Embarcamos por la puerta seis.",
+    "de": "Wir gehen an Gate sechs an Bord."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-017",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el resguardo",
+   "mark": "el",
+   "de": "der Abschnitt, der Beleg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Conserve el resguardo del equipaje.",
+    "de": "Bewahren Sie den Gepäckabschnitt auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-018",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "verb",
+   "es": "zarpar",
+   "mark": "ar",
+   "de": "auslaufen, in See stechen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El barco zarpa al amanecer.",
+    "de": "Das Schiff läuft im Morgengrauen aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-019",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "adj",
+   "es": "imprevisto",
+   "mark": "o",
+   "de": "unvorhergesehen",
+   "hint": "Als Substantiv: el imprevisto",
+   "forms": null,
+   "example": {
+    "es": "Fue un gasto imprevisto.",
+    "de": "Das war eine unvorhergesehene Ausgabe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "viajar3-020",
+   "pack": "viajar3",
+   "level": "B2",
+   "type": "adj",
+   "es": "acogedor",
+   "mark": null,
+   "de": "gemütlich, gastfreundlich",
+   "hint": "Weiblich: acogedora",
+   "forms": null,
+   "example": {
+    "es": "Es un hotel pequeño y acogedor.",
+    "de": "Es ist ein kleines, gemütliches Hotel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

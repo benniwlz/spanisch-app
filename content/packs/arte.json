@@ -1,0 +1,362 @@
+{
+ "id": "arte",
+ "title": "Kunst und Musik",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B2",
+ "order": 19,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué obra de arte te ha impresionado?",
+  "de": "Beschreib ein Bild, ein Musikstück oder ein Bauwerk und seine Wirkung.",
+  "words": [
+   "la obra maestra",
+   "transmitir",
+   "el trazo"
+  ],
+  "model": "Me impresionó mucho el Guernica de Picasso. Sabía que era una obra maestra, pero no esperaba que fuera tan grande. Los trazos son duros y casi no hay color. El cuadro transmite el horror de la guerra sin mostrar una sola gota de sangre.",
+  "modelDe": "Picassos Guernica hat mich sehr beeindruckt. Ich wusste, dass es ein Meisterwerk ist, hatte aber nicht erwartet, dass es so groß ist. Die Striche sind hart, und es gibt kaum Farbe. Das Bild vermittelt das Grauen des Krieges, ohne einen einzigen Tropfen Blut zu zeigen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "arte-001",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "la obra maestra",
+   "mark": "la",
+   "de": "das Meisterwerk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es su obra maestra.",
+    "de": "Das ist ihr Meisterwerk."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-002",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el trazo",
+   "mark": "el",
+   "de": "der Strich, der Pinselstrich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dibuja con trazos rápidos.",
+    "de": "Er zeichnet mit schnellen Strichen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-003",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el retrato",
+   "mark": "el",
+   "de": "das Porträt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hizo un retrato de su madre.",
+    "de": "Er malte ein Porträt seiner Mutter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-004",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "la escultura",
+   "mark": "la",
+   "de": "die Skulptur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La escultura es de mármol.",
+    "de": "Die Skulptur ist aus Marmor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-005",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pincel",
+   "mark": "el",
+   "de": "der Pinsel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lava bien el pincel.",
+    "de": "Wasch den Pinsel gut aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-006",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el óleo",
+   "mark": "el",
+   "de": "die Ölfarbe, das Ölgemälde",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pinta al óleo.",
+    "de": "Sie malt in Öl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-007",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el lienzo",
+   "mark": "el",
+   "de": "die Leinwand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El lienzo mide dos metros.",
+    "de": "Die Leinwand misst zwei Meter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-008",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "la orquesta",
+   "mark": "la",
+   "de": "das Orchester",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La orquesta toca hoy en Valencia.",
+    "de": "Das Orchester spielt heute in Valencia."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-009",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ensayo",
+   "mark": "el",
+   "de": "die Probe, der Essay",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ensayo empieza a las seis.",
+    "de": "Die Probe beginnt um sechs."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-010",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ritmo",
+   "mark": "el",
+   "de": "der Rhythmus, das Tempo",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No puedo seguir el ritmo.",
+    "de": "Ich komme nicht mit dem Tempo mit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-011",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "la letra",
+   "mark": "la",
+   "de": "der Liedtext, der Buchstabe, die Handschrift",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La letra de esta canción es triste.",
+    "de": "Der Text dieses Liedes ist traurig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-012",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "la gira",
+   "mark": "la",
+   "de": "die Tournee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El grupo está de gira.",
+    "de": "Die Band ist auf Tournee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-013",
+   "pack": "arte",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mecenas",
+   "mark": "el",
+   "de": "der Kunstförderer",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "El mecenas pagó la obra.",
+    "de": "Der Kunstförderer bezahlte das Werk."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-014",
+   "pack": "arte",
+   "level": "B2",
+   "type": "verb",
+   "es": "transmitir",
+   "mark": "ir",
+   "de": "vermitteln, übertragen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su música transmite alegría.",
+    "de": "Ihre Musik vermittelt Freude."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-015",
+   "pack": "arte",
+   "level": "B2",
+   "type": "verb",
+   "es": "ensayar",
+   "mark": "ar",
+   "de": "proben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ensayamos tres veces por semana.",
+    "de": "Wir proben dreimal pro Woche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-016",
+   "pack": "arte",
+   "level": "B2",
+   "type": "verb",
+   "es": "componer",
+   "mark": "er",
+   "de": "komponieren, zusammenstellen",
+   "hint": "Unregelmäßig wie poner",
+   "forms": null,
+   "example": {
+    "es": "Compuso la canción en una noche.",
+    "de": "Er komponierte das Lied in einer Nacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-017",
+   "pack": "arte",
+   "level": "B2",
+   "type": "verb",
+   "es": "interpretar",
+   "mark": "ar",
+   "de": "spielen, deuten",
+   "hint": "Rolle, Musik oder Text. Spiel und Sport: jugar",
+   "forms": null,
+   "example": {
+    "es": "Interpreta a una reina.",
+    "de": "Sie spielt eine Königin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-018",
+   "pack": "arte",
+   "level": "B2",
+   "type": "verb",
+   "es": "esculpir",
+   "mark": "ir",
+   "de": "meißeln, bildhauern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esculpió la figura en piedra.",
+    "de": "Sie meißelte die Figur in Stein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-019",
+   "pack": "arte",
+   "level": "B2",
+   "type": "adj",
+   "es": "abstracto",
+   "mark": "o",
+   "de": "abstrakt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No entiendo el arte abstracto.",
+    "de": "Ich verstehe abstrakte Kunst nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "arte-020",
+   "pack": "arte",
+   "level": "B2",
+   "type": "adj",
+   "es": "contemporáneo",
+   "mark": "o",
+   "de": "zeitgenössisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un museo de arte contemporáneo.",
+    "de": "Das ist ein Museum für zeitgenössische Kunst."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

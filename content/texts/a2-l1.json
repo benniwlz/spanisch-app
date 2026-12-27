@@ -1,0 +1,58 @@
+{
+ "id": "a2-l1",
+ "level": "A2",
+ "kind": "lesen",
+ "title": "La bicicleta azul",
+ "de": "Eine kleine Geschichte über einen Fund.",
+ "lines": [
+  {
+   "es": "Cuando era niña, tenía una bicicleta azul. Iba con ella a todas partes: al colegio, al río, a casa de mis abuelos.",
+   "de": "Als ich ein Kind war, hatte ich ein blaues Fahrrad. Ich fuhr damit überallhin: in die Schule, an den Fluss, zu meinen Großeltern."
+  },
+  {
+   "es": "Un día la dejé delante de la panadería y, cuando salí, ya no estaba. Lloré toda la tarde.",
+   "de": "Eines Tages ließ ich es vor der Bäckerei stehen, und als ich herauskam, war es weg. Ich weinte den ganzen Nachmittag."
+  },
+  {
+   "es": "El verano pasado, veinte años después, vi una bicicleta azul en un mercado. Era vieja, pero tenía mi nombre debajo del asiento.",
+   "de": "Letzten Sommer, zwanzig Jahre später, sah ich auf einem Markt ein blaues Fahrrad. Es war alt, aber unter dem Sattel stand mein Name."
+  },
+  {
+   "es": "La compré por quince euros. Ahora mi hija aprende a montar en ella.",
+   "de": "Ich kaufte es für fünfzehn Euro. Jetzt lernt meine Tochter darauf Rad fahren."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Dónde perdió la bicicleta?",
+   "options": [
+    "En el río",
+    "Delante de la panadería",
+    "En el colegio"
+   ],
+   "answer": 1,
+   "why": "*La dejé delante de la panadería y, cuando salí, ya no estaba.*"
+  },
+  {
+   "q": "¿Cómo sabe que es su bicicleta?",
+   "options": [
+    "Por el color",
+    "Por el precio",
+    "Por su nombre"
+   ],
+   "answer": 2,
+   "why": "*Tenía mi nombre debajo del asiento.* Blaue Fahrräder gibt es viele."
+  },
+  {
+   "q": "¿Quién usa la bicicleta ahora?",
+   "options": [
+    "Su hija",
+    "Su abuelo",
+    "Nadie"
+   ],
+   "answer": 0,
+   "why": "*Ahora mi hija aprende a montar en ella.*"
+  }
+ ],
+ "checked": false
+}

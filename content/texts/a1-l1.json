@@ -1,0 +1,58 @@
+{
+ "id": "a1-l1",
+ "level": "A1",
+ "kind": "lesen",
+ "title": "Mi familia",
+ "de": "Lucía stellt ihre Familie vor.",
+ "lines": [
+  {
+   "es": "Me llamo Lucía y tengo veinte años. Soy de Granada, pero vivo en Madrid.",
+   "de": "Ich heiße Lucía und bin zwanzig Jahre alt. Ich komme aus Granada, wohne aber in Madrid."
+  },
+  {
+   "es": "Mi familia es grande. Tengo dos hermanos y una hermana. Mi hermana se llama Elena y es médica.",
+   "de": "Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Meine Schwester heißt Elena und ist Ärztin."
+  },
+  {
+   "es": "Mis padres viven en Granada con mi abuela. La casa es vieja, pero muy bonita.",
+   "de": "Meine Eltern leben mit meiner Oma in Granada. Das Haus ist alt, aber sehr schön."
+  },
+  {
+   "es": "Los domingos hablamos por teléfono.",
+   "de": "Sonntags telefonieren wir."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Dónde vive Lucía?",
+   "options": [
+    "En Granada",
+    "En Madrid",
+    "En Sevilla"
+   ],
+   "answer": 1,
+   "why": "*Soy de Granada, pero vivo en Madrid.* Sie kommt aus Granada, wohnt aber in Madrid."
+  },
+  {
+   "q": "¿Cuántos hermanos tiene en total?",
+   "options": [
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "answer": 1,
+   "why": "Zwei Brüder und eine Schwester, zusammen drei. *Hermanos* kann Brüder und Schwestern meinen."
+  },
+  {
+   "q": "¿Quién vive con los padres?",
+   "options": [
+    "La abuela",
+    "Elena",
+    "Nadie"
+   ],
+   "answer": 0,
+   "why": "*Mis padres viven en Granada con mi abuela.*"
+  }
+ ],
+ "checked": false
+}

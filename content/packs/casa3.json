@@ -1,0 +1,362 @@
+{
+ "id": "casa3",
+ "title": "Wohnung suchen",
+ "topic": "Alltag und Zuhause",
+ "level": "B1",
+ "order": 40,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo sería tu casa ideal?",
+  "de": "Beschreib deine Traumwohnung: Lage, Größe, Ausstattung.",
+  "words": [
+   "luminoso",
+   "amplio",
+   "amueblado"
+  ],
+  "model": "Mi casa ideal está en un barrio tranquilo, pero cerca del centro. Es luminosa, tiene techos altos y una terraza grande. No necesito muchas habitaciones, pero sí una cocina amplia. No tiene que estar amueblada.",
+  "modelDe": "Meine Traumwohnung liegt in einem ruhigen Viertel, aber nah am Zentrum. Sie ist hell, hat hohe Decken und eine große Terrasse. Ich brauche nicht viele Zimmer, aber eine geräumige Küche. Sie muss nicht möbliert sein."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "casa3-001",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "adj",
+   "es": "luminoso",
+   "mark": "o",
+   "de": "hell, lichtdurchflutet",
+   "hint": "Bei Farben: claro",
+   "forms": null,
+   "example": {
+    "es": "El salón es muy luminoso.",
+    "de": "Das Wohnzimmer ist sehr hell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-002",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "adj",
+   "es": "amueblado",
+   "mark": "o",
+   "de": "möbliert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Alquilan un piso amueblado.",
+    "de": "Sie vermieten eine möblierte Wohnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-003",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "adj",
+   "es": "amplio",
+   "mark": "o",
+   "de": "geräumig, weit",
+   "hint": "Räume und Flächen. Breit oder weit bei Kleidung: ancho",
+   "forms": null,
+   "example": {
+    "es": "La cocina es muy amplia.",
+    "de": "Die Küche ist sehr geräumig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-004",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el patio",
+   "mark": "el",
+   "de": "der Innenhof",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños juegan en el patio.",
+    "de": "Die Kinder spielen im Innenhof."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-005",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el ático",
+   "mark": "el",
+   "de": "die Dachgeschosswohnung",
+   "hint": "Speicher: el desván",
+   "forms": null,
+   "example": {
+    "es": "Busca un ático con terraza.",
+    "de": "Sie sucht eine Dachwohnung mit Terrasse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-006",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el sótano",
+   "mark": "el",
+   "de": "der Keller",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Guardamos las bicis en el sótano.",
+    "de": "Wir haben die Fahrräder im Keller."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-007",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el trastero",
+   "mark": "el",
+   "de": "der Abstellraum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El piso tiene un trastero pequeño.",
+    "de": "Die Wohnung hat einen kleinen Abstellraum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-008",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la fachada",
+   "mark": "la",
+   "de": "die Fassade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Están pintando la fachada.",
+    "de": "Sie streichen gerade die Fassade."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-009",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el techo",
+   "mark": "el",
+   "de": "die Zimmerdecke, das Dach",
+   "hint": "Dach von außen, mit Ziegeln: el tejado",
+   "forms": null,
+   "example": {
+    "es": "El techo es muy alto.",
+    "de": "Die Decke ist sehr hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-010",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el radiador",
+   "mark": "el",
+   "de": "der Heizkörper",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El radiador está frío.",
+    "de": "Der Heizkörper ist kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-011",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tejado",
+   "mark": "el",
+   "de": "das Dach",
+   "hint": "Von außen, mit Ziegeln. Von innen: el techo",
+   "forms": null,
+   "example": {
+    "es": "Hay un gato en el tejado.",
+    "de": "Auf dem Dach ist eine Katze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-012",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la chimenea",
+   "mark": "la",
+   "de": "der Kamin, der Schornstein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leemos junto a la chimenea.",
+    "de": "Wir lesen am Kamin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-013",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la fianza",
+   "mark": "la",
+   "de": "die Kaution",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que pagar una fianza.",
+    "de": "Man muss eine Kaution zahlen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-014",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la agencia inmobiliaria",
+   "mark": "la",
+   "de": "das Maklerbüro",
+   "hint": "Im Alltag meist kurz: la inmobiliaria",
+   "forms": null,
+   "example": {
+    "es": "Llamé a una agencia inmobiliaria.",
+    "de": "Ich rief ein Maklerbüro an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-015",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vivienda",
+   "mark": "la",
+   "de": "die Wohnung, der Wohnraum",
+   "hint": "Im Alltag: el piso, la casa",
+   "forms": null,
+   "example": {
+    "es": "La vivienda es muy cara aquí.",
+    "de": "Wohnraum ist hier sehr teuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-016",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "los gastos de comunidad",
+   "mark": "los",
+   "de": "die Hausnebenkosten",
+   "hint": "Für Treppenhaus, Aufzug usw. Strom und Wasser meist extra",
+   "forms": null,
+   "example": {
+    "es": "Los gastos de comunidad están incluidos.",
+    "de": "Die Nebenkosten sind inbegriffen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-017",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "verb",
+   "es": "instalarse",
+   "mark": "arse",
+   "de": "sich niederlassen, einziehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos instalamos en Bilbao en 2020.",
+    "de": "Wir ließen uns 2020 in Bilbao nieder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-018",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "verb",
+   "es": "decorar",
+   "mark": "ar",
+   "de": "einrichten, schmücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Decoramos el salón con plantas.",
+    "de": "Wir schmückten das Wohnzimmer mit Pflanzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-019",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cortina",
+   "mark": "la",
+   "de": "der Vorhang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Abre las cortinas.",
+    "de": "Zieh die Vorhänge auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa3-020",
+   "pack": "casa3",
+   "level": "B1",
+   "type": "noun",
+   "es": "la persiana",
+   "mark": "la",
+   "de": "der Rollladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Baja la persiana, entra mucho sol.",
+    "de": "Lass den Rollladen herunter, es kommt viel Sonne herein."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

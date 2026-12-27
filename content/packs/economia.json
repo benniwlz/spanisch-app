@@ -1,0 +1,362 @@
+{
+ "id": "economia",
+ "title": "Wirtschaft verstehen",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B2",
+ "order": 18,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué negocio montarías si tuvieras el dinero?",
+  "de": "Beschreib deine Geschäftsidee und ihre Risiken.",
+  "words": [
+   "montar un negocio",
+   "el riesgo",
+   "el inversor"
+  ],
+  "model": "Si tuviera dinero, montaría un negocio pequeño: un taller donde la gente pudiera reparar sus propias bicicletas. El riesgo no sería enorme, porque no hacen falta máquinas caras. Primero buscaría un inversor y un local barato. Lo importante sería ganarse la confianza del barrio.",
+  "modelDe": "Wenn ich Geld hätte, würde ich ein kleines Geschäft gründen: eine Werkstatt, in der die Leute ihre Fahrräder selbst reparieren könnten. Das Risiko wäre nicht riesig, weil man keine teuren Maschinen braucht. Zuerst würde ich einen Investor und günstige Räume suchen. Wichtig wäre, das Vertrauen des Viertels zu gewinnen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "economia-001",
+   "pack": "economia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "montar un negocio",
+   "mark": null,
+   "de": "ein Geschäft gründen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Montó un negocio con su prima.",
+    "de": "Sie gründete mit ihrer Cousine ein Geschäft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-002",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la economía",
+   "mark": "la",
+   "de": "die Wirtschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La economía crece lentamente.",
+    "de": "Die Wirtschaft wächst langsam."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-003",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el riesgo",
+   "mark": "el",
+   "de": "das Risiko",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un riesgo calculado.",
+    "de": "Das ist ein kalkuliertes Risiko."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-004",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el inversor",
+   "mark": "el",
+   "de": "der Investor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El inversor quiere ver resultados.",
+    "de": "Der Investor will Ergebnisse sehen."
+   },
+   "region": "In Lateinamerika meist: *el inversionista*",
+   "checked": true
+  },
+  {
+   "id": "economia-005",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la crisis",
+   "mark": "la",
+   "de": "die Krise",
+   "hint": "Mehrzahl gleich: las crisis",
+   "forms": null,
+   "example": {
+    "es": "La crisis afectó a todos.",
+    "de": "Die Krise traf alle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-006",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la inflación",
+   "mark": "la",
+   "de": "die Inflation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La inflación ha subido al tres por ciento.",
+    "de": "Die Inflation ist auf drei Prozent gestiegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-007",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el crecimiento",
+   "mark": "el",
+   "de": "das Wachstum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El crecimiento es menor este año.",
+    "de": "Das Wachstum ist dieses Jahr geringer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-008",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la bancarrota",
+   "mark": "la",
+   "de": "der Bankrott",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La empresa está en bancarrota.",
+    "de": "Die Firma ist bankrott."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-009",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el proveedor",
+   "mark": "el",
+   "de": "der Lieferant",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El proveedor ha subido los precios.",
+    "de": "Der Lieferant hat die Preise erhöht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-010",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la mano de obra",
+   "mark": "la",
+   "de": "die Arbeitskraft, die Arbeitskräfte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta mano de obra en el campo.",
+    "de": "In der Landwirtschaft fehlen Arbeitskräfte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-011",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la subvención",
+   "mark": "la",
+   "de": "die Subvention",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han pedido una subvención.",
+    "de": "Sie haben eine Subvention beantragt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-012",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la demanda",
+   "mark": "la",
+   "de": "die Nachfrage, die Klage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La demanda ha bajado mucho.",
+    "de": "Die Nachfrage ist stark gesunken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-013",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la exportación",
+   "mark": "la",
+   "de": "der Export",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La exportación de fruta ha crecido.",
+    "de": "Der Obstexport ist gewachsen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-014",
+   "pack": "economia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el porcentaje",
+   "mark": "el",
+   "de": "der Prozentsatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un alto porcentaje de los alumnos aprobó.",
+    "de": "Ein hoher Prozentsatz der Schüler hat bestanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-015",
+   "pack": "economia",
+   "level": "B2",
+   "type": "verb",
+   "es": "emprender",
+   "mark": "er",
+   "de": "in Angriff nehmen, unternehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Emprendió un nuevo proyecto.",
+    "de": "Sie nahm ein neues Projekt in Angriff."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-016",
+   "pack": "economia",
+   "level": "B2",
+   "type": "verb",
+   "es": "financiar",
+   "mark": "ar",
+   "de": "finanzieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El Estado financia la obra.",
+    "de": "Der Staat finanziert den Bau."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-017",
+   "pack": "economia",
+   "level": "B2",
+   "type": "verb",
+   "es": "recortar",
+   "mark": "ar",
+   "de": "kürzen, ausschneiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han recortado los gastos.",
+    "de": "Man hat die Ausgaben gekürzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-018",
+   "pack": "economia",
+   "level": "B2",
+   "type": "verb",
+   "es": "quebrar",
+   "mark": "ar",
+   "de": "pleitegehen",
+   "hint": "Unregelmäßig: quiebra",
+   "forms": null,
+   "example": {
+    "es": "El banco quebró en 2010.",
+    "de": "Die Bank ging 2010 pleite."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-019",
+   "pack": "economia",
+   "level": "B2",
+   "type": "adj",
+   "es": "competitivo",
+   "mark": "o",
+   "de": "wettbewerbsfähig, hart umkämpft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un sector muy competitivo.",
+    "de": "Es ist eine hart umkämpfte Branche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "economia-020",
+   "pack": "economia",
+   "level": "B2",
+   "type": "adj",
+   "es": "estable",
+   "mark": null,
+   "de": "stabil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Buscan un trabajo estable.",
+    "de": "Sie suchen eine feste Arbeit."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

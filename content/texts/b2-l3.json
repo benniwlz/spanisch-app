@@ -1,0 +1,58 @@
+{
+ "id": "b2-l3",
+ "level": "B2",
+ "kind": "lesen",
+ "title": "La llave",
+ "de": "Eine kurze Geschichte über einen Schlüssel.",
+ "lines": [
+  {
+   "es": "Cuando murió mi abuelo, encontramos en su mesilla una llave que no abría nada. La probamos en todas las puertas, en los armarios, en el garaje. Nada.",
+   "de": "Als mein Großvater starb, fanden wir in seinem Nachttisch einen Schlüssel, der nichts öffnete. Wir probierten ihn an allen Türen, an den Schränken, an der Garage. Nichts."
+  },
+  {
+   "es": "Mi madre quería tirarla. Yo la guardé, no sé muy bien por qué. Durante años la llevé en el bolsillo del abrigo, como quien lleva una piedra de la suerte.",
+   "de": "Meine Mutter wollte ihn wegwerfen. Ich behielt ihn, ich weiß nicht recht, warum. Jahrelang trug ich ihn in der Manteltasche, so wie andere einen Glücksstein."
+  },
+  {
+   "es": "Este invierno, en un café de la ciudad donde él había estudiado, se me cayó al suelo. El dueño, un hombre de unos ochenta años, la recogió y se quedó mirándola.",
+   "de": "Diesen Winter fiel er mir in einem Café der Stadt, in der er studiert hatte, auf den Boden. Der Besitzer, ein Mann von etwa achtzig Jahren, hob ihn auf und betrachtete ihn lange."
+  },
+  {
+   "es": "«Esta cerradura ya no existe», dijo. «Era la del piso que compartíamos. Cuando nos echaron, los cuatro nos quedamos con la llave, por si algún día volvíamos.» Y sacó la suya.",
+   "de": "„Dieses Schloss gibt es nicht mehr“, sagte er. „Es gehörte zu der Wohnung, die wir uns teilten. Als man uns hinauswarf, behielten wir alle vier den Schlüssel, falls wir eines Tages zurückkämen.“ Und er zog seinen eigenen hervor."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué quería hacer la madre con la llave?",
+   "options": [
+    "Guardarla",
+    "Tirarla",
+    "Venderla"
+   ],
+   "answer": 1,
+   "why": "*Mi madre quería tirarla.* Behalten hat sie die erzählende Person."
+  },
+  {
+   "q": "¿De dónde era la llave?",
+   "options": [
+    "De un piso compartido",
+    "Del café",
+    "De un garaje"
+   ],
+   "answer": 0,
+   "why": "*Era la del piso que compartíamos.* *La* steht für *la cerradura*."
+  },
+  {
+   "q": "¿Quién es el dueño del café?",
+   "options": [
+    "Un hermano del abuelo",
+    "Un desconocido sin relación",
+    "Un antiguo compañero de piso del abuelo"
+   ],
+   "answer": 2,
+   "why": "Er war einer der vier Mitbewohner und zieht am Ende seinen eigenen Schlüssel hervor."
+  }
+ ],
+ "checked": false
+}

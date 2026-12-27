@@ -16,7 +16,7 @@
   "model": "Trabajo en un departamento pequeño y el ambiente es muy bueno. Yo me encargo de los pedidos. Ahora tenemos un proyecto importante y el plazo termina en junio, así que hay bastante estrés.",
   "modelDe": "Ich arbeite in einer kleinen Abteilung, und die Stimmung ist sehr gut. Ich kümmere mich um die Bestellungen. Zurzeit haben wir ein wichtiges Projekt, und die Frist endet im Juni, also gibt es ziemlich viel Stress."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "empresa2-001",
@@ -33,7 +33,7 @@
     "de": "Sie arbeitet in der Verkaufsabteilung."
    },
    "region": "In Lateinamerika auch: die Wohnung",
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-002",
@@ -50,7 +50,7 @@
     "de": "Das Projekt endet im Juni."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-003",
@@ -63,11 +63,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "Faltan dos días para el plazo.",
-    "de": "Bis zur Frist sind es noch zwei Tage."
+    "es": "El plazo termina el viernes.",
+    "de": "Die Frist endet am Freitag."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-004",
@@ -84,7 +84,7 @@
     "de": "Ich habe diese Woche viele Aufgaben."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-005",
@@ -101,7 +101,7 @@
     "de": "Ich kümmere mich um die Getränke."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-006",
@@ -118,7 +118,7 @@
     "de": "Im Büro herrscht gute Stimmung."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-007",
@@ -135,7 +135,7 @@
     "de": "Die Bestellung kommt am Donnerstag."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-008",
@@ -152,7 +152,7 @@
     "de": "Die Lieferung ist kostenlos."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-009",
@@ -169,7 +169,7 @@
     "de": "Das ist unser meistverkauftes Produkt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-010",
@@ -186,7 +186,7 @@
     "de": "Das Haus steht zum Verkauf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-011",
@@ -203,7 +203,7 @@
     "de": "Ihr Vater ist Unternehmer."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-012",
@@ -220,7 +220,7 @@
     "de": "Die Firma hat hundert Angestellte."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-013",
@@ -237,7 +237,7 @@
     "de": "Mein Geschäftspartner lebt in Lissabon."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-014",
@@ -254,7 +254,7 @@
     "de": "In dieser Branche gibt es viel Konkurrenz."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-015",
@@ -267,11 +267,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "El beneficio ha subido un poco.",
+    "es": "Los beneficios han subido un poco.",
     "de": "Der Gewinn ist etwas gestiegen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-016",
@@ -288,7 +288,7 @@
     "de": "Das ist Zeitverschwendung."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-017",
@@ -305,7 +305,7 @@
     "de": "Wir verhandeln gerade über den Preis."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-018",
@@ -314,7 +314,7 @@
    "type": "verb",
    "es": "aplazar",
    "mark": "ar",
-   "de": "verschieben, zeitlich",
+   "de": "zeitlich verschieben",
    "hint": "Schreibung: aplacé",
    "forms": null,
    "example": {
@@ -322,7 +322,7 @@
     "de": "Die Besprechung wurde verschoben."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-019",
@@ -339,7 +339,7 @@
     "de": "Ich habe den Bericht gestern abgegeben."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "empresa2-020",
@@ -356,7 +356,7 @@
     "de": "Diesen Monat mache ich viele Überstunden."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

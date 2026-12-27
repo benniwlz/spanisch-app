@@ -1,0 +1,362 @@
+{
+ "id": "limpieza2",
+ "title": "Putzen und Aufräumen",
+ "topic": "Alltag und Zuhause",
+ "level": "B1",
+ "order": 31,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo os repartís las tareas de casa?",
+  "de": "Erzähl, wer bei dir zu Hause was macht.",
+  "words": [
+   "repartir",
+   "la mancha",
+   "el desorden"
+  ],
+  "model": "En casa repartimos las tareas. Yo cocino y mi pareja friega los platos. Los sábados pasamos la aspiradora y limpiamos el baño. Lo que menos me gusta es quitar las manchas de la ropa. El desorden no me molesta tanto.",
+  "modelDe": "Zu Hause teilen wir die Aufgaben auf. Ich koche, und mein Partner spült das Geschirr. Samstags saugen wir Staub und putzen das Bad. Am wenigsten mag ich es, Flecken aus der Kleidung zu entfernen. Die Unordnung stört mich nicht so sehr."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "limpieza2-001",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "sacudir",
+   "mark": "ir",
+   "de": "schütteln, ausschütteln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sacude la alfombra en el balcón.",
+    "de": "Schüttle den Teppich auf dem Balkon aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-002",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la alfombra",
+   "mark": "la",
+   "de": "der Teppich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La alfombra es de mi abuela.",
+    "de": "Der Teppich ist von meiner Oma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-003",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la fregona",
+   "mark": "la",
+   "de": "der Wischmopp",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La fregona está en el balcón.",
+    "de": "Der Wischmopp steht auf dem Balkon."
+   },
+   "region": "In Lateinamerika meist: *el trapeador*",
+   "checked": true
+  },
+  {
+   "id": "limpieza2-004",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la esponja",
+   "mark": "la",
+   "de": "der Schwamm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesitamos una esponja nueva.",
+    "de": "Wir brauchen einen neuen Schwamm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-005",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el recogedor",
+   "mark": "el",
+   "de": "die Kehrschaufel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El recogedor está detrás de la puerta.",
+    "de": "Die Kehrschaufel ist hinter der Tür."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-006",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cajón",
+   "mark": "el",
+   "de": "die Schublade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las tijeras están en el cajón.",
+    "de": "Die Schere ist in der Schublade."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-007",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el trapo",
+   "mark": "el",
+   "de": "der Lappen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Limpia la mesa con un trapo.",
+    "de": "Wisch den Tisch mit einem Lappen ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-008",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la pinza",
+   "mark": "la",
+   "de": "die Wäscheklammer",
+   "hint": "Die Pinzette: las pinzas",
+   "forms": null,
+   "example": {
+    "es": "Faltan pinzas para la ropa.",
+    "de": "Es fehlen Wäscheklammern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-009",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "secar",
+   "mark": "ar",
+   "de": "trocknen, abtrocknen",
+   "hint": "Von selbst: secarse",
+   "forms": null,
+   "example": {
+    "es": "Yo friego y tú secas.",
+    "de": "Ich spüle, und du trocknest ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-010",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la plancha",
+   "mark": "la",
+   "de": "das Bügeleisen",
+   "hint": "In der Küche: die heiße Platte",
+   "forms": null,
+   "example": {
+    "es": "La plancha está muy caliente.",
+    "de": "Das Bügeleisen ist sehr heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-011",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la mancha",
+   "mark": "la",
+   "de": "der Fleck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes una mancha en la camisa.",
+    "de": "Du hast einen Fleck auf dem Hemd."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-012",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "manchar",
+   "mark": "ar",
+   "de": "beflecken, schmutzig machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He manchado el sofá de café.",
+    "de": "Ich habe Kaffee auf das Sofa gekleckert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-013",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la basura orgánica",
+   "mark": "la",
+   "de": "der Biomüll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La basura orgánica va aquí.",
+    "de": "Der Biomüll kommt hier hinein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-014",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la suciedad",
+   "mark": "la",
+   "de": "der Schmutz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No soporto la suciedad.",
+    "de": "Ich kann Schmutz nicht ausstehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-015",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el desorden",
+   "mark": "el",
+   "de": "die Unordnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdona el desorden.",
+    "de": "Entschuldige die Unordnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-016",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "repartir",
+   "mark": "ir",
+   "de": "aufteilen, verteilen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Repartimos las tareas entre todos.",
+    "de": "Wir teilen die Aufgaben unter allen auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-017",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "doblar",
+   "mark": "ar",
+   "de": "falten, abbiegen",
+   "hint": "Abbiegen auch: girar",
+   "forms": null,
+   "example": {
+    "es": "Dobla las toallas, por favor.",
+    "de": "Falte bitte die Handtücher."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-018",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "tirar",
+   "mark": "ar",
+   "de": "wegwerfen, werfen, ziehen",
+   "hint": "Ziehen an etwas: tirar de",
+   "forms": null,
+   "example": {
+    "es": "Tira estos papeles viejos.",
+    "de": "Wirf diese alten Papiere weg."
+   },
+   "region": "In Lateinamerika oft: *botar*",
+   "checked": true
+  },
+  {
+   "id": "limpieza2-019",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "verb",
+   "es": "vaciar",
+   "mark": "ar",
+   "de": "leeren",
+   "hint": "Mit Akzent: yo vacío",
+   "forms": null,
+   "example": {
+    "es": "Hay que vaciar el lavavajillas.",
+    "de": "Man muss die Spülmaschine ausräumen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "limpieza2-020",
+   "pack": "limpieza2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el microondas",
+   "mark": "el",
+   "de": "die Mikrowelle",
+   "hint": "Mehrzahl gleich: los microondas",
+   "forms": null,
+   "example": {
+    "es": "Limpia el microondas, por favor.",
+    "de": "Mach bitte die Mikrowelle sauber."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

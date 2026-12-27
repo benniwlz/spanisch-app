@@ -1,0 +1,362 @@
+{
+ "id": "relaciones3",
+ "title": "Nähe und Abstand",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "B2",
+ "order": 9,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué mantiene unida a una pareja o a una amistad?",
+  "de": "Sag, was deiner Meinung nach Beziehungen zusammenhält.",
+  "words": [
+   "la complicidad",
+   "ceder",
+   "distanciarse"
+  ],
+  "model": "Creo que lo más importante es la complicidad: poder reírse de las mismas cosas. También hay que saber ceder de vez en cuando. Muchas parejas se distancian porque dejan de hablar de lo que les preocupa. El cariño se cuida todos los días.",
+  "modelDe": "Ich glaube, das Wichtigste ist das stille Einverständnis: über dieselben Dinge lachen zu können. Man muss auch ab und zu nachgeben können. Viele Paare leben sich auseinander, weil sie nicht mehr über ihre Sorgen sprechen. Zuneigung pflegt man jeden Tag."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "relaciones3-001",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la complicidad",
+   "mark": "la",
+   "de": "das stille Einverständnis, die Mittäterschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay mucha complicidad entre ellas.",
+    "de": "Die beiden verstehen sich ohne viele Worte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-002",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el compromiso",
+   "mark": "el",
+   "de": "die Verpflichtung, das Engagement",
+   "hint": "Falscher Freund: nicht der Kompromiss",
+   "forms": null,
+   "example": {
+    "es": "Es un compromiso muy serio.",
+    "de": "Das ist eine sehr ernste Verpflichtung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-003",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ruptura",
+   "mark": "la",
+   "de": "die Trennung, der Bruch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ruptura fue dolorosa.",
+    "de": "Die Trennung war schmerzhaft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-004",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el vínculo",
+   "mark": "el",
+   "de": "die Bindung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienen un vínculo muy especial.",
+    "de": "Sie haben eine ganz besondere Bindung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-005",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el afecto",
+   "mark": "el",
+   "de": "die Zuneigung",
+   "hint": "Wärmer im Alltag: el cariño",
+   "forms": null,
+   "example": {
+    "es": "Le tengo mucho afecto.",
+    "de": "Ich empfinde viel Zuneigung für ihn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-006",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el apego",
+   "mark": "el",
+   "de": "die Anhänglichkeit, die Bindung an etwas",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siente mucho apego por su pueblo.",
+    "de": "Sie hängt sehr an ihrem Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-007",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rencor",
+   "mark": "el",
+   "de": "der Groll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No le guardo rencor.",
+    "de": "Ich trage es ihm nicht nach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-008",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la infidelidad",
+   "mark": "la",
+   "de": "die Untreue",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No le perdonó la infidelidad.",
+    "de": "Sie verzieh ihm die Untreue nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-009",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el malestar",
+   "mark": "el",
+   "de": "das Unwohlsein, der Unmut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Expresó su malestar.",
+    "de": "Er äußerte seinen Unmut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-010",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la madrastra",
+   "mark": "la",
+   "de": "die Stiefmutter",
+   "hint": "Der Stiefvater: el padrastro",
+   "forms": null,
+   "example": {
+    "es": "Se lleva bien con su madrastra.",
+    "de": "Er versteht sich gut mit seiner Stiefmutter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-011",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ahijado",
+   "mark": "el",
+   "de": "das Patenkind",
+   "hint": "Weiblich: la ahijada",
+   "forms": null,
+   "example": {
+    "es": "Mi ahijado cumple diez años.",
+    "de": "Mein Patenkind wird zehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-012",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el padrino",
+   "mark": "el",
+   "de": "der Pate, der Brautführer",
+   "hint": "Die Patin: la madrina. Der Trauzeuge: el testigo",
+   "forms": null,
+   "example": {
+    "es": "Mi tío es mi padrino.",
+    "de": "Mein Onkel ist mein Pate."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-013",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "distanciarse",
+   "mark": "arse",
+   "de": "sich auseinanderleben, sich entfernen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos distanciamos con los años.",
+    "de": "Mit den Jahren lebten wir uns auseinander."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-014",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "ceder",
+   "mark": "er",
+   "de": "nachgeben, überlassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Al final cedió ella.",
+    "de": "Am Ende gab sie nach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-015",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "herir",
+   "mark": "ir",
+   "de": "verletzen",
+   "hint": "Unregelmäßig: yo hiero. Beim Sport: lesionarse",
+   "forms": null,
+   "example": {
+    "es": "No quería herirte.",
+    "de": "Ich wollte dich nicht verletzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-016",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "reprochar",
+   "mark": "ar",
+   "de": "vorwerfen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No te reprocho nada.",
+    "de": "Ich werfe dir nichts vor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-017",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "encariñarse",
+   "mark": "arse",
+   "de": "lieb gewinnen",
+   "hint": "Mit con",
+   "forms": null,
+   "example": {
+    "es": "Se encariñó con el perro.",
+    "de": "Sie gewann den Hund lieb."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-018",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "desahogarse",
+   "mark": "arse",
+   "de": "sich aussprechen, sein Herz ausschütten",
+   "hint": "Schreibung: me desahogué",
+   "forms": null,
+   "example": {
+    "es": "Necesitaba desahogarme.",
+    "de": "Ich musste mir etwas von der Seele reden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-019",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "verb",
+   "es": "heredar",
+   "mark": "ar",
+   "de": "erben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Heredó la casa de su tía.",
+    "de": "Er erbte das Haus seiner Tante."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones3-020",
+   "pack": "relaciones3",
+   "level": "B2",
+   "type": "adj",
+   "es": "entrañable",
+   "mark": null,
+   "de": "liebenswert, innig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una persona entrañable.",
+    "de": "Er ist ein liebenswerter Mensch."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

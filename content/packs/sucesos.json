@@ -1,0 +1,362 @@
+{
+ "id": "sucesos",
+ "title": "Unglück und Hilfe",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B1",
+ "order": 38,
+ "version": 1,
+ "speak": {
+  "q": "¿Has ayudado alguna vez en una emergencia?",
+  "de": "Erzähl von einem Notfall oder sag, was du tun würdest.",
+  "words": [
+   "el incendio",
+   "el testigo",
+   "salvar"
+  ],
+  "model": "Una noche hubo un incendio en el edificio de enfrente. Llamé enseguida al 112 y bajé a la calle. Los bomberos salvaron a una familia y a su perro. Fui testigo de todo y todavía me acuerdo del humo.",
+  "modelDe": "Eines Nachts brannte es im Gebäude gegenüber. Ich rief sofort die 112 an und ging auf die Straße hinunter. Die Feuerwehr rettete eine Familie und ihren Hund. Ich war Zeuge von allem und erinnere mich noch an den Rauch."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "sucesos-001",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "ocurrir",
+   "mark": "ir",
+   "de": "geschehen, passieren",
+   "hint": "Auch: pasar, suceder. Mir fällt ein: se me ocurre",
+   "forms": null,
+   "example": {
+    "es": "¿Qué ha ocurrido aquí?",
+    "de": "Was ist hier geschehen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-002",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el suceso",
+   "mark": "el",
+   "de": "das Ereignis, der Vorfall",
+   "hint": "Erfolg heißt: el éxito",
+   "forms": null,
+   "example": {
+    "es": "El suceso salió en el periódico.",
+    "de": "Der Vorfall stand in der Zeitung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-003",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el testigo",
+   "mark": null,
+   "de": "der Zeuge",
+   "hint": "Die Zeugin: la testigo",
+   "forms": null,
+   "example": {
+    "es": "La policía busca testigos.",
+    "de": "Die Polizei sucht Zeugen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-004",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la víctima",
+   "mark": "la",
+   "de": "das Opfer",
+   "hint": "Immer weiblich",
+   "forms": null,
+   "example": {
+    "es": "No hubo víctimas.",
+    "de": "Es gab keine Opfer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-005",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el herido",
+   "mark": "el",
+   "de": "der Verletzte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevaron al herido al hospital.",
+    "de": "Sie brachten den Verletzten ins Krankenhaus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-006",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "salvar",
+   "mark": "ar",
+   "de": "retten",
+   "hint": "Speichern: guardar",
+   "forms": null,
+   "example": {
+    "es": "Una vecina le salvó la vida.",
+    "de": "Eine Nachbarin rettete ihm das Leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-007",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el rescate",
+   "mark": "el",
+   "de": "die Rettung, das Lösegeld",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El rescate duró toda la noche.",
+    "de": "Die Rettung dauerte die ganze Nacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-008",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ayuda",
+   "mark": "la",
+   "de": "die Hilfe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito tu ayuda.",
+    "de": "Ich brauche deine Hilfe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-009",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "phrase",
+   "es": "¡socorro!",
+   "mark": null,
+   "de": "Hilfe!",
+   "hint": "Ausruf in Not. Auch: ¡auxilio!",
+   "forms": null,
+   "example": {
+    "es": "Alguien gritó: ¡socorro!",
+    "de": "Jemand rief: Hilfe!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-010",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ambulancia",
+   "mark": "la",
+   "de": "der Krankenwagen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ambulancia llegó en diez minutos.",
+    "de": "Der Krankenwagen war in zehn Minuten da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-011",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el robo",
+   "mark": "el",
+   "de": "der Diebstahl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Denunciaron el robo del coche.",
+    "de": "Sie zeigten den Diebstahl des Autos an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-012",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "disparar",
+   "mark": "ar",
+   "de": "schießen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie disparó.",
+    "de": "Niemand schoss."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-013",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el delito",
+   "mark": "el",
+   "de": "die Straftat",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Robar es un delito.",
+    "de": "Stehlen ist eine Straftat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-014",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "detener",
+   "mark": "er",
+   "de": "festnehmen, anhalten",
+   "hint": "Unregelmäßig wie tener: yo detengo",
+   "forms": null,
+   "example": {
+    "es": "Detuvieron a dos personas.",
+    "de": "Zwei Personen wurden festgenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-015",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cárcel",
+   "mark": "la",
+   "de": "das Gefängnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pasó tres años en la cárcel.",
+    "de": "Er war drei Jahre im Gefängnis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-016",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el culpable",
+   "mark": null,
+   "de": "der Schuldige",
+   "hint": "Als Adjektiv: schuldig",
+   "forms": null,
+   "example": {
+    "es": "Encontraron al culpable.",
+    "de": "Sie fanden den Schuldigen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-017",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "adj",
+   "es": "inocente",
+   "mark": null,
+   "de": "unschuldig, naiv",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hombre era inocente.",
+    "de": "Der Mann war unschuldig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-018",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "noun",
+   "es": "el terremoto",
+   "mark": "el",
+   "de": "das Erdbeben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El terremoto duró diez segundos.",
+    "de": "Das Erdbeben dauerte zehn Sekunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-019",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "chocar",
+   "mark": "ar",
+   "de": "zusammenstoßen",
+   "hint": "Mit con. Schreibung: choqué",
+   "forms": null,
+   "example": {
+    "es": "Dos coches chocaron en el cruce.",
+    "de": "An der Kreuzung stießen zwei Autos zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sucesos-020",
+   "pack": "sucesos",
+   "level": "B1",
+   "type": "verb",
+   "es": "escapar",
+   "mark": "ar",
+   "de": "fliehen, entkommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ladrón escapó en moto.",
+    "de": "Der Dieb floh auf dem Motorrad."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

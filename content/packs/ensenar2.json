@@ -1,0 +1,362 @@
+{
+ "id": "ensenar2",
+ "title": "Bildung und Schule heute",
+ "topic": "Schule, Studium, Lernen",
+ "level": "B2",
+ "order": 24,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué debería enseñar la escuela y no enseña?",
+  "de": "Schlag ein neues Schulfach vor und begründe es.",
+  "words": [
+   "el plan de estudios",
+   "evaluar",
+   "el fracaso escolar"
+  ],
+  "model": "En mi opinión, en el plan de estudios falta una asignatura sobre cosas prácticas: firmar un contrato, hacer la declaración de la renta o discutir con respeto. No creo que eso resuelva el fracaso escolar, pero ayudaría a muchos jóvenes a sentirse más seguros. También habría que evaluar menos y escuchar más.",
+  "modelDe": "Meiner Meinung nach fehlt im Lehrplan ein Fach über praktische Dinge: einen Vertrag unterschreiben, die Steuererklärung machen oder respektvoll diskutieren. Ich glaube nicht, dass das allein das Problem des Schulversagens löst, aber es würde vielen Jugendlichen mehr Sicherheit geben. Man müsste auch weniger bewerten und mehr zuhören."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "ensenar2-001",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el plan de estudios",
+   "mark": "el",
+   "de": "der Lehrplan",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han cambiado el plan de estudios.",
+    "de": "Der Lehrplan wurde geändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-002",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el fracaso escolar",
+   "mark": "el",
+   "de": "das Schulversagen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El fracaso escolar ha bajado.",
+    "de": "Das Schulversagen ist zurückgegangen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-003",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el aprendizaje",
+   "mark": "el",
+   "de": "das Lernen, der Lernprozess",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El aprendizaje dura toda la vida.",
+    "de": "Das Lernen dauert ein Leben lang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-004",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la enseñanza a distancia",
+   "mark": "la",
+   "de": "der Fernunterricht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Prefiere la enseñanza a distancia.",
+    "de": "Er bevorzugt den Fernunterricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-005",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la redacción",
+   "mark": "la",
+   "de": "der Aufsatz, die Redaktion",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribe una redacción de una página.",
+    "de": "Schreib einen Aufsatz von einer Seite."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-006",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el borrador",
+   "mark": "el",
+   "de": "der Entwurf, der Tafelschwamm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es solo un borrador.",
+    "de": "Das ist nur ein Entwurf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-007",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la falta de ortografía",
+   "mark": "la",
+   "de": "der Rechtschreibfehler",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El texto tiene una falta de ortografía.",
+    "de": "Der Text hat einen Rechtschreibfehler."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-008",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el razonamiento",
+   "mark": "el",
+   "de": "die Argumentation, der Gedankengang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No sigo tu razonamiento.",
+    "de": "Ich kann deinem Gedankengang nicht folgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-009",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la capacidad",
+   "mark": "la",
+   "de": "die Fähigkeit, das Fassungsvermögen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene una gran capacidad de trabajo.",
+    "de": "Sie ist sehr leistungsfähig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-010",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el posgrado",
+   "mark": "el",
+   "de": "das Aufbaustudium",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hizo un posgrado en Lyon.",
+    "de": "Er machte ein Aufbaustudium in Lyon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-011",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el máster",
+   "mark": "el",
+   "de": "der Master",
+   "hint": "Mehrzahl: los másteres",
+   "forms": null,
+   "example": {
+    "es": "Está haciendo un máster en Sevilla.",
+    "de": "Sie macht einen Master in Sevilla."
+   },
+   "region": "In Lateinamerika meist: *la maestría*",
+   "checked": true
+  },
+  {
+   "id": "ensenar2-012",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tesis",
+   "mark": "la",
+   "de": "die Doktorarbeit, die These",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "Está escribiendo la tesis.",
+    "de": "Sie schreibt gerade ihre Doktorarbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-013",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el docente",
+   "mark": null,
+   "de": "die Lehrkraft",
+   "hint": "Förmlich. Weiblich: la docente",
+   "forms": null,
+   "example": {
+    "es": "Faltan docentes en toda la región.",
+    "de": "In der ganzen Region fehlen Lehrkräfte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-014",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "verb",
+   "es": "evaluar",
+   "mark": "ar",
+   "de": "bewerten",
+   "hint": "Mit Akzent: yo evalúo",
+   "forms": null,
+   "example": {
+    "es": "Dos profesores evalúan el examen.",
+    "de": "Zwei Lehrer bewerten die Prüfung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-015",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "verb",
+   "es": "dominar",
+   "mark": "ar",
+   "de": "beherrschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Domina tres idiomas.",
+    "de": "Sie beherrscht drei Sprachen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-016",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "verb",
+   "es": "memorizar",
+   "mark": "ar",
+   "de": "auswendig lernen",
+   "hint": "Auch: aprender de memoria. Schreibung: memoricé",
+   "forms": null,
+   "example": {
+    "es": "Memoriza listas enteras.",
+    "de": "Er lernt ganze Listen auswendig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-017",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "verb",
+   "es": "plagiar",
+   "mark": "ar",
+   "de": "plagiieren, abschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Plagió un artículo entero.",
+    "de": "Er schrieb einen ganzen Artikel ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-018",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "verb",
+   "es": "asimilar",
+   "mark": "ar",
+   "de": "verarbeiten, aufnehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito tiempo para asimilarlo.",
+    "de": "Ich brauche Zeit, um das zu verarbeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-019",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "adj",
+   "es": "autodidacta",
+   "mark": null,
+   "de": "autodidaktisch",
+   "hint": "Eine Form für beide Geschlechter",
+   "forms": null,
+   "example": {
+    "es": "Es un músico autodidacta.",
+    "de": "Er hat sich die Musik selbst beigebracht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ensenar2-020",
+   "pack": "ensenar2",
+   "level": "B2",
+   "type": "adj",
+   "es": "teórico",
+   "mark": "o",
+   "de": "theoretisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El examen teórico es el lunes.",
+    "de": "Die theoretische Prüfung ist am Montag."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

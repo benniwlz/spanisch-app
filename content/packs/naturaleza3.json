@@ -1,0 +1,362 @@
+{
+ "id": "naturaleza3",
+ "title": "Natur beobachten",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B2",
+ "order": 22,
+ "version": 1,
+ "speak": {
+  "q": "¿Dónde te sientes más cerca de la naturaleza?",
+  "de": "Beschreib einen Ort in der Natur und was du dort wahrnimmst.",
+  "words": [
+   "el amanecer",
+   "la brisa",
+   "el arroyo"
+  ],
+  "model": "Hay un arroyo cerca de la casa de mis tíos al que voy siempre que puedo. Me gusta llegar al amanecer, cuando todavía no hay nadie. Se oyen los pájaros y la brisa mueve las hojas. A veces me quedo una hora sentada sin pensar en nada.",
+  "modelDe": "In der Nähe des Hauses meiner Tante und meines Onkels gibt es einen Bach, zu dem ich gehe, sooft ich kann. Ich komme gern im Morgengrauen, wenn noch niemand da ist. Man hört die Vögel, und die Brise bewegt die Blätter. Manchmal sitze ich eine Stunde da und denke an nichts."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "naturaleza3-001",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el amanecer",
+   "mark": "el",
+   "de": "das Morgengrauen, der Sonnenaufgang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Salimos al amanecer.",
+    "de": "Wir brachen im Morgengrauen auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-002",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el atardecer",
+   "mark": "el",
+   "de": "die Abenddämmerung, der Sonnenuntergang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El atardecer en la playa es precioso.",
+    "de": "Der Sonnenuntergang am Strand ist wunderschön."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-003",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "verb",
+   "es": "amanecer",
+   "mark": "er",
+   "de": "hell werden, Tag werden",
+   "hint": "Nur: amanece. Subjuntivo unregelmäßig: amanezca",
+   "forms": null,
+   "example": {
+    "es": "En junio amanece muy temprano.",
+    "de": "Im Juni wird es sehr früh hell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-004",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "verb",
+   "es": "anochecer",
+   "mark": "er",
+   "de": "dunkel werden, Abend werden",
+   "hint": "Nur: anochece. Subjuntivo unregelmäßig: anochezca",
+   "forms": null,
+   "example": {
+    "es": "Volvemos antes de que anochezca.",
+    "de": "Wir kommen zurück, bevor es dunkel wird."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-005",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la brisa",
+   "mark": "la",
+   "de": "die Brise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Viene una brisa del mar.",
+    "de": "Vom Meer kommt eine Brise."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-006",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el arroyo",
+   "mark": "el",
+   "de": "der Bach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroyo baja de la montaña.",
+    "de": "Der Bach kommt vom Berg herunter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-007",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la corriente",
+   "mark": "la",
+   "de": "die Strömung, der Strom, der Luftzug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La corriente es muy fuerte aquí.",
+    "de": "Die Strömung ist hier sehr stark."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-008",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sierra",
+   "mark": "la",
+   "de": "das Gebirge, die Säge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pasamos el domingo en la sierra.",
+    "de": "Wir verbrachten den Sonntag im Gebirge."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-009",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ladera",
+   "mark": "la",
+   "de": "der Hang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay viñas en la ladera.",
+    "de": "Am Hang sind Weinberge."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-010",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el barro",
+   "mark": "el",
+   "de": "der Schlamm, der Ton",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo barro en las botas.",
+    "de": "Ich habe Schlamm an den Stiefeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-011",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el charco",
+   "mark": "el",
+   "de": "die Pfütze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El niño saltó en el charco.",
+    "de": "Das Kind sprang in die Pfütze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-012",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el relámpago",
+   "mark": "el",
+   "de": "der Blitz",
+   "hint": "Das Aufleuchten am Himmel. Der Blitz, der einschlägt: el rayo",
+   "forms": null,
+   "example": {
+    "es": "Primero se ve el relámpago.",
+    "de": "Zuerst sieht man den Blitz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-013",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la escarcha",
+   "mark": "la",
+   "de": "der Raureif",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay escarcha en el césped.",
+    "de": "Auf dem Rasen liegt Raureif."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-014",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el ave",
+   "mark": "el",
+   "de": "der Vogel, das Geflügel",
+   "hint": "Weiblich, aber el vor betontem a: las aves. Im Alltag, vor allem für kleine Vögel: el pájaro",
+   "forms": null,
+   "example": {
+    "es": "Las aves vuelan hacia el sur.",
+    "de": "Die Vögel fliegen nach Süden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-015",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el buitre",
+   "mark": "el",
+   "de": "der Geier",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un buitre volaba sobre el valle.",
+    "de": "Ein Geier flog über dem Tal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-016",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ballena",
+   "mark": "la",
+   "de": "der Wal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vimos una ballena desde la costa.",
+    "de": "Wir sahen von der Küste aus einen Wal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-017",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la manada",
+   "mark": "la",
+   "de": "die Herde, das Rudel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una manada de lobos.",
+    "de": "Das ist ein Wolfsrudel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-018",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la presa",
+   "mark": "la",
+   "de": "die Beute, der Staudamm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El águila busca su presa.",
+    "de": "Der Adler sucht seine Beute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-019",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "verb",
+   "es": "florecer",
+   "mark": "er",
+   "de": "blühen, aufblühen",
+   "hint": "Unregelmäßig im Subjuntivo: florezca",
+   "forms": null,
+   "example": {
+    "es": "Los almendros florecen en febrero.",
+    "de": "Die Mandelbäume blühen im Februar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "naturaleza3-020",
+   "pack": "naturaleza3",
+   "level": "B2",
+   "type": "adj",
+   "es": "frondoso",
+   "mark": "o",
+   "de": "dicht belaubt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un bosque muy frondoso.",
+    "de": "Das ist ein dicht belaubter Wald."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

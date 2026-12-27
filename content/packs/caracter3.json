@@ -1,0 +1,362 @@
+{
+ "id": "caracter3",
+ "title": "Menschen beschreiben",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B2",
+ "order": 27,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué cualidad admiras más en otras personas?",
+  "de": "Nenn eine Eigenschaft und gib ein Beispiel.",
+  "words": [
+   "la humildad",
+   "testarudo",
+   "admirar"
+  ],
+  "model": "La cualidad que más admiro es la humildad. Tengo una amiga que ha ganado varios premios y nunca lo menciona. Es testaruda, eso sí, y no soporta perder en los juegos. Pero sabe reconocer sus errores, y eso no lo hace cualquiera.",
+  "modelDe": "Am meisten bewundere ich Bescheidenheit. Ich habe eine Freundin, die mehrere Preise gewonnen hat und das nie erwähnt. Stur ist sie allerdings, und sie erträgt es nicht, bei Spielen zu verlieren. Aber sie kann ihre Fehler zugeben, und das kann nicht jeder."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "caracter3-001",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "verb",
+   "es": "admirar",
+   "mark": "ar",
+   "de": "bewundern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Admiro mucho a mi maestra.",
+    "de": "Ich bewundere meine Lehrerin sehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-002",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la humildad",
+   "mark": "la",
+   "de": "die Bescheidenheit, die Demut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La humildad no es debilidad.",
+    "de": "Bescheidenheit ist keine Schwäche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-003",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la cualidad",
+   "mark": "la",
+   "de": "die Eigenschaft, die Qualität",
+   "hint": "Einer Person. Eines Produkts: la calidad",
+   "forms": null,
+   "example": {
+    "es": "Es su mejor cualidad.",
+    "de": "Das ist ihre beste Eigenschaft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-004",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la valentía",
+   "mark": "la",
+   "de": "der Mut",
+   "hint": "Auch: el valor",
+   "forms": null,
+   "example": {
+    "es": "Hace falta valentía para decirlo.",
+    "de": "Es braucht Mut, das zu sagen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-005",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pereza",
+   "mark": "la",
+   "de": "die Faulheit",
+   "hint": "Keine Lust haben: me da pereza",
+   "forms": null,
+   "example": {
+    "es": "Me da pereza cocinar.",
+    "de": "Ich habe keine Lust zu kochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-006",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la terquedad",
+   "mark": "la",
+   "de": "die Sturheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su terquedad me desespera.",
+    "de": "Ihre Sturheit bringt mich zur Verzweiflung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-007",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "testarudo",
+   "mark": "o",
+   "de": "stur",
+   "hint": "Auch: terco",
+   "forms": null,
+   "example": {
+    "es": "Eres tan testarudo como tu padre.",
+    "de": "Du bist so stur wie dein Vater."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-008",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "arrogante",
+   "mark": null,
+   "de": "arrogant",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me pareció un poco arrogante.",
+    "de": "Er kam mir etwas arrogant vor."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-009",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "envidioso",
+   "mark": "o",
+   "de": "neidisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No seas envidioso.",
+    "de": "Sei nicht neidisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-010",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "hipócrita",
+   "mark": null,
+   "de": "heuchlerisch",
+   "hint": "Eine Form für beide Geschlechter",
+   "forms": null,
+   "example": {
+    "es": "Es una persona hipócrita.",
+    "de": "Er ist ein heuchlerischer Mensch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-011",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "desconfiado",
+   "mark": "o",
+   "de": "misstrauisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es muy desconfiada con todos.",
+    "de": "Sie ist allen gegenüber sehr misstrauisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-012",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "ingenuo",
+   "mark": "o",
+   "de": "naiv",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fui muy ingenua.",
+    "de": "Ich war sehr naiv."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-013",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "astuto",
+   "mark": "o",
+   "de": "schlau, gerissen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El zorro es un animal astuto.",
+    "de": "Der Fuchs ist ein schlaues Tier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-014",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "cruel",
+   "mark": null,
+   "de": "grausam",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una broma cruel.",
+    "de": "Das war ein grausamer Scherz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-015",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "cabezota",
+   "mark": null,
+   "de": "dickköpfig",
+   "hint": "Umgangssprachlich, eine Form",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana es muy cabezota.",
+    "de": "Meine Schwester ist sehr dickköpfig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-016",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "reservado",
+   "mark": "o",
+   "de": "zurückhaltend, reserviert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es amable, pero reservada.",
+    "de": "Sie ist freundlich, aber zurückhaltend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-017",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "extrovertido",
+   "mark": "o",
+   "de": "extrovertiert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su novia es muy extrovertida.",
+    "de": "Seine Freundin ist sehr extrovertiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-018",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "perezoso",
+   "mark": "o",
+   "de": "faul",
+   "hint": "Auch: vago",
+   "forms": null,
+   "example": {
+    "es": "Los domingos soy muy perezoso.",
+    "de": "Sonntags bin ich sehr faul."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-019",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "ambicioso",
+   "mark": "o",
+   "de": "ehrgeizig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un plan muy ambicioso.",
+    "de": "Das ist ein sehr ehrgeiziger Plan."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "caracter3-020",
+   "pack": "caracter3",
+   "level": "B2",
+   "type": "adj",
+   "es": "culto",
+   "mark": "o",
+   "de": "gebildet",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una mujer muy culta.",
+    "de": "Sie ist eine sehr gebildete Frau."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

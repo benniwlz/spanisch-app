@@ -1,0 +1,58 @@
+{
+ "id": "a2-l3",
+ "level": "A2",
+ "kind": "lesen",
+ "title": "Normas de la casa",
+ "de": "Ein Zettel in einer Wohngemeinschaft.",
+ "lines": [
+  {
+   "es": "¡Bienvenida, Julia! Aquí tienes algunas cosas importantes sobre el piso.",
+   "de": "Willkommen, Julia! Hier sind ein paar wichtige Dinge zur Wohnung."
+  },
+  {
+   "es": "La basura se baja por la noche, nunca por la mañana. Los martes toca limpiar el baño; esta semana le toca a Marcos.",
+   "de": "Den Müll bringt man abends hinunter, nie morgens. Dienstags ist das Bad dran, diese Woche ist Marcos an der Reihe."
+  },
+  {
+   "es": "La lavadora hace mucho ruido. Por favor, no la pongas después de las diez.",
+   "de": "Die Waschmaschine ist sehr laut. Stell sie bitte nicht nach zehn an."
+  },
+  {
+   "es": "Si usas la última leche, compra otra. Y si tienes un problema, dínoslo. Los domingos cenamos todos juntos.",
+   "de": "Wenn du die letzte Milch verbrauchst, kauf neue. Und wenn du ein Problem hast, sag es uns. Sonntags essen wir alle zusammen zu Abend."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Cuándo se baja la basura?",
+   "options": [
+    "Por la mañana",
+    "Al mediodía",
+    "Por la noche"
+   ],
+   "answer": 2,
+   "why": "*La basura se baja por la noche, nunca por la mañana.*"
+  },
+  {
+   "q": "¿Quién limpia el baño esta semana?",
+   "options": [
+    "Marcos",
+    "Julia",
+    "Todos juntos"
+   ],
+   "answer": 0,
+   "why": "*Le toca a Marcos* heißt: Marcos ist an der Reihe."
+  },
+  {
+   "q": "¿Qué no se puede hacer después de las diez?",
+   "options": [
+    "Cenar",
+    "Poner la lavadora",
+    "Hablar"
+   ],
+   "answer": 1,
+   "why": "*No la pongas después de las diez.* Das *la* steht für *la lavadora*."
+  }
+ ],
+ "checked": false
+}

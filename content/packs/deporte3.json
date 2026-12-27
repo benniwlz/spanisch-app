@@ -1,0 +1,362 @@
+{
+ "id": "deporte3",
+ "title": "Sport und Ehrgeiz",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B2",
+ "order": 29,
+ "version": 1,
+ "speak": {
+  "q": "¿Se paga demasiado dinero en el deporte profesional?",
+  "de": "Sag deine Meinung zu Geld, Druck und Vorbildern im Sport.",
+  "words": [
+   "el resultado",
+   "el patrocinador",
+   "el dopaje"
+  ],
+  "model": "Creo que en el fútbol se paga demasiado, mientras que otros deportes casi no tienen dinero. Los patrocinadores solo se interesan por lo que sale en televisión. Esa presión puede llevar al dopaje. Me gustaría que se valorara más el esfuerzo que el resultado.",
+  "modelDe": "Ich glaube, im Fußball wird zu viel bezahlt, während andere Sportarten kaum Geld haben. Sponsoren interessieren sich nur für das, was im Fernsehen läuft. Dieser Druck kann zu Doping führen. Ich fände es gut, wenn die Anstrengung mehr geschätzt würde als das Ergebnis."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "deporte3-001",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el patrocinador",
+   "mark": "el",
+   "de": "der Sponsor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El patrocinador paga las camisetas.",
+    "de": "Der Sponsor bezahlt die Trikots."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-002",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el dopaje",
+   "mark": "el",
+   "de": "das Doping",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo expulsaron por dopaje.",
+    "de": "Er wurde wegen Dopings ausgeschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-003",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la presión",
+   "mark": "la",
+   "de": "der Druck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja bien bajo presión.",
+    "de": "Sie arbeitet unter Druck gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-004",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el resultado",
+   "mark": "el",
+   "de": "das Ergebnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El resultado fue justo.",
+    "de": "Das Ergebnis war gerecht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-005",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la prórroga",
+   "mark": "la",
+   "de": "die Verlängerung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Marcaron en la prórroga.",
+    "de": "Sie trafen in der Verlängerung."
+   },
+   "region": "In Lateinamerika meist: *el alargue*, *el tiempo extra*",
+   "checked": true
+  },
+  {
+   "id": "deporte3-006",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el penalti",
+   "mark": "el",
+   "de": "der Elfmeter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falló el penalti.",
+    "de": "Er verschoss den Elfmeter."
+   },
+   "region": "In Lateinamerika meist: *el penal*",
+   "checked": true
+  },
+  {
+   "id": "deporte3-007",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el portero",
+   "mark": "el",
+   "de": "der Torwart, der Hausmeister",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El portero paró todo.",
+    "de": "Der Torwart hielt alles."
+   },
+   "region": "In Lateinamerika meist: *el arquero*",
+   "checked": true
+  },
+  {
+   "id": "deporte3-008",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el delantero",
+   "mark": "el",
+   "de": "der Stürmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El delantero está lesionado.",
+    "de": "Der Stürmer ist verletzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-009",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la selección",
+   "mark": "la",
+   "de": "die Nationalmannschaft, die Auswahl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La selección juega hoy en Sevilla.",
+    "de": "Die Nationalmannschaft spielt heute in Sevilla."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-010",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el récord",
+   "mark": "el",
+   "de": "der Rekord",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha batido su propio récord.",
+    "de": "Er hat seinen eigenen Rekord gebrochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-011",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la resistencia",
+   "mark": "la",
+   "de": "die Ausdauer, der Widerstand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Correr mejora la resistencia.",
+    "de": "Laufen verbessert die Ausdauer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-012",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "el calentamiento",
+   "mark": "el",
+   "de": "das Aufwärmen",
+   "hint": "Klima: calentamiento global",
+   "forms": null,
+   "example": {
+    "es": "El calentamiento dura diez minutos.",
+    "de": "Das Aufwärmen dauert zehn Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-013",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "noun",
+   "es": "la hazaña",
+   "mark": "la",
+   "de": "die Heldentat, die große Leistung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Acabar un maratón es una hazaña.",
+    "de": "Einen Marathon zu beenden ist eine große Leistung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-014",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "vencer",
+   "mark": "er",
+   "de": "besiegen, ablaufen",
+   "hint": "Schreibung: yo venzo",
+   "forms": null,
+   "example": {
+    "es": "Vencieron al campeón.",
+    "de": "Sie besiegten den Meister."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-015",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "fallar",
+   "mark": "ar",
+   "de": "versagen, verfehlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me falló la memoria.",
+    "de": "Mein Gedächtnis ließ mich im Stich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-016",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "lanzar",
+   "mark": "ar",
+   "de": "werfen",
+   "hint": "Auch: tirar. Schreibung: lancé",
+   "forms": null,
+   "example": {
+    "es": "Lanza la pelota muy lejos.",
+    "de": "Sie wirft den Ball sehr weit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-017",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "chutar",
+   "mark": "ar",
+   "de": "schießen, beim Fußball",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Chutó con la izquierda.",
+    "de": "Er schoss mit links."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-018",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "remontar",
+   "mark": "ar",
+   "de": "aufholen, einen Rückstand drehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Remontaron en el último minuto.",
+    "de": "Sie drehten das Spiel in letzter Minute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-019",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "verb",
+   "es": "competir",
+   "mark": "ir",
+   "de": "konkurrieren, an Wettkämpfen teilnehmen",
+   "hint": "Unregelmäßig: yo compito",
+   "forms": null,
+   "example": {
+    "es": "Compite desde niña.",
+    "de": "Sie nimmt seit ihrer Kindheit an Wettkämpfen teil."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte3-020",
+   "pack": "deporte3",
+   "level": "B2",
+   "type": "adj",
+   "es": "ágil",
+   "mark": null,
+   "de": "flink, beweglich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A los setenta sigue muy ágil.",
+    "de": "Mit siebzig ist er noch sehr beweglich."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "oficios2",
+ "title": "Verhandeln und Führen",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "B2",
+ "order": 30,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué distingue a una buena jefa o a un buen jefe?",
+  "de": "Beschreib gute Führung mit einem Beispiel.",
+  "words": [
+   "liderar",
+   "motivar",
+   "el reconocimiento"
+  ],
+  "model": "Una buena jefa no lo controla todo, sino que confía en su equipo. Sabe liderar sin gritar y da las gracias cuando algo sale bien. En mi primer trabajo tuve una jefa así. Su reconocimiento me motivaba mucho más que cualquier paga extra.",
+  "modelDe": "Eine gute Chefin kontrolliert nicht alles, sondern vertraut ihrem Team. Sie kann führen, ohne laut zu werden, und bedankt sich, wenn etwas gut läuft. Bei meiner ersten Stelle hatte ich so eine Chefin. Ihre Anerkennung motivierte mich viel mehr als jede Sonderzahlung."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "oficios2-001",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "liderar",
+   "mark": "ar",
+   "de": "führen, leiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lidera un equipo internacional.",
+    "de": "Sie leitet ein internationales Team."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-002",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "motivar",
+   "mark": "ar",
+   "de": "motivieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sus palabras me motivan.",
+    "de": "Ihre Worte motivieren mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-003",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "asumir",
+   "mark": "ir",
+   "de": "übernehmen, auf sich nehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Asumo toda la responsabilidad.",
+    "de": "Ich übernehme die volle Verantwortung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-004",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "cooperar",
+   "mark": "ar",
+   "de": "kooperieren, zusammenarbeiten",
+   "hint": "Auch: colaborar",
+   "forms": null,
+   "example": {
+    "es": "Las dos universidades cooperan.",
+    "de": "Die beiden Universitäten kooperieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-005",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "tramitar",
+   "mark": "ar",
+   "de": "bearbeiten, abwickeln",
+   "hint": "Bei Behörden",
+   "forms": null,
+   "example": {
+    "es": "Están tramitando mi solicitud.",
+    "de": "Mein Antrag wird gerade bearbeitet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-006",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "verb",
+   "es": "agilizar",
+   "mark": "ar",
+   "de": "beschleunigen",
+   "hint": "Auch: acelerar. Schreibung: agilicé",
+   "forms": null,
+   "example": {
+    "es": "Quieren agilizar los trámites.",
+    "de": "Sie wollen die Formalitäten beschleunigen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-007",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el reconocimiento",
+   "mark": "el",
+   "de": "die Anerkennung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Merece más reconocimiento.",
+    "de": "Sie verdient mehr Anerkennung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-008",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la responsabilidad",
+   "mark": "la",
+   "de": "die Verantwortung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una gran responsabilidad.",
+    "de": "Das ist eine große Verantwortung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-009",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la paga extra",
+   "mark": "la",
+   "de": "die Sonderzahlung",
+   "hint": "In Spanien meist im Sommer und an Weihnachten",
+   "forms": null,
+   "example": {
+    "es": "Cobro la paga extra en junio.",
+    "de": "Ich bekomme die Sonderzahlung im Juni."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-010",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el convenio",
+   "mark": "el",
+   "de": "der Tarifvertrag, die Vereinbarung",
+   "hint": "Einigung allgemein: el acuerdo",
+   "forms": null,
+   "example": {
+    "es": "El convenio incluye tres días libres más.",
+    "de": "Der Tarifvertrag enthält drei zusätzliche freie Tage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-011",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cargo",
+   "mark": "el",
+   "de": "das Amt, die Position",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ocupa un cargo importante.",
+    "de": "Sie hat eine wichtige Position."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-012",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sede",
+   "mark": "la",
+   "de": "der Hauptsitz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sede está en Zaragoza.",
+    "de": "Der Hauptsitz ist in Zaragoza."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-013",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la sucursal",
+   "mark": "la",
+   "de": "die Filiale",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Abren una sucursal en Vigo.",
+    "de": "Sie eröffnen eine Filiale in Vigo."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-014",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el teletrabajo",
+   "mark": "el",
+   "de": "das Homeoffice, die Telearbeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El teletrabajo me permite vivir aquí.",
+    "de": "Dank Homeoffice kann ich hier leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-015",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desafío",
+   "mark": "el",
+   "de": "die Herausforderung",
+   "hint": "Auch: el reto",
+   "forms": null,
+   "example": {
+    "es": "Es un desafío para todos.",
+    "de": "Das ist eine Herausforderung für alle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-016",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la carga de trabajo",
+   "mark": "la",
+   "de": "das Arbeitspensum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La carga de trabajo es enorme.",
+    "de": "Das Arbeitspensum ist riesig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-017",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el asunto",
+   "mark": "el",
+   "de": "die Angelegenheit, der Betreff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No es asunto tuyo.",
+    "de": "Das geht dich nichts an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-018",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la propuesta",
+   "mark": "la",
+   "de": "der Vorschlag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu propuesta me gusta.",
+    "de": "Dein Vorschlag gefällt mir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-019",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "adj",
+   "es": "eficaz",
+   "mark": null,
+   "de": "wirksam, effektiv",
+   "hint": "Mehrzahl: eficaces",
+   "forms": null,
+   "example": {
+    "es": "Es un método muy eficaz.",
+    "de": "Das ist eine sehr wirksame Methode."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficios2-020",
+   "pack": "oficios2",
+   "level": "B2",
+   "type": "adj",
+   "es": "provisional",
+   "mark": null,
+   "de": "vorläufig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una solución provisional.",
+    "de": "Das ist eine vorläufige Lösung."
+   },
+   "region": "In Teilen Südamerikas: *provisorio*",
+   "checked": true
+  }
+ ]
+}

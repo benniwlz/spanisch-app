@@ -1,0 +1,66 @@
+{
+ "id": "a1-h3",
+ "level": "A1",
+ "kind": "hoeren",
+ "title": "¿Qué haces el sábado?",
+ "de": "Zwei Freundinnen verabreden sich.",
+ "lines": [
+  {
+   "es": "Marta: ¡Hola, Sara! ¿Qué haces el sábado?",
+   "de": "Hallo, Sara! Was machst du am Samstag?"
+  },
+  {
+   "es": "Sara: Por la mañana trabajo, pero por la tarde estoy libre.",
+   "de": "Morgens arbeite ich, aber nachmittags habe ich frei."
+  },
+  {
+   "es": "Marta: ¿Quieres ir al cine?",
+   "de": "Willst du ins Kino gehen?"
+  },
+  {
+   "es": "Sara: Sí, me gusta mucho el cine. ¿A qué hora quedamos?",
+   "de": "Ja, ich gehe sehr gern ins Kino. Um wie viel Uhr treffen wir uns?"
+  },
+  {
+   "es": "Marta: A las siete y media, en la plaza.",
+   "de": "Um halb acht, auf dem Platz."
+  },
+  {
+   "es": "Sara: Vale. Después podemos cenar algo.",
+   "de": "Gut. Danach können wir etwas zu Abend essen."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Cuándo trabaja Sara el sábado?",
+   "options": [
+    "Por la mañana",
+    "Por la tarde",
+    "No trabaja"
+   ],
+   "answer": 0,
+   "why": "Sie sagt: *Por la mañana trabajo.*"
+  },
+  {
+   "q": "¿A qué hora quedan?",
+   "options": [
+    "A las seis y media",
+    "A las siete y media",
+    "A las ocho y media"
+   ],
+   "answer": 1,
+   "why": "*A las siete y media* heißt um halb acht."
+  },
+  {
+   "q": "¿Qué hacen después del cine?",
+   "options": [
+    "Van a casa",
+    "Van de compras",
+    "Cenan algo"
+   ],
+   "answer": 2,
+   "why": "Sara schlägt vor: *Después podemos cenar algo.*"
+  }
+ ],
+ "checked": false
+}

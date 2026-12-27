@@ -1,0 +1,362 @@
+{
+ "id": "estados2",
+ "title": "Wie es einem geht",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B1",
+ "order": 47,
+ "version": 1,
+ "speak": {
+  "q": "¿Cuándo te sentiste muy orgulloso o muy aliviado?",
+  "de": "Erzähl von einem Moment mit starken Gefühlen.",
+  "words": [
+   "aliviado",
+   "impaciente",
+   "la ilusión"
+  ],
+  "model": "Cuando mi hermano volvió de su viaje, yo estaba muy impaciente. El avión llevaba tres horas de retraso y nadie nos decía nada. Al verlo, me sentí aliviada. Me hizo mucha ilusión darle un abrazo.",
+  "modelDe": "Als mein Bruder von seiner Reise zurückkam, war ich sehr ungeduldig. Das Flugzeug hatte drei Stunden Verspätung, und niemand sagte uns etwas. Als ich ihn sah, war ich erleichtert. Ich habe mich sehr gefreut, ihn zu umarmen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "estados2-001",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "aliviado",
+   "mark": "o",
+   "de": "erleichtert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me siento muy aliviada.",
+    "de": "Ich fühle mich sehr erleichtert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-002",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "impaciente",
+   "mark": null,
+   "de": "ungeduldig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños están impacientes.",
+    "de": "Die Kinder sind ungeduldig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-003",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "confundido",
+   "mark": "o",
+   "de": "verwirrt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy un poco confundido.",
+    "de": "Ich bin ein bisschen verwirrt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-004",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "asustado",
+   "mark": "o",
+   "de": "erschrocken, verängstigt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gato está asustado.",
+    "de": "Die Katze ist verängstigt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-005",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "animado",
+   "mark": "o",
+   "de": "munter, belebt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy estás muy animada.",
+    "de": "Du bist heute sehr munter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-006",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "desanimado",
+   "mark": "o",
+   "de": "entmutigt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está desanimado por la nota.",
+    "de": "Er ist wegen der Note entmutigt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-007",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "deprimido",
+   "mark": "o",
+   "de": "deprimiert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se sentía sola y deprimida.",
+    "de": "Sie fühlte sich einsam und deprimiert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-008",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "satisfecho",
+   "mark": "o",
+   "de": "zufrieden",
+   "hint": "Froh gestimmt: contento. Nach dem Essen heißt satisfecho: satt",
+   "forms": null,
+   "example": {
+    "es": "Estoy satisfecho con el resultado.",
+    "de": "Ich bin mit dem Ergebnis zufrieden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-009",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "agradecido",
+   "mark": "o",
+   "de": "dankbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Os estoy muy agradecida.",
+    "de": "Ich bin euch sehr dankbar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-010",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "agradable",
+   "mark": null,
+   "de": "angenehm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una tarde muy agradable.",
+    "de": "Es war ein sehr angenehmer Nachmittag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-011",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "adj",
+   "es": "molesto",
+   "mark": "o",
+   "de": "lästig, verärgert",
+   "hint": "ser: lästig, estar: verärgert. Stärker, wütend: enfadado",
+   "forms": null,
+   "example": {
+    "es": "El ruido es muy molesto.",
+    "de": "Der Lärm ist sehr lästig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-012",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la ilusión",
+   "mark": "la",
+   "de": "die Vorfreude, die Illusion",
+   "hint": "Sich freuen: hacer ilusión",
+   "forms": null,
+   "example": {
+    "es": "Me hace ilusión verte.",
+    "de": "Ich freue mich darauf, dich zu sehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-013",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la esperanza",
+   "mark": "la",
+   "de": "die Hoffnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No pierdas la esperanza.",
+    "de": "Verlier nicht die Hoffnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-014",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la soledad",
+   "mark": "la",
+   "de": "die Einsamkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La soledad puede ser difícil.",
+    "de": "Einsamkeit kann schwierig sein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-015",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la culpa",
+   "mark": "la",
+   "de": "die Schuld",
+   "hint": "Geldschulden: la deuda",
+   "forms": null,
+   "example": {
+    "es": "No es culpa tuya.",
+    "de": "Das ist nicht deine Schuld."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-016",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el susto",
+   "mark": "el",
+   "de": "der Schreck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Qué susto me has dado!",
+    "de": "Hast du mich erschreckt!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-017",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "verb",
+   "es": "aburrirse",
+   "mark": "irse",
+   "de": "sich langweilen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nunca me aburro en el tren.",
+    "de": "Im Zug langweile ich mich nie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-018",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "verb",
+   "es": "animarse",
+   "mark": "arse",
+   "de": "munter werden, sich aufraffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Te animas a venir?",
+    "de": "Hast du Lust mitzukommen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-019",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "verb",
+   "es": "sonreír",
+   "mark": "ír",
+   "de": "lächeln",
+   "hint": "Unregelmäßig: yo sonrío",
+   "forms": null,
+   "example": {
+    "es": "Sonríe siempre en las fotos.",
+    "de": "Er lächelt auf Fotos immer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados2-020",
+   "pack": "estados2",
+   "level": "B1",
+   "type": "verb",
+   "es": "extrañarse",
+   "mark": "arse",
+   "de": "sich wundern",
+   "hint": "In Lateinamerika heißt extrañar: vermissen",
+   "forms": null,
+   "example": {
+    "es": "Se extrañó de vernos allí.",
+    "de": "Er wunderte sich, uns dort zu sehen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "a1-l3",
+ "level": "A1",
+ "kind": "lesen",
+ "title": "Un correo desde Valencia",
+ "de": "Tim schreibt seiner Sprachlehrerin.",
+ "lines": [
+  {
+   "es": "Hola, Carmen: ¿Qué tal? Estoy en Valencia con mi hermana. Hace sol y mucho calor.",
+   "de": "Hallo, Carmen, wie geht es dir? Ich bin mit meiner Schwester in Valencia. Es ist sonnig und sehr heiß."
+  },
+  {
+   "es": "El hotel es barato y está cerca de la playa. Por la mañana nadamos y por la tarde vamos al centro.",
+   "de": "Das Hotel ist günstig und liegt nah am Strand. Morgens schwimmen wir, und nachmittags gehen wir ins Zentrum."
+  },
+  {
+   "es": "La comida es muy buena. Me gusta el arroz, pero no me gusta el pescado.",
+   "de": "Das Essen ist sehr gut. Ich mag Reis, aber Fisch mag ich nicht."
+  },
+  {
+   "es": "Hablo español todos los días. ¡Hasta pronto!",
+   "de": "Ich spreche jeden Tag Spanisch. Bis bald!"
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Con quién está Tim en Valencia?",
+   "options": [
+    "Con Carmen",
+    "Con su hermana",
+    "Con sus padres"
+   ],
+   "answer": 1,
+   "why": "*Estoy en Valencia con mi hermana.*"
+  },
+  {
+   "q": "¿Qué hacen por la mañana?",
+   "options": [
+    "Van al centro",
+    "Nadan",
+    "Duermen"
+   ],
+   "answer": 1,
+   "why": "*Por la mañana nadamos.* Ins Zentrum gehen sie nachmittags."
+  },
+  {
+   "q": "¿Qué no le gusta a Tim?",
+   "options": [
+    "El arroz",
+    "El calor",
+    "El pescado"
+   ],
+   "answer": 2,
+   "why": "*No me gusta el pescado.* Über die Hitze beschwert er sich nicht."
+  }
+ ],
+ "checked": false
+}

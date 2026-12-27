@@ -1,0 +1,70 @@
+{
+ "id": "a2-h3",
+ "level": "A2",
+ "kind": "hoeren",
+ "title": "Buscamos piso",
+ "de": "Ein Paar spricht über eine Wohnungsanzeige.",
+ "lines": [
+  {
+   "es": "Irene: Mira este piso. Tiene dos habitaciones y una terraza.",
+   "de": "Schau dir diese Wohnung an. Sie hat zwei Zimmer und eine Terrasse."
+  },
+  {
+   "es": "Raúl: ¿En qué planta está?",
+   "de": "In welchem Stock ist sie?"
+  },
+  {
+   "es": "Irene: En la quinta, pero no hay ascensor.",
+   "de": "Im fünften, aber es gibt keinen Aufzug."
+  },
+  {
+   "es": "Raúl: Uf. ¿Y cuánto cuesta?",
+   "de": "Puh. Und was kostet sie?"
+  },
+  {
+   "es": "Irene: Setecientos euros. Es más barato que el otro, pero está más lejos del centro.",
+   "de": "Siebenhundert Euro. Sie ist billiger als die andere, liegt aber weiter vom Zentrum weg."
+  },
+  {
+   "es": "Raúl: El otro era más pequeño, pero más cómodo.",
+   "de": "Die andere war kleiner, aber praktischer."
+  },
+  {
+   "es": "Irene: Podemos verlo mañana. Voy a llamar ahora.",
+   "de": "Wir können sie uns morgen ansehen. Ich rufe jetzt an."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué problema tiene el piso?",
+   "options": [
+    "No tiene terraza",
+    "No hay ascensor",
+    "Es muy caro"
+   ],
+   "answer": 1,
+   "why": "Es liegt im fünften Stock, und *no hay ascensor*."
+  },
+  {
+   "q": "¿Cómo es el otro piso?",
+   "options": [
+    "Más grande",
+    "Más barato",
+    "Más pequeño"
+   ],
+   "answer": 2,
+   "why": "Raúl sagt: *El otro era más pequeño, pero más cómodo.*"
+  },
+  {
+   "q": "¿Qué va a hacer Irene?",
+   "options": [
+    "Llamar por teléfono",
+    "Pagar el alquiler",
+    "Buscar otro anuncio"
+   ],
+   "answer": 0,
+   "why": "*Voy a llamar ahora.*"
+  }
+ ],
+ "checked": false
+}

@@ -1,0 +1,362 @@
+{
+ "id": "vivienda",
+ "title": "Wohnen als Problem",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 36,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué se podría hacer contra los alquileres altos?",
+  "de": "Beschreib das Problem und diskutiere eine Lösung.",
+  "words": [
+   "el desahucio",
+   "la escasez",
+   "el propietario"
+  ],
+  "model": "En muchas ciudades hay una gran escasez de pisos asequibles. Los jóvenes no pueden independizarse y algunas familias viven con miedo al desahucio. Se podría limitar el precio, aunque muchos propietarios preferirían entonces no alquilar. Yo apostaría por construir más vivienda pública.",
+  "modelDe": "In vielen Städten herrscht großer Mangel an bezahlbaren Wohnungen. Junge Leute können nicht ausziehen, und manche Familien leben in Angst vor der Zwangsräumung. Man könnte den Preis begrenzen, auch wenn viele Eigentümer dann lieber nicht vermieten würden. Ich würde auf mehr öffentlichen Wohnungsbau setzen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "vivienda-001",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la escasez",
+   "mark": "la",
+   "de": "der Mangel, die Knappheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay escasez de agua.",
+    "de": "Es herrscht Wassermangel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-002",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "el propietario",
+   "mark": "el",
+   "de": "der Eigentümer",
+   "hint": "Auch: el dueño",
+   "forms": null,
+   "example": {
+    "es": "El propietario vive en Suiza.",
+    "de": "Der Eigentümer lebt in der Schweiz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-003",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "el desahucio",
+   "mark": "el",
+   "de": "die Zwangsräumung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los vecinos pararon el desahucio.",
+    "de": "Die Nachbarn verhinderten die Zwangsräumung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-004",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "phrase",
+   "es": "sin techo",
+   "mark": null,
+   "de": "obdachlos",
+   "hint": "Obdachlose: las personas sin hogar",
+   "forms": null,
+   "example": {
+    "es": "Ayuda a las personas sin techo.",
+    "de": "Er hilft obdachlosen Menschen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-005",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la vivienda social",
+   "mark": "la",
+   "de": "die Sozialwohnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esperan una vivienda social.",
+    "de": "Sie warten auf eine Sozialwohnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-006",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la especulación",
+   "mark": "la",
+   "de": "die Spekulation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quieren frenar la especulación.",
+    "de": "Sie wollen die Spekulation bremsen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-007",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "el arrendamiento",
+   "mark": "el",
+   "de": "das Mietverhältnis, die Pacht",
+   "hint": "Amtlich. Im Alltag: el alquiler",
+   "forms": null,
+   "example": {
+    "es": "El arrendamiento termina en junio.",
+    "de": "Das Mietverhältnis endet im Juni."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-008",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la brecha",
+   "mark": "la",
+   "de": "die Kluft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La brecha entre ricos y pobres crece.",
+    "de": "Die Kluft zwischen Arm und Reich wächst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-009",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la clase media",
+   "mark": "la",
+   "de": "die Mittelschicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La clase media lo nota.",
+    "de": "Die Mittelschicht spürt es."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-010",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "el nivel de vida",
+   "mark": "el",
+   "de": "der Lebensstandard",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El nivel de vida ha subido.",
+    "de": "Der Lebensstandard ist gestiegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-011",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pensión",
+   "mark": "la",
+   "de": "die Rente, die Pension",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vive de una pensión pequeña.",
+    "de": "Sie lebt von einer kleinen Rente."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-012",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ayuda económica",
+   "mark": "la",
+   "de": "die finanzielle Unterstützung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Recibe una ayuda económica.",
+    "de": "Er bekommt finanzielle Unterstützung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-013",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "independizarse",
+   "mark": "arse",
+   "de": "selbstständig werden, von zu Hause ausziehen",
+   "hint": "Schreibung: me independicé",
+   "forms": null,
+   "example": {
+    "es": "Se independizó a los treinta.",
+    "de": "Er zog mit dreißig von zu Hause aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-014",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "desalojar",
+   "mark": "ar",
+   "de": "räumen, evakuieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desalojaron el edificio.",
+    "de": "Man räumte das Gebäude."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-015",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "marginar",
+   "mark": "ar",
+   "de": "ausgrenzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nadie debe ser marginado.",
+    "de": "Niemand darf ausgegrenzt werden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-016",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "garantizar",
+   "mark": "ar",
+   "de": "garantieren",
+   "hint": "Schreibung: garanticé",
+   "forms": null,
+   "example": {
+    "es": "No puedo garantizar nada.",
+    "de": "Ich kann nichts garantieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-017",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "reivindicar",
+   "mark": "ar",
+   "de": "einfordern, sich bekennen zu",
+   "hint": "Öffentlich, als Recht. Schreibung: reivindiqué. Ware oder Geld: reclamar",
+   "forms": null,
+   "example": {
+    "es": "Reivindican una vivienda digna.",
+    "de": "Sie fordern menschenwürdigen Wohnraum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-018",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "verb",
+   "es": "protestar",
+   "mark": "ar",
+   "de": "protestieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Protestaron delante del ayuntamiento.",
+    "de": "Sie protestierten vor dem Rathaus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-019",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "adj",
+   "es": "digno",
+   "mark": "o",
+   "de": "würdig, menschenwürdig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quieren un sueldo digno.",
+    "de": "Sie wollen einen anständigen Lohn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "vivienda-020",
+   "pack": "vivienda",
+   "level": "B2",
+   "type": "adj",
+   "es": "precario",
+   "mark": "o",
+   "de": "prekär, unsicher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene un trabajo precario.",
+    "de": "Er hat eine unsichere Arbeit."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

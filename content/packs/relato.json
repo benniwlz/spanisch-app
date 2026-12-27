@@ -1,0 +1,362 @@
+{
+ "id": "relato",
+ "title": "Wahrnehmen und Reagieren",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B2",
+ "order": 44,
+ "version": 1,
+ "speak": {
+  "q": "¿Has vivido algo que todavía no sabes explicar?",
+  "de": "Erzähl von einem merkwürdigen Erlebnis.",
+  "words": [
+   "el escalofrío",
+   "inquietante",
+   "pasmado"
+  ],
+  "model": "Una noche oí pasos en la casa vacía de al lado. Sentí un escalofrío y me quedé pasmada en la ventana. Se encendió una luz, se apagó y ya no pasó nada más. Al día siguiente, el dueño me dijo que nadie había entrado allí en meses. Todavía me resulta inquietante.",
+  "modelDe": "Eines Nachts hörte ich Schritte im leeren Haus nebenan. Mir lief ein Schauer über den Rücken, und ich blieb wie versteinert am Fenster stehen. Ein Licht ging an, ging aus, und dann passierte nichts mehr. Am nächsten Tag sagte mir der Eigentümer, dass seit Monaten niemand dort gewesen sei. Mir ist das immer noch unheimlich."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "relato-001",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "el escalofrío",
+   "mark": "el",
+   "de": "der Schauer, das Frösteln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sentí un escalofrío.",
+    "de": "Mir lief ein Schauer über den Rücken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-002",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "el suspiro",
+   "mark": "el",
+   "de": "der Seufzer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dio un suspiro de alivio.",
+    "de": "Sie seufzte erleichtert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-003",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "la carcajada",
+   "mark": "la",
+   "de": "das laute Lachen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soltó una carcajada.",
+    "de": "Er lachte laut auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-004",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "la lágrima",
+   "mark": "la",
+   "de": "die Träne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se le escapó una lágrima.",
+    "de": "Ihr lief eine Träne über die Wange."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-005",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "el recelo",
+   "mark": "el",
+   "de": "das Misstrauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me miró con recelo.",
+    "de": "Er sah mich misstrauisch an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-006",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "el remordimiento",
+   "mark": "el",
+   "de": "die Gewissensbisse",
+   "hint": "Oft Mehrzahl: los remordimientos",
+   "forms": null,
+   "example": {
+    "es": "No siente ningún remordimiento.",
+    "de": "Er hat keinerlei Gewissensbisse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-007",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alma",
+   "mark": "el",
+   "de": "die Seele",
+   "hint": "Weiblich, aber el vor betontem a: las almas",
+   "forms": null,
+   "example": {
+    "es": "Lo siento en el alma.",
+    "de": "Es tut mir in der Seele leid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-008",
+   "pack": "relato",
+   "level": "B2",
+   "type": "noun",
+   "es": "la inquietud",
+   "mark": "la",
+   "de": "die Unruhe, die Sorge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La noticia causó inquietud.",
+    "de": "Die Nachricht löste Unruhe aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-009",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "suspirar",
+   "mark": "ar",
+   "de": "seufzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Suspiró y cerró el libro.",
+    "de": "Sie seufzte und schloss das Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-010",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "temblar",
+   "mark": "ar",
+   "de": "zittern",
+   "hint": "Unregelmäßig: yo tiemblo",
+   "forms": null,
+   "example": {
+    "es": "Me tiemblan las manos.",
+    "de": "Mir zittern die Hände."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-011",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "susurrar",
+   "mark": "ar",
+   "de": "flüstern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me susurró algo al oído.",
+    "de": "Er flüsterte mir etwas ins Ohr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-012",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "murmurar",
+   "mark": "ar",
+   "de": "murmeln, tuscheln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Murmuró unas palabras.",
+    "de": "Sie murmelte ein paar Worte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-013",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "sonrojarse",
+   "mark": "arse",
+   "de": "erröten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se sonrojó al verla.",
+    "de": "Er errötete, als er sie sah."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-014",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "desconfiar",
+   "mark": "ar",
+   "de": "misstrauen",
+   "hint": "Mit de. Mit Akzent: yo desconfío",
+   "forms": null,
+   "example": {
+    "es": "Desconfío de las ofertas gratis.",
+    "de": "Ich misstraue Gratisangeboten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-015",
+   "pack": "relato",
+   "level": "B2",
+   "type": "verb",
+   "es": "anhelar",
+   "mark": "ar",
+   "de": "sich sehnen nach",
+   "hint": "Literarisch",
+   "forms": null,
+   "example": {
+    "es": "Anhela volver a su tierra.",
+    "de": "Er sehnt sich danach, in seine Heimat zurückzukehren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-016",
+   "pack": "relato",
+   "level": "B2",
+   "type": "adj",
+   "es": "inquietante",
+   "mark": null,
+   "de": "beunruhigend, unheimlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un silencio inquietante.",
+    "de": "Es ist eine unheimliche Stille."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-017",
+   "pack": "relato",
+   "level": "B2",
+   "type": "adj",
+   "es": "pasmado",
+   "mark": "o",
+   "de": "verblüfft, wie versteinert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me quedé pasmado.",
+    "de": "Ich war völlig verblüfft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-018",
+   "pack": "relato",
+   "level": "B2",
+   "type": "adj",
+   "es": "perplejo",
+   "mark": "o",
+   "de": "ratlos, perplex",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su respuesta me dejó perpleja.",
+    "de": "Ihre Antwort machte mich ratlos."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-019",
+   "pack": "relato",
+   "level": "B2",
+   "type": "adj",
+   "es": "conmocionado",
+   "mark": "o",
+   "de": "erschüttert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pueblo sigue conmocionado.",
+    "de": "Das Dorf ist noch immer erschüttert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relato-020",
+   "pack": "relato",
+   "level": "B2",
+   "type": "adj",
+   "es": "sereno",
+   "mark": "o",
+   "de": "gelassen, ruhig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se mantuvo serena.",
+    "de": "Sie blieb gelassen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

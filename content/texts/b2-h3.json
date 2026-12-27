@@ -1,0 +1,62 @@
+{
+ "id": "b2-h3",
+ "level": "B2",
+ "kind": "hoeren",
+ "title": "El guía del museo",
+ "de": "Ein Museumsführer erzählt zu einem Bild.",
+ "lines": [
+  {
+   "es": "Acérquense, por favor. Este cuadro estuvo casi cuarenta años en un trastero, detrás de unas sillas rotas.",
+   "de": "Kommen Sie bitte näher. Dieses Bild stand fast vierzig Jahre in einer Abstellkammer, hinter kaputten Stühlen."
+  },
+  {
+   "es": "Durante mucho tiempo se creyó que era una copia sin valor. En 1998, una restauradora joven notó que la pintura de las manos era muy superior al resto.",
+   "de": "Lange Zeit hielt man es für eine wertlose Kopie. 1998 fiel einer jungen Restauratorin auf, dass die Malerei der Hände viel besser war als der Rest."
+  },
+  {
+   "es": "Nadie le hizo caso. Tuvo que insistir tres años hasta que por fin lo analizaron.",
+   "de": "Niemand hörte auf sie. Sie musste drei Jahre lang darauf bestehen, bis man es endlich untersuchte."
+  },
+  {
+   "es": "Resultó que las manos y la cara eran del maestro, mientras que el fondo lo había pintado algún alumno.",
+   "de": "Es stellte sich heraus, dass Hände und Gesicht vom Meister stammten, während den Hintergrund irgendein Schüler gemalt hatte."
+  },
+  {
+   "es": "Hoy es el cuadro más visitado del museo. La restauradora, por cierto, ahora es la directora.",
+   "de": "Heute ist es das meistbesuchte Bild des Museums. Die Restauratorin ist übrigens inzwischen die Direktorin."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Dónde estuvo el cuadro durante años?",
+   "options": [
+    "En una iglesia",
+    "En un trastero",
+    "En otro museo"
+   ],
+   "answer": 1,
+   "why": "*Estuvo casi cuarenta años en un trastero.*"
+  },
+  {
+   "q": "¿Qué le llamó la atención a la restauradora?",
+   "options": [
+    "Las manos",
+    "El fondo",
+    "El marco"
+   ],
+   "answer": 0,
+   "why": "*La pintura de las manos era muy superior al resto.*"
+  },
+  {
+   "q": "¿Quién pintó el cuadro?",
+   "options": [
+    "Solo el maestro",
+    "Solo un alumno",
+    "El maestro y un alumno"
+   ],
+   "answer": 2,
+   "why": "Hände und Gesicht stammen vom Meister, *el fondo lo había pintado algún alumno*."
+  }
+ ],
+ "checked": false
+}

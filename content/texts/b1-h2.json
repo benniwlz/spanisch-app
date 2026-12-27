@@ -1,0 +1,66 @@
+{
+ "id": "b1-h2",
+ "level": "B1",
+ "kind": "hoeren",
+ "title": "¿Ciudad o pueblo?",
+ "de": "Zwei Geschwister diskutieren über einen Umzug.",
+ "lines": [
+  {
+   "es": "Lola: Estoy pensando en irme a vivir al pueblo de los abuelos.",
+   "de": "Ich überlege, in das Dorf unserer Großeltern zu ziehen."
+  },
+  {
+   "es": "Hugo: ¿Tú? ¡Pero si te aburres cuando pasas allí dos días!",
+   "de": "Du? Du langweilst dich doch schon, wenn du zwei Tage dort bist!"
+  },
+  {
+   "es": "Lola: Antes sí. Pero ahora trabajo desde casa y aquí pago novecientos euros por un piso sin luz.",
+   "de": "Früher schon. Aber jetzt arbeite ich von zu Hause, und hier zahle ich neunhundert Euro für eine dunkle Wohnung."
+  },
+  {
+   "es": "Hugo: Es verdad que es caro. Pero en el pueblo no hay ni médico. Tendrías que coger el coche para todo.",
+   "de": "Teuer ist es wirklich. Aber im Dorf gibt es nicht einmal einen Arzt. Du müsstest für alles das Auto nehmen."
+  },
+  {
+   "es": "Lola: Lo sé. Por eso quiero probar primero seis meses.",
+   "de": "Ich weiß. Deshalb will ich es erst einmal sechs Monate ausprobieren."
+  },
+  {
+   "es": "Hugo: Eso me parece más sensato. Y así tengo dónde pasar el verano.",
+   "de": "Das finde ich vernünftiger. Und so habe ich einen Ort für den Sommer."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Por qué quiere irse Lola?",
+   "options": [
+    "Porque se aburre",
+    "Porque su piso es caro y oscuro",
+    "Porque está enferma"
+   ],
+   "answer": 1,
+   "why": "Sie zahlt *novecientos euros por un piso sin luz*. *Sin luz* meint hier: ohne Tageslicht."
+  },
+  {
+   "q": "¿Qué falta en el pueblo?",
+   "options": [
+    "Un médico",
+    "Internet",
+    "Casas"
+   ],
+   "answer": 0,
+   "why": "*No hay ni médico* heißt: Es gibt nicht einmal einen Arzt."
+  },
+  {
+   "q": "¿Qué decide Lola?",
+   "options": [
+    "Comprar una casa",
+    "Quedarse en la ciudad",
+    "Probar seis meses"
+   ],
+   "answer": 2,
+   "why": "*Quiero probar primero seis meses.*"
+  }
+ ],
+ "checked": false
+}

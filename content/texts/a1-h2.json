@@ -1,0 +1,69 @@
+{
+ "id": "a1-h2",
+ "level": "A1",
+ "kind": "hoeren",
+ "title": "¿Dónde está la farmacia?",
+ "de": "Eine Touristin fragt nach dem Weg.",
+ "lines": [
+  {
+   "es": "Turista: Perdone, ¿hay una farmacia por aquí?",
+   "de": "Entschuldigen Sie, gibt es hier eine Apotheke?"
+  },
+  {
+   "es": "Señor: Sí, hay una en la calle Mayor.",
+   "de": "Ja, es gibt eine in der Calle Mayor."
+  },
+  {
+   "es": "Turista: ¿Está lejos?",
+   "de": "Ist das weit?"
+  },
+  {
+   "es": "Señor: No, está muy cerca. Todo recto y la primera a la derecha.",
+   "de": "Nein, ganz nah. Geradeaus und die erste rechts."
+  },
+  {
+   "es": "Turista: ¿Está al lado del banco?",
+   "de": "Ist sie neben der Bank?"
+  },
+  {
+   "es": "Señor: No, está enfrente del banco.",
+   "de": "Nein, sie ist gegenüber der Bank."
+  },
+  {
+   "es": "Turista: Muchas gracias.",
+   "de": "Vielen Dank."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué busca la turista?",
+   "options": [
+    "Un banco",
+    "Una farmacia",
+    "Un hotel"
+   ],
+   "answer": 1,
+   "why": "Sie fragt: *¿Hay una farmacia por aquí?*"
+  },
+  {
+   "q": "¿La farmacia está lejos?",
+   "options": [
+    "Sí, está muy lejos",
+    "No, está cerca"
+   ],
+   "answer": 1,
+   "why": "Der Mann sagt: *No, está muy cerca.*"
+  },
+  {
+   "q": "¿Dónde está exactamente?",
+   "options": [
+    "Al lado del banco",
+    "Enfrente del banco",
+    "Detrás del banco"
+   ],
+   "answer": 1,
+   "why": "*Enfrente de* heißt gegenüber, *al lado de* heißt neben."
+  }
+ ],
+ "checked": false
+}

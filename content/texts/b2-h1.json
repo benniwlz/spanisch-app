@@ -1,0 +1,74 @@
+{
+ "id": "b2-h1",
+ "level": "B2",
+ "kind": "hoeren",
+ "title": "¿Cuatro días a la semana?",
+ "de": "Ein Radiogespräch über die Viertagewoche.",
+ "lines": [
+  {
+   "es": "Periodista: Su empresa trabaja cuatro días desde hace un año. ¿Volverían ustedes atrás?",
+   "de": "Ihre Firma arbeitet seit einem Jahr vier Tage. Würden Sie das rückgängig machen?"
+  },
+  {
+   "es": "Empresaria: De ninguna manera, aunque reconozco que los primeros meses fueron caóticos.",
+   "de": "Auf keinen Fall, auch wenn ich zugebe, dass die ersten Monate chaotisch waren."
+  },
+  {
+   "es": "Periodista: ¿Qué fue lo más complicado?",
+   "de": "Was war am schwierigsten?"
+  },
+  {
+   "es": "Empresaria: Las reuniones. Tuvimos que eliminar la mitad y, para nuestra sorpresa, nadie las ha echado de menos.",
+   "de": "Die Besprechungen. Wir mussten die Hälfte streichen, und zu unserer Überraschung hat sie niemand vermisst."
+  },
+  {
+   "es": "Periodista: Hay quien dice que esto solo funciona en oficinas.",
+   "de": "Manche sagen, das funktioniert nur in Büros."
+  },
+  {
+   "es": "Empresaria: En parte tienen razón. En un hospital o en una fábrica harían falta más empleados, y eso cuesta dinero. No es una receta para todos.",
+   "de": "Zum Teil haben sie recht. In einem Krankenhaus oder einer Fabrik bräuchte man mehr Personal, und das kostet Geld. Es ist kein Rezept für alle."
+  },
+  {
+   "es": "Periodista: ¿Y los resultados?",
+   "de": "Und die Ergebnisse?"
+  },
+  {
+   "es": "Empresaria: Vendemos lo mismo que antes, pero hay muchas menos bajas. Si hubiera sabido que la gente enfermaría menos, habría empezado mucho antes.",
+   "de": "Wir verkaufen so viel wie vorher, aber es gibt viel weniger Krankmeldungen. Wenn ich gewusst hätte, dass die Leute seltener krank werden, hätte ich viel früher angefangen."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué hizo la empresa con las reuniones?",
+   "options": [
+    "Las hizo más largas",
+    "Eliminó la mitad",
+    "Las pasó al viernes"
+   ],
+   "answer": 1,
+   "why": "*Tuvimos que eliminar la mitad.*"
+  },
+  {
+   "q": "¿Qué opina ella sobre las fábricas?",
+   "options": [
+    "Que allí sería más caro",
+    "Que allí es igual de fácil",
+    "Que allí ya se hace"
+   ],
+   "answer": 0,
+   "why": "Dort *harían falta más empleados, y eso cuesta dinero*."
+  },
+  {
+   "q": "¿Cuál ha sido el mayor beneficio?",
+   "options": [
+    "Venden mucho más",
+    "Pagan menos sueldo",
+    "La gente está menos veces de baja"
+   ],
+   "answer": 2,
+   "why": "Der Umsatz blieb gleich. *Hay muchas menos bajas* heißt: weniger Krankmeldungen."
+  }
+ ],
+ "checked": false
+}

@@ -1,0 +1,362 @@
+{
+ "id": "campo2",
+ "title": "Landleben und Tiere",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "B2",
+ "order": 49,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué se pierde cuando un pueblo se queda vacío?",
+  "de": "Sprich über das Landleben und die Landflucht.",
+  "words": [
+   "la despoblación",
+   "el rebaño",
+   "la granja"
+  ],
+  "model": "En España se habla mucho de la despoblación. Cuando cierra la última granja, no solo se va una familia: se pierden oficios, fiestas y palabras. En el pueblo de mi padre queda un solo rebaño. Algunos jóvenes han vuelto para trabajar a distancia, y ojalá se queden.",
+  "modelDe": "In Spanien spricht man viel über die Entvölkerung. Wenn der letzte Bauernhof schließt, geht nicht nur eine Familie: Handwerke, Feste und Wörter gehen verloren. Im Dorf meines Vaters gibt es nur noch eine Herde. Einige junge Leute sind zurückgekommen, um von dort aus zu arbeiten, und hoffentlich bleiben sie."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "campo2-001",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la despoblación",
+   "mark": "la",
+   "de": "die Entvölkerung, die Landflucht",
+   "hint": "Landflucht als Wegziehen: el éxodo rural",
+   "forms": null,
+   "example": {
+    "es": "La despoblación afecta a muchos pueblos.",
+    "de": "Die Entvölkerung betrifft viele Dörfer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-002",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la granja",
+   "mark": "la",
+   "de": "der Bauernhof",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños visitaron una granja.",
+    "de": "Die Kinder besuchten einen Bauernhof."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-003",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rebaño",
+   "mark": "el",
+   "de": "die Schafherde, die Ziegenherde",
+   "hint": "Wilde Tiere und Großvieh: la manada",
+   "forms": null,
+   "example": {
+    "es": "El rebaño cruza el pueblo.",
+    "de": "Die Herde zieht durchs Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-004",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pastor",
+   "mark": "el",
+   "de": "der Hirte, der Pfarrer",
+   "hint": "Pfarrer nur bei Protestanten",
+   "forms": null,
+   "example": {
+    "es": "El pastor conoce cada oveja.",
+    "de": "Der Hirte kennt jedes Schaf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-005",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el agricultor",
+   "mark": "el",
+   "de": "der Landwirt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El agricultor espera la lluvia.",
+    "de": "Der Landwirt wartet auf Regen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-006",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el tractor",
+   "mark": "el",
+   "de": "der Traktor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tractor hace mucho ruido.",
+    "de": "Der Traktor macht viel Lärm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-007",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la viña",
+   "mark": "la",
+   "de": "der Weinberg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La viña tiene cien años.",
+    "de": "Der Weinberg ist hundert Jahre alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-008",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el trigo",
+   "mark": "el",
+   "de": "der Weizen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El trigo ya está maduro.",
+    "de": "Der Weizen ist schon reif."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-009",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el maíz",
+   "mark": "el",
+   "de": "der Mais",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El maíz crece muy rápido.",
+    "de": "Der Mais wächst sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-010",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el establo",
+   "mark": "el",
+   "de": "der Stall",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las vacas están en el establo.",
+    "de": "Die Kühe sind im Stall."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-011",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la paja",
+   "mark": "la",
+   "de": "das Stroh",
+   "hint": "Trinkhalm: la pajita. In Spanien auch ein derbes Wort: vorsichtig verwenden",
+   "forms": null,
+   "example": {
+    "es": "El burro duerme en la paja.",
+    "de": "Der Esel schläft im Stroh."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-012",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pozo",
+   "mark": "el",
+   "de": "der Brunnen, das tiefe Loch",
+   "hint": "Springbrunnen: la fuente",
+   "forms": null,
+   "example": {
+    "es": "El agua viene de un pozo.",
+    "de": "Das Wasser kommt aus einem Brunnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-013",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pala",
+   "mark": "la",
+   "de": "die Schaufel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Coge la pala y ayúdame.",
+    "de": "Nimm die Schaufel und hilf mir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-014",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la valla",
+   "mark": "la",
+   "de": "der Zaun",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La vaca saltó la valla.",
+    "de": "Die Kuh sprang über den Zaun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-015",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el gusano",
+   "mark": "el",
+   "de": "der Wurm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un gusano en la manzana.",
+    "de": "Im Apfel ist ein Wurm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-016",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la avispa",
+   "mark": "la",
+   "de": "die Wespe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me picó una avispa.",
+    "de": "Mich hat eine Wespe gestochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-017",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "verb",
+   "es": "cultivar",
+   "mark": "ar",
+   "de": "anbauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cultivan tomates sin química.",
+    "de": "Sie bauen Tomaten ohne Chemie an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-018",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "verb",
+   "es": "sembrar",
+   "mark": "ar",
+   "de": "säen",
+   "hint": "Unregelmäßig: yo siembro",
+   "forms": null,
+   "example": {
+    "es": "Siembran en noviembre.",
+    "de": "Sie säen im November."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-019",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "verb",
+   "es": "cazar",
+   "mark": "ar",
+   "de": "jagen",
+   "hint": "Schreibung: cacé",
+   "forms": null,
+   "example": {
+    "es": "Aquí está prohibido cazar.",
+    "de": "Hier ist Jagen verboten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "campo2-020",
+   "pack": "campo2",
+   "level": "B2",
+   "type": "adj",
+   "es": "fértil",
+   "mark": null,
+   "de": "fruchtbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una tierra muy fértil.",
+    "de": "Das ist sehr fruchtbarer Boden."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

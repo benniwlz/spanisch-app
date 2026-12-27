@@ -1,0 +1,362 @@
+{
+ "id": "lengua2",
+ "title": "Sprache und Stil",
+ "topic": "Schule, Studium, Lernen",
+ "level": "B2",
+ "order": 40,
+ "version": 1,
+ "speak": {
+  "q": "¿Cambias de forma de hablar según con quién estás?",
+  "de": "Beschreib, wie du mit Freunden, Familie und Fremden sprichst.",
+  "words": [
+   "el registro",
+   "coloquial",
+   "el matiz"
+  ],
+  "model": "Con mis amigos hablo de forma muy coloquial y termino la mitad de las frases con gestos. En el trabajo uso otro registro, sobre todo en los correos. En español todavía se me escapan algunos matices, por ejemplo cuándo algo suena irónico. Pero cada vez noto más diferencias.",
+  "modelDe": "Mit meinen Freunden spreche ich sehr umgangssprachlich und beende die Hälfte der Sätze mit Gesten. Bei der Arbeit benutze ich eine andere Stilebene, vor allem in E-Mails. Im Spanischen entgehen mir noch manche Feinheiten, zum Beispiel wann etwas ironisch klingt. Aber ich merke immer mehr Unterschiede."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "lengua2-001",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el registro",
+   "mark": "el",
+   "de": "die Stilebene, das Verzeichnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ese registro es muy formal.",
+    "de": "Diese Stilebene ist sehr förmlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-002",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el matiz",
+   "mark": "el",
+   "de": "die Nuance",
+   "hint": "Mehrzahl: matices",
+   "forms": null,
+   "example": {
+    "es": "Hay un matiz importante.",
+    "de": "Es gibt da eine wichtige Nuance."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-003",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la jerga",
+   "mark": "la",
+   "de": "der Jargon, die Gruppensprache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No entiendo la jerga de los jóvenes.",
+    "de": "Ich verstehe die Jugendsprache nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-004",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el refrán",
+   "mark": "el",
+   "de": "das Sprichwort",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela tiene un refrán para todo.",
+    "de": "Meine Oma hat für alles ein Sprichwort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-005",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la expresión",
+   "mark": "la",
+   "de": "der Ausdruck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una expresión muy española.",
+    "de": "Das ist ein sehr spanischer Ausdruck."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-006",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el dialecto",
+   "mark": "el",
+   "de": "der Dialekt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El dialecto cambia en cada valle.",
+    "de": "Der Dialekt ist in jedem Tal anders."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-007",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la metáfora",
+   "mark": "la",
+   "de": "die Metapher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El poema está lleno de metáforas.",
+    "de": "Das Gedicht ist voller Metaphern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-008",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ironía",
+   "mark": "la",
+   "de": "die Ironie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No entendió la ironía.",
+    "de": "Er verstand die Ironie nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-009",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el discurso",
+   "mark": "el",
+   "de": "die Rede",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El discurso duró una hora.",
+    "de": "Die Rede dauerte eine Stunde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-010",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el párrafo",
+   "mark": "el",
+   "de": "der Absatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lee el primer párrafo.",
+    "de": "Lies den ersten Absatz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-011",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la coma",
+   "mark": "la",
+   "de": "das Komma",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Falta una coma.",
+    "de": "Es fehlt ein Komma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-012",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "el signo de interrogación",
+   "mark": "el",
+   "de": "das Fragezeichen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En español se escriben dos signos de interrogación.",
+    "de": "Im Spanischen schreibt man zwei Fragezeichen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-013",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "noun",
+   "es": "la fluidez",
+   "mark": "la",
+   "de": "das flüssige Sprechen, der Redefluss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Habla con mucha fluidez.",
+    "de": "Sie spricht sehr flüssig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-014",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "verb",
+   "es": "deletrear",
+   "mark": "ar",
+   "de": "buchstabieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me lo puede deletrear?",
+    "de": "Können Sie es mir buchstabieren?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-015",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "verb",
+   "es": "redactar",
+   "mark": "ar",
+   "de": "verfassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo que redactar un informe.",
+    "de": "Ich muss einen Bericht verfassen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-016",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "verb",
+   "es": "resumir",
+   "mark": "ir",
+   "de": "zusammenfassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Resume el texto en tres frases.",
+    "de": "Fass den Text in drei Sätzen zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-017",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "verb",
+   "es": "citar",
+   "mark": "ar",
+   "de": "zitieren, vorladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Citó a un filósofo griego.",
+    "de": "Er zitierte einen griechischen Philosophen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-018",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "verb",
+   "es": "entender mal",
+   "mark": null,
+   "de": "missverstehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me has entendido mal.",
+    "de": "Du hast mich missverstanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-019",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "adj",
+   "es": "coloquial",
+   "mark": null,
+   "de": "umgangssprachlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una palabra coloquial.",
+    "de": "Das ist ein umgangssprachliches Wort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lengua2-020",
+   "pack": "lengua2",
+   "level": "B2",
+   "type": "adj",
+   "es": "hispanohablante",
+   "mark": null,
+   "de": "spanischsprachig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabaja con alumnos hispanohablantes.",
+    "de": "Sie arbeitet mit spanischsprachigen Schülern."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

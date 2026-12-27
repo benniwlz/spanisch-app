@@ -1,0 +1,362 @@
+{
+ "id": "movilidad",
+ "title": "Verkehr und Mobilität",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B2",
+ "order": 43,
+ "version": 1,
+ "speak": {
+  "q": "¿Podrías vivir sin coche?",
+  "de": "Sag, wie du dich fortbewegst und was sich ändern müsste.",
+  "words": [
+   "la movilidad",
+   "el vehículo",
+   "desplazarse"
+  ],
+  "model": "En la ciudad vivo perfectamente sin coche. Me desplazo en bici o en metro y, si necesito un vehículo, alquilo uno por horas. En mi pueblo sería imposible, porque solo pasan dos autobuses al día. La movilidad no puede depender del lugar donde uno nace.",
+  "modelDe": "In der Stadt lebe ich wunderbar ohne Auto. Ich fahre mit dem Rad oder der U-Bahn, und wenn ich ein Fahrzeug brauche, miete ich eins stundenweise. In meinem Dorf wäre das unmöglich, weil nur zwei Busse am Tag fahren. Mobilität darf nicht davon abhängen, wo man geboren ist."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "movilidad-001",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "la movilidad",
+   "mark": "la",
+   "de": "die Mobilität",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La movilidad ha cambiado mucho.",
+    "de": "Die Mobilität hat sich sehr verändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-002",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el vehículo",
+   "mark": "el",
+   "de": "das Fahrzeug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El vehículo pesa dos toneladas.",
+    "de": "Das Fahrzeug wiegt zwei Tonnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-003",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el patinete eléctrico",
+   "mark": "el",
+   "de": "der E-Scooter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Va al trabajo en patinete eléctrico.",
+    "de": "Er fährt mit dem E-Scooter zur Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-004",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el coche eléctrico",
+   "mark": "el",
+   "de": "das Elektroauto",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El coche eléctrico casi no hace ruido.",
+    "de": "Das Elektroauto macht kaum Lärm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-005",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el camión",
+   "mark": "el",
+   "de": "der Lastwagen",
+   "hint": "In Mexiko: der Bus",
+   "forms": null,
+   "example": {
+    "es": "Un camión bloquea la calle.",
+    "de": "Ein Lastwagen blockiert die Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-006",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "la furgoneta",
+   "mark": "la",
+   "de": "der Lieferwagen, der Kleinbus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "de": "Wir mieteten für den Umzug einen Lieferwagen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-007",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el remolque",
+   "mark": "el",
+   "de": "der Anhänger",
+   "hint": "Am Fahrzeug. Person: el seguidor",
+   "forms": null,
+   "example": {
+    "es": "Llevamos la moto en el remolque.",
+    "de": "Wir transportieren das Motorrad auf dem Anhänger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-008",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "la vía",
+   "mark": "la",
+   "de": "das Gleis, der Weg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren sale de la vía cuatro.",
+    "de": "Der Zug fährt von Gleis vier ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-009",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el andén",
+   "mark": "el",
+   "de": "der Bahnsteig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te espero en el andén.",
+    "de": "Ich warte auf dem Bahnsteig auf dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-010",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el vagón",
+   "mark": "el",
+   "de": "der Waggon",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El vagón va lleno.",
+    "de": "Der Waggon ist voll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-011",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el revisor",
+   "mark": "el",
+   "de": "der Schaffner",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El revisor me pidió el billete.",
+    "de": "Der Schaffner verlangte meine Fahrkarte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-012",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el límite de velocidad",
+   "mark": "el",
+   "de": "die Geschwindigkeitsbegrenzung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El límite de velocidad es de treinta.",
+    "de": "Die Geschwindigkeitsbegrenzung liegt bei dreißig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-013",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "la curva",
+   "mark": "la",
+   "de": "die Kurve",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Frena antes de la curva.",
+    "de": "Brems vor der Kurve."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-014",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "noun",
+   "es": "el parabrisas",
+   "mark": "el",
+   "de": "die Windschutzscheibe",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "El parabrisas está sucio.",
+    "de": "Die Windschutzscheibe ist schmutzig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-015",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "desplazarse",
+   "mark": "arse",
+   "de": "sich fortbewegen",
+   "hint": "Schreibung: me desplacé",
+   "forms": null,
+   "example": {
+    "es": "Se desplaza en bici.",
+    "de": "Sie ist mit dem Rad unterwegs."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-016",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "atropellar",
+   "mark": "ar",
+   "de": "anfahren, überfahren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un coche lo atropelló.",
+    "de": "Ein Auto fuhr ihn an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-017",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "arrancar",
+   "mark": "ar",
+   "de": "anspringen, herausreißen",
+   "hint": "Schreibung: arranqué",
+   "forms": null,
+   "example": {
+    "es": "El coche no arranca.",
+    "de": "Das Auto springt nicht an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-018",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "acelerar",
+   "mark": "ar",
+   "de": "beschleunigen, Gas geben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No aceleres en la curva.",
+    "de": "Gib in der Kurve kein Gas."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-019",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "circular",
+   "mark": "ar",
+   "de": "fahren, kursieren",
+   "hint": "Für Verkehr, Züge und Gerüchte. Am Steuer: conducir",
+   "forms": null,
+   "example": {
+    "es": "Los trenes no circulan hoy.",
+    "de": "Die Züge fahren heute nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movilidad-020",
+   "pack": "movilidad",
+   "level": "B2",
+   "type": "verb",
+   "es": "estacionar",
+   "mark": "ar",
+   "de": "parken, abstellen",
+   "hint": "Förmlich, auch in Lateinamerika üblich. Im Alltag: aparcar",
+   "forms": null,
+   "example": {
+    "es": "Prohibido estacionar.",
+    "de": "Parken verboten."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

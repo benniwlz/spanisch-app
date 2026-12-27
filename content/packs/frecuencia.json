@@ -1,0 +1,362 @@
+{
+ "id": "frecuencia",
+ "title": "Zeit und Häufigkeit",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "B2",
+ "order": 26,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo ha cambiado tu relación con el tiempo?",
+  "de": "Erzähl, wofür du früher Zeit hattest und wofür heute.",
+  "words": [
+   "a menudo",
+   "de antemano",
+   "el transcurso"
+  ],
+  "model": "Antes improvisaba todo y quedaba con mis amigos de un día para otro. Ahora tengo que planificarlo todo de antemano. A menudo siento que las semanas pasan volando. En el transcurso del último año he aprendido a decir que no, y eso me ha devuelto muchas tardes.",
+  "modelDe": "Früher improvisierte ich alles und verabredete mich von heute auf morgen. Heute muss ich alles im Voraus planen. Oft habe ich das Gefühl, dass die Wochen verfliegen. Im Laufe des letzten Jahres habe ich gelernt, Nein zu sagen, und das hat mir viele Nachmittage zurückgegeben."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "frecuencia-001",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a menudo",
+   "mark": null,
+   "de": "oft",
+   "hint": "Auch: con frecuencia",
+   "forms": null,
+   "example": {
+    "es": "Nos vemos a menudo.",
+    "de": "Wir sehen uns oft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-002",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de antemano",
+   "mark": null,
+   "de": "im Voraus",
+   "hint": "Beim Buchen meist: con antelación",
+   "forms": null,
+   "example": {
+    "es": "Gracias de antemano.",
+    "de": "Vielen Dank im Voraus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-003",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de un día para otro",
+   "mark": null,
+   "de": "von heute auf morgen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No se aprende de un día para otro.",
+    "de": "Man lernt es nicht von heute auf morgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-004",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a la vez",
+   "mark": null,
+   "de": "gleichzeitig",
+   "hint": "Auch: al mismo tiempo",
+   "forms": null,
+   "example": {
+    "es": "No puedo hacerlo todo a la vez.",
+    "de": "Ich kann nicht alles gleichzeitig machen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-005",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a largo plazo",
+   "mark": null,
+   "de": "langfristig",
+   "hint": "Kurzfristig: a corto plazo",
+   "forms": null,
+   "example": {
+    "es": "A largo plazo es más barato.",
+    "de": "Langfristig ist es billiger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-006",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "en breve",
+   "mark": null,
+   "de": "in Kürze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren llegará en breve.",
+    "de": "Der Zug kommt in Kürze an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-007",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "tarde o temprano",
+   "mark": null,
+   "de": "früher oder später",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tarde o temprano se enterará.",
+    "de": "Früher oder später erfährt er es."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-008",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "desde entonces",
+   "mark": null,
+   "de": "seitdem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desde entonces no fumo.",
+    "de": "Seitdem rauche ich nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-009",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a estas alturas",
+   "mark": null,
+   "de": "inzwischen, zu diesem Zeitpunkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A estas alturas ya no importa.",
+    "de": "Inzwischen spielt es keine Rolle mehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-010",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "phrase",
+   "es": "hoy por hoy",
+   "mark": null,
+   "de": "zum jetzigen Zeitpunkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy por hoy no es posible.",
+    "de": "Zum jetzigen Zeitpunkt ist es nicht möglich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-011",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el transcurso",
+   "mark": "el",
+   "de": "der Verlauf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cambió en el transcurso del día.",
+    "de": "Es änderte sich im Laufe des Tages."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-012",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la etapa",
+   "mark": "la",
+   "de": "der Abschnitt, die Etappe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una nueva etapa de mi vida.",
+    "de": "Es ist ein neuer Abschnitt meines Lebens."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-013",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el plazo de entrega",
+   "mark": "el",
+   "de": "die Lieferfrist, die Abgabefrist",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El plazo de entrega es de tres días.",
+    "de": "Die Lieferfrist beträgt drei Tage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-014",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la madrugada",
+   "mark": "la",
+   "de": "der frühe Morgen, die Zeit nach Mitternacht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Volvieron de madrugada.",
+    "de": "Sie kamen am frühen Morgen zurück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-015",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "la víspera",
+   "mark": "la",
+   "de": "der Tag davor, der Vorabend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llegó la víspera de la boda.",
+    "de": "Er kam am Tag vor der Hochzeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-016",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el puñado",
+   "mark": "el",
+   "de": "die Handvoll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo vino un puñado de gente.",
+    "de": "Es kam nur eine Handvoll Leute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-017",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "noun",
+   "es": "el montón",
+   "mark": "el",
+   "de": "der Haufen, eine Menge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo un montón de trabajo.",
+    "de": "Ich habe einen Haufen Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-018",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "verb",
+   "es": "transcurrir",
+   "mark": "ir",
+   "de": "vergehen, verlaufen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Transcurrieron diez años.",
+    "de": "Es vergingen zehn Jahre."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-019",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "verb",
+   "es": "prolongar",
+   "mark": "ar",
+   "de": "verlängern",
+   "hint": "Schreibung: prolongué",
+   "forms": null,
+   "example": {
+    "es": "Prolongaron las vacaciones.",
+    "de": "Sie verlängerten den Urlaub."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frecuencia-020",
+   "pack": "frecuencia",
+   "level": "B2",
+   "type": "adj",
+   "es": "escaso",
+   "mark": "o",
+   "de": "knapp, spärlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tiempo es escaso.",
+    "de": "Die Zeit ist knapp."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

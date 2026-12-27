@@ -1,0 +1,58 @@
+{
+ "id": "b2-l2",
+ "level": "B2",
+ "kind": "lesen",
+ "title": "Lenguas que desaparecen",
+ "de": "Ein Sachtext über bedrohte Sprachen.",
+ "lines": [
+  {
+   "es": "Se calcula que en el mundo se hablan unas siete mil lenguas y que cerca de la mitad está en peligro. Una lengua no muere cuando fallece su último hablante, sino mucho antes: cuando los padres dejan de hablarla con sus hijos.",
+   "de": "Schätzungen zufolge werden auf der Welt rund siebentausend Sprachen gesprochen, und etwa die Hälfte ist bedroht. Eine Sprache stirbt nicht, wenn ihr letzter Sprecher verstirbt, sondern viel früher: wenn die Eltern aufhören, sie mit ihren Kindern zu sprechen."
+  },
+  {
+   "es": "Las razones suelen ser prácticas. Muchas familias creen que así sus hijos encontrarán trabajo con más facilidad. Otras veces, la lengua estuvo prohibida o se consideraba propia de gente sin estudios.",
+   "de": "Die Gründe sind meist praktischer Art. Viele Familien glauben, dass ihre Kinder so leichter Arbeit finden. In anderen Fällen war die Sprache verboten oder galt als Sprache ungebildeter Leute."
+  },
+  {
+   "es": "Sin embargo, el proceso no es inevitable. El euskera, por ejemplo, tiene hoy más hablantes que hace cincuenta años, en gran parte gracias a la escuela.",
+   "de": "Der Vorgang ist jedoch nicht unvermeidlich. Das Baskische zum Beispiel hat heute mehr Sprecher als vor fünfzig Jahren, zu einem großen Teil dank der Schule."
+  },
+  {
+   "es": "Los expertos insisten en que no basta con enseñar una lengua. También hace falta que sirva para algo: para bromear, para enamorarse, para discutir de fútbol.",
+   "de": "Fachleute betonen, dass es nicht reicht, eine Sprache zu unterrichten. Sie muss auch zu etwas gut sein: zum Scherzen, zum Verlieben, zum Streiten über Fußball."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Cuándo empieza a morir una lengua, según el texto?",
+   "options": [
+    "Cuando muere el último hablante",
+    "Cuando los padres no la hablan con sus hijos",
+    "Cuando se prohíbe en la escuela"
+   ],
+   "answer": 1,
+   "why": "*Cuando los padres dejan de hablarla con sus hijos.* *Dejar de* heißt aufhören zu."
+  },
+  {
+   "q": "¿Qué demuestra el ejemplo del euskera?",
+   "options": [
+    "Que una lengua se puede recuperar",
+    "Que todas las lenguas crecen",
+    "Que la escuela no ayuda"
+   ],
+   "answer": 0,
+   "why": "Es hat heute mehr Sprecher als früher: *el proceso no es inevitable*."
+  },
+  {
+   "q": "¿Qué hace falta además de enseñarla?",
+   "options": [
+    "Más exámenes",
+    "Más diccionarios",
+    "Usarla en la vida diaria"
+   ],
+   "answer": 2,
+   "why": "Sie muss *servir para algo*, also im Alltag gebraucht werden."
+  }
+ ],
+ "checked": false
+}

@@ -1,0 +1,70 @@
+{
+ "id": "a1-h1",
+ "level": "A1",
+ "kind": "hoeren",
+ "title": "En el bar",
+ "de": "Zwei Freunde bestellen etwas zu trinken.",
+ "lines": [
+  {
+   "es": "Camarera: Hola, buenos días. ¿Qué queréis?",
+   "de": "Hallo, guten Morgen. Was möchtet ihr?"
+  },
+  {
+   "es": "Pablo: Un café con leche y una tostada, por favor.",
+   "de": "Einen Milchkaffee und einen Toast, bitte."
+  },
+  {
+   "es": "Ana: Para mí, un zumo de naranja.",
+   "de": "Für mich einen Orangensaft."
+  },
+  {
+   "es": "Camarera: ¿Algo más?",
+   "de": "Noch etwas?"
+  },
+  {
+   "es": "Ana: No, gracias. ¿Cuánto es?",
+   "de": "Nein, danke. Was macht das?"
+  },
+  {
+   "es": "Camarera: Seis euros.",
+   "de": "Sechs Euro."
+  },
+  {
+   "es": "Pablo: Hoy pago yo.",
+   "de": "Heute zahle ich."
+  }
+ ],
+ "questions": [
+  {
+   "q": "¿Qué bebe Ana?",
+   "options": [
+    "Un café",
+    "Un zumo",
+    "Agua"
+   ],
+   "answer": 1,
+   "why": "Ana sagt: *Para mí, un zumo de naranja.*"
+  },
+  {
+   "q": "¿Cuánto cuesta todo?",
+   "options": [
+    "Seis euros",
+    "Siete euros",
+    "Dieciséis euros"
+   ],
+   "answer": 0,
+   "why": "Die Bedienung sagt *seis euros*. Sechzehn wäre *dieciséis*."
+  },
+  {
+   "q": "¿Quién paga?",
+   "options": [
+    "Ana",
+    "Pablo",
+    "La camarera"
+   ],
+   "answer": 1,
+   "why": "Pablo sagt: *Hoy pago yo.* Das *yo* betont, dass er es übernimmt."
+  }
+ ],
+ "checked": false
+}

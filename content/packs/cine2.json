@@ -1,0 +1,362 @@
+{
+ "id": "cine2",
+ "title": "Film und Bühne",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B1",
+ "order": 37,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué película te ha gustado últimamente?",
+  "de": "Erzähl kurz die Handlung und sag, warum dir der Film gefallen hat.",
+  "words": [
+   "el personaje",
+   "el argumento",
+   "emocionante"
+  ],
+  "model": "He visto una película que trata de dos hermanas que heredan un hotel. El personaje de la hermana mayor es muy divertido. El argumento es sencillo, pero el final es emocionante. La recomiendo, sobre todo por los actores.",
+  "modelDe": "Ich habe einen Film gesehen, der von zwei Schwestern handelt, die ein Hotel erben. Die Figur der älteren Schwester ist sehr lustig. Die Handlung ist einfach, aber das Ende ist spannend. Ich empfehle ihn, vor allem wegen der Schauspieler."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "cine2-001",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "verb",
+   "es": "estrenar",
+   "mark": "ar",
+   "de": "zum ersten Mal zeigen, einweihen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estrenan la película en mayo.",
+    "de": "Der Film läuft im Mai an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-002",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el personaje",
+   "mark": "el",
+   "de": "die Figur",
+   "hint": "Männlich, auch bei Frauen",
+   "forms": null,
+   "example": {
+    "es": "Es mi personaje favorito.",
+    "de": "Das ist meine Lieblingsfigur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-003",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el protagonista",
+   "mark": null,
+   "de": "die Hauptfigur",
+   "hint": "Weiblich: la protagonista",
+   "forms": null,
+   "example": {
+    "es": "El protagonista muere al final.",
+    "de": "Die Hauptfigur stirbt am Ende."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-004",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el argumento",
+   "mark": "el",
+   "de": "die Handlung, das Argument",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El argumento es muy sencillo.",
+    "de": "Die Handlung ist sehr einfach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-005",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la escena",
+   "mark": "la",
+   "de": "die Szene",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La última escena es preciosa.",
+    "de": "Die letzte Szene ist wunderschön."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-006",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el escenario",
+   "mark": "el",
+   "de": "die Bühne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cantante subió al escenario.",
+    "de": "Die Sängerin betrat die Bühne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-007",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el director",
+   "mark": "el",
+   "de": "der Regisseur, der Direktor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El director habló con el público.",
+    "de": "Der Regisseur sprach mit dem Publikum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-008",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el guion",
+   "mark": "el",
+   "de": "das Drehbuch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribió el guion en un mes.",
+    "de": "Sie schrieb das Drehbuch in einem Monat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-009",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el público",
+   "mark": "el",
+   "de": "das Publikum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El público aplaudió mucho.",
+    "de": "Das Publikum klatschte lange."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-010",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "verb",
+   "es": "aplaudir",
+   "mark": "ir",
+   "de": "klatschen, applaudieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Todos aplaudieron.",
+    "de": "Alle klatschten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-011",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la obra de teatro",
+   "mark": "la",
+   "de": "das Theaterstück",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vimos una obra de teatro.",
+    "de": "Wir sahen ein Theaterstück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-012",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el estreno",
+   "mark": "el",
+   "de": "die Premiere",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El estreno es el viernes.",
+    "de": "Die Premiere ist am Freitag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-013",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el subtítulo",
+   "mark": "el",
+   "de": "der Untertitel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Veo la película con subtítulos.",
+    "de": "Ich sehe den Film mit Untertiteln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-014",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la versión original",
+   "mark": "la",
+   "de": "die Originalfassung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Prefiero la versión original.",
+    "de": "Mir ist die Originalfassung lieber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-015",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la comedia",
+   "mark": "la",
+   "de": "die Komödie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una comedia muy divertida.",
+    "de": "Es ist eine sehr lustige Komödie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-016",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el misterio",
+   "mark": "el",
+   "de": "das Rätsel, das Geheimnisvolle",
+   "hint": "Etwas, das man verschweigt: el secreto",
+   "forms": null,
+   "example": {
+    "es": "Su desaparición sigue siendo un misterio.",
+    "de": "Sein Verschwinden ist noch immer ein Rätsel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-017",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "los dibujos animados",
+   "mark": "los",
+   "de": "die Zeichentrickfilme",
+   "hint": "Nur in der Mehrzahl üblich. Oft kurz: los dibujos",
+   "forms": null,
+   "example": {
+    "es": "Los niños ven dibujos animados.",
+    "de": "Die Kinder sehen Zeichentrickfilme."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-018",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la crítica",
+   "mark": "la",
+   "de": "die Kritik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La película tiene buenas críticas.",
+    "de": "Der Film hat gute Kritiken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-019",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el éxito",
+   "mark": "el",
+   "de": "der Erfolg",
+   "hint": "Falscher Freund: nicht der Ausgang",
+   "forms": null,
+   "example": {
+    "es": "La serie tuvo mucho éxito.",
+    "de": "Die Serie hatte viel Erfolg."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cine2-020",
+   "pack": "cine2",
+   "level": "B1",
+   "type": "adj",
+   "es": "emocionante",
+   "mark": null,
+   "de": "spannend, bewegend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue un partido emocionante.",
+    "de": "Es war ein spannendes Spiel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

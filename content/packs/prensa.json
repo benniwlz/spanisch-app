@@ -1,0 +1,362 @@
+{
+ "id": "prensa",
+ "title": "Presse und Öffentlichkeit",
+ "topic": "Technik, Internet, Medien",
+ "level": "B2",
+ "order": 37,
+ "version": 1,
+ "speak": {
+  "q": "¿Confías en los medios de tu país?",
+  "de": "Sag, was gute Presse für dich ausmacht.",
+  "words": [
+   "veraz",
+   "el sensacionalismo",
+   "contrastar"
+  ],
+  "model": "Confío en algunos medios, pero no en todos. Un buen periodista contrasta la información antes de publicarla y distingue entre hechos y opiniones. Lo que más me molesta es el sensacionalismo: titulares enormes para noticias vacías. Prefiero pagar por un periódico serio y veraz.",
+  "modelDe": "Ich vertraue manchen Medien, aber nicht allen. Ein guter Journalist überprüft Informationen, bevor er sie veröffentlicht, und trennt Fakten von Meinungen. Am meisten stört mich die Sensationsgier: riesige Schlagzeilen für leere Nachrichten. Ich bezahle lieber für eine seriöse, wahrheitsgetreue Zeitung."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "prensa-001",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la prensa",
+   "mark": "la",
+   "de": "die Presse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La prensa espera en la puerta.",
+    "de": "Die Presse wartet vor der Tür."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-002",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el sensacionalismo",
+   "mark": "el",
+   "de": "die Sensationsgier der Medien",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sensacionalismo vende.",
+    "de": "Sensationsgier verkauft sich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-003",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la libertad de prensa",
+   "mark": "la",
+   "de": "die Pressefreiheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Defienden la libertad de prensa.",
+    "de": "Sie verteidigen die Pressefreiheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-004",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la censura",
+   "mark": "la",
+   "de": "die Zensur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La película evitó la censura.",
+    "de": "Der Film umging die Zensur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-005",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la rueda de prensa",
+   "mark": "la",
+   "de": "die Pressekonferenz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La rueda de prensa es a las doce.",
+    "de": "Die Pressekonferenz ist um zwölf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-006",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el reportaje",
+   "mark": "el",
+   "de": "die Reportage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vi un reportaje sobre las abejas.",
+    "de": "Ich sah eine Reportage über Bienen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-007",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el corresponsal",
+   "mark": null,
+   "de": "der Korrespondent",
+   "hint": "Weiblich: la corresponsal",
+   "forms": null,
+   "example": {
+    "es": "Es el corresponsal en Berlín.",
+    "de": "Er ist der Korrespondent in Berlin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-008",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el entrevistado",
+   "mark": "el",
+   "de": "der Interviewte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El entrevistado pidió un descanso.",
+    "de": "Der Interviewte bat um eine Pause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-009",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la audiencia",
+   "mark": "la",
+   "de": "die Zuschauerzahl, das Publikum",
+   "hint": "Bei Medien: Zahl der Zuschauer. Publikum im Saal: el público",
+   "forms": null,
+   "example": {
+    "es": "La serie perdió audiencia.",
+    "de": "Die Serie verlor Zuschauer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-010",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rumor",
+   "mark": "el",
+   "de": "das Gerücht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es solo un rumor.",
+    "de": "Das ist nur ein Gerücht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-011",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "la portavoz",
+   "mark": "la",
+   "de": "die Sprecherin",
+   "hint": "Männlich: el portavoz",
+   "forms": null,
+   "example": {
+    "es": "La portavoz no hizo comentarios.",
+    "de": "Die Sprecherin gab keinen Kommentar ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-012",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el hecho",
+   "mark": "el",
+   "de": "die Tatsache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un hecho conocido.",
+    "de": "Das ist eine bekannte Tatsache."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-013",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "noun",
+   "es": "el alcance",
+   "mark": "el",
+   "de": "die Reichweite, die Tragweite",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No conocen el alcance del problema.",
+    "de": "Sie kennen die Tragweite des Problems nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-014",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "verb",
+   "es": "contrastar",
+   "mark": "ar",
+   "de": "überprüfen, gegenüberstellen",
+   "hint": "Durch Vergleich mit anderen Quellen. Allgemein: comprobar",
+   "forms": null,
+   "example": {
+    "es": "Contrasta siempre las fuentes.",
+    "de": "Überprüf immer die Quellen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-015",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "verb",
+   "es": "distinguir",
+   "mark": "ir",
+   "de": "unterscheiden",
+   "hint": "Schreibung: yo distingo",
+   "forms": null,
+   "example": {
+    "es": "No distingo los dos colores.",
+    "de": "Ich kann die beiden Farben nicht unterscheiden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-016",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "verb",
+   "es": "revelar",
+   "mark": "ar",
+   "de": "enthüllen, verraten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reveló el secreto.",
+    "de": "Er verriet das Geheimnis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-017",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "verb",
+   "es": "desmentir",
+   "mark": "ir",
+   "de": "dementieren",
+   "hint": "Unregelmäßig: yo desmiento",
+   "forms": null,
+   "example": {
+    "es": "La actriz desmintió la noticia.",
+    "de": "Die Schauspielerin dementierte die Nachricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-018",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "verb",
+   "es": "manipular",
+   "mark": "ar",
+   "de": "manipulieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Manipularon la foto.",
+    "de": "Das Foto wurde manipuliert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-019",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "adj",
+   "es": "veraz",
+   "mark": null,
+   "de": "wahrheitsgetreu",
+   "hint": "Mehrzahl: veraces",
+   "forms": null,
+   "example": {
+    "es": "Quiero información veraz.",
+    "de": "Ich will wahrheitsgetreue Informationen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "prensa-020",
+   "pack": "prensa",
+   "level": "B2",
+   "type": "adj",
+   "es": "imparcial",
+   "mark": null,
+   "de": "unparteiisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El juez debe ser imparcial.",
+    "de": "Der Richter muss unparteiisch sein."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

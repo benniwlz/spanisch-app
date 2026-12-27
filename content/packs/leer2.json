@@ -1,0 +1,362 @@
+{
+ "id": "leer2",
+ "title": "Bücher und Lesen",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "B1",
+ "order": 42,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué libro recomendarías?",
+  "de": "Stell ein Buch vor: worum es geht und warum es dir gefallen hat.",
+  "words": [
+   "el autor",
+   "el capítulo",
+   "el lector"
+  ],
+  "model": "Recomiendo una novela policíaca de una autora de Bilbao. Los capítulos son cortos y cada uno termina con una sorpresa. El lector no sabe quién es el culpable hasta la última página. La leí en dos noches.",
+  "modelDe": "Ich empfehle einen Krimi einer Autorin aus Bilbao. Die Kapitel sind kurz, und jedes endet mit einer Überraschung. Der Leser weiß bis zur letzten Seite nicht, wer der Täter ist. Ich habe ihn in zwei Nächten gelesen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "leer2-001",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el autor",
+   "mark": "el",
+   "de": "der Autor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El autor firmó mi libro.",
+    "de": "Der Autor signierte mein Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-002",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el lector",
+   "mark": "el",
+   "de": "der Leser",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El lector conoce el final.",
+    "de": "Der Leser kennt das Ende."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-003",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la lectura",
+   "mark": "la",
+   "de": "das Lesen, die Lektüre",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La lectura me relaja.",
+    "de": "Lesen entspannt mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-004",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el capítulo",
+   "mark": "el",
+   "de": "das Kapitel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo me queda un capítulo.",
+    "de": "Mir fehlt nur noch ein Kapitel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-005",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la novela policíaca",
+   "mark": "la",
+   "de": "der Krimi",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo una novela policíaca cada mes.",
+    "de": "Ich lese jeden Monat einen Krimi."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-006",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el poema",
+   "mark": "el",
+   "de": "das Gedicht",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Escribió un poema para su madre.",
+    "de": "Er schrieb ein Gedicht für seine Mutter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-007",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la poesía",
+   "mark": "la",
+   "de": "die Poesie, die Lyrik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No entiendo mucho de poesía.",
+    "de": "Ich verstehe nicht viel von Lyrik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-008",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el poeta",
+   "mark": null,
+   "de": "der Dichter",
+   "hint": "Die Dichterin: la poeta",
+   "forms": null,
+   "example": {
+    "es": "Lorca fue un gran poeta.",
+    "de": "Lorca war ein großer Dichter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-009",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la literatura",
+   "mark": "la",
+   "de": "die Literatur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estudia literatura española.",
+    "de": "Sie studiert spanische Literatur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-010",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la editorial",
+   "mark": "la",
+   "de": "der Verlag",
+   "hint": "Männlich, el editorial: der Leitartikel",
+   "forms": null,
+   "example": {
+    "es": "Trabaja en una editorial pequeña.",
+    "de": "Er arbeitet in einem kleinen Verlag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-011",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cómic",
+   "mark": "el",
+   "de": "der Comic",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Colecciono cómics antiguos.",
+    "de": "Ich sammle alte Comics."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-012",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el audiolibro",
+   "mark": "el",
+   "de": "das Hörbuch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En el coche escucho audiolibros.",
+    "de": "Im Auto höre ich Hörbücher."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-013",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la portada",
+   "mark": "la",
+   "de": "die Titelseite, das Cover",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compré el disco por la portada.",
+    "de": "Ich kaufte die Platte wegen des Covers."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-014",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el marcapáginas",
+   "mark": "el",
+   "de": "das Lesezeichen",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "Uso un billete de tren viejo como marcapáginas.",
+    "de": "Ich benutze eine alte Zugfahrkarte als Lesezeichen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-015",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el tomo",
+   "mark": "el",
+   "de": "der Band",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La obra tiene tres tomos.",
+    "de": "Das Werk hat drei Bände."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-016",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "verb",
+   "es": "coleccionar",
+   "mark": "ar",
+   "de": "sammeln",
+   "hint": "Pilze oder Geld: recoger",
+   "forms": null,
+   "example": {
+    "es": "Mi padre colecciona sellos.",
+    "de": "Mein Vater sammelt Briefmarken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-017",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "verb",
+   "es": "entretener",
+   "mark": "er",
+   "de": "unterhalten, vergnügen",
+   "hint": "Unregelmäßig wie tener: entretiene",
+   "forms": null,
+   "example": {
+    "es": "El libro entretiene mucho.",
+    "de": "Das Buch ist sehr unterhaltsam."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-018",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "verb",
+   "es": "narrar",
+   "mark": "ar",
+   "de": "erzählen, schildern",
+   "hint": "Im Alltag: contar",
+   "forms": null,
+   "example": {
+    "es": "La novela narra un viaje.",
+    "de": "Der Roman schildert eine Reise."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-019",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "adj",
+   "es": "conmovedor",
+   "mark": null,
+   "de": "bewegend, rührend",
+   "hint": "Rührt zu Tränen. Spannend, aufregend: emocionante. Weiblich: conmovedora",
+   "forms": null,
+   "example": {
+    "es": "Es una historia conmovedora.",
+    "de": "Das ist eine bewegende Geschichte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "leer2-020",
+   "pack": "leer2",
+   "level": "B1",
+   "type": "phrase",
+   "es": "de principio a fin",
+   "mark": null,
+   "de": "von Anfang bis Ende",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo leí de principio a fin.",
+    "de": "Ich las es von Anfang bis Ende."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

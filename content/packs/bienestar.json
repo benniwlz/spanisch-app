@@ -16,7 +16,7 @@
   "model": "Cuando llego a casa, dejo el móvil en otra habitación para desconectar. Me doy una ducha caliente y respiro hondo. Después cocino con calma. Si el cansancio es muy grande, me acuesto a las diez.",
   "modelDe": "Wenn ich nach Hause komme, lege ich das Handy in ein anderes Zimmer, um abzuschalten. Ich dusche heiß und atme tief durch. Danach koche ich in Ruhe. Wenn ich sehr erschöpft bin, gehe ich um zehn ins Bett."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "bienestar-001",
@@ -33,7 +33,7 @@
     "de": "Atme tief durch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-002",
@@ -50,7 +50,7 @@
     "de": "Ich muss ein paar Tage abschalten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-003",
@@ -67,7 +67,7 @@
     "de": "Er schlief vor lauter Müdigkeit ein."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-004",
@@ -84,7 +84,7 @@
     "de": "Ich bin nach der Reise erschöpft."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-005",
@@ -101,7 +101,7 @@
     "de": "Du brauchst ein bisschen Erholung."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-006",
@@ -118,7 +118,7 @@
     "de": "Der Hund hat einen Knochen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-007",
@@ -135,7 +135,7 @@
     "de": "Mir tun alle Muskeln weh."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-008",
@@ -145,14 +145,14 @@
    "es": "la piel",
    "mark": "la",
    "de": "die Haut, das Leder",
-   "hint": null,
+   "hint": "Leder als Material auch: el cuero",
    "forms": null,
    "example": {
     "es": "Tiene la piel muy clara.",
     "de": "Sie hat sehr helle Haut."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-009",
@@ -169,7 +169,7 @@
     "de": "Er kaut an den Nägeln."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-010",
@@ -186,7 +186,7 @@
     "de": "Mir tut die rechte Schulter weh."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-011",
@@ -203,7 +203,7 @@
     "de": "Nimm die Ellbogen vom Tisch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-012",
@@ -220,7 +220,7 @@
     "de": "Ich habe mir den Knöchel verstaucht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-013",
@@ -237,7 +237,7 @@
     "de": "Ich habe Schmerzen in der Brust."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-014",
@@ -254,7 +254,7 @@
     "de": "Er hat eine sehr gesunde Lunge."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-015",
@@ -271,7 +271,7 @@
     "de": "Das Gehirn braucht Wasser."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-016",
@@ -288,7 +288,7 @@
     "de": "Deine Stirn ist heiß."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-017",
@@ -305,7 +305,7 @@
     "de": "Ich habe trockene Lippen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-018",
@@ -315,14 +315,14 @@
    "es": "la lengua",
    "mark": "la",
    "de": "die Zunge, die Sprache",
-   "hint": null,
+   "hint": "Sprache auch: el idioma",
    "forms": null,
    "example": {
     "es": "Me he mordido la lengua.",
     "de": "Ich habe mir auf die Zunge gebissen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-019",
@@ -339,7 +339,7 @@
     "de": "Ich bekam eine Rückenmassage."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "bienestar-020",
@@ -356,7 +356,7 @@
     "de": "Ich verlor das Gleichgewicht und fiel hin."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

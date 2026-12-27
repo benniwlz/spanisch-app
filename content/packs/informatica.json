@@ -16,7 +16,7 @@
   "model": "Cuando el ordenador va lento, primero lo reinicio. Si no funciona, busco el error en internet. Una vez perdí todas mis fotos porque no tenía copia de seguridad. Desde entonces hago una cada mes.",
   "modelDe": "Wenn der Computer langsam ist, starte ich ihn zuerst neu. Wenn das nicht hilft, suche ich den Fehler im Internet. Einmal verlor ich alle meine Fotos, weil ich keine Sicherungskopie hatte. Seitdem mache ich jeden Monat eine."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "informatica-001",
@@ -33,7 +33,7 @@
     "de": "Starte das Handy neu und probier es noch mal."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-002",
@@ -50,7 +50,7 @@
     "de": "Mach eine Sicherungskopie."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-003",
@@ -60,14 +60,14 @@
    "es": "el programa informático",
    "mark": "el",
    "de": "das Computerprogramm",
-   "hint": null,
+   "hint": "Im Alltag meist nur: el programa",
    "forms": null,
    "example": {
     "es": "Es un programa informático muy útil.",
     "de": "Das ist ein sehr nützliches Computerprogramm."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-004",
@@ -84,7 +84,7 @@
     "de": "Du musst die App aktualisieren."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-005",
@@ -101,7 +101,7 @@
     "de": "Ich habe ein Benutzerkonto erstellt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-006",
@@ -118,7 +118,7 @@
     "de": "Ich kann mich nicht einloggen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-007",
@@ -135,7 +135,7 @@
     "de": "Druckst du mir die Fahrkarte aus?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-008",
@@ -152,7 +152,7 @@
     "de": "Scann bitte diesen Code."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-009",
@@ -161,7 +161,7 @@
    "type": "verb",
    "es": "adjuntar",
    "mark": "ar",
-   "de": "anhängen, an eine E-Mail",
+   "de": "an eine E-Mail anhängen",
    "hint": null,
    "forms": null,
    "example": {
@@ -169,7 +169,7 @@
     "de": "Ich füge die Rechnung bei."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-010",
@@ -182,11 +182,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "Mi correo es ana, arroba, y el dominio.",
-    "de": "Meine Mail ist ana, At-Zeichen und die Domain."
+    "es": "Falta la arroba en la dirección.",
+    "de": "In der Adresse fehlt das At-Zeichen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-011",
@@ -203,7 +203,7 @@
     "de": "Es ist im geteilten Ordner."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-012",
@@ -220,7 +220,7 @@
     "de": "Klick mit der rechten Maustaste."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-013",
@@ -237,7 +237,7 @@
     "de": "Klick auf den Link."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-014",
@@ -254,7 +254,7 @@
     "de": "Die Verbindung ist hier sehr schlecht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-015",
@@ -271,7 +271,7 @@
     "de": "Wie lautet das WLAN-Passwort?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-016",
@@ -288,7 +288,7 @@
     "de": "Der Computer hat ein Virus."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-017",
@@ -305,7 +305,7 @@
     "de": "Es funktioniert auf allen Geräten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-018",
@@ -315,14 +315,14 @@
    "es": "la tableta",
    "mark": "la",
    "de": "das Tablet, die Tafel Schokolade",
-   "hint": null,
+   "hint": "In Spanien sagt man für das Gerät meist: la tablet",
    "forms": null,
    "example": {
-    "es": "Leo los libros en la tableta.",
-    "de": "Ich lese Bücher auf dem Tablet."
+    "es": "Leo muchos libros en la tableta.",
+    "de": "Ich lese viele Bücher auf dem Tablet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-019",
@@ -339,7 +339,7 @@
     "de": "Der Lautsprecher klingt furchtbar."
    },
    "region": "In Lateinamerika meist: *el parlante*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "informatica-020",
@@ -356,7 +356,7 @@
     "de": "Mein Computer hat sich aufgehängt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

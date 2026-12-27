@@ -1,0 +1,362 @@
+{
+ "id": "derechos",
+ "title": "Rechte und Engagement",
+ "topic": "Gesellschaft, Politik, Umwelt",
+ "level": "B2",
+ "order": 48,
+ "version": 1,
+ "speak": {
+  "q": "¿Has cambiado algo alguna vez protestando?",
+  "de": "Erzähl von einer Aktion oder einem Thema, für das du dich einsetzen würdest.",
+  "words": [
+   "recoger firmas",
+   "la causa",
+   "la concentración"
+  ],
+  "model": "Hace dos años querían cerrar la biblioteca de mi barrio. Recogimos firmas, organizamos una concentración delante del ayuntamiento y hablamos con la prensa. Al principio nadie creía en nuestra causa. Al final, la biblioteca sigue abierta, aunque con menos horas. A veces merece la pena hacer ruido.",
+  "modelDe": "Vor zwei Jahren sollte die Bibliothek in meinem Viertel geschlossen werden. Wir sammelten Unterschriften, organisierten eine Kundgebung vor dem Rathaus und sprachen mit der Presse. Am Anfang glaubte niemand an unsere Sache. Am Ende blieb die Bibliothek offen, wenn auch mit weniger Stunden. Manchmal lohnt es sich, laut zu sein."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "derechos-001",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "phrase",
+   "es": "recoger firmas",
+   "mark": null,
+   "de": "Unterschriften sammeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Recogen firmas contra la ley.",
+    "de": "Sie sammeln Unterschriften gegen das Gesetz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-002",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la causa",
+   "mark": "la",
+   "de": "die Ursache, die Sache",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La causa del incendio no se conoce.",
+    "de": "Die Brandursache ist unbekannt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-003",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la concentración",
+   "mark": "la",
+   "de": "die Kundgebung, die Konzentration",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La concentración fue pacífica.",
+    "de": "Die Kundgebung war friedlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-004",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la pancarta",
+   "mark": "la",
+   "de": "das Transparent",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pintaron una pancarta.",
+    "de": "Sie malten ein Transparent."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-005",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el lema",
+   "mark": "el",
+   "de": "das Motto, die Parole",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Su lema es sencillo.",
+    "de": "Ihr Motto ist einfach."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-006",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el feminismo",
+   "mark": "el",
+   "de": "der Feminismus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El feminismo ha cambiado leyes.",
+    "de": "Der Feminismus hat Gesetze verändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-007",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la discriminación",
+   "mark": "la",
+   "de": "die Diskriminierung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Denunciaron la discriminación.",
+    "de": "Sie prangerten die Diskriminierung an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-008",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la ONG",
+   "mark": "la",
+   "de": "die Nichtregierungsorganisation",
+   "hint": "Buchstabiert gesprochen: o-ene-ge",
+   "forms": null,
+   "example": {
+    "es": "Trabaja para una ONG.",
+    "de": "Sie arbeitet für eine Nichtregierungsorganisation."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-009",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "el activista",
+   "mark": null,
+   "de": "der Aktivist",
+   "hint": "Die Aktivistin: la activista",
+   "forms": null,
+   "example": {
+    "es": "El activista lleva años luchando.",
+    "de": "Der Aktivist kämpft seit Jahren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-010",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la concienciación",
+   "mark": "la",
+   "de": "die Sensibilisierung, die Aufklärung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hacen campañas de concienciación.",
+    "de": "Sie machen Aufklärungskampagnen."
+   },
+   "region": "In Lateinamerika: *la concientización*",
+   "checked": true
+  },
+  {
+   "id": "derechos-011",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la tolerancia",
+   "mark": "la",
+   "de": "die Toleranz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tolerancia se aprende.",
+    "de": "Toleranz lernt man."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-012",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "noun",
+   "es": "la dignidad",
+   "mark": "la",
+   "de": "die Würde",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdió todo menos la dignidad.",
+    "de": "Er verlor alles außer seiner Würde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-013",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "verb",
+   "es": "manifestarse",
+   "mark": "arse",
+   "de": "demonstrieren, sich zeigen",
+   "hint": "Unregelmäßig: me manifiesto",
+   "forms": null,
+   "example": {
+    "es": "Se manifestaron contra la guerra.",
+    "de": "Sie demonstrierten gegen den Krieg."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-014",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "verb",
+   "es": "abolir",
+   "mark": "ir",
+   "de": "abschaffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Abolieron la pena de muerte.",
+    "de": "Man schaffte die Todesstrafe ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-015",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "verb",
+   "es": "integrarse",
+   "mark": "arse",
+   "de": "sich integrieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se integró muy rápido.",
+    "de": "Sie integrierte sich sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-016",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "verb",
+   "es": "acoger",
+   "mark": "er",
+   "de": "aufnehmen",
+   "hint": "Schreibung: yo acojo",
+   "forms": null,
+   "example": {
+    "es": "Acogieron a una familia siria.",
+    "de": "Sie nahmen eine syrische Familie auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-017",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "verb",
+   "es": "reprimir",
+   "mark": "ir",
+   "de": "unterdrücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Reprimieron la protesta.",
+    "de": "Man unterdrückte den Protest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-018",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "adj",
+   "es": "pacífico",
+   "mark": "o",
+   "de": "friedlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue una protesta pacífica.",
+    "de": "Es war ein friedlicher Protest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-019",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "adj",
+   "es": "injusto",
+   "mark": "o",
+   "de": "ungerecht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una norma injusta.",
+    "de": "Das ist eine ungerechte Regel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "derechos-020",
+   "pack": "derechos",
+   "level": "B2",
+   "type": "adj",
+   "es": "multicultural",
+   "mark": null,
+   "de": "multikulturell",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivo en un barrio multicultural.",
+    "de": "Ich lebe in einem multikulturellen Viertel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

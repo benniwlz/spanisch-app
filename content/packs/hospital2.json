@@ -1,0 +1,362 @@
+{
+ "id": "hospital2",
+ "title": "Im Krankenhaus",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "B1",
+ "order": 49,
+ "version": 1,
+ "speak": {
+  "q": "¿Has estado alguna vez en un hospital?",
+  "de": "Erzähl von einem Krankenhausbesuch, deinem eigenen oder dem eines anderen.",
+  "words": [
+   "ingresar",
+   "la operación",
+   "recuperarse"
+  ],
+  "model": "El año pasado ingresaron a mi madre por un problema en la cadera. La operación duró dos horas y todo salió bien. Tardó tres meses en recuperarse. Ahora anda sin dolor y va a nadar cada semana.",
+  "modelDe": "Letztes Jahr kam meine Mutter wegen eines Hüftproblems ins Krankenhaus. Die Operation dauerte zwei Stunden, und alles ging gut. Sie brauchte drei Monate, um sich zu erholen. Jetzt geht sie ohne Schmerzen und schwimmt jede Woche."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "hospital2-001",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "verb",
+   "es": "ingresar",
+   "mark": "ar",
+   "de": "ins Krankenhaus aufnehmen, einzahlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ingresaron ayer por la noche.",
+    "de": "Sie wurde gestern Abend ins Krankenhaus aufgenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-002",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el alta",
+   "mark": "el",
+   "de": "die Entlassung aus dem Krankenhaus",
+   "hint": "Weiblich, aber el vor betontem a. Entlassen: dar el alta",
+   "forms": null,
+   "example": {
+    "es": "Mañana le dan el alta.",
+    "de": "Morgen wird er entlassen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-003",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la operación",
+   "mark": "la",
+   "de": "die Operation",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La operación salió bien.",
+    "de": "Die Operation verlief gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-004",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el cirujano",
+   "mark": "el",
+   "de": "der Chirurg",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cirujano habló con la familia.",
+    "de": "Der Chirurg sprach mit der Familie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-005",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el quirófano",
+   "mark": "el",
+   "de": "der Operationssaal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está todavía en el quirófano.",
+    "de": "Sie ist noch im Operationssaal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-006",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la anestesia",
+   "mark": "la",
+   "de": "die Narkose",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La anestesia dura una hora.",
+    "de": "Die Narkose dauert eine Stunde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-007",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la camilla",
+   "mark": "la",
+   "de": "die Krankentrage, die Liege",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo llevaron en una camilla.",
+    "de": "Man trug ihn auf einer Trage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-008",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la muleta",
+   "mark": "la",
+   "de": "die Krücke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Anda con muletas.",
+    "de": "Er geht an Krücken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-009",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la silla de ruedas",
+   "mark": "la",
+   "de": "der Rollstuhl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesita una silla de ruedas.",
+    "de": "Sie braucht einen Rollstuhl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-010",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la escayola",
+   "mark": "la",
+   "de": "der Gips, der Gipsverband",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me quitan la escayola el lunes.",
+    "de": "Am Montag kommt der Gips ab."
+   },
+   "region": "In Lateinamerika meist: *el yeso*",
+   "checked": true
+  },
+  {
+   "id": "hospital2-011",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el infarto",
+   "mark": "el",
+   "de": "der Herzinfarkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuvo un infarto el año pasado.",
+    "de": "Er hatte letztes Jahr einen Herzinfarkt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-012",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la infección",
+   "mark": "la",
+   "de": "die Infektion",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es solo una pequeña infección.",
+    "de": "Es ist nur eine kleine Infektion."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-013",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el antibiótico",
+   "mark": "el",
+   "de": "das Antibiotikum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo que tomar un antibiótico.",
+    "de": "Ich muss ein Antibiotikum nehmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-014",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la receta médica",
+   "mark": "la",
+   "de": "das ärztliche Rezept",
+   "hint": "Im Alltag meist nur: la receta. So heißt auch das Kochrezept",
+   "forms": null,
+   "example": {
+    "es": "Sin receta médica no lo venden.",
+    "de": "Ohne Rezept verkaufen sie es nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-015",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el síntoma",
+   "mark": "el",
+   "de": "das Symptom",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "¿Qué síntomas tiene?",
+    "de": "Welche Symptome haben Sie?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-016",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la cadera",
+   "mark": "la",
+   "de": "die Hüfte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le duele la cadera.",
+    "de": "Ihm tut die Hüfte weh."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-017",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "el hígado",
+   "mark": "el",
+   "de": "die Leber",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El alcohol daña el hígado.",
+    "de": "Alkohol schädigt die Leber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-018",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "noun",
+   "es": "la vena",
+   "mark": "la",
+   "de": "die Vene",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No encuentra la vena.",
+    "de": "Sie findet die Vene nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-019",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "verb",
+   "es": "recuperarse",
+   "mark": "arse",
+   "de": "sich erholen",
+   "hint": "Nach Krankheit oder Operation. Gesund werden: mejorarse",
+   "forms": null,
+   "example": {
+    "es": "Se recuperó muy rápido.",
+    "de": "Sie erholte sich sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hospital2-020",
+   "pack": "hospital2",
+   "level": "B1",
+   "type": "verb",
+   "es": "contagiar",
+   "mark": "ar",
+   "de": "anstecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No quiero contagiar a nadie.",
+    "de": "Ich möchte niemanden anstecken."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

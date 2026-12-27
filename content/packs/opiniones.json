@@ -1,0 +1,362 @@
+{
+ "id": "opiniones",
+ "title": "Meinung sagen",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B1",
+ "order": 34,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué opinas del trabajo desde casa?",
+  "de": "Sag deine Meinung und nenn ein Argument dafür und eines dagegen.",
+  "words": [
+   "desde mi punto de vista",
+   "estar a favor",
+   "el inconveniente"
+  ],
+  "model": "Desde mi punto de vista, trabajar desde casa es una buena idea. Estoy a favor porque ahorras tiempo y puedes organizarte mejor. El inconveniente es que ves menos a tus compañeros. Yo prefiero una mezcla de las dos cosas.",
+  "modelDe": "Aus meiner Sicht ist die Arbeit von zu Hause eine gute Idee. Ich bin dafür, weil man Zeit spart und sich besser organisieren kann. Der Nachteil ist, dass man die Kollegen weniger sieht. Ich bevorzuge eine Mischung aus beidem."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "opiniones-001",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "phrase",
+   "es": "desde mi punto de vista",
+   "mark": null,
+   "de": "aus meiner Sicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desde mi punto de vista, es un error.",
+    "de": "Aus meiner Sicht ist das ein Fehler."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-002",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "aconsejar",
+   "mark": "ar",
+   "de": "raten, einen Rat geben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te aconsejo reservar pronto.",
+    "de": "Ich rate dir, bald zu reservieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-003",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el punto de vista",
+   "mark": "el",
+   "de": "der Standpunkt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Entiendo tu punto de vista.",
+    "de": "Ich verstehe deinen Standpunkt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-004",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar a favor",
+   "mark": null,
+   "de": "dafür sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy a favor de esta idea.",
+    "de": "Ich bin für diese Idee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-005",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "phrase",
+   "es": "estar en contra",
+   "mark": null,
+   "de": "dagegen sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis padres están en contra.",
+    "de": "Meine Eltern sind dagegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-006",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el acuerdo",
+   "mark": "el",
+   "de": "die Vereinbarung, die Einigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por fin hay un acuerdo.",
+    "de": "Endlich gibt es eine Einigung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-007",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el inconveniente",
+   "mark": "el",
+   "de": "der Nachteil, der Haken",
+   "hint": "Auch: la desventaja",
+   "forms": null,
+   "example": {
+    "es": "El único inconveniente es el precio.",
+    "de": "Der einzige Nachteil ist der Preis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-008",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la opinión",
+   "mark": "la",
+   "de": "die Meinung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me interesa tu opinión.",
+    "de": "Deine Meinung interessiert mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-009",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "opinar",
+   "mark": "ar",
+   "de": "meinen, denken über",
+   "hint": "Eine Meinung haben. Sich auf etwas beziehen: referirse a",
+   "forms": null,
+   "example": {
+    "es": "¿Qué opinas de la película?",
+    "de": "Was hältst du von dem Film?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-010",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "dudar",
+   "mark": "ar",
+   "de": "zweifeln, zögern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dudo que venga.",
+    "de": "Ich bezweifle, dass er kommt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-011",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la duda",
+   "mark": "la",
+   "de": "der Zweifel, die Unklarheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tengo ninguna duda.",
+    "de": "Ich habe keinen Zweifel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-012",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "justificar",
+   "mark": "ar",
+   "de": "begründen, rechtfertigen",
+   "hint": "Schreibung: justifiqué",
+   "forms": null,
+   "example": {
+    "es": "No hace falta justificar nada.",
+    "de": "Du musst nichts rechtfertigen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-013",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el consejo",
+   "mark": "el",
+   "de": "der Rat, der Ratschlag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me das un consejo?",
+    "de": "Gibst du mir einen Rat?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-014",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "verb",
+   "es": "criticar",
+   "mark": "ar",
+   "de": "kritisieren",
+   "hint": "Schreibung: critiqué",
+   "forms": null,
+   "example": {
+    "es": "Critica todo lo que hago.",
+    "de": "Sie kritisiert alles, was ich tue."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-015",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "el debate",
+   "mark": "el",
+   "de": "die Debatte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El debate duró dos horas.",
+    "de": "Die Debatte dauerte zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-016",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "noun",
+   "es": "la tontería",
+   "mark": "la",
+   "de": "der Unsinn, die Kleinigkeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No digas tonterías.",
+    "de": "Red keinen Unsinn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-017",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "phrase",
+   "es": "cambiar de opinión",
+   "mark": null,
+   "de": "seine Meinung ändern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He cambiado de opinión.",
+    "de": "Ich habe meine Meinung geändert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-018",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "evidente",
+   "mark": null,
+   "de": "offensichtlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es evidente que está cansada.",
+    "de": "Es ist offensichtlich, dass sie müde ist."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-019",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "razonable",
+   "mark": null,
+   "de": "vernünftig, angemessen",
+   "hint": "Von Personen eher: sensato",
+   "forms": null,
+   "example": {
+    "es": "El precio es razonable.",
+    "de": "Der Preis ist angemessen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opiniones-020",
+   "pack": "opiniones",
+   "level": "B1",
+   "type": "adj",
+   "es": "absurdo",
+   "mark": "o",
+   "de": "absurd",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me parece una idea absurda.",
+    "de": "Ich finde die Idee absurd."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

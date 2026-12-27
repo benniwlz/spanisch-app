@@ -16,7 +16,7 @@
   "model": "No me interesa mucho lo que está de moda. Prefiero ropa cómoda y de buena calidad. Mi prenda favorita es un jersey de lana que me hizo mi abuela. Tiene ya quince años y todavía me queda bien.",
   "modelDe": "Mich interessiert nicht sehr, was gerade Mode ist. Ich mag lieber bequeme Kleidung von guter Qualität. Mein Lieblingsstück ist ein Wollpullover, den mir meine Oma gemacht hat. Er ist schon fünfzehn Jahre alt und passt mir noch."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "ropa2-001",
@@ -30,10 +30,10 @@
    "forms": null,
    "example": {
     "es": "No sigo la moda.",
-    "de": "Ich folge der Mode nicht."
+    "de": "Ich gehe nicht mit der Mode."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-002",
@@ -50,7 +50,7 @@
     "de": "Diese Farbe ist in Mode."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-003",
@@ -67,7 +67,7 @@
     "de": "Das ist mein Lieblingsstück."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-004",
@@ -84,7 +84,7 @@
     "de": "Der Pullover ist aus Wolle."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-005",
@@ -101,7 +101,7 @@
     "de": "Sie trug ein Seidentuch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-006",
@@ -118,7 +118,7 @@
     "de": "Dieser Stoff ist sehr weich."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-007",
@@ -135,7 +135,7 @@
     "de": "Es ist teuer, aber von guter Qualität."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-008",
@@ -152,7 +152,7 @@
     "de": "Die Marke ist mir nicht wichtig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-009",
@@ -169,7 +169,7 @@
     "de": "Ich suche ein kurzärmeliges Hemd."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-010",
@@ -182,11 +182,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "Se me ha caído un botón.",
-    "de": "Mir ist ein Knopf abgegangen."
+    "es": "A esta camisa le falta un botón.",
+    "de": "An diesem Hemd fehlt ein Knopf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-011",
@@ -203,7 +203,7 @@
     "de": "Ich bekomme den Reißverschluss nicht zu."
    },
    "region": "In Lateinamerika meist: *el cierre*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-012",
@@ -220,7 +220,7 @@
     "de": "Er hasst es, Krawatte zu tragen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-013",
@@ -237,7 +237,7 @@
     "de": "Zieh den Schal an, es ist kalt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-014",
@@ -254,7 +254,7 @@
     "de": "Ich habe einen Handschuh verloren."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-015",
@@ -271,7 +271,7 @@
     "de": "Er schenkte ihr einen Ring."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-016",
@@ -288,7 +288,7 @@
     "de": "Du trägst sehr hübsche Ohrringe."
    },
    "region": "In Lateinamerika: *el arete*, *el aro*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-017",
@@ -305,7 +305,7 @@
     "de": "Die Kette gehörte meiner Oma."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-018",
@@ -322,7 +322,7 @@
     "de": "Du bist heute sehr elegant angezogen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-019",
@@ -339,7 +339,7 @@
     "de": "Sie hat sehr weiche Hände."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "ropa2-020",
@@ -356,7 +356,7 @@
     "de": "Ich kaufe viele gebrauchte Sachen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

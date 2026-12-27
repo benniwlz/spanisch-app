@@ -1,0 +1,362 @@
+{
+ "id": "conectores3",
+ "title": "Konnektoren für Fortgeschrittene",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "B2",
+ "order": 11,
+ "version": 1,
+ "speak": {
+  "q": "¿Es mejor vivir en el campo o en la ciudad?",
+  "de": "Vergleiche beides mit klaren Verbindungswörtern.",
+  "words": [
+   "por un lado",
+   "no obstante",
+   "en definitiva"
+  ],
+  "model": "Por un lado, en el campo hay tranquilidad y las casas son más baratas. Por otro lado, faltan médicos y transporte. No obstante, con el teletrabajo muchas personas se están mudando a los pueblos. En definitiva, depende de la etapa de la vida en que estés.",
+  "modelDe": "Einerseits ist es auf dem Land ruhig, und die Häuser sind billiger. Andererseits fehlen Ärzte und Verkehrsmittel. Trotzdem ziehen durch die Arbeit von zu Hause viele in die Dörfer. Letztlich hängt es vom Lebensabschnitt ab."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "conectores3-001",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "por un lado",
+   "mark": null,
+   "de": "einerseits",
+   "hint": "Andererseits: por otro lado",
+   "forms": null,
+   "example": {
+    "es": "Por un lado, me gusta la idea.",
+    "de": "Einerseits gefällt mir die Idee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-002",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "no obstante",
+   "mark": null,
+   "de": "dennoch, trotzdem",
+   "hint": "Förmlicher als sin embargo",
+   "forms": null,
+   "example": {
+    "es": "No obstante, hay excepciones.",
+    "de": "Dennoch gibt es Ausnahmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-003",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "en definitiva",
+   "mark": null,
+   "de": "letztlich, alles in allem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En definitiva, valió la pena.",
+    "de": "Alles in allem hat es sich gelohnt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-004",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "por lo tanto",
+   "mark": null,
+   "de": "folglich",
+   "hint": "Förmlicher als así que",
+   "forms": null,
+   "example": {
+    "es": "No hay pruebas, por lo tanto es inocente.",
+    "de": "Es gibt keine Beweise, folglich ist er unschuldig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-005",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a no ser que",
+   "mark": null,
+   "de": "es sei denn",
+   "hint": "Mit Subjuntivo. Auch: a menos que, salvo que",
+   "forms": null,
+   "example": {
+    "es": "Iremos, a no ser que llueva.",
+    "de": "Wir gehen, es sei denn, es regnet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-006",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "siempre que",
+   "mark": null,
+   "de": "sofern, immer wenn",
+   "hint": "Bedingung mit Subjuntivo, Gewohnheit mit Indikativ",
+   "forms": null,
+   "example": {
+    "es": "Puedes venir siempre que avises.",
+    "de": "Du kannst kommen, vorausgesetzt, du sagst Bescheid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-007",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "con tal de que",
+   "mark": null,
+   "de": "solange",
+   "hint": "Bedingung, mit Subjuntivo",
+   "forms": null,
+   "example": {
+    "es": "Te ayudo con tal de que me escuches.",
+    "de": "Ich helfe dir, solange du mir zuhörst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-008",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "puesto que",
+   "mark": null,
+   "de": "da, weil",
+   "hint": "Schriftlich, mit bekanntem Grund",
+   "forms": null,
+   "example": {
+    "es": "No insistiré, puesto que no quieres.",
+    "de": "Ich bestehe nicht darauf, da du nicht willst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-009",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "debido a",
+   "mark": null,
+   "de": "aufgrund von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cerraron debido al calor.",
+    "de": "Sie schlossen aufgrund der Hitze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-010",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "en cuanto a",
+   "mark": null,
+   "de": "was … betrifft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En cuanto al precio, ya hablaremos.",
+    "de": "Was den Preis betrifft, darüber reden wir noch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-011",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "respecto a",
+   "mark": null,
+   "de": "bezüglich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No dijo nada respecto a la fecha.",
+    "de": "Er sagte nichts bezüglich des Datums."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-012",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de hecho",
+   "mark": null,
+   "de": "tatsächlich, sogar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De hecho, ya lo he pagado.",
+    "de": "Ich habe es sogar schon bezahlt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-013",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "al fin y al cabo",
+   "mark": null,
+   "de": "schließlich, letzten Endes",
+   "hint": "Begründend",
+   "forms": null,
+   "example": {
+    "es": "Al fin y al cabo, es tu vida.",
+    "de": "Es ist schließlich dein Leben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-014",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "por más que",
+   "mark": null,
+   "de": "so sehr auch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por más que lo intento, no me sale.",
+    "de": "So sehr ich es auch versuche, es gelingt mir nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-015",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a medida que",
+   "mark": null,
+   "de": "je … desto",
+   "hint": "Vor einem ganzen Satz. Auch: cuanto más … más",
+   "forms": null,
+   "example": {
+    "es": "A medida que subíamos, hacía más frío.",
+    "de": "Je höher wir kamen, desto kälter wurde es."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-016",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "en lugar de",
+   "mark": null,
+   "de": "anstelle von",
+   "hint": "Auch: en vez de",
+   "forms": null,
+   "example": {
+    "es": "Usa miel en lugar de azúcar.",
+    "de": "Nimm Honig anstelle von Zucker."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-017",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "dicho de otro modo",
+   "mark": null,
+   "de": "anders gesagt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dicho de otro modo, no hay dinero.",
+    "de": "Anders gesagt, es ist kein Geld da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-018",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a raíz de",
+   "mark": null,
+   "de": "infolge, als Folge von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cambió a raíz del accidente.",
+    "de": "Infolge des Unfalls veränderte er sich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-019",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de todas formas",
+   "mark": null,
+   "de": "jedenfalls, trotzdem",
+   "hint": "Im Sinn von „so oder so“. Auch: de todos modos, de todas maneras",
+   "forms": null,
+   "example": {
+    "es": "Gracias de todas formas.",
+    "de": "Trotzdem danke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores3-020",
+   "pack": "conectores3",
+   "level": "B2",
+   "type": "phrase",
+   "es": "así como",
+   "mark": null,
+   "de": "sowie",
+   "hint": "Schriftlich",
+   "forms": null,
+   "example": {
+    "es": "Vendemos libros, así como revistas.",
+    "de": "Wir verkaufen Bücher sowie Zeitschriften."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

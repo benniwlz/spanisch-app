@@ -1,0 +1,362 @@
+{
+ "id": "aventura",
+ "title": "Abenteuer und Expedition",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "B2",
+ "order": 34,
+ "version": 1,
+ "speak": {
+  "q": "¿Te gustaría hacer un viaje largo sin billete de vuelta?",
+  "de": "Stell dir so eine Reise vor: wohin, wie, wovor hättest du Respekt?",
+  "words": [
+   "a la aventura",
+   "estar a gusto",
+   "el rumbo"
+  ],
+  "model": "Me encantaría recorrer Sudamérica en autobús, sin rumbo fijo. Viajaría a la aventura y me quedaría más tiempo donde me sintiera a gusto. Me daría respeto cruzar algunas fronteras sola. Pero creo que me arrepentiría más de no haberlo intentado.",
+  "modelDe": "Ich würde gern mit dem Bus durch Südamerika reisen, ohne festes Ziel. Ich würde ins Blaue fahren und dort länger bleiben, wo ich mich wohlfühle. Vor manchen Grenzübergängen allein hätte ich Respekt. Aber ich glaube, ich würde es mehr bereuen, es nicht versucht zu haben."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "aventura-001",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "phrase",
+   "es": "a la aventura",
+   "mark": null,
+   "de": "ins Blaue hinein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Viajan siempre a la aventura.",
+    "de": "Sie reisen immer ins Blaue hinein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-002",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "phrase",
+   "es": "estar a gusto",
+   "mark": null,
+   "de": "sich wohlfühlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí estoy muy a gusto.",
+    "de": "Hier fühle ich mich sehr wohl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-003",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el rumbo",
+   "mark": "el",
+   "de": "der Kurs, die Richtung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El barco cambió de rumbo.",
+    "de": "Das Schiff änderte den Kurs."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-004",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "la aventura",
+   "mark": "la",
+   "de": "das Abenteuer, die Affäre",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue toda una aventura.",
+    "de": "Das war ein richtiges Abenteuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-005",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el explorador",
+   "mark": "el",
+   "de": "der Entdecker, der Forschungsreisende",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El explorador perdió el mapa.",
+    "de": "Der Entdecker verlor die Karte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-006",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "la expedición",
+   "mark": "la",
+   "de": "die Expedition",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La expedición salió en mayo.",
+    "de": "Die Expedition brach im Mai auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-007",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "la selva",
+   "mark": "la",
+   "de": "der Dschungel, der Urwald",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En la selva llueve cada día.",
+    "de": "Im Urwald regnet es jeden Tag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-008",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el cañón",
+   "mark": "el",
+   "de": "die Schlucht, die Kanone",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Bajamos al cañón en burro.",
+    "de": "Wir ritten auf Eseln in die Schlucht hinab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-009",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "la duna",
+   "mark": "la",
+   "de": "die Düne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Subimos la duna descalzos.",
+    "de": "Wir stiegen barfuß auf die Düne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-010",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el oasis",
+   "mark": "el",
+   "de": "die Oase",
+   "hint": "Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "El oasis está a dos días.",
+    "de": "Die Oase ist zwei Tage entfernt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-011",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el huso horario",
+   "mark": "el",
+   "de": "die Zeitzone",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Canarias está en otro huso horario.",
+    "de": "Die Kanaren liegen in einer anderen Zeitzone."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-012",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el mosquitero",
+   "mark": "el",
+   "de": "das Moskitonetz",
+   "hint": "Auch: la mosquitera",
+   "forms": null,
+   "example": {
+    "es": "Dormimos con mosquitero.",
+    "de": "Wir schliefen unter einem Moskitonetz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-013",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "noun",
+   "es": "el pinchazo",
+   "mark": "el",
+   "de": "die Reifenpanne, der Einstich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuvimos un pinchazo en la sierra.",
+    "de": "Wir hatten im Gebirge eine Reifenpanne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-014",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "verb",
+   "es": "desorientarse",
+   "mark": "arse",
+   "de": "die Orientierung verlieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me desorienté en la niebla.",
+    "de": "Ich verlor im Nebel die Orientierung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-015",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "verb",
+   "es": "acampar",
+   "mark": "ar",
+   "de": "zelten, das Lager aufschlagen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está prohibido acampar aquí.",
+    "de": "Zelten ist hier verboten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-016",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "verb",
+   "es": "escalar",
+   "mark": "ar",
+   "de": "klettern, besteigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escalaron la pared norte.",
+    "de": "Sie bestiegen die Nordwand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-017",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "verb",
+   "es": "navegar a vela",
+   "mark": null,
+   "de": "segeln",
+   "hint": "Als Sport auch: hacer vela",
+   "forms": null,
+   "example": {
+    "es": "Aprendió a navegar a vela.",
+    "de": "Sie lernte segeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-018",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "verb",
+   "es": "hacer autostop",
+   "mark": null,
+   "de": "per Anhalter fahren",
+   "hint": "Im Alltag auch: hacer dedo",
+   "forms": null,
+   "example": {
+    "es": "Hicimos autostop hasta Francia.",
+    "de": "Wir fuhren per Anhalter bis nach Frankreich."
+   },
+   "region": "In Mexiko: *pedir aventón*",
+   "checked": true
+  },
+  {
+   "id": "aventura-019",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "adj",
+   "es": "descalzo",
+   "mark": "o",
+   "de": "barfuß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No andes descalza.",
+    "de": "Lauf nicht barfuß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aventura-020",
+   "pack": "aventura",
+   "level": "B2",
+   "type": "adj",
+   "es": "inolvidable",
+   "mark": null,
+   "de": "unvergesslich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fue un viaje inolvidable.",
+    "de": "Es war eine unvergessliche Reise."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "pensar",
+ "title": "Denken und Entscheiden",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "B2",
+ "order": 35,
+ "version": 1,
+ "speak": {
+  "q": "¿Tomas las decisiones con la cabeza o con el corazón?",
+  "de": "Beschreib, wie du eine schwierige Entscheidung triffst.",
+  "words": [
+   "sopesar",
+   "la intuición",
+   "la corazonada"
+  ],
+  "model": "Intento sopesar los pros y los contras, pero al final casi siempre gana la intuición. Cuando compré mi piso, todos los números estaban en contra. Aun así, tuve la corazonada de que iba a ser feliz allí. No me equivoqué.",
+  "modelDe": "Ich versuche, Für und Wider abzuwägen, aber am Ende gewinnt fast immer das Bauchgefühl. Als ich meine Wohnung kaufte, sprachen alle Zahlen dagegen. Trotzdem ahnte ich, dass ich dort glücklich werden würde. Ich habe mich nicht geirrt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "pensar-001",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "phrase",
+   "es": "tomar una decisión",
+   "mark": null,
+   "de": "eine Entscheidung treffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He tomado una decisión.",
+    "de": "Ich habe eine Entscheidung getroffen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-002",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "phrase",
+   "es": "consultarlo con la almohada",
+   "mark": null,
+   "de": "eine Nacht darüber schlafen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo consultaré con la almohada.",
+    "de": "Ich schlafe eine Nacht darüber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-003",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "phrase",
+   "es": "darle vueltas a algo",
+   "mark": null,
+   "de": "über etwas grübeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le doy muchas vueltas a todo.",
+    "de": "Ich grüble viel über alles."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-004",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "phrase",
+   "es": "de buena gana",
+   "mark": null,
+   "de": "gern, bereitwillig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo haría de buena gana.",
+    "de": "Ich würde es gern tun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-005",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "phrase",
+   "es": "sin querer",
+   "mark": null,
+   "de": "aus Versehen",
+   "hint": "Mit Absicht: a propósito",
+   "forms": null,
+   "example": {
+    "es": "Lo rompí sin querer.",
+    "de": "Ich habe es aus Versehen kaputt gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-006",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "sopesar",
+   "mark": "ar",
+   "de": "abwägen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sopesa los riesgos.",
+    "de": "Wäg die Risiken ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-007",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "reflexionar",
+   "mark": "ar",
+   "de": "nachdenken",
+   "hint": "Mit sobre. Im Alltag: pensar",
+   "forms": null,
+   "example": {
+    "es": "Reflexiona antes de contestar.",
+    "de": "Denk nach, bevor du antwortest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-008",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "sospechar",
+   "mark": "ar",
+   "de": "vermuten, verdächtigen",
+   "hint": "Jemanden verdächtigen: sospechar de alguien",
+   "forms": null,
+   "example": {
+    "es": "Sospecho que miente.",
+    "de": "Ich vermute, dass er lügt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-009",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "prever",
+   "mark": "er",
+   "de": "vorhersehen",
+   "hint": "Unregelmäßig wie ver: previsto",
+   "forms": null,
+   "example": {
+    "es": "Nadie lo había previsto.",
+    "de": "Niemand hatte es vorhergesehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-010",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "concluir",
+   "mark": "ir",
+   "de": "schließen, abschließen",
+   "hint": "Im Sinn von folgern oder beenden. Tür schließen: cerrar. Unregelmäßig: yo concluyo",
+   "forms": null,
+   "example": {
+    "es": "Concluyeron que era imposible.",
+    "de": "Sie kamen zu dem Schluss, dass es unmöglich war."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-011",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "verb",
+   "es": "titubear",
+   "mark": "ar",
+   "de": "zögern, stocken",
+   "hint": "Beim Sprechen oder Handeln stocken. Unsicher sein: dudar",
+   "forms": null,
+   "example": {
+    "es": "Contestó sin titubear.",
+    "de": "Sie antwortete, ohne zu zögern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-012",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "la intuición",
+   "mark": "la",
+   "de": "die Intuition, das Bauchgefühl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Confía en tu intuición.",
+    "de": "Vertrau deinem Bauchgefühl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-013",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "la corazonada",
+   "mark": "la",
+   "de": "die Vorahnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuve una corazonada.",
+    "de": "Ich hatte eine Vorahnung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-014",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "el dilema",
+   "mark": "el",
+   "de": "das Dilemma",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Estoy ante un dilema.",
+    "de": "Ich stehe vor einem Dilemma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-015",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "el criterio",
+   "mark": "el",
+   "de": "das Kriterium, das Urteilsvermögen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El precio es solo un criterio.",
+    "de": "Der Preis ist nur ein Kriterium."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-016",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "el propósito",
+   "mark": "el",
+   "de": "die Absicht, der Vorsatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi propósito es leer más.",
+    "de": "Mein Vorsatz ist, mehr zu lesen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-017",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "la conciencia",
+   "mark": "la",
+   "de": "das Gewissen, das Bewusstsein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo la conciencia tranquila.",
+    "de": "Ich habe ein reines Gewissen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-018",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "noun",
+   "es": "la suposición",
+   "mark": "la",
+   "de": "die Annahme, die Vermutung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es solo una suposición.",
+    "de": "Das ist nur eine Vermutung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-019",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "adj",
+   "es": "sensacional",
+   "mark": null,
+   "de": "sensationell",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tuvo una idea sensacional.",
+    "de": "Sie hatte eine sensationelle Idee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "pensar-020",
+   "pack": "pensar",
+   "level": "B2",
+   "type": "adj",
+   "es": "indeciso",
+   "mark": "o",
+   "de": "unentschlossen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy muy indecisa.",
+    "de": "Ich bin sehr unentschlossen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}
