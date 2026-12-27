@@ -1,0 +1,362 @@
+{
+ "id": "estados",
+ "title": "Wie es mir geht",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "A1",
+ "order": 9,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo estás hoy?",
+  "de": "Sag, wie du dich heute fühlst und warum.",
+  "words": [
+   "estoy",
+   "cansado",
+   "porque"
+  ],
+  "model": "Hoy estoy un poco cansado porque trabajo mucho. Pero estoy contento: esta tarde veo a mis amigos.",
+  "modelDe": "Heute bin ich ein bisschen müde, weil ich viel arbeite. Aber ich bin froh: Heute Nachmittag sehe ich meine Freunde."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "estados-001",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "contento",
+   "mark": "o",
+   "de": "zufrieden, froh",
+   "hint": "Mit: estar",
+   "forms": null,
+   "example": {
+    "es": "Estoy contento con mi trabajo.",
+    "de": "Ich bin mit meiner Arbeit zufrieden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-002",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "feliz",
+   "mark": null,
+   "de": "glücklich",
+   "hint": "Mehrzahl: felices",
+   "forms": null,
+   "example": {
+    "es": "Los niños son muy felices.",
+    "de": "Die Kinder sind sehr glücklich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-003",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "triste",
+   "mark": null,
+   "de": "traurig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Por qué estás triste?",
+    "de": "Warum bist du traurig?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-004",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "cansado",
+   "mark": "o",
+   "de": "müde",
+   "hint": "Mit: estar",
+   "forms": null,
+   "example": {
+    "es": "Estoy muy cansado hoy.",
+    "de": "Ich bin heute sehr müde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-005",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "enfermo",
+   "mark": "o",
+   "de": "krank",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hijo está enfermo.",
+    "de": "Mein Sohn ist krank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-006",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "nervioso",
+   "mark": "o",
+   "de": "nervös, aufgeregt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está nerviosa por el examen.",
+    "de": "Sie ist wegen der Prüfung nervös."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-007",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "tranquilo",
+   "mark": "o",
+   "de": "ruhig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un pueblo muy tranquilo.",
+    "de": "Es ist ein sehr ruhiges Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-008",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "enfadado",
+   "mark": "o",
+   "de": "verärgert, wütend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi jefe está enfadado conmigo.",
+    "de": "Mein Chef ist wütend auf mich."
+   },
+   "region": "In Lateinamerika: *enojado*",
+   "checked": true
+  },
+  {
+   "id": "estados-009",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "preocupado",
+   "mark": "o",
+   "de": "besorgt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy preocupado por mi abuela.",
+    "de": "Ich mache mir Sorgen um meine Oma."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-010",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "aburrido",
+   "mark": "o",
+   "de": "gelangweilt, langweilig",
+   "hint": "Mit *estar* gelangweilt, mit *ser* langweilig",
+   "forms": null,
+   "example": {
+    "es": "Los niños están aburridos.",
+    "de": "Die Kinder sind gelangweilt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-011",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "estar solo",
+   "mark": null,
+   "de": "allein sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A veces me gusta estar solo.",
+    "de": "Manchmal bin ich gern allein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-012",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "listo",
+   "mark": "o",
+   "de": "fertig, klug",
+   "hint": "Mit *estar* fertig, mit *ser* klug",
+   "forms": null,
+   "example": {
+    "es": "¿Estáis listos?",
+    "de": "Seid ihr fertig?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-013",
+   "pack": "estados",
+   "level": "A1",
+   "type": "adj",
+   "es": "ocupado",
+   "mark": "o",
+   "de": "beschäftigt, besetzt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ahora estoy muy ocupado.",
+    "de": "Ich bin gerade sehr beschäftigt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-014",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener miedo",
+   "mark": null,
+   "de": "Angst haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo miedo a los perros.",
+    "de": "Ich habe Angst vor Hunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-015",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener sueño",
+   "mark": null,
+   "de": "müde sein, schläfrig sein",
+   "hint": "Wörtlich: Schlaf haben",
+   "forms": null,
+   "example": {
+    "es": "Tengo sueño, me voy a la cama.",
+    "de": "Ich bin müde, ich gehe ins Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-016",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener frío",
+   "mark": null,
+   "de": "frieren",
+   "hint": "Vom eigenen Gefühl. Wetter: hace frío",
+   "forms": null,
+   "example": {
+    "es": "Tengo frío, ¿cierras la ventana?",
+    "de": "Mir ist kalt, machst du das Fenster zu?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-017",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener calor",
+   "mark": null,
+   "de": "jemandem ist warm, jemandem ist heiß",
+   "hint": "Vom eigenen Gefühl. Wetter: hace calor",
+   "forms": null,
+   "example": {
+    "es": "Tengo mucho calor aquí.",
+    "de": "Mir ist hier sehr warm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-018",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener prisa",
+   "mark": null,
+   "de": "es eilig haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo siento, tengo prisa.",
+    "de": "Tut mir leid, ich habe es eilig."
+   },
+   "region": "In Lateinamerika oft: *tener apuro*",
+   "checked": true
+  },
+  {
+   "id": "estados-019",
+   "pack": "estados",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tener razón",
+   "mark": null,
+   "de": "recht haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes razón, es muy tarde.",
+    "de": "Du hast recht, es ist sehr spät."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estados-020",
+   "pack": "estados",
+   "level": "A1",
+   "type": "noun",
+   "es": "el humor",
+   "mark": "el",
+   "de": "die Laune, der Humor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy estoy de buen humor.",
+    "de": "Heute habe ich gute Laune."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

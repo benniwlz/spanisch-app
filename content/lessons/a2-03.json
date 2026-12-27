@@ -9,7 +9,7 @@
   "*-ar*-Verben haben eigene Endungen, *-er* und *-ir* teilen sich ihre: *hablé*, aber *comí* und *viví*. Der Akzent bei ich und er ist wichtig: *hablo* heißt „ich spreche“, *habló* „er sprach“.",
   "Die Wir-Form ist bei *-ar* und *-ir* gleich wie im Präsens: *hablamos*, *vivimos*. Der Zusammenhang klärt es.",
   "Verben auf *-car*, *-gar* und *-zar* ändern nur in der Ich-Form die Schreibung, damit der Klang bleibt: *busqué*, *llegué*, *empecé*. Bei *leer* und *oír* wird i zwischen Vokalen zu y: *leyó*, *oyeron*.",
-  "Verben auf *-ar* und *-er* haben hier keinen Stammwechsel: *pensé*, *volví*. Verben auf *-ir* wechseln nur bei er und sie: *pidió*, *durmieron*."
+  "Regelmäßige Verben auf *-ar* und *-er* haben hier keinen Stammwechsel: *pensé*, *volví*. Verben auf *-ir*, die im Präsens den Stamm wechseln, ändern hier nur in der Er-Form und der Sie-Form den Vokal, e zu i und o zu u: *pidió*, *durmieron*."
  ],
  "hero": {
   "es": "Ayer habl[é] con Ana y com[í] con Luis.",
@@ -112,7 +112,7 @@
    ],
    "answer": 0,
    "why": "Die Ich-Form endet bei *-ar* auf *-é*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-02",
@@ -126,7 +126,7 @@
    ],
    "answer": 0,
    "why": "Die Er-Form endet auf *-ó* mit Akzent, *compro* heißt ich kaufe.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-03",
@@ -140,7 +140,7 @@
    ],
    "answer": 0,
    "why": "Bei *anoche* steht in Spanien das Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-04",
@@ -154,7 +154,7 @@
    ],
    "answer": 0,
    "why": "Damit der k-Klang bleibt, schreibt man *qu*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-05",
@@ -168,7 +168,7 @@
    ],
    "answer": 0,
    "why": "*-ir*-Verben mit Stammwechsel ändern bei er und sie den Vokal.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-06",
@@ -179,7 +179,7 @@
     "jugamos"
    ],
    "why": "Kein Stammwechsel, Endung *-amos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-07",
@@ -190,7 +190,7 @@
     "trabajaste"
    ],
    "why": "Du-Form bei *-ar*: *-aste*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-08",
@@ -201,7 +201,7 @@
     "empecé"
    ],
    "why": "Vor e wird z zu c, einen Stammwechsel gibt es nicht.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-09",
@@ -212,18 +212,18 @@
     "conocieron"
    ],
    "why": "*conocer* ist im Indefinido regelmäßig.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-10",
    "t": "gap",
-   "q": "¿Vosotros ___ del hotel a las diez? (salir)",
-   "de": "Seid ihr um zehn aus dem Hotel gegangen?",
+   "q": "¿Vosotros ___ ayer del hotel a las diez? (salir)",
+   "de": "Seid ihr gestern um zehn aus dem Hotel gegangen?",
    "answers": [
     "salisteis"
    ],
    "why": "Ihr-Form bei *-ir*: *-isteis*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-11",
@@ -234,7 +234,7 @@
     "durmió"
    ],
    "why": "*dormir* wechselt bei er und sie von o zu u.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-12",
@@ -242,13 +242,17 @@
    "de": "Gestern bin ich spät nach Hause gekommen.",
    "answers": [
     "Ayer llegué tarde a casa.",
-    "Llegué tarde a casa ayer."
+    "Llegué tarde a casa ayer.",
+    "Ayer llegué a casa tarde.",
+    "Llegué a casa tarde ayer.",
+    "Llegué ayer tarde a casa.",
+    "Llegué ayer a casa tarde."
    ],
    "extra": [
     "he"
    ],
    "why": "Bei *ayer* steht das Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-13",
@@ -258,10 +262,10 @@
     "Mi abuela nació en Granada."
    ],
    "extra": [
-    "nacía"
+    "nací"
    ],
-   "why": "Ein einmaliges Ereignis steht im Indefinido.",
-   "checked": false
+   "why": "Die Er-Form endet auf *-ió*, *nací* heißt ich wurde geboren.",
+   "checked": true
   },
   {
    "id": "a2-03-14",
@@ -275,7 +279,7 @@
     "he"
    ],
    "why": "*trabajar*, Ich-Form *trabajé*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-15",
@@ -283,13 +287,14 @@
    "de": "Letztes Jahr sind wir nach Peru gereist.",
    "answers": [
     "El año pasado viajamos a Perú.",
-    "Viajamos a Perú el año pasado."
+    "Viajamos a Perú el año pasado.",
+    "Viajamos el año pasado a Perú."
    ],
    "extra": [
     "hemos"
    ],
    "why": "Bei *el año pasado* steht das Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-16",
@@ -302,7 +307,7 @@
     "escribió"
    ],
    "why": "Die Präposition steht vor dem Fragewort.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-17",
@@ -314,10 +319,11 @@
     "Compré un libro ayer.",
     "Yo compré un libro ayer.",
     "Compré ayer un libro.",
-    "Yo compré ayer un libro."
+    "Yo compré ayer un libro.",
+    "Yo ayer compré un libro."
    ],
    "why": "Bei *ayer* steht in Spanien das Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-18",
@@ -332,7 +338,7 @@
     "Nosotras trabajamos mucho la semana pasada."
    ],
    "why": "*la semana pasada* ist abgeschlossen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-19",
@@ -341,10 +347,12 @@
    "answers": [
     "¿Qué comiste ayer?",
     "¿Qué comiste tú ayer?",
-    "Ayer, ¿qué comiste?"
+    "Ayer, ¿qué comiste?",
+    "¿Tú qué comiste ayer?",
+    "¿Qué comiste ayer tú?"
    ],
    "why": "Bei *ayer* steht das Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-20",
@@ -358,10 +366,12 @@
     "Vivió en Berlín tres años.",
     "Vivió en Berlín durante tres años.",
     "Él vivió en Berlín tres años.",
-    "Él vivió en Berlín durante tres años."
+    "Él vivió en Berlín durante tres años.",
+    "Durante tres años vivió en Berlín.",
+    "Durante tres años él vivió en Berlín."
    ],
    "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-03-21",
@@ -369,10 +379,13 @@
    "de": "Um wie viel Uhr seid ihr gestern angekommen?",
    "answers": [
     "¿A qué hora llegasteis ayer?",
-    "¿Ayer a qué hora llegasteis?"
+    "¿A qué hora llegasteis vosotros ayer?",
+    "¿Ayer a qué hora llegasteis?",
+    "¿Vosotros a qué hora llegasteis ayer?",
+    "¿A qué hora llegasteis vosotras ayer?"
    ],
    "why": "Ihr-Form bei *-ar*: *-asteis*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -393,8 +406,8 @@
   "examples": [
    "Ayer trabajé hasta las seis, después compré pan y por la noche cené con Ana.",
    "Ayer desayuné tarde, después salí a correr y por la noche leí un libro.",
-   "El sábado pasado cociné, comimos juntos y después jugamos a las cartas."
+   "Ayer cociné, después comimos juntos y por la noche jugamos a las cartas."
   ]
  },
- "checked": false
+ "checked": true
 }

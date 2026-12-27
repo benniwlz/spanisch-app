@@ -9,7 +9,7 @@
   "Bei Stämmen auf *-j* fällt das i in der Sie-Form weg: *dijeron*, *trajeron*, *condujeron*.",
   "*ser* und *ir* haben dieselben Formen: *fui*, *fuiste*, *fue*. *Fue médico* heißt „Er war Arzt“, *fue al médico* „Er ging zum Arzt“.",
   "*dar* und *ver* nehmen die Endungen von *-er* ohne Akzent: *di*, *dio*, *vi*, *vio*. Bei *hacer* schreibt man *hizo* mit z, damit der Klang bleibt.",
-  "Einige Verben übersetzt man im Indefinido anders: *supe* ich erfuhr, *conocí* ich lernte kennen, *no quise* ich weigerte mich."
+  "Einige Verben übersetzt man im Indefinido oft anders: *supe* ich erfuhr, *conocí* ich lernte kennen, *no quise* ich wollte nicht und tat es auch nicht."
  ],
  "hero": {
   "es": "Ayer tuv[e] suerte y Ana hiz[o] una tarta.",
@@ -136,7 +136,7 @@
    ],
    "answer": 0,
    "why": "*estar* hat den Stamm *estuv-*, die Endung ist *-imos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-02",
@@ -150,7 +150,7 @@
    ],
    "answer": 0,
    "why": "Vor o schreibt man z: *hizo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-03",
@@ -164,7 +164,7 @@
    ],
    "answer": 0,
    "why": "Nach j fällt das i weg.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-04",
@@ -173,12 +173,12 @@
    "de": "Letztes Jahr bin ich nach Bilbao gefahren.",
    "options": [
     "fui",
-    "iba",
+    "fue",
     "voy"
    ],
    "answer": 0,
-   "why": "*ir* heißt im Indefinido *fui*, wie bei *ser*.",
-   "checked": false
+   "why": "*ir* heißt im Indefinido *fui*, wie bei *ser*. *fue* ist die Er-Form.",
+   "checked": true
   },
   {
    "id": "a2-04-05",
@@ -192,7 +192,7 @@
    ],
    "answer": 0,
    "why": "*poder* hat den Stamm *pud-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-06",
@@ -203,62 +203,62 @@
     "viniste"
    ],
    "why": "*venir* hat den Stamm *vin-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-07",
    "t": "gap",
-   "q": "Ayer yo ___ mucho trabajo. (tener)",
-   "de": "Gestern hatte ich viel Arbeit.",
+   "q": "Ayer yo ___ un accidente. (tener)",
+   "de": "Gestern hatte ich einen Unfall.",
    "answers": [
     "tuve"
    ],
    "why": "*tener* hat den Stamm *tuv-*, ohne Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-08",
    "t": "gap",
-   "q": "Mi marido ___ la mesa. (poner)",
-   "de": "Mein Mann hat den Tisch gedeckt.",
+   "q": "Ayer mi marido ___ la mesa. (poner)",
+   "de": "Gestern hat mein Mann den Tisch gedeckt.",
    "answers": [
     "puso"
    ],
    "why": "*poner* hat den Stamm *pus-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-09",
    "t": "gap",
-   "q": "La fiesta ___ un éxito. (ser)",
-   "de": "Die Feier war ein Erfolg.",
+   "q": "La fiesta de ayer ___ un éxito. (ser)",
+   "de": "Die Feier gestern war ein Erfolg.",
    "answers": [
     "fue"
    ],
    "why": "*ser* heißt im Indefinido *fue*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-10",
    "t": "gap",
-   "q": "Vosotros no ___ nada. (decir)",
-   "de": "Ihr habt nichts gesagt.",
+   "q": "Ayer vosotros no ___ nada. (decir)",
+   "de": "Gestern habt ihr nichts gesagt.",
    "answers": [
     "dijisteis"
    ],
    "why": "*decir* hat den Stamm *dij-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-11",
    "t": "gap",
-   "q": "Mis abuelos me ___ dinero. (dar)",
-   "de": "Meine Großeltern haben mir Geld gegeben.",
+   "q": "El domingo pasado mis abuelos me ___ dinero. (dar)",
+   "de": "Letzten Sonntag haben mir meine Großeltern Geld gegeben.",
    "answers": [
     "dieron"
    ],
    "why": "*dar* nimmt die Endungen von *-er*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-12",
@@ -266,26 +266,32 @@
    "de": "Gestern waren wir den ganzen Tag zu Hause.",
    "answers": [
     "Ayer estuvimos en casa todo el día.",
-    "Ayer estuvimos todo el día en casa."
+    "Ayer estuvimos todo el día en casa.",
+    "Estuvimos en casa todo el día ayer.",
+    "Estuvimos todo el día en casa ayer.",
+    "Estuvimos ayer en casa todo el día.",
+    "Estuvimos ayer todo el día en casa.",
+    "Ayer todo el día estuvimos en casa."
    ],
    "extra": [
-    "estábamos"
+    "fuimos"
    ],
-   "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
-   "checked": false
+   "why": "Wo man war, steht mit *estar*, nicht mit *ser*.",
+   "checked": true
   },
   {
    "id": "a2-04-13",
    "t": "order",
    "de": "Ich habe Marta auf der Straße gesehen.",
    "answers": [
-    "Vi a Marta en la calle."
+    "Vi a Marta en la calle.",
+    "En la calle vi a Marta."
    ],
    "extra": [
     "veí"
    ],
    "why": "*ver* heißt in der Ich-Form *vi*, ohne Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-14",
@@ -298,7 +304,7 @@
     "trayó"
    ],
    "why": "*traer* hat den Stamm *traj-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-15",
@@ -306,13 +312,14 @@
    "de": "Am Freitag gingen sie ins Kino.",
    "answers": [
     "El viernes fueron al cine.",
-    "Fueron al cine el viernes."
+    "Fueron al cine el viernes.",
+    "Fueron el viernes al cine."
    ],
    "extra": [
     "estuvieron"
    ],
    "why": "*ir* heißt im Indefinido *fueron*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-16",
@@ -325,24 +332,36 @@
     "querió"
    ],
    "why": "*querer* hat den Stamm *quis-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-17",
    "t": "translate",
-   "de": "Gestern war ich krank.",
+   "de": "Gestern war ich krank. (jetzt bin ich wieder gesund)",
    "answers": [
     "Ayer estuve enfermo.",
     "Ayer yo estuve enfermo.",
     "Ayer estuve enferma.",
     "Ayer yo estuve enferma.",
-    "Estuve enfermo ayer.",
+    "Ayer estuve malo.",
+    "Ayer yo estuve malo.",
+    "Ayer estuve mala.",
+    "Ayer yo estuve mala.",
+    "estuve enfermo ayer.",
     "Yo estuve enfermo ayer.",
-    "Estuve enferma ayer.",
-    "Yo estuve enferma ayer."
+    "estuve enferma ayer.",
+    "Yo estuve enferma ayer.",
+    "estuve malo ayer.",
+    "Yo estuve malo ayer.",
+    "estuve mala ayer.",
+    "Yo estuve mala ayer.",
+    "Yo ayer estuve enfermo.",
+    "Yo ayer estuve enferma.",
+    "Yo ayer estuve malo.",
+    "Yo ayer estuve mala."
    ],
-   "why": "*estar* hat den Stamm *estuv-*.",
-   "checked": false
+   "why": "*estar* hat den Stamm *estuv-*. Der Zustand ist abgeschlossen.",
+   "checked": true
   },
   {
    "id": "a2-04-18",
@@ -350,33 +369,47 @@
    "de": "Was hast du am Samstag gemacht?",
    "answers": [
     "¿Qué hiciste el sábado?",
-    "El sábado, ¿qué hiciste?"
+    "¿Qué hiciste tú el sábado?",
+    "El sábado, ¿qué hiciste?",
+    "¿Tú qué hiciste el sábado?",
+    "¿Qué hiciste el sábado pasado?"
    ],
    "why": "*hacer* hat den Stamm *hic-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-19",
    "t": "translate",
-   "de": "Wir gingen in ein Restaurant.",
+   "de": "Gestern gingen wir in ein Restaurant.",
    "answers": [
-    "Fuimos a un restaurante.",
-    "Nosotros fuimos a un restaurante.",
-    "Nosotras fuimos a un restaurante."
+    "Ayer fuimos a un restaurante.",
+    "Ayer nosotros fuimos a un restaurante.",
+    "Ayer nosotras fuimos a un restaurante.",
+    "Fuimos a un restaurante ayer.",
+    "Nosotros fuimos a un restaurante ayer.",
+    "Nosotras fuimos a un restaurante ayer.",
+    "Fuimos ayer a un restaurante.",
+    "Nosotros fuimos ayer a un restaurante.",
+    "Nosotras fuimos ayer a un restaurante.",
+    "Nosotros ayer fuimos a un restaurante.",
+    "Nosotras ayer fuimos a un restaurante."
    ],
    "why": "*ir* heißt im Indefinido *fuimos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-20",
    "t": "translate",
-   "de": "Er kam nicht.",
+   "de": "Er kam gestern nicht.",
    "answers": [
-    "No vino.",
-    "Él no vino."
+    "Ayer no vino.",
+    "Ayer él no vino.",
+    "No vino ayer.",
+    "Él no vino ayer.",
+    "Él ayer no vino."
    ],
    "why": "*venir* hat den Stamm *vin-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-04-21",
@@ -386,11 +419,13 @@
     "no tuve tiempo.",
     "Yo no tuve tiempo.",
     "Ayer no tuve tiempo.",
+    "Ayer yo no tuve tiempo.",
     "no tuve tiempo ayer.",
-    "Yo no tuve tiempo ayer."
+    "Yo no tuve tiempo ayer.",
+    "Yo ayer no tuve tiempo."
    ],
    "why": "*tener* hat den Stamm *tuv-*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -414,5 +449,5 @@
    "El domingo no hice nada, estuve en casa y vi una serie."
   ]
  },
- "checked": false
+ "checked": true
 }

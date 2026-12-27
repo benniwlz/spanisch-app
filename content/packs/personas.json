@@ -1,0 +1,362 @@
+{
+ "id": "personas",
+ "title": "Menschen beschreiben",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "A1",
+ "order": 16,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es tu mejor amigo o tu mejor amiga?",
+  "de": "Beschreib einen Menschen, den du gern hast.",
+  "words": [
+   "es",
+   "tiene",
+   "el pelo"
+  ],
+  "model": "Mi mejor amiga se llama Sofía. Es alta y tiene el pelo corto y los ojos azules. Es muy simpática y divertida.",
+  "modelDe": "Meine beste Freundin heißt Sofía. Sie ist groß und hat kurze Haare und blaue Augen. Sie ist sehr nett und lustig."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "personas-001",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la persona",
+   "mark": "la",
+   "de": "die Person, der Mensch",
+   "hint": "Immer weiblich, auch bei Männern",
+   "forms": null,
+   "example": {
+    "es": "Pablo es una persona muy tranquila.",
+    "de": "Pablo ist ein sehr ruhiger Mensch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-002",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la gente",
+   "mark": "la",
+   "de": "die Leute",
+   "hint": "Im Spanischen Einzahl",
+   "forms": null,
+   "example": {
+    "es": "Hay mucha gente en la calle.",
+    "de": "Es sind viele Leute auf der Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-003",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el hombre",
+   "mark": "el",
+   "de": "der Mann",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hombre lleva un gorro negro.",
+    "de": "Der Mann trägt eine schwarze Mütze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-004",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el niño",
+   "mark": "el",
+   "de": "das Kind, der Junge",
+   "hint": "Das Mädchen: la niña",
+   "forms": null,
+   "example": {
+    "es": "El niño juega en el parque.",
+    "de": "Der Junge spielt im Park."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-005",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el chico",
+   "mark": "el",
+   "de": "der Junge, der junge Mann",
+   "hint": "Das Mädchen: la chica",
+   "forms": null,
+   "example": {
+    "es": "Ese chico es muy simpático.",
+    "de": "Der junge Mann da ist sehr nett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-006",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el vecino",
+   "mark": "el",
+   "de": "der Nachbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi vecino toca la guitarra.",
+    "de": "Mein Nachbar spielt Gitarre."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-007",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "alto",
+   "mark": "o",
+   "de": "groß, hoch",
+   "hint": "Bei Menschen: groß gewachsen",
+   "forms": null,
+   "example": {
+    "es": "Mi hermano es muy alto.",
+    "de": "Mein Bruder ist sehr groß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-008",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "bajo",
+   "mark": "o",
+   "de": "klein, niedrig",
+   "hint": "Bei Menschen: klein gewachsen",
+   "forms": null,
+   "example": {
+    "es": "Mi abuela es baja.",
+    "de": "Meine Oma ist klein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-009",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "joven",
+   "mark": null,
+   "de": "jung",
+   "hint": "Mehrzahl: jóvenes",
+   "forms": null,
+   "example": {
+    "es": "La profesora es muy joven.",
+    "de": "Die Lehrerin ist sehr jung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-010",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "viejo",
+   "mark": "o",
+   "de": "alt",
+   "hint": "Bei Menschen höflicher: mayor",
+   "forms": null,
+   "example": {
+    "es": "Mi coche es muy viejo.",
+    "de": "Mein Auto ist sehr alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-011",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "guapo",
+   "mark": "o",
+   "de": "gut aussehend, hübsch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu primo es muy guapo.",
+    "de": "Dein Cousin sieht sehr gut aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-012",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "feo",
+   "mark": "o",
+   "de": "hässlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este sofá es feo.",
+    "de": "Dieses Sofa ist hässlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-013",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "delgado",
+   "mark": "o",
+   "de": "schlank, dünn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Luis es alto y delgado.",
+    "de": "Luis ist groß und schlank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-014",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "fuerte",
+   "mark": null,
+   "de": "stark, kräftig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre es muy fuerte.",
+    "de": "Mein Vater ist sehr stark."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-015",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "rubio",
+   "mark": "o",
+   "de": "blond",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene el pelo rubio.",
+    "de": "Er hat blonde Haare."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-016",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "moreno",
+   "mark": "o",
+   "de": "dunkelhaarig, gebräunt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Marta es morena.",
+    "de": "Marta ist dunkelhaarig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-017",
+   "pack": "personas",
+   "level": "A1",
+   "type": "adj",
+   "es": "simpático",
+   "mark": "o",
+   "de": "nett, sympathisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los vecinos son muy simpáticos.",
+    "de": "Die Nachbarn sind sehr nett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-018",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pelo",
+   "mark": "el",
+   "de": "die Haare, das Haar",
+   "hint": "Steht in der Einzahl",
+   "forms": null,
+   "example": {
+    "es": "Tengo el pelo largo.",
+    "de": "Ich habe lange Haare."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-019",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la barba",
+   "mark": "la",
+   "de": "der Bart",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi tío lleva barba.",
+    "de": "Mein Onkel trägt Bart."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "personas-020",
+   "pack": "personas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la edad",
+   "mark": "la",
+   "de": "das Alter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tenemos la misma edad.",
+    "de": "Wir sind gleich alt."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

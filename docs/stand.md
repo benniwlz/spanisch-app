@@ -1,13 +1,13 @@
 # Stand
 
-**Aktuell:** Etappen 0 bis 2 fertig, dazu alle 14 Lektionen für A1. Die A2-Lektionen sind geschrieben und werden gegengelesen. Nächster Schritt: A2 übernehmen, Etappe 3 veröffentlichen, dann Pakete für Etappe 4.
+**Aktuell:** Etappen 0 bis 3 gebaut: 200 Verben, alle 28 Lektionen für A1 und A2, 17 Pakete (340 Karten), alles gegengelesen. Nächster Schritt: weitere 33 Pakete für Etappe 4 (1.000 Karten).
 
 ## Etappen
 
 - [x] 0 Grundlage: Installation, Speicherung, Abgleich, Sicherung automatisch geprüft. Ton und Aufnahme auf echten Geräten noch offen.
 - [x] 1 Karteikarten: 5 Pakete, 100 Wörter, Sicherung
 - [x] 2 Verben: Tabellen und Trainer, 80 Verben
-- [ ] 3 Grammatik und Lerneinheit: A1, A2, Einstufung, Fehlerheft, Sprechen, Abschluss
+- [x] 3 Grammatik und Lerneinheit: A1, A2, Einstufung, Fehlerheft, Sprechen, Abschluss
 - [ ] 4 Version 1 komplett: 50 Pakete, 1.000 Karten, Suche
 - [ ] 5 Ausbau bis B2
 

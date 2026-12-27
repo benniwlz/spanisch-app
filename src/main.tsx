@@ -17,11 +17,18 @@ async function startWorker() {
   if (!('serviceWorker' in navigator) || !import.meta.env.PROD) return
   const url = import.meta.env.BASE_URL + 'sw.js'
   const reg = await navigator.serviceWorker.getRegistration(import.meta.env.BASE_URL)
+  const first = !sessionStorage.getItem('spanisch-app:update')
   if (reg?.waiting && !sessionStorage.getItem('spanisch-app:update')) {
     sessionStorage.setItem('spanisch-app:update', '1')
     const changed = new Promise<boolean>((r) => { navigator.serviceWorker.addEventListener('controllerchange', () => r(true), { once: true }); setTimeout(() => r(false), 2500) })
     reg.waiting.postMessage({ type: 'SKIP_WAITING' })
     if (await changed) { location.reload(); await new Promise(() => undefined) }
+  }
+  // Manche Browser aktivieren den neuen Stand beim Neuladen selbst und zeigen trotzdem noch die alte Seite
+  const own = document.querySelector<HTMLScriptElement>('script[src*="/assets/index"]')?.src.split('/').pop()
+  if (first && own && navigator.serviceWorker.controller) {
+    const html = await fetch(import.meta.env.BASE_URL + 'index.html').then((r) => (r.ok ? r.text() : '')).catch(() => '')
+    if (html.includes('/assets/index') && !html.includes(own)) { sessionStorage.setItem('spanisch-app:update', '1'); location.reload(); await new Promise(() => undefined) }
   }
   sessionStorage.removeItem('spanisch-app:update')
   void navigator.serviceWorker.register(url, { scope: import.meta.env.BASE_URL }).catch(() => undefined)

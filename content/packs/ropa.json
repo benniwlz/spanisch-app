@@ -1,0 +1,362 @@
+{
+ "id": "ropa",
+ "title": "Kleidung",
+ "topic": "Alltag und Zuhause",
+ "level": "A1",
+ "order": 18,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué ropa llevas hoy?",
+  "de": "Beschreib, was du heute trägst und was du gern trägst.",
+  "words": [
+   "llevo",
+   "los zapatos",
+   "cómodo"
+  ],
+  "model": "Hoy llevo unos vaqueros, una camiseta blanca y zapatos negros. En invierno llevo siempre un abrigo cómodo.",
+  "modelDe": "Heute trage ich Jeans, ein weißes T-Shirt und schwarze Schuhe. Im Winter trage ich immer einen bequemen Mantel."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "ropa-001",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ropa",
+   "mark": "la",
+   "de": "die Kleidung",
+   "hint": "Steht in der Einzahl",
+   "forms": null,
+   "example": {
+    "es": "Esta ropa es muy cara.",
+    "de": "Diese Kleidung ist sehr teuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-002",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la camiseta",
+   "mark": "la",
+   "de": "das T-Shirt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Llevo una camiseta blanca.",
+    "de": "Ich trage ein weißes T-Shirt."
+   },
+   "region": "In Lateinamerika auch: *la playera*, *la remera*",
+   "checked": true
+  },
+  {
+   "id": "ropa-003",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la camisa",
+   "mark": "la",
+   "de": "das Hemd",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito una camisa para la boda.",
+    "de": "Ich brauche ein Hemd für die Hochzeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-004",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "los pantalones",
+   "mark": "los",
+   "de": "die Hose",
+   "hint": "Auch in der Einzahl: el pantalón",
+   "forms": null,
+   "example": {
+    "es": "Estos pantalones son muy largos.",
+    "de": "Diese Hose ist sehr lang."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-005",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "los vaqueros",
+   "mark": "los",
+   "de": "die Jeans",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siempre llevo vaqueros.",
+    "de": "Ich trage immer Jeans."
+   },
+   "region": "In Lateinamerika meist: *los jeans*",
+   "checked": true
+  },
+  {
+   "id": "ropa-006",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la falda",
+   "mark": "la",
+   "de": "der Rock",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La falda es demasiado corta.",
+    "de": "Der Rock ist zu kurz."
+   },
+   "region": "In Argentinien: *la pollera*",
+   "checked": true
+  },
+  {
+   "id": "ropa-007",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el vestido",
+   "mark": "el",
+   "de": "das Kleid",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Qué vestido más bonito!",
+    "de": "Was für ein schönes Kleid!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-008",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el jersey",
+   "mark": "el",
+   "de": "der Pullover",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este jersey es de lana.",
+    "de": "Dieser Pullover ist aus Wolle."
+   },
+   "region": "In Lateinamerika meist: *el suéter*",
+   "checked": true
+  },
+  {
+   "id": "ropa-009",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la chaqueta",
+   "mark": "la",
+   "de": "die Jacke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu chaqueta está en la silla.",
+    "de": "Deine Jacke ist auf dem Stuhl."
+   },
+   "region": "In Lateinamerika oft: *la chamarra*, *la campera*",
+   "checked": true
+  },
+  {
+   "id": "ropa-010",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el abrigo",
+   "mark": "el",
+   "de": "der Mantel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En invierno llevo un abrigo.",
+    "de": "Im Winter trage ich einen Mantel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-011",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "los zapatos",
+   "mark": "los",
+   "de": "die Schuhe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gustan tus zapatos.",
+    "de": "Mir gefallen deine Schuhe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-012",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "las zapatillas",
+   "mark": "las",
+   "de": "die Turnschuhe, die Hausschuhe",
+   "hint": "Je nach Zusammenhang",
+   "forms": null,
+   "example": {
+    "es": "Corro con zapatillas nuevas.",
+    "de": "Ich laufe mit neuen Turnschuhen."
+   },
+   "region": "In Lateinamerika oft: *los tenis*",
+   "checked": true
+  },
+  {
+   "id": "ropa-013",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "los calcetines",
+   "mark": "los",
+   "de": "die Socken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde están mis calcetines?",
+    "de": "Wo sind meine Socken?"
+   },
+   "region": "In Südamerika oft: *las medias*",
+   "checked": true
+  },
+  {
+   "id": "ropa-014",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el gorro",
+   "mark": "el",
+   "de": "die Mütze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hace frío, necesitas un gorro.",
+    "de": "Es ist kalt, du brauchst eine Mütze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-015",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "las gafas",
+   "mark": "las",
+   "de": "die Brille",
+   "hint": "Im Spanischen Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "No veo nada sin gafas.",
+    "de": "Ohne Brille sehe ich nichts."
+   },
+   "region": "In Lateinamerika meist: *los lentes*, *los anteojos*",
+   "checked": true
+  },
+  {
+   "id": "ropa-016",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el bolso",
+   "mark": "el",
+   "de": "die Handtasche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El móvil está en el bolso.",
+    "de": "Das Handy ist in der Handtasche."
+   },
+   "region": "In Lateinamerika meist: *la cartera*, *la bolsa*",
+   "checked": true
+  },
+  {
+   "id": "ropa-017",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la talla",
+   "mark": "la",
+   "de": "die Kleidergröße",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué talla tienes?",
+    "de": "Welche Größe hast du?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-018",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "verb",
+   "es": "ponerse",
+   "mark": "erse",
+   "de": "anziehen",
+   "hint": "Mit Kleidungsstück. Sich anziehen: vestirse. Unregelmäßig: me pongo",
+   "forms": null,
+   "example": {
+    "es": "Me pongo el abrigo.",
+    "de": "Ich ziehe den Mantel an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-019",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "verb",
+   "es": "quitarse",
+   "mark": "arse",
+   "de": "ausziehen",
+   "hint": "Mit Kleidungsstück: quitarse los zapatos",
+   "forms": null,
+   "example": {
+    "es": "¿Me quito los zapatos?",
+    "de": "Soll ich die Schuhe ausziehen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ropa-020",
+   "pack": "ropa",
+   "level": "A1",
+   "type": "phrase",
+   "es": "llevar gafas",
+   "mark": null,
+   "de": "eine Brille tragen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermano lleva gafas.",
+    "de": "Mein Bruder trägt eine Brille."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

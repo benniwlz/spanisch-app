@@ -7,12 +7,12 @@
  "rule": [
   "Mit dem Imperativ forderst du jemanden auf. Die Du-Form ist wie die Er-Form im Präsens: *habla*, *come*, *abre*. Stammwechsel bleiben: *cierra*, *duerme*.",
   "Die Ihr-Form bildest du aus dem Infinitiv: Aus r wird d. *hablad*, *comed*, *abrid*. Das gilt für alle Verben.",
-  "Für *usted* und *ustedes* tauschst du den Vokal der Endung: *hable*, *hablen*, aber *coma*, *coman*. Grundlage ist die Ich-Form: *hago* wird zu *haga*, *vengo* zu *venga*.",
+  "Für *usted* und *ustedes* tauschst du den Vokal der Endung: *hable*, *hablen*, aber *coma*, *coman*. Grundlage ist die Ich-Form: *hago* wird zu *haga*, *vengo* zu *venga*. Eigene Formen haben *ir* (*vaya*), *ser* (*sea*), *dar* (*dé*), *estar* (*esté*) und *saber* (*sepa*).",
   "Acht Du-Formen sind kurz: *di* (decir), *haz* (hacer), *ve* (ir), *pon* (poner), *sal* (salir), *sé* (ser), *ten* (tener), *ven* (venir).",
-  "Pronomen hängen hinten am bejahten Imperativ: *Dímelo*, *siéntate*. Oft kommt dabei ein Akzent dazu. Bei *os* fällt das d weg: *sentaos*. Nur *ir* behält es: *idos*."
+  "Pronomen hängen hinten am bejahten Imperativ: *dímelo*, *siéntate*. Oft kommt dabei ein Akzent dazu. Bei *os* fällt das d weg: *sentaos*. Nur *ir* behält es: *idos*, im Alltag meist *iros*."
  ],
  "hero": {
-  "es": "Abr[e] la ventana y sién[tate], por favor.",
+  "es": "Abr[e] la ventana y siénta[te], por favor.",
   "de": "Mach das Fenster auf und setz dich bitte."
  },
  "tables": [
@@ -54,7 +54,7 @@
  ],
  "error": {
   "text": "Im Deutschen steht das Pronomen beim Befehl getrennt. Im Spanischen hängst du es an.",
-  "wrong": "Me da el libro.",
+  "wrong": "Da me el libro.",
   "right": "Da[me] el libro."
  },
  "examples": [
@@ -79,7 +79,7 @@
    "de": "Steht auf, Kinder."
   },
   {
-   "es": "D[ime] la verdad.",
+   "es": "Di[me] la verdad.",
    "de": "Sag mir die Wahrheit."
   },
   {
@@ -100,7 +100,7 @@
    ],
    "answer": 0,
    "why": "Die Du-Form behält den Stammwechsel, *cierre* wäre die Form für *usted*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-02",
@@ -114,7 +114,7 @@
    ],
    "answer": 0,
    "why": "Für ihr wird aus r ein d.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-03",
@@ -128,7 +128,7 @@
    ],
    "answer": 0,
    "why": "Für *usted* wird aus a ein e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-04",
@@ -142,7 +142,7 @@
    ],
    "answer": 0,
    "why": "Das Pronomen hängt am bejahten Imperativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-05",
@@ -156,7 +156,7 @@
    ],
    "answer": 0,
    "why": "*tener* hat die kurze Du-Form *ten*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-06",
@@ -167,7 +167,7 @@
     "di"
    ],
    "why": "*decir* hat die kurze Du-Form *di*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-07",
@@ -175,10 +175,11 @@
    "q": "Niños, ___ la sopa. (comer)",
    "de": "Kinder, esst die Suppe.",
    "answers": [
-    "comed"
+    "comed",
+    "comeos"
    ],
    "why": "Für ihr wird aus r ein d.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-08",
@@ -189,7 +190,7 @@
     "gire"
    ],
    "why": "Für *usted* wird aus a ein e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-09",
@@ -200,7 +201,7 @@
     "pon"
    ],
    "why": "*poner* hat die kurze Du-Form *pon*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-10",
@@ -212,7 +213,7 @@
     "escríbele"
    ],
    "why": "Du-Form wie die Er-Form im Präsens.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-11",
@@ -223,7 +224,7 @@
     "esperen"
    ],
    "why": "Für *ustedes* wird aus a ein e, dazu n.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-12",
@@ -231,13 +232,14 @@
    "de": "Gib mir bitte das Salz.",
    "answers": [
     "Dame la sal, por favor.",
-    "Por favor, dame la sal."
+    "Por favor, dame la sal.",
+    "Dame, por favor, la sal."
    ],
    "extra": [
     "me"
    ],
    "why": "Das Pronomen hängt am Imperativ.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-13",
@@ -250,7 +252,7 @@
     "viene"
    ],
    "why": "*venir* hat die kurze Du-Form *ven*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-14",
@@ -264,7 +266,7 @@
     "sentados"
    ],
    "why": "Vor *os* fällt das d weg.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-15",
@@ -278,20 +280,22 @@
     "leed"
    ],
    "why": "Du-Form wie die Er-Form im Präsens.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-16",
    "t": "order",
    "de": "Entschuldigen Sie, sprechen Sie bitte lauter.",
    "answers": [
-    "Perdone, hable más alto, por favor."
+    "Perdone, hable más alto, por favor.",
+    "Perdone, por favor, hable más alto.",
+    "Por favor, perdone, hable más alto."
    ],
    "extra": [
     "habla"
    ],
    "why": "Für *usted* wird aus a ein e.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-17",
@@ -303,7 +307,7 @@
     "Tómate la fruta."
    ],
    "why": "Du-Form wie die Er-Form im Präsens.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-18",
@@ -316,7 +320,7 @@
     "Espérate un momentito."
    ],
    "why": "Du-Form wie die Er-Form im Präsens.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-19",
@@ -326,7 +330,7 @@
     "Cerrad las ventanas."
    ],
    "why": "Für ihr wird aus r ein d.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-20",
@@ -336,7 +340,7 @@
     "Ayúdame."
    ],
    "why": "Das Pronomen hängt am Imperativ, dazu kommt ein Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-12-21",
@@ -344,10 +348,12 @@
    "de": "Geh nach Hause. (zu einem Freund)",
    "answers": [
     "Ve a casa.",
-    "Vete a casa."
+    "Ve a tu casa.",
+    "Vete a casa.",
+    "Vete a tu casa."
    ],
    "why": "*ir* hat die kurze Du-Form *ve*, oft als *vete*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -371,5 +377,5 @@
    "Primero coge el metro, luego sal en Sol y al final llámame."
   ]
  },
- "checked": false
+ "checked": true
 }

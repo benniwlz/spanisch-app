@@ -7,8 +7,8 @@
  "rule": [
   "*muy* steht vor Adjektiven und Adverbien: *muy caro*, *muy bien*. *mucho* steht bei Verben und Substantiven: *trabajo mucho*, *mucho trabajo*. Vor Substantiven wird es angeglichen: *muchas cosas*.",
   "*mucho* steht auch allein als Antwort und vor Vergleichen: *¿Te gusta? Sí, mucho*, *mucho mejor*. „Sehr viel“ heißt *muchísimo*, nie *muy mucho*.",
-  "*algo* heißt etwas, *nada* nichts, *alguien* jemand, *nadie* niemand. *alguno* und *ninguno* werden vor männlichen Substantiven zu *algún* und *ningún*.",
-  "Nach dem Verb brauchen *nada*, *nadie* und *ninguno* vorn ein *no*: *No conozco a nadie*. Als Objekt haben *alguien* und *nadie* ein *a* davor.",
+  "*algo* heißt etwas, *nada* nichts, *alguien* jemand, *nadie* niemand. *alguno* und *ninguno* werden vor männlichen Substantiven in der Einzahl zu *algún* und *ningún*: *algún libro*, aber *algunos libros*.",
+  "Nach dem Verb brauchen *nada*, *nadie* und *ninguno* vorn ein *no*: *No conozco a nadie*. Als Objekt haben *alguien* und *nadie* ein *a* davor, nur nach *hay* nicht: *No hay nadie*.",
   "Adverbien bildest du aus der weiblichen Form und *-mente*: *lenta*, *lentamente*. Der Akzent des Adjektivs bleibt: *fácilmente*. Eigene Formen sind *bien* und *mal*. Bei zwei Adverbien steht *-mente* nur am zweiten: *lenta y claramente*."
  ],
  "hero": {
@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "why": "Vor Adjektiven steht *muy*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-02",
@@ -104,7 +104,7 @@
    ],
    "answer": 0,
    "why": "Bei Verben steht *mucho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-03",
@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "why": "*hambre* ist ein weibliches Substantiv, deshalb *mucha*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-04",
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "why": "Als Objekt hat *nadie* ein *a* davor.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-05",
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "why": "Grundlage ist die weibliche Form *clara*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-06",
@@ -157,7 +157,7 @@
     "mucha"
    ],
    "why": "*gente* ist weiblich und Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-07",
@@ -168,7 +168,7 @@
     "mucho"
    ],
    "why": "Vor einem Vergleich steht *mucho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-08",
@@ -179,7 +179,7 @@
     "nada"
    ],
    "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-09",
@@ -190,18 +190,18 @@
     "alguien"
    ],
    "why": "Jemand heißt *alguien*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-10",
    "t": "gap",
-   "q": "No tengo ___ libro de cocina.",
+   "q": "No tengo ___ libro de cocina. (ninguno)",
    "de": "Ich habe kein einziges Kochbuch.",
    "answers": [
     "ningún"
    ],
    "why": "Vor männlichen Substantiven wird *ninguno* zu *ningún*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-11",
@@ -212,7 +212,7 @@
     "fácilmente"
    ],
    "why": "Der Akzent des Adjektivs bleibt.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-12",
@@ -225,7 +225,7 @@
     "mucho"
    ],
    "why": "Vor Adjektiven steht *muy*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-13",
@@ -239,7 +239,7 @@
     "muy"
    ],
    "why": "Bei Verben steht *mucho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-14",
@@ -252,7 +252,7 @@
     "algo"
    ],
    "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-15",
@@ -265,7 +265,7 @@
     "alguien"
    ],
    "why": "Etwas heißt *algo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-16",
@@ -280,7 +280,7 @@
     "normal"
    ],
    "why": "Das Adverb endet auf *-mente*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-17",
@@ -288,10 +288,12 @@
    "de": "Ich bin sehr müde. (ich: eine Frau)",
    "answers": [
     "estoy muy cansada.",
-    "Yo estoy muy cansada."
+    "Yo estoy muy cansada.",
+    "tengo mucho sueño.",
+    "Yo tengo mucho sueño."
    ],
    "why": "Vor Adjektiven steht *muy*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-18",
@@ -302,7 +304,7 @@
     "Gracias, me encanta."
    ],
    "why": "Bei Verben steht *mucho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-19",
@@ -313,7 +315,7 @@
     "No lo sabe nadie."
    ],
    "why": "Vor dem Verb steht *nadie* ohne *no*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-20",
@@ -334,7 +336,7 @@
     "En España nosotras tenemos muchas amigas."
    ],
    "why": "Vor Substantiven wird *mucho* angeglichen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-14-21",
@@ -345,7 +347,7 @@
     "Yo no veo nada."
    ],
    "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -362,12 +364,12 @@
  ],
  "speak": {
   "pattern": "… es muy …, me gusta mucho …, pero no … nada",
-  "de": "Beschreib einen Ort oder eine Stadt: Was ist sehr so, was magst du sehr, was gibt es gar nicht?",
+  "de": "Beschreib einen Ort oder eine Stadt: Wie ist es dort, was gefällt dir sehr, und was gibt es gar nicht?",
   "examples": [
    "Mi barrio es muy tranquilo, me gusta mucho el parque, pero por la noche no hay nada abierto.",
    "Granada es muy bonita, me gusta mucho su comida, pero no conozco a nadie allí.",
    "Mi oficina es muy moderna, me gusta mucho mi mesa, pero no me gusta nada el café."
   ]
  },
- "checked": false
+ "checked": true
 }

@@ -1,0 +1,362 @@
+{
+ "id": "verbos2",
+ "title": "Wichtige Verben 2",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "A1",
+ "order": 8,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces los fines de semana?",
+  "de": "Erzähl, was du am Wochenende machst.",
+  "words": [
+   "llamar",
+   "ayudar",
+   "conocer"
+  ],
+  "model": "Los sábados llamo a mis amigos y salimos. Conozco un bar muy bueno. Los domingos ayudo a mis padres en el jardín.",
+  "modelDe": "Samstags rufe ich meine Freunde an, und wir gehen aus. Ich kenne eine sehr gute Bar. Sonntags helfe ich meinen Eltern im Garten."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos2-001",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "dar",
+   "mark": "ar",
+   "de": "geben",
+   "hint": "Unregelmäßig: yo doy",
+   "forms": null,
+   "example": {
+    "es": "¿Me das tu número?",
+    "de": "Gibst du mir deine Nummer?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-002",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "esperar",
+   "mark": "ar",
+   "de": "warten, hoffen",
+   "hint": "Auf jemanden: esperar a alguien",
+   "forms": null,
+   "example": {
+    "es": "Espero el autobús.",
+    "de": "Ich warte auf den Bus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-003",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "preguntar",
+   "mark": "ar",
+   "de": "fragen",
+   "hint": "Um etwas bitten: pedir",
+   "forms": null,
+   "example": {
+    "es": "Pregunto a la profesora.",
+    "de": "Ich frage die Lehrerin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-004",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "conocer",
+   "mark": "er",
+   "de": "kennen, kennenlernen",
+   "hint": "Personen und Orte. Unregelmäßig: yo conozco",
+   "forms": null,
+   "example": {
+    "es": "¿Conoces a mi hermano?",
+    "de": "Kennst du meinen Bruder?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-005",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "entender",
+   "mark": "er",
+   "de": "verstehen",
+   "hint": "Unregelmäßig: yo entiendo",
+   "forms": null,
+   "example": {
+    "es": "No entiendo esta palabra.",
+    "de": "Ich verstehe dieses Wort nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-006",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "llegar",
+   "mark": "ar",
+   "de": "ankommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren llega a las diez.",
+    "de": "Der Zug kommt um zehn an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-007",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "creer",
+   "mark": "er",
+   "de": "glauben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Creo que Ana está en casa.",
+    "de": "Ich glaube, dass Ana zu Hause ist."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-008",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "poner",
+   "mark": "er",
+   "de": "stellen, legen",
+   "hint": "Unregelmäßig: yo pongo",
+   "forms": null,
+   "example": {
+    "es": "Pongo los platos en la mesa.",
+    "de": "Ich stelle die Teller auf den Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-009",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "llevar",
+   "mark": "ar",
+   "de": "tragen, mitnehmen",
+   "hint": "Hinbringen, weg vom Sprecher",
+   "forms": null,
+   "example": {
+    "es": "Llevo a los niños al colegio.",
+    "de": "Ich bringe die Kinder zur Schule."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-010",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "traer",
+   "mark": "er",
+   "de": "herbringen, mitbringen",
+   "hint": "Her zum Sprecher. Unregelmäßig: yo traigo",
+   "forms": null,
+   "example": {
+    "es": "¿Me traes un vaso de agua?",
+    "de": "Bringst du mir ein Glas Wasser?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-011",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "pagar",
+   "mark": "ar",
+   "de": "bezahlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puedo pagar con tarjeta?",
+    "de": "Kann ich mit Karte bezahlen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-012",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "pensar",
+   "mark": "ar",
+   "de": "denken",
+   "hint": "Denken an: pensar en. Unregelmäßig: yo pienso",
+   "forms": null,
+   "example": {
+    "es": "Pienso mucho en ti.",
+    "de": "Ich denke viel an dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-013",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "cambiar",
+   "mark": "ar",
+   "de": "wechseln, ändern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero cambiar de trabajo.",
+    "de": "Ich möchte die Arbeit wechseln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-014",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "mirar",
+   "mark": "ar",
+   "de": "schauen, anschauen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué miras?",
+    "de": "Was schaust du an?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-015",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "usar",
+   "mark": "ar",
+   "de": "benutzen",
+   "hint": "Auch: utilizar",
+   "forms": null,
+   "example": {
+    "es": "¿Puedo usar tu móvil?",
+    "de": "Kann ich dein Handy benutzen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-016",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "encontrar",
+   "mark": "ar",
+   "de": "finden",
+   "hint": "Unregelmäßig: yo encuentro",
+   "forms": null,
+   "example": {
+    "es": "No encuentro mi móvil.",
+    "de": "Ich finde mein Handy nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-017",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "abrir",
+   "mark": "ir",
+   "de": "öffnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La tienda abre a las nueve.",
+    "de": "Der Laden öffnet um neun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-018",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "cerrar",
+   "mark": "ar",
+   "de": "schließen",
+   "hint": "Unregelmäßig: yo cierro",
+   "forms": null,
+   "example": {
+    "es": "¿A qué hora cierra el banco?",
+    "de": "Um wie viel Uhr schließt die Bank?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-019",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "llamar",
+   "mark": "ar",
+   "de": "rufen, anrufen",
+   "hint": "Mit Person: llamar a alguien",
+   "forms": null,
+   "example": {
+    "es": "Llamo a mi hermana.",
+    "de": "Ich rufe meine Schwester an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos2-020",
+   "pack": "verbos2",
+   "level": "A1",
+   "type": "verb",
+   "es": "ayudar",
+   "mark": "ar",
+   "de": "helfen",
+   "hint": "Mit Person: ayudar a alguien",
+   "forms": null,
+   "example": {
+    "es": "Ayudo a mi madre.",
+    "de": "Ich helfe meiner Mutter."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

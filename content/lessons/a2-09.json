@@ -87,8 +87,8 @@
    "de": "Wer hat es euch gesagt?"
   },
   {
-   "es": "No [se la] des todavía.",
-   "de": "Gib sie ihm noch nicht."
+   "es": "Todavía no [se la] he dado.",
+   "de": "Ich habe sie ihm noch nicht gegeben."
   }
  ],
  "exercises": [
@@ -104,7 +104,7 @@
    ],
    "answer": 0,
    "why": "Vor *lo* wird *le* zu *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-02",
@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "why": "Zuerst die Person, dann die Sache. *chaqueta* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-03",
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "why": "Beide Pronomen hängen am Infinitiv, dazu kommt ein Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-04",
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "why": "Zuerst die Person, dann die Sache.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-05",
@@ -159,18 +159,18 @@
    ],
    "answer": 0,
    "why": "*se* steht hier für ihr, *la* für eine weibliche Sache.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-06",
    "t": "gap",
-   "q": "¿El secreto? No ___ digo a nadie.",
+   "q": "¿El secreto? No ___ digo a nadie. (le + lo)",
    "de": "Das Geheimnis? Ich sage es niemandem.",
    "answers": [
     "se lo"
    ],
    "why": "Aus *le* wird vor *lo* das Wort *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-07",
@@ -181,7 +181,7 @@
     "me las"
    ],
    "why": "Zuerst mir, dann sie. *llaves* ist weiblich und Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-08",
@@ -192,7 +192,7 @@
     "os la"
    ],
    "why": "Zuerst euch, dann sie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-09",
@@ -203,18 +203,18 @@
     "me lo"
    ],
    "why": "Zuerst mir, dann es. *vestido* ist männlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-10",
    "t": "gap",
-   "q": "¿La carta? ___ escribo a mis abuelos.",
+   "q": "¿La carta? ___ escribo a mis abuelos. (les + la)",
    "de": "Den Brief? Ich schreibe ihn meinen Großeltern.",
    "answers": [
     "se la"
    ],
    "why": "Auch *les* wird zu *se*. *carta* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-11",
@@ -228,7 +228,7 @@
     "lo"
    ],
    "why": "*foto* ist weiblich, die Person steht zuerst.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-12",
@@ -241,7 +241,7 @@
     "le"
    ],
    "why": "Aus *le* wird vor *lo* das Wort *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-13",
@@ -254,7 +254,7 @@
     "le"
    ],
    "why": "Beide Pronomen stehen vor dem gebeugten Verb.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-14",
@@ -267,7 +267,7 @@
     "las"
    ],
    "why": "*libros* ist männlich und Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-15",
@@ -280,7 +280,7 @@
     "le"
    ],
    "why": "Die Pronomen stehen vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-16",
@@ -288,10 +288,12 @@
    "de": "Ich gebe es dir. (das Buch)",
    "answers": [
     "te lo doy.",
-    "Yo te lo doy."
+    "te lo doy a ti.",
+    "Yo te lo doy.",
+    "Yo te lo doy a ti."
    ],
    "why": "Zuerst die Person, dann die Sache.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-17",
@@ -304,7 +306,7 @@
     "Yo se lo digo a él."
    ],
    "why": "Aus *le* wird *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-18",
@@ -312,10 +314,14 @@
    "de": "Er erklärt es uns.",
    "answers": [
     "Nos lo explica.",
-    "Él nos lo explica."
+    "Él nos lo explica.",
+    "Nos lo está explicando.",
+    "Él nos lo está explicando.",
+    "Nos lo explica a nosotros.",
+    "Él nos lo explica a nosotros."
    ],
    "why": "Zuerst uns, dann es.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-19",
@@ -326,7 +332,7 @@
     "¿Tú me las das?"
    ],
    "why": "*llaves* ist weiblich und Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-09-20",
@@ -343,7 +349,7 @@
     "Yo quiero mostrárosla."
    ],
    "why": "*casa* ist weiblich.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -367,5 +373,5 @@
    "¿El sofá? Te lo doy a ti porque te gusta."
   ]
  },
- "checked": false
+ "checked": true
 }

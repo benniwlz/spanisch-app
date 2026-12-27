@@ -1,0 +1,362 @@
+{
+ "id": "comida",
+ "title": "Lebensmittel",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "A1",
+ "order": 7,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué comes normalmente?",
+  "de": "Erzähl, was du an einem normalen Tag isst.",
+  "words": [
+   "el arroz",
+   "la carne",
+   "me gusta"
+  ],
+  "model": "A mediodía como arroz con pollo o pasta. No como mucha carne. Me gusta el queso, y por la noche tomo una sopa.",
+  "modelDe": "Mittags esse ich Reis mit Hähnchen oder Nudeln. Ich esse nicht viel Fleisch. Ich mag Käse, und abends esse ich eine Suppe."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "comida-001",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pan",
+   "mark": "el",
+   "de": "das Brot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compro pan todos los días.",
+    "de": "Ich kaufe jeden Tag Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-002",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el queso",
+   "mark": "el",
+   "de": "der Käse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este queso es de Asturias.",
+    "de": "Dieser Käse ist aus Asturien."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-003",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el huevo",
+   "mark": "el",
+   "de": "das Ei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desayuno un huevo y pan.",
+    "de": "Ich frühstücke ein Ei und Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-004",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la carne",
+   "mark": "la",
+   "de": "das Fleisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermana no come carne.",
+    "de": "Meine Schwester isst kein Fleisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-005",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pollo",
+   "mark": "el",
+   "de": "das Hähnchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay pollo con patatas.",
+    "de": "Es gibt Hähnchen mit Kartoffeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-006",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pescado",
+   "mark": "el",
+   "de": "der Fisch zum Essen",
+   "hint": "Der lebende Fisch: el pez",
+   "forms": null,
+   "example": {
+    "es": "Hoy comemos pescado.",
+    "de": "Heute essen wir Fisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-007",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el jamón",
+   "mark": "el",
+   "de": "der Schinken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un bocadillo de jamón, por favor.",
+    "de": "Ein Schinkenbrötchen, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-008",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el arroz",
+   "mark": "el",
+   "de": "der Reis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El arroz está muy bueno.",
+    "de": "Der Reis schmeckt sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-009",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la pasta",
+   "mark": "la",
+   "de": "die Nudeln",
+   "hint": "Steht in der Einzahl",
+   "forms": null,
+   "example": {
+    "es": "A los niños les gusta la pasta.",
+    "de": "Die Kinder mögen Nudeln."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-010",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la sopa",
+   "mark": "la",
+   "de": "die Suppe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sopa está muy caliente.",
+    "de": "Die Suppe ist sehr heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-011",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ensalada",
+   "mark": "la",
+   "de": "der Salat als Gericht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero una ensalada mixta.",
+    "de": "Ich möchte einen gemischten Salat."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-012",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el bocadillo",
+   "mark": "el",
+   "de": "das belegte Brötchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Como un bocadillo de queso.",
+    "de": "Ich esse ein Käsebrötchen."
+   },
+   "region": "In Lateinamerika andere Wörter, zum Beispiel: *la torta*, *el sándwich*",
+   "checked": true
+  },
+  {
+   "id": "comida-013",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el aceite",
+   "mark": "el",
+   "de": "das Öl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El aceite de oliva es sano.",
+    "de": "Olivenöl ist gesund."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-014",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la sal",
+   "mark": "la",
+   "de": "das Salz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La sopa necesita sal.",
+    "de": "Die Suppe braucht Salz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-015",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el azúcar",
+   "mark": "el",
+   "de": "der Zucker",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tomo el café sin azúcar.",
+    "de": "Ich trinke den Kaffee ohne Zucker."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-016",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la mantequilla",
+   "mark": "la",
+   "de": "die Butter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pan con mantequilla, por favor.",
+    "de": "Brot mit Butter, bitte."
+   },
+   "region": "In Argentinien: *la manteca*",
+   "checked": true
+  },
+  {
+   "id": "comida-017",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el chocolate",
+   "mark": "el",
+   "de": "die Schokolade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me encanta el chocolate negro.",
+    "de": "Ich liebe dunkle Schokolade."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-018",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la galleta",
+   "mark": "la",
+   "de": "der Keks",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quieres una galleta?",
+    "de": "Möchtest du einen Keks?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-019",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "el helado",
+   "mark": "el",
+   "de": "das Eis zum Essen",
+   "hint": "Eis im Glas: el hielo",
+   "forms": null,
+   "example": {
+    "es": "Un helado de limón, por favor.",
+    "de": "Ein Zitroneneis, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "comida-020",
+   "pack": "comida",
+   "level": "A1",
+   "type": "noun",
+   "es": "la miel",
+   "mark": "la",
+   "de": "der Honig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tomo el té con miel.",
+    "de": "Ich trinke den Tee mit Honig."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

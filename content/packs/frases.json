@@ -1,0 +1,362 @@
+{
+ "id": "frases",
+ "title": "Nützliche Sätze",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "A1",
+ "order": 14,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué billete necesita?",
+  "de": "Du verstehst jemanden nicht. Bitte höflich um Hilfe.",
+  "words": [
+   "no entiendo",
+   "más despacio",
+   "¿cómo se dice?"
+  ],
+  "model": "Perdón, no entiendo. ¿Puede hablar más despacio, por favor? Aprendo español. ¿Cómo se dice «Fahrkarte»?",
+  "modelDe": "Entschuldigung, ich verstehe nicht. Können Sie bitte langsamer sprechen? Ich lerne Spanisch. Wie sagt man „Fahrkarte“?"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "frases-001",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "por favor",
+   "mark": null,
+   "de": "bitte",
+   "hint": "Wenn man um etwas bittet",
+   "forms": null,
+   "example": {
+    "es": "Un café, por favor.",
+    "de": "Einen Kaffee, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-002",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "gracias",
+   "mark": null,
+   "de": "danke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Gracias por tu ayuda.",
+    "de": "Danke für deine Hilfe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-003",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "de nada",
+   "mark": null,
+   "de": "bitte, gern geschehen",
+   "hint": "Antwort auf: gracias",
+   "forms": null,
+   "example": {
+    "es": "De nada, es un placer.",
+    "de": "Gern geschehen, es ist mir ein Vergnügen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-004",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "perdón",
+   "mark": null,
+   "de": "Entschuldigung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdón, ¿dónde está el metro?",
+    "de": "Entschuldigung, wo ist die U-Bahn?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-005",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "lo siento",
+   "mark": null,
+   "de": "es tut mir leid",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo siento, no tengo tiempo.",
+    "de": "Es tut mir leid, ich habe keine Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-006",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "no pasa nada",
+   "mark": null,
+   "de": "macht nichts, schon gut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No pasa nada, Marta.",
+    "de": "Macht nichts, Marta."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-007",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "vale",
+   "mark": null,
+   "de": "okay, in Ordnung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vale, hasta mañana.",
+    "de": "Okay, bis morgen."
+   },
+   "region": "In Lateinamerika andere Wörter, zum Beispiel: *dale*, *órale*",
+   "checked": true
+  },
+  {
+   "id": "frases-008",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "claro",
+   "mark": null,
+   "de": "klar, natürlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Claro, no hay problema.",
+    "de": "Klar, kein Problem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-009",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "no entiendo",
+   "mark": null,
+   "de": "ich verstehe nicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdón, no entiendo la pregunta.",
+    "de": "Entschuldigung, ich verstehe die Frage nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-010",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "no lo sé",
+   "mark": null,
+   "de": "ich weiß es nicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No lo sé, no soy de aquí.",
+    "de": "Ich weiß es nicht, ich bin nicht von hier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-011",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "más despacio",
+   "mark": null,
+   "de": "langsamer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puede hablar más despacio?",
+    "de": "Können Sie langsamer sprechen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-012",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "otra vez",
+   "mark": null,
+   "de": "noch einmal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puedes explicar esto otra vez?",
+    "de": "Kannst du das noch einmal erklären?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-013",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿cómo se dice?",
+   "mark": null,
+   "de": "wie sagt man?",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cómo se dice «Brot»?",
+    "de": "Wie sagt man „Brot“?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-014",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿qué significa?",
+   "mark": null,
+   "de": "was bedeutet das?",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué significa esta palabra?",
+    "de": "Was bedeutet dieses Wort?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-015",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿cuánto cuesta?",
+   "mark": null,
+   "de": "wie viel kostet es?",
+   "hint": "Auch: ¿cuánto vale?",
+   "forms": null,
+   "example": {
+    "es": "¿Cuánto cuesta esta camisa?",
+    "de": "Wie viel kostet dieses Hemd?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-016",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "me gusta",
+   "mark": null,
+   "de": "mir gefällt, ich mag",
+   "hint": "Bei mehreren Dingen: me gustan",
+   "forms": null,
+   "example": {
+    "es": "Me gusta este barrio.",
+    "de": "Mir gefällt dieses Viertel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-017",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tengo hambre",
+   "mark": null,
+   "de": "ich habe Hunger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo hambre, ¿comemos?",
+    "de": "Ich habe Hunger, essen wir?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-018",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tengo sed",
+   "mark": null,
+   "de": "ich habe Durst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo mucha sed.",
+    "de": "Ich habe großen Durst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-019",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "un momento",
+   "mark": null,
+   "de": "einen Moment",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un momento, por favor.",
+    "de": "Einen Moment, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "frases-020",
+   "pack": "frases",
+   "level": "A1",
+   "type": "phrase",
+   "es": "con permiso",
+   "mark": null,
+   "de": "darf ich mal, Verzeihung",
+   "hint": "Wenn man vorbeimöchte",
+   "forms": null,
+   "example": {
+    "es": "Con permiso, ¿puedo pasar?",
+    "de": "Verzeihung, darf ich durch?"
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

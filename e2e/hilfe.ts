@@ -40,7 +40,7 @@ export async function learn(page: Page, steps: number) {
   for (let i = 0; i < steps; i++) {
     await page.waitForSelector('.run')
     const btn = (name: string | RegExp) => page.getByRole('button', { name, exact: true })
-    const good = btn('Gut'), show = btn(/ufdecken$/), next = btn(/^(Weiter|Mit Sätzen üben)$/), check = btn('Prüfen'), option = page.locator('.options button').first()
+    const good = btn('Gut'), show = btn(/ufdecken$|ansehen$/), next = btn(/^(Weiter|Mit Sätzen üben)$/), check = btn('Prüfen'), option = page.locator('.options button').first()
     await good.or(show).or(next).or(check).or(option).first().waitFor({ timeout: 8000 })
     if (await show.isVisible()) { await show.click(); await good.waitFor() }
     if (await good.isVisible()) { await good.click(); n++ }

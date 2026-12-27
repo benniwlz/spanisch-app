@@ -1,0 +1,362 @@
+{
+ "id": "transporte",
+ "title": "Unterwegs mit Bus und Bahn",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "A1",
+ "order": 11,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo vas al trabajo o a clase?",
+  "de": "Erzähl, wie du zur Arbeit oder zum Kurs kommst.",
+  "words": [
+   "en autobús",
+   "la parada",
+   "tardar"
+  ],
+  "model": "Voy en autobús. La parada está cerca de mi casa. Tardo veinte minutos. Los viernes voy en bicicleta.",
+  "modelDe": "Ich fahre mit dem Bus. Die Haltestelle ist in der Nähe meiner Wohnung. Ich brauche zwanzig Minuten. Freitags fahre ich mit dem Fahrrad."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "transporte-001",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el coche",
+   "mark": "el",
+   "de": "das Auto",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi coche es rojo.",
+    "de": "Mein Auto ist rot."
+   },
+   "region": "In Lateinamerika: *el carro*, *el auto*",
+   "checked": true
+  },
+  {
+   "id": "transporte-002",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el autobús",
+   "mark": "el",
+   "de": "der Bus",
+   "hint": "Kurz: el bus",
+   "forms": null,
+   "example": {
+    "es": "El autobús llega tarde.",
+    "de": "Der Bus kommt zu spät."
+   },
+   "region": "In Lateinamerika viele andere Wörter, zum Beispiel: *el colectivo*, *el camión*",
+   "checked": true
+  },
+  {
+   "id": "transporte-003",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tren",
+   "mark": "el",
+   "de": "der Zug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren sale a las siete.",
+    "de": "Der Zug fährt um sieben ab."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-004",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el metro",
+   "mark": "el",
+   "de": "die U-Bahn",
+   "hint": "Heißt auch: der Meter",
+   "forms": null,
+   "example": {
+    "es": "Voy al trabajo en metro.",
+    "de": "Ich fahre mit der U-Bahn zur Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-005",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el avión",
+   "mark": "el",
+   "de": "das Flugzeug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El avión sale de Madrid.",
+    "de": "Das Flugzeug startet in Madrid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-006",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el barco",
+   "mark": "el",
+   "de": "das Schiff",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vamos a Ibiza en barco.",
+    "de": "Wir fahren mit dem Schiff nach Ibiza."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-007",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "la bicicleta",
+   "mark": "la",
+   "de": "das Fahrrad",
+   "hint": "Kurz: la bici",
+   "forms": null,
+   "example": {
+    "es": "Voy en bicicleta al parque.",
+    "de": "Ich fahre mit dem Fahrrad in den Park."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-008",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "la moto",
+   "mark": "la",
+   "de": "das Motorrad",
+   "hint": "Weiblich, von: la motocicleta",
+   "forms": null,
+   "example": {
+    "es": "La moto de Luis es nueva.",
+    "de": "Das Motorrad von Luis ist neu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-009",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el taxi",
+   "mark": "el",
+   "de": "das Taxi",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Llamamos un taxi?",
+    "de": "Rufen wir ein Taxi?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-010",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "la estación",
+   "mark": "la",
+   "de": "der Bahnhof",
+   "hint": "Heißt auch: die Jahreszeit",
+   "forms": null,
+   "example": {
+    "es": "La estación está cerca.",
+    "de": "Der Bahnhof ist in der Nähe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-011",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "la parada",
+   "mark": "la",
+   "de": "die Haltestelle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La parada está en la plaza.",
+    "de": "Die Haltestelle ist am Platz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-012",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el billete",
+   "mark": "el",
+   "de": "die Fahrkarte",
+   "hint": "Heißt auch: der Geldschein",
+   "forms": null,
+   "example": {
+    "es": "Dos billetes para Toledo, por favor.",
+    "de": "Zwei Fahrkarten nach Toledo, bitte."
+   },
+   "region": "In Lateinamerika: *el boleto*, *el pasaje*",
+   "checked": true
+  },
+  {
+   "id": "transporte-013",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "phrase",
+   "es": "ida y vuelta",
+   "mark": null,
+   "de": "hin und zurück",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un billete de ida y vuelta.",
+    "de": "Eine Hin- und Rückfahrkarte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-014",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "noun",
+   "es": "el conductor",
+   "mark": "el",
+   "de": "der Fahrer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El conductor es muy amable.",
+    "de": "Der Fahrer ist sehr freundlich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-015",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "verb",
+   "es": "conducir",
+   "mark": "ir",
+   "de": "fahren, ein Fahrzeug lenken",
+   "hint": "Unregelmäßig: yo conduzco",
+   "forms": null,
+   "example": {
+    "es": "No me gusta conducir de noche.",
+    "de": "Ich fahre nicht gern bei Nacht."
+   },
+   "region": "In Lateinamerika meist: *manejar*",
+   "checked": true
+  },
+  {
+   "id": "transporte-016",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "phrase",
+   "es": "coger el autobús",
+   "mark": null,
+   "de": "den Bus nehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cojo el autobús a las ocho.",
+    "de": "Ich nehme den Bus um acht."
+   },
+   "region": "In Lateinamerika: *tomar el autobús*, denn *coger* ist dort oft anstößig",
+   "checked": true
+  },
+  {
+   "id": "transporte-017",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "verb",
+   "es": "subir",
+   "mark": "ir",
+   "de": "einsteigen, hinaufgehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Subimos al tren.",
+    "de": "Wir steigen in den Zug ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-018",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "verb",
+   "es": "bajar",
+   "mark": "ar",
+   "de": "aussteigen, hinuntergehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde tengo que bajar?",
+    "de": "Wo muss ich aussteigen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-019",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "phrase",
+   "es": "ir a pie",
+   "mark": null,
+   "de": "zu Fuß gehen",
+   "hint": "In Spanien auch sehr üblich: ir andando",
+   "forms": null,
+   "example": {
+    "es": "Voy al trabajo a pie.",
+    "de": "Ich gehe zu Fuß zur Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "transporte-020",
+   "pack": "transporte",
+   "level": "A1",
+   "type": "verb",
+   "es": "tardar",
+   "mark": "ar",
+   "de": "brauchen, dauern",
+   "hint": "Zeit brauchen. Wie lange ein Film dauert: durar",
+   "forms": null,
+   "example": {
+    "es": "El tren tarda dos horas.",
+    "de": "Der Zug braucht zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

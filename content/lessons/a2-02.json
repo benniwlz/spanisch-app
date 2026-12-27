@@ -7,9 +7,9 @@
  "rule": [
   "Das Perfecto bildest du mit *haber* und dem Partizip: *he comido*, ich habe gegessen. *haber* ist immer das Hilfsverb, auch wo Deutsch „sein“ nimmt: *He ido* heißt „Ich bin gegangen“.",
   "Das Partizip endet auf *-ado* bei *-ar* und *-ido* bei *-er* und *-ir*. Nach *haber* ändert es sich nie: *Ana ha llegado*.",
-  "Unregelmäßig sind *hecho* (hacer), *dicho* (decir), *visto* (ver), *escrito* (escribir), *puesto* (poner), *vuelto* (volver), *abierto* (abrir), *roto* (romper) und *muerto* (morir). Nach einem Vokal trägt *-ído* einen Akzent: *leído*, *traído*.",
+  "Häufige unregelmäßige Partizipien sind *hecho* (hacer), *dicho* (decir), *visto* (ver), *escrito* (escribir), *puesto* (poner), *vuelto* (volver), *abierto* (abrir), *roto* (romper) und *muerto* (morir). Nach a, e und o trägt *-ído* einen Akzent: *traído*, *leído*, *oído*.",
   "In Spanien steht das Perfecto für Zeiträume, die noch laufen, und für Erfahrungen: *hoy*, *esta semana*, *ya*, *todavía no*, *alguna vez*, *nunca*. In Teilen Nordspaniens und in Lateinamerika nimmt man oft das Indefinido.",
-  "Zwischen *haber* und Partizip steht nichts. *no*, *nunca* und Pronomen kommen davor: *No lo he visto*."
+  "Zwischen *haber* und Partizip steht nichts. *no* und Pronomen kommen davor: *No lo he visto*. *nunca* steht davor oder, zusammen mit *no*, nach dem Partizip: *Nunca he estado allí* oder *No he estado nunca allí*."
  ],
  "hero": {
   "es": "Hoy [he] trabaj[ado] mucho.",
@@ -84,7 +84,7 @@
    "de": "Wer hat das Fenster geöffnet?"
   },
   {
-   "es": "Los niños han hech[o] los deberes.",
+   "es": "Los niños han h[echo] los deberes.",
    "de": "Die Kinder haben die Hausaufgaben gemacht."
   },
   {
@@ -105,7 +105,7 @@
    ],
    "answer": 0,
    "why": "Das Hilfsverb ist immer *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-02",
@@ -119,7 +119,7 @@
    ],
    "answer": 0,
    "why": "*escribir* hat das unregelmäßige Partizip *escrito*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-03",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "Nach *haber* ändert sich das Partizip nie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-04",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "*haber* steht direkt vor dem Partizip, *leído* trägt einen Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-05",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "Das Pronomen steht vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-06",
@@ -172,7 +172,7 @@
     "hemos comido"
    ],
    "why": "Wir-Form von *haber* und Partizip auf *-ido*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-07",
@@ -183,7 +183,7 @@
     "has visto"
    ],
    "why": "*ver* hat das Partizip *visto*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-08",
@@ -194,29 +194,29 @@
     "he hecho"
    ],
    "why": "*hacer* hat das Partizip *hecho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-09",
    "t": "gap",
-   "q": "Los vecinos ___ de vacaciones. (volver)",
-   "de": "Die Nachbarn sind aus dem Urlaub zurückgekommen.",
+   "q": "Los vecinos ya ___ de vacaciones. (volver)",
+   "de": "Die Nachbarn sind schon aus dem Urlaub zurückgekommen.",
    "answers": [
     "han vuelto"
    ],
-   "why": "*volver* hat das Partizip *vuelto*.",
-   "checked": false
+   "why": "*volver* hat das Partizip *vuelto*. Mit *ya* steht in Spanien das Perfecto.",
+   "checked": true
   },
   {
    "id": "a2-02-10",
    "t": "gap",
-   "q": "¿Vosotros ___ la verdad? (decir)",
-   "de": "Habt ihr die Wahrheit gesagt?",
+   "q": "¿Vosotros ___ siempre la verdad? (decir)",
+   "de": "Habt ihr immer die Wahrheit gesagt?",
    "answers": [
     "habéis dicho"
    ],
    "why": "*decir* hat das Partizip *dicho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-11",
@@ -227,7 +227,7 @@
     "ha llovido"
    ],
    "why": "Beim Wetter steht die dritte Person.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-12",
@@ -240,7 +240,7 @@
     "soy"
    ],
    "why": "Zwischen *haber* und Partizip steht nichts.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-13",
@@ -255,7 +255,7 @@
     "eres"
    ],
    "why": "*comprar* bildet *comprado*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-14",
@@ -263,13 +263,14 @@
    "de": "Wir sind heute früh aufgestanden.",
    "answers": [
     "Hoy nos hemos levantado temprano.",
-    "Nos hemos levantado temprano hoy."
+    "Nos hemos levantado temprano hoy.",
+    "Nos hemos levantado hoy temprano."
    ],
    "extra": [
     "somos"
    ],
    "why": "Das Pronomen steht vor *haber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-15",
@@ -283,7 +284,7 @@
     "es"
    ],
    "why": "*romper* hat das Partizip *roto*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-16",
@@ -296,7 +297,7 @@
     "ponido"
    ],
    "why": "*poner* hat das Partizip *puesto*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-17",
@@ -306,10 +307,13 @@
     "Hoy he trabajado mucho.",
     "Hoy yo he trabajado mucho.",
     "He trabajado mucho hoy.",
-    "Yo he trabajado mucho hoy."
+    "Yo he trabajado mucho hoy.",
+    "Yo hoy he trabajado mucho.",
+    "He trabajado hoy mucho.",
+    "Yo he trabajado hoy mucho."
    ],
    "why": "Mit *hoy* steht in Spanien das Perfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-18",
@@ -317,11 +321,14 @@
    "de": "Hast du schon gegessen?",
    "answers": [
     "¿Ya has comido?",
+    "¿Tú ya has comido?",
     "¿Has comido ya?",
-    "¿Has comido?"
+    "¿Tú has comido ya?",
+    "¿Has comido?",
+    "¿Ya has comido tú?"
    ],
    "why": "*comer* bildet *comido*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-19",
@@ -331,20 +338,30 @@
     "Todavía no hemos llegado.",
     "Aún no hemos llegado.",
     "No hemos llegado todavía.",
-    "No hemos llegado aún."
+    "Nosotros no hemos llegado todavía.",
+    "No hemos llegado aún.",
+    "Nosotros no hemos llegado aún.",
+    "Nosotras no hemos llegado todavía.",
+    "Nosotras no hemos llegado aún.",
+    "Nosotros todavía no hemos llegado.",
+    "Nosotros aún no hemos llegado.",
+    "Nosotras todavía no hemos llegado.",
+    "Nosotras aún no hemos llegado."
    ],
    "why": "„Noch nicht“ heißt *todavía no*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-20",
    "t": "translate",
    "de": "Was hast du gesagt?",
    "answers": [
-    "¿Qué has dicho?"
+    "¿Qué has dicho?",
+    "¿Qué has dicho tú?",
+    "¿Tú qué has dicho?"
    ],
    "why": "*decir* hat das Partizip *dicho*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-02-21",
@@ -352,13 +369,23 @@
    "de": "Warst du schon einmal in Spanien?",
    "answers": [
     "¿Has estado alguna vez en España?",
+    "¿Has estado ya alguna vez en España?",
+    "¿Tú has estado alguna vez en España?",
+    "¿Tú has estado ya alguna vez en España?",
+    "¿Has estado tú alguna vez en España?",
+    "¿Ya has estado en España?",
+    "¿Ya has estado alguna vez en España?",
     "¿Alguna vez has estado en España?",
     "¿Has estado en España alguna vez?",
+    "¿Tú has estado en España alguna vez?",
     "¿Has estado ya en España?",
-    "¿Ya has estado en España?"
+    "¿Has estado en España ya?",
+    "¿Has ido alguna vez a España?",
+    "¿Alguna vez has ido a España?",
+    "¿Has ido a España alguna vez?"
    ],
    "why": "Erfahrungen stehen im Perfecto.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -382,5 +409,5 @@
    "Hoy me he levantado pronto, he leído y todavía no he salido."
   ]
  },
- "checked": false
+ "checked": true
 }

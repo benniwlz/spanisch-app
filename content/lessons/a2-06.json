@@ -62,7 +62,7 @@
    ],
    "answer": 0,
    "why": "Das Schlafen lief schon, also Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-02",
@@ -76,7 +76,7 @@
    ],
    "answer": 0,
    "why": "Ein einmaliges Ereignis mit *ayer* steht im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-03",
@@ -90,21 +90,21 @@
    ],
    "answer": 0,
    "why": "Eine Beschreibung steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-04",
    "t": "choice",
-   "q": "De repente ___ la luz.",
-   "de": "Plötzlich ging das Licht aus.",
+   "q": "Ayer de repente ___ la luz.",
+   "de": "Gestern fiel plötzlich der Strom aus.",
    "options": [
     "se fue",
     "se iba",
     "se ha ido"
    ],
    "answer": 0,
-   "why": "*de repente* leitet ein plötzliches Ereignis ein.",
-   "checked": false
+   "why": "*de repente* leitet ein plötzliches Ereignis ein, bei *ayer* steht in Spanien das Indefinido.",
+   "checked": true
   },
   {
    "id": "a2-06-05",
@@ -117,18 +117,18 @@
    ],
    "answer": 0,
    "why": "Das Indefinido nennt einen abgeschlossenen Zeitraum.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-06",
    "t": "gap",
-   "q": "___ mucho frío y volvimos a casa. (hacer)",
-   "de": "Es war sehr kalt, und wir gingen nach Hause.",
+   "q": "Como ___ mucho frío, volvimos a casa. (hacer)",
+   "de": "Weil es sehr kalt war, gingen wir nach Hause.",
    "answers": [
     "hacía"
    ],
    "why": "Das Wetter ist der Hintergrund.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-07",
@@ -140,18 +140,18 @@
     "estaban cenando"
    ],
    "why": "Das Essen lief schon.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-08",
    "t": "gap",
-   "q": "Mientras Ana leía, yo ___ la mesa. (poner)",
-   "de": "Während Ana las, deckte ich den Tisch.",
+   "q": "Todas las noches, mientras Ana leía, yo ___ la mesa. (poner)",
+   "de": "Jeden Abend, während Ana las, deckte ich den Tisch.",
    "answers": [
     "ponía"
    ],
-   "why": "Zwei Dinge laufen gleichzeitig: beide im Imperfecto.",
-   "checked": false
+   "why": "Eine Gewohnheit steht im Imperfecto.",
+   "checked": true
   },
   {
    "id": "a2-06-09",
@@ -162,7 +162,7 @@
     "compraron"
    ],
    "why": "Ein Ereignis mit Jahreszahl steht im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-10",
@@ -173,7 +173,7 @@
     "iba"
    ],
    "why": "Eine frühere Gewohnheit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-11",
@@ -184,7 +184,7 @@
     "sonó"
    ],
    "why": "Das Klingeln passiert plötzlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-12",
@@ -197,7 +197,7 @@
     "estuve"
    ],
    "why": "Der Zustand ist Hintergrund, das Zubettgehen die Handlung.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-13",
@@ -211,7 +211,7 @@
     "llovió"
    ],
    "why": "Der Regen lief schon.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-14",
@@ -221,26 +221,31 @@
     "Antes había un cine aquí.",
     "Antes aquí había un cine.",
     "Aquí antes había un cine.",
-    "Aquí había un cine antes."
+    "Aquí había un cine antes.",
+    "Antes había aquí un cine.",
+    "Aquí había antes un cine.",
+    "Había antes un cine aquí.",
+    "Había un cine aquí antes."
    ],
    "extra": [
-    "hubo"
+    "habían"
    ],
-   "why": "Ein früherer Zustand steht im Imperfecto.",
-   "checked": false
+   "why": "Ein früherer Zustand steht im Imperfecto, *había* bleibt in der Einzahl.",
+   "checked": true
   },
   {
    "id": "a2-06-15",
    "t": "order",
    "de": "Gestern gingen wir einkaufen und aßen in einer Bar.",
    "answers": [
-    "Ayer fuimos de compras y comimos en un bar."
+    "Ayer fuimos de compras y comimos en un bar.",
+    "Fuimos de compras ayer y comimos en un bar."
    ],
    "extra": [
     "íbamos"
    ],
    "why": "Zwei Ereignisse nacheinander stehen im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-16",
@@ -249,36 +254,44 @@
    "answers": [
     "Mientras dormía sonó el teléfono.",
     "Sonó el teléfono mientras dormía.",
-    "El teléfono sonó mientras dormía."
+    "El teléfono sonó mientras dormía.",
+    "Mientras dormía el teléfono sonó."
    ],
    "extra": [
-    "sonaba"
+    "suena"
    ],
    "why": "Das Schlafen lief, das Klingeln passierte.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-17",
    "t": "translate",
    "de": "Ich war zwanzig, als ich Luis kennenlernte.",
    "answers": [
+    "Tenía veinte cuando conocí a Luis.",
     "Tenía veinte años cuando conocí a Luis.",
+    "Yo tenía veinte cuando conocí a Luis.",
     "Yo tenía veinte años cuando conocí a Luis.",
+    "Cuando conocí a Luis, tenía veinte.",
     "Cuando conocí a Luis, tenía veinte años.",
+    "Cuando conocí a Luis, yo tenía veinte.",
     "Cuando conocí a Luis, yo tenía veinte años."
    ],
    "why": "Das Alter ist Hintergrund, das Kennenlernen ein Ereignis.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-18",
    "t": "translate",
    "de": "Es war elf Uhr, und wir waren müde. (wir: Männer oder gemischt)",
    "answers": [
-    "Eran las once y estábamos cansados."
+    "Eran las once y estábamos cansados.",
+    "Eran las once y nosotros estábamos cansados.",
+    "Eran las once y teníamos sueño.",
+    "Eran las once y nosotros teníamos sueño."
    ],
    "why": "Uhrzeit und Zustand sind Hintergrund.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-19",
@@ -286,36 +299,56 @@
    "de": "Gestern habe ich zwei Stunden gelernt.",
    "answers": [
     "Ayer estudié dos horas.",
-    "Ayer yo estudié dos horas.",
     "Ayer estudié durante dos horas.",
+    "Ayer yo estudié dos horas.",
     "Ayer yo estudié durante dos horas.",
     "Estudié dos horas ayer.",
+    "Estudié durante dos horas ayer.",
     "Yo estudié dos horas ayer.",
-    "Ayer estuve estudiando dos horas."
+    "Yo estudié durante dos horas ayer.",
+    "Yo ayer estudié dos horas.",
+    "Ayer estuve estudiando dos horas.",
+    "Ayer estuve estudiando durante dos horas.",
+    "Ayer yo estuve estudiando dos horas.",
+    "Ayer yo estuve estudiando durante dos horas.",
+    "Ayer estuve dos horas estudiando.",
+    "Estuve estudiando dos horas ayer."
    ],
    "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-06-20",
    "t": "translate",
-   "de": "Als Kind hatte ich einen Hund.",
+   "de": "Als Kind hatte ich immer Hunger.",
    "answers": [
-    "De niño tenía un perro.",
-    "De niño yo tenía un perro.",
-    "De niña tenía un perro.",
-    "De niña yo tenía un perro.",
-    "De pequeño tenía un perro.",
-    "De pequeño yo tenía un perro.",
-    "De pequeña tenía un perro.",
-    "De pequeña yo tenía un perro.",
-    "Cuando era niño, tenía un perro.",
-    "Cuando era niña, tenía un perro.",
-    "Cuando era pequeño, tenía un perro.",
-    "Cuando era pequeña, tenía un perro."
+    "De niño siempre tenía hambre.",
+    "De niño yo siempre tenía hambre.",
+    "De niña siempre tenía hambre.",
+    "De niña yo siempre tenía hambre.",
+    "De pequeño siempre tenía hambre.",
+    "De pequeño yo siempre tenía hambre.",
+    "De pequeña siempre tenía hambre.",
+    "De pequeña yo siempre tenía hambre.",
+    "Cuando era niño, siempre tenía hambre.",
+    "Cuando era niño, yo siempre tenía hambre.",
+    "Cuando era niña, siempre tenía hambre.",
+    "Cuando era niña, yo siempre tenía hambre.",
+    "Cuando era pequeño, siempre tenía hambre.",
+    "Cuando era pequeño, yo siempre tenía hambre.",
+    "Cuando era pequeña, siempre tenía hambre.",
+    "Cuando era pequeña, yo siempre tenía hambre.",
+    "De niño tenía siempre hambre.",
+    "De niña tenía siempre hambre.",
+    "De pequeño tenía siempre hambre.",
+    "De pequeña tenía siempre hambre.",
+    "Cuando era niño, tenía siempre hambre.",
+    "Cuando era niña, tenía siempre hambre.",
+    "Cuando era pequeño, tenía siempre hambre.",
+    "Cuando era pequeña, tenía siempre hambre."
    ],
-   "why": "Ein Dauerzustand steht im Imperfecto.",
-   "checked": false
+   "why": "Was immer so war, steht im Imperfecto.",
+   "checked": true
   },
   {
    "id": "a2-06-21",
@@ -323,10 +356,12 @@
    "de": "Das Telefon klingelte, und ich wachte auf.",
    "answers": [
     "Sonó el teléfono y me desperté.",
-    "El teléfono sonó y me desperté."
+    "Sonó el teléfono y yo me desperté.",
+    "El teléfono sonó y me desperté.",
+    "El teléfono sonó y yo me desperté."
    ],
    "why": "Zwei Ereignisse nacheinander stehen im Indefinido.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -345,6 +380,6 @@
    "Tenía doce años y estaba en clase cuando de repente empezó a nevar."
   ]
  },
- "checked": false,
+ "checked": true,
  "figure": "zeitlinie"
 }

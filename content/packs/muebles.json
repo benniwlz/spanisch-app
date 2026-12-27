@@ -1,0 +1,362 @@
+{
+ "id": "muebles",
+ "title": "Möbel und Dinge zu Hause",
+ "topic": "Alltag und Zuhause",
+ "level": "A1",
+ "order": 12,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué hay en tu habitación?",
+  "de": "Beschreib dein Zimmer: Was steht wo?",
+  "words": [
+   "al lado de",
+   "encima de",
+   "hay"
+  ],
+  "model": "En mi habitación hay una cama y un armario. Al lado de la cama hay una mesa pequeña. Encima de la mesa hay una lámpara.",
+  "modelDe": "In meinem Zimmer gibt es ein Bett und einen Schrank. Neben dem Bett steht ein kleiner Tisch. Auf dem Tisch steht eine Lampe."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "muebles-001",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "el escritorio",
+   "mark": "el",
+   "de": "der Schreibtisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ordenador está en el escritorio.",
+    "de": "Der Computer steht auf dem Schreibtisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-002",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la silla",
+   "mark": "la",
+   "de": "der Stuhl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesitamos una silla más.",
+    "de": "Wir brauchen noch einen Stuhl."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-003",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cama",
+   "mark": "la",
+   "de": "das Bett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cama es muy cómoda.",
+    "de": "Das Bett ist sehr bequem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-004",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "el armario",
+   "mark": "el",
+   "de": "der Schrank",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu abrigo está en el armario.",
+    "de": "Dein Mantel ist im Schrank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-005",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "el sofá",
+   "mark": "el",
+   "de": "das Sofa",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermana duerme en el sofá.",
+    "de": "Meine Schwester schläft auf dem Sofa."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-006",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lámpara",
+   "mark": "la",
+   "de": "die Lampe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta lámpara da mucha luz.",
+    "de": "Diese Lampe gibt viel Licht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-007",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la estantería",
+   "mark": "la",
+   "de": "das Regal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los libros están en la estantería.",
+    "de": "Die Bücher sind im Regal."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-008",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "el espejo",
+   "mark": "el",
+   "de": "der Spiegel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un espejo en el baño.",
+    "de": "Im Bad ist ein Spiegel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-009",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la nevera",
+   "mark": "la",
+   "de": "der Kühlschrank",
+   "hint": "Auch: el frigorífico",
+   "forms": null,
+   "example": {
+    "es": "La leche está en la nevera.",
+    "de": "Die Milch ist im Kühlschrank."
+   },
+   "region": "In Lateinamerika oft: *la heladera*, *el refrigerador*",
+   "checked": true
+  },
+  {
+   "id": "muebles-010",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lavadora",
+   "mark": "la",
+   "de": "die Waschmaschine",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La lavadora no funciona.",
+    "de": "Die Waschmaschine funktioniert nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-011",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "el horno",
+   "mark": "el",
+   "de": "der Backofen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La pizza está en el horno.",
+    "de": "Die Pizza ist im Ofen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-012",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ducha",
+   "mark": "la",
+   "de": "die Dusche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El baño solo tiene ducha.",
+    "de": "Das Bad hat nur eine Dusche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-013",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la toalla",
+   "mark": "la",
+   "de": "das Handtuch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito una toalla limpia.",
+    "de": "Ich brauche ein sauberes Handtuch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-014",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la manta",
+   "mark": "la",
+   "de": "die Decke zum Zudecken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo frío, ¿hay otra manta?",
+    "de": "Mir ist kalt, gibt es noch eine Decke?"
+   },
+   "region": "In Lateinamerika oft: *la cobija*",
+   "checked": true
+  },
+  {
+   "id": "muebles-015",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la almohada",
+   "mark": "la",
+   "de": "das Kopfkissen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta almohada es muy dura.",
+    "de": "Dieses Kopfkissen ist sehr hart."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-016",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la luz",
+   "mark": "la",
+   "de": "das Licht, der Strom",
+   "hint": "Mehrzahl: las luces",
+   "forms": null,
+   "example": {
+    "es": "¿Puedes apagar la luz?",
+    "de": "Kannst du das Licht ausmachen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-017",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cosa",
+   "mark": "la",
+   "de": "die Sache, das Ding",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo muchas cosas en casa.",
+    "de": "Ich habe viele Sachen zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-018",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "adj",
+   "es": "cómodo",
+   "mark": "o",
+   "de": "bequem",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este sofá es muy cómodo.",
+    "de": "Dieses Sofa ist sehr bequem."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-019",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "adj",
+   "es": "limpio",
+   "mark": "o",
+   "de": "sauber",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El suelo está limpio.",
+    "de": "Der Boden ist sauber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "muebles-020",
+   "pack": "muebles",
+   "level": "A1",
+   "type": "adj",
+   "es": "sucio",
+   "mark": "o",
+   "de": "schmutzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los platos están sucios.",
+    "de": "Die Teller sind schmutzig."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

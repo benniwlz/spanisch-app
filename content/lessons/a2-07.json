@@ -5,8 +5,8 @@
  "title": "Direkte Objektpronomen und das a vor Personen",
  "short": "ihn, sie, es",
  "rule": [
-  "*lo*, *la*, *los*, *las* ersetzen eine Sache oder Person, die schon bekannt ist: *¿El pan? Lo compro yo*. Dazu kommen *me*, *te*, *nos*, *os* für mich, dich, uns und euch.",
-  "Das Pronomen steht vor dem gebeugten Verb: *Lo veo*. Bei Infinitiv, Gerundio und bejahtem Imperativ wird es angehängt: *Quiero verlo*, *cómpralo*. Bei zwei Verben geht beides: *Lo quiero ver* und *Quiero verlo*.",
+  "*lo*, *la*, *los*, *las* ersetzen eine Sache oder Person, die schon bekannt ist: *¿El pan? Lo compro yo*. Es zählt das spanische Geschlecht: *la película* wird zu *la*, auch wenn es auf Deutsch „ihn“ heißt. Dazu kommen *me*, *te*, *nos*, *os* für mich, dich, uns und euch.",
+  "Das Pronomen steht vor dem gebeugten Verb: *Lo veo*. Nach *querer*, *poder*, *tener que* und *ir a* mit Infinitiv geht beides: *Lo quiero ver* und *Quiero verlo*. Genauso bei *estar* mit Gerundio: *Lo estoy leyendo* und *Estoy leyéndolo*. Nach anderen Ausdrücken hängst du es an den Infinitiv: *Me gusta verlo*.",
   "Ist das Objekt eine bestimmte Person, steht *a* davor: *Veo a Marta*, aber *Veo la casa*. Auch bei Haustieren sagt man meist *a*. Nach *tener* fehlt es meist: *Tengo dos hijos*.",
   "Für einen Mann hört man in Spanien auch *le* statt *lo*: *Le vi ayer*. Das ist anerkannt. In dieser App lernst du *lo*.",
   "*lo* steht auch für einen ganzen Gedanken: *No lo sé*, das weiß ich nicht."
@@ -94,7 +94,7 @@
    ],
    "answer": 0,
    "why": "*billetes* ist männlich und Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-02",
@@ -108,7 +108,7 @@
    ],
    "answer": 0,
    "why": "Vor einer bestimmten Person steht *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-03",
@@ -122,7 +122,7 @@
    ],
    "answer": 0,
    "why": "Bei einer Sache steht kein *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-04",
@@ -136,7 +136,7 @@
    ],
    "answer": 0,
    "why": "*película* ist weiblich, das Pronomen hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-05",
@@ -150,7 +150,7 @@
    ],
    "answer": 0,
    "why": "Aus „mir“ wird in der Antwort „dir“.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-06",
@@ -161,7 +161,7 @@
     "lo"
    ],
    "why": "*vino* ist männlich und Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-07",
@@ -172,7 +172,7 @@
     "a"
    ],
    "why": "Vor bestimmten Personen steht *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-08",
@@ -183,7 +183,7 @@
     "las"
    ],
    "why": "*gafas* ist weiblich und Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-09",
@@ -194,7 +194,7 @@
     "os"
    ],
    "why": "Euch heißt *os*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-10",
@@ -205,7 +205,7 @@
     "la"
    ],
    "why": "Marta ist weiblich und Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-11",
@@ -216,7 +216,7 @@
     "nos"
    ],
    "why": "Uns heißt *nos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-12",
@@ -230,7 +230,7 @@
     "lo"
    ],
    "why": "*leche* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-13",
@@ -243,7 +243,7 @@
     "al"
    ],
    "why": "Vor einer bestimmten Person steht *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-14",
@@ -256,7 +256,7 @@
     "la"
    ],
    "why": "Bei zwei Verben steht das Pronomen vorn oder hängt am Infinitiv: *No puedo encontrarlo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-15",
@@ -264,13 +264,14 @@
    "de": "Wir besuchen unsere Großeltern jeden Sommer.",
    "answers": [
     "Visitamos a nuestros abuelos todos los veranos.",
-    "Todos los veranos visitamos a nuestros abuelos."
+    "Todos los veranos visitamos a nuestros abuelos.",
+    "Visitamos todos los veranos a nuestros abuelos."
    ],
    "extra": [
-    "los"
+    "nuestras"
    ],
    "why": "Vor Personen steht *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-16",
@@ -283,7 +284,7 @@
     "mi"
    ],
    "why": "Mich heißt *me*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-17",
@@ -291,10 +292,12 @@
    "de": "Ich sehe dich.",
    "answers": [
     "Te veo.",
-    "Yo te veo."
+    "Yo te veo.",
+    "Te estoy viendo.",
+    "Yo te estoy viendo."
    ],
    "why": "Dich heißt *te*, es steht vor dem Verb.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-18",
@@ -305,7 +308,7 @@
     "¿Tú conoces a Pablo?"
    ],
    "why": "Vor Personen steht *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-19",
@@ -316,7 +319,7 @@
     "¿El pan? Yo no lo tengo."
    ],
    "why": "*pan* ist männlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-20",
@@ -329,7 +332,7 @@
     "Yo las quiero ver."
    ],
    "why": "*fotos* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-07-21",
@@ -344,7 +347,7 @@
     "Nosotras estamos esperando a Ana."
    ],
    "why": "*esperar* steht ohne „auf“, vor der Person mit *a*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -368,5 +371,5 @@
    "¿La tele? No la veo mucho."
   ]
  },
- "checked": false
+ "checked": true
 }

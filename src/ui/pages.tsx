@@ -193,7 +193,8 @@ export function LessonRun({ id, mode }: { id: string; mode: string }) {
     return { title: l.short, after: `/grammatik/${id}`, round: (n) => {
       if (n * 8 >= l.exercises.length + 8) return null
       if (n > 0 && l.exercises.every((e) => store.get(e.id, 'u')?.days.length)) return n === 99 ? null : store.stage('sp:' + id) < 3 && !spoke.has(id) ? (spoke.add(id), speakSteps) : null
-      return nextExercises(l, store.get, 8).map((ex): Step => ({ k: 'ex', ex, lesson: l }))
+      const next = nextExercises(l, store.get, 8), open = next.filter((e) => !store.get(e.id, 'u')?.days.length)
+      return (open.length ? open : next).map((ex): Step => ({ k: 'ex', ex, lesson: l }))
     } }
   })
   return <Session plan={plan} />

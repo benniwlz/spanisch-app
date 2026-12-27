@@ -1,0 +1,362 @@
+{
+ "id": "fruta",
+ "title": "Obst und Gemüse",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "A1",
+ "order": 19,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué compras en el mercado?",
+  "de": "Du bist am Marktstand. Sag, was du kaufen möchtest.",
+  "words": [
+   "un kilo de",
+   "las manzanas",
+   "maduro"
+  ],
+  "model": "Buenos días. Quiero un kilo de tomates maduros y medio kilo de manzanas. También me llevo una lechuga. ¿Cuánto es?",
+  "modelDe": "Guten Tag. Ich möchte ein Kilo reife Tomaten und ein halbes Kilo Äpfel. Ich nehme auch einen Kopfsalat. Was macht das?"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "fruta-001",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la fruta",
+   "mark": "la",
+   "de": "das Obst",
+   "hint": "Steht in der Einzahl",
+   "forms": null,
+   "example": {
+    "es": "Como fruta todos los días.",
+    "de": "Ich esse jeden Tag Obst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-002",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la verdura",
+   "mark": "la",
+   "de": "das Gemüse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A mi hijo no le gusta la verdura.",
+    "de": "Mein Sohn mag kein Gemüse."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-003",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la manzana",
+   "mark": "la",
+   "de": "der Apfel",
+   "hint": "Heißt auch: der Häuserblock",
+   "forms": null,
+   "example": {
+    "es": "Esta manzana es muy dulce.",
+    "de": "Dieser Apfel ist sehr süß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-004",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el plátano",
+   "mark": "el",
+   "de": "die Banane",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El plátano está maduro.",
+    "de": "Die Banane ist reif."
+   },
+   "region": "In Lateinamerika oft: *la banana*",
+   "checked": true
+  },
+  {
+   "id": "fruta-005",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la naranja",
+   "mark": "la",
+   "de": "die Orange",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las naranjas son de Valencia.",
+    "de": "Die Orangen sind aus Valencia."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-006",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el limón",
+   "mark": "el",
+   "de": "die Zitrone",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pescado con limón, por favor.",
+    "de": "Fisch mit Zitrone, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-007",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la fresa",
+   "mark": "la",
+   "de": "die Erdbeere",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las fresas están muy buenas.",
+    "de": "Die Erdbeeren schmecken sehr gut."
+   },
+   "region": "In Teilen Südamerikas: *la frutilla*",
+   "checked": true
+  },
+  {
+   "id": "fruta-008",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la uva",
+   "mark": "la",
+   "de": "die Weintraube",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En Nochevieja comemos doce uvas.",
+    "de": "An Silvester essen wir zwölf Trauben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-009",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el melocotón",
+   "mark": "el",
+   "de": "der Pfirsich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un zumo de melocotón, por favor.",
+    "de": "Einen Pfirsichsaft, bitte."
+   },
+   "region": "In Lateinamerika: *el durazno*",
+   "checked": true
+  },
+  {
+   "id": "fruta-010",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tomate",
+   "mark": "el",
+   "de": "die Tomate",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero un kilo de tomates.",
+    "de": "Ich möchte ein Kilo Tomaten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-011",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la patata",
+   "mark": "la",
+   "de": "die Kartoffel",
+   "hint": "Pommes: patatas fritas",
+   "forms": null,
+   "example": {
+    "es": "La tortilla lleva patatas y huevos.",
+    "de": "In die Tortilla kommen Kartoffeln und Eier."
+   },
+   "region": "In Lateinamerika: *la papa*",
+   "checked": true
+  },
+  {
+   "id": "fruta-012",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cebolla",
+   "mark": "la",
+   "de": "die Zwiebel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tortilla con o sin cebolla?",
+    "de": "Tortilla mit oder ohne Zwiebel?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-013",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el ajo",
+   "mark": "el",
+   "de": "der Knoblauch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta sopa lleva mucho ajo.",
+    "de": "In dieser Suppe ist viel Knoblauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-014",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la zanahoria",
+   "mark": "la",
+   "de": "die Karotte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El conejo come una zanahoria.",
+    "de": "Das Kaninchen isst eine Karotte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-015",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pimiento",
+   "mark": "el",
+   "de": "die Paprika",
+   "hint": "Das Gemüse, nicht das Gewürz",
+   "forms": null,
+   "example": {
+    "es": "El pimiento rojo es dulce.",
+    "de": "Die rote Paprika ist süß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-016",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pepino",
+   "mark": "el",
+   "de": "die Gurke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gazpacho lleva pepino.",
+    "de": "In den Gazpacho kommt Gurke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-017",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lechuga",
+   "mark": "la",
+   "de": "der Kopfsalat",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lavo la lechuga con agua fría.",
+    "de": "Ich wasche den Salat mit kaltem Wasser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-018",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "noun",
+   "es": "las judías verdes",
+   "mark": "las",
+   "de": "die grünen Bohnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy hay judías verdes con patatas.",
+    "de": "Heute gibt es grüne Bohnen mit Kartoffeln."
+   },
+   "region": "In Lateinamerika andere Wörter, zum Beispiel: *los ejotes*",
+   "checked": true
+  },
+  {
+   "id": "fruta-019",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "adj",
+   "es": "maduro",
+   "mark": "o",
+   "de": "reif",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estos tomates no están maduros.",
+    "de": "Diese Tomaten sind nicht reif."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "fruta-020",
+   "pack": "fruta",
+   "level": "A1",
+   "type": "adj",
+   "es": "dulce",
+   "mark": null,
+   "de": "süß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este melón es muy dulce.",
+    "de": "Diese Melone ist sehr süß."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

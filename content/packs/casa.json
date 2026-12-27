@@ -1,0 +1,362 @@
+{
+ "id": "casa",
+ "title": "Haus und Wohnung",
+ "topic": "Alltag und Zuhause",
+ "level": "A1",
+ "order": 6,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es tu casa?",
+  "de": "Beschreib deine Wohnung: Zimmer, Größe, was du magst.",
+  "words": [
+   "el piso",
+   "la habitación",
+   "hay"
+  ],
+  "model": "Vivo en un piso pequeño en el centro. Hay dos habitaciones, una cocina y un baño. El salón tiene mucha luz.",
+  "modelDe": "Ich wohne in einer kleinen Wohnung im Zentrum. Es gibt zwei Zimmer, eine Küche und ein Bad. Das Wohnzimmer hat viel Licht."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "casa-001",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la casa",
+   "mark": "la",
+   "de": "das Haus, das Zuhause",
+   "hint": "„Zu Hause“ heißt: en casa",
+   "forms": null,
+   "example": {
+    "es": "Mi casa tiene dos plantas.",
+    "de": "Mein Haus hat zwei Stockwerke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-002",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el piso",
+   "mark": "el",
+   "de": "die Wohnung",
+   "hint": "Heißt auch: das Stockwerk",
+   "forms": null,
+   "example": {
+    "es": "Vivimos en un piso pequeño.",
+    "de": "Wir wohnen in einer kleinen Wohnung."
+   },
+   "region": "In Lateinamerika meist: *el departamento*, *el apartamento*",
+   "checked": true
+  },
+  {
+   "id": "casa-003",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la habitación",
+   "mark": "la",
+   "de": "das Zimmer",
+   "hint": "Auch im Hotel",
+   "forms": null,
+   "example": {
+    "es": "Mi habitación es muy tranquila.",
+    "de": "Mein Zimmer ist sehr ruhig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-004",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cocina",
+   "mark": "la",
+   "de": "die Küche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre está en la cocina.",
+    "de": "Mein Vater ist in der Küche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-005",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el baño",
+   "mark": "el",
+   "de": "das Bad, die Toilette",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde está el baño?",
+    "de": "Wo ist die Toilette?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-006",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el salón",
+   "mark": "el",
+   "de": "das Wohnzimmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vemos la tele en el salón.",
+    "de": "Wir sehen im Wohnzimmer fern."
+   },
+   "region": "In Lateinamerika meist: *la sala*",
+   "checked": true
+  },
+  {
+   "id": "casa-007",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el dormitorio",
+   "mark": "el",
+   "de": "das Schlafzimmer",
+   "hint": "Im Alltag oft auch: la habitación",
+   "forms": null,
+   "example": {
+    "es": "El dormitorio es bastante grande.",
+    "de": "Das Schlafzimmer ist ziemlich groß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-008",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el jardín",
+   "mark": "el",
+   "de": "der Garten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños juegan en el jardín.",
+    "de": "Die Kinder spielen im Garten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-009",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la puerta",
+   "mark": "la",
+   "de": "die Tür",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La puerta está abierta.",
+    "de": "Die Tür ist offen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-010",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ventana",
+   "mark": "la",
+   "de": "das Fenster",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puedes abrir la ventana?",
+    "de": "Kannst du das Fenster öffnen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-011",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la pared",
+   "mark": "la",
+   "de": "die Wand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La pared es blanca.",
+    "de": "Die Wand ist weiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-012",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el suelo",
+   "mark": "el",
+   "de": "der Fußboden, der Boden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gato duerme en el suelo.",
+    "de": "Die Katze schläft auf dem Boden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-013",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la escalera",
+   "mark": "la",
+   "de": "die Treppe",
+   "hint": "Heißt auch: die Leiter",
+   "forms": null,
+   "example": {
+    "es": "La escalera es muy estrecha.",
+    "de": "Die Treppe ist sehr eng."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-014",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el ascensor",
+   "mark": "el",
+   "de": "der Aufzug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hay ascensor en el edificio.",
+    "de": "Im Gebäude gibt es keinen Aufzug."
+   },
+   "region": "In Lateinamerika oft: *el elevador*",
+   "checked": true
+  },
+  {
+   "id": "casa-015",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la llave",
+   "mark": "la",
+   "de": "der Schlüssel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienes la llave de casa?",
+    "de": "Hast du den Hausschlüssel?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-016",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el edificio",
+   "mark": "el",
+   "de": "das Gebäude",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este edificio es muy antiguo.",
+    "de": "Dieses Gebäude ist sehr alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-017",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el alquiler",
+   "mark": "el",
+   "de": "die Miete",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El alquiler es muy caro.",
+    "de": "Die Miete ist sehr hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-018",
+   "pack": "casa",
+   "level": "A1",
+   "type": "verb",
+   "es": "alquilar",
+   "mark": "ar",
+   "de": "mieten, vermieten",
+   "hint": "Heißt beides",
+   "forms": null,
+   "example": {
+    "es": "Quiero alquilar un piso.",
+    "de": "Ich möchte eine Wohnung mieten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-019",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "el balcón",
+   "mark": "el",
+   "de": "der Balkon",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desayunamos en el balcón.",
+    "de": "Wir frühstücken auf dem Balkon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "casa-020",
+   "pack": "casa",
+   "level": "A1",
+   "type": "noun",
+   "es": "la terraza",
+   "mark": "la",
+   "de": "die Terrasse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay muchas plantas en la terraza.",
+    "de": "Auf der Terrasse sind viele Pflanzen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

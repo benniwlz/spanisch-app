@@ -1,0 +1,362 @@
+{
+ "id": "bebidas",
+ "title": "Getränke und Frühstück",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "A1",
+ "order": 13,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué desayunas?",
+  "de": "Erzähl, was du zum Frühstück isst und trinkst.",
+  "words": [
+   "un café con leche",
+   "la tostada",
+   "por la mañana"
+  ],
+  "model": "Por la mañana tomo un café con leche y una tostada con tomate. Los domingos bebo también un zumo de naranja.",
+  "modelDe": "Morgens trinke ich einen Milchkaffee und esse einen Toast mit Tomate. Sonntags trinke ich auch einen Orangensaft."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "bebidas-001",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el agua",
+   "mark": "el",
+   "de": "das Wasser",
+   "hint": "Trotz *el* weiblich: el agua fría",
+   "forms": null,
+   "example": {
+    "es": "Un vaso de agua, por favor.",
+    "de": "Ein Glas Wasser, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-002",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el café",
+   "mark": "el",
+   "de": "der Kaffee, das Café",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tomo un café por la mañana.",
+    "de": "Morgens trinke ich einen Kaffee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-003",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "phrase",
+   "es": "un café con leche",
+   "mark": null,
+   "de": "ein Milchkaffee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero un café con leche.",
+    "de": "Ich möchte einen Milchkaffee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-004",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el café solo",
+   "mark": "el",
+   "de": "der Espresso",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un café solo, por favor.",
+    "de": "Einen Espresso, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-005",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el té",
+   "mark": "el",
+   "de": "der Tee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quieres té o café?",
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-006",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la leche",
+   "mark": "la",
+   "de": "die Milch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No queda leche.",
+    "de": "Es ist keine Milch mehr da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-007",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el zumo",
+   "mark": "el",
+   "de": "der Saft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un zumo de naranja, por favor.",
+    "de": "Einen Orangensaft, bitte."
+   },
+   "region": "In Lateinamerika: *el jugo*",
+   "checked": true
+  },
+  {
+   "id": "bebidas-008",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cerveza",
+   "mark": "la",
+   "de": "das Bier",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta cerveza está muy fría.",
+    "de": "Dieses Bier ist sehr kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-009",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la caña",
+   "mark": "la",
+   "de": "das kleine Bier vom Fass",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dos cañas, por favor.",
+    "de": "Zwei kleine Bier, bitte."
+   },
+   "region": "Nur in Spanien üblich",
+   "checked": true
+  },
+  {
+   "id": "bebidas-010",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el vino",
+   "mark": "el",
+   "de": "der Wein",
+   "hint": "Rotwein: vino tinto",
+   "forms": null,
+   "example": {
+    "es": "Este vino es de La Rioja.",
+    "de": "Dieser Wein ist aus La Rioja."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-011",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el refresco",
+   "mark": "el",
+   "de": "die Limonade, der Softdrink",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños beben un refresco.",
+    "de": "Die Kinder trinken eine Limonade."
+   },
+   "region": "In Lateinamerika auch: *la gaseosa*",
+   "checked": true
+  },
+  {
+   "id": "bebidas-012",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el hielo",
+   "mark": "el",
+   "de": "das Eis im Glas",
+   "hint": "Eis zum Essen: el helado",
+   "forms": null,
+   "example": {
+    "es": "Agua sin hielo, por favor.",
+    "de": "Wasser ohne Eis, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-013",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la taza",
+   "mark": "la",
+   "de": "die Tasse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu taza está en la cocina.",
+    "de": "Deine Tasse ist in der Küche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-014",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el vaso",
+   "mark": "el",
+   "de": "das Glas zum Trinken",
+   "hint": "Mit Stiel, für Wein: la copa",
+   "forms": null,
+   "example": {
+    "es": "¿Me da un vaso de agua?",
+    "de": "Geben Sie mir ein Glas Wasser?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-015",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la botella",
+   "mark": "la",
+   "de": "die Flasche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compramos una botella de vino.",
+    "de": "Wir kaufen eine Flasche Wein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-016",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la tostada",
+   "mark": "la",
+   "de": "der Toast, die geröstete Scheibe Brot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desayuno una tostada con tomate.",
+    "de": "Ich frühstücke einen Toast mit Tomate."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-017",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "la mermelada",
+   "mark": "la",
+   "de": "die Marmelade",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pan con mermelada de fresa.",
+    "de": "Brot mit Erdbeermarmelade."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-018",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "noun",
+   "es": "el desayuno",
+   "mark": "el",
+   "de": "das Frühstück",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El desayuno es a las ocho.",
+    "de": "Das Frühstück ist um acht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-019",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "adj",
+   "es": "frío",
+   "mark": "o",
+   "de": "kalt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El café está frío.",
+    "de": "Der Kaffee ist kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "bebidas-020",
+   "pack": "bebidas",
+   "level": "A1",
+   "type": "adj",
+   "es": "caliente",
+   "mark": null,
+   "de": "heiß, warm",
+   "hint": "Für Dinge. „Mir ist heiß“ heißt: tengo calor. *Estoy caliente* ist sexuell gemeint",
+   "forms": null,
+   "example": {
+    "es": "La leche está caliente.",
+    "de": "Die Milch ist heiß."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

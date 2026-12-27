@@ -119,7 +119,7 @@
    ],
    "answer": 0,
    "why": "Eine Beschreibung in der Vergangenheit steht im Imperfecto, eine Eigenschaft mit *ser*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-02",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "„Es gab“ bleibt in der Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-03",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "Die Wir-Form trägt einen Akzent, einen Stammwechsel gibt es nicht.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-04",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "Das Alter steht mit *tener* im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-05",
@@ -175,7 +175,7 @@
    ],
    "answer": 0,
    "why": "Eine Gewohnheit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-06",
@@ -186,18 +186,18 @@
     "trabajaba"
    ],
    "why": "*-ar*-Verben bekommen *-aba*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-07",
    "t": "gap",
-   "q": "¿Tú ___ de niño con tus abuelos? (vivir)",
-   "de": "Hast du als Kind bei deinen Großeltern gelebt?",
+   "q": "Antes tú ___ con tus abuelos, ¿no? (vivir)",
+   "de": "Früher hast du bei deinen Großeltern gewohnt, oder?",
    "answers": [
     "vivías"
    ],
    "why": "*-ir*-Verben bekommen *-ía*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-08",
@@ -208,18 +208,18 @@
     "eran"
    ],
    "why": "Die Uhrzeit steht im Imperfecto, ab zwei Uhr in der Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-09",
    "t": "gap",
-   "q": "Vosotros ___ mucho la tele. (ver)",
-   "de": "Ihr habt viel ferngesehen.",
+   "q": "Antes vosotros ___ mucho la tele. (ver)",
+   "de": "Früher habt ihr viel ferngesehen.",
    "answers": [
     "veíais"
    ],
    "why": "*ver* behält das e: *veía*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-10",
@@ -230,31 +230,32 @@
     "tenía"
    ],
    "why": "Eine Beschreibung steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-11",
    "t": "gap",
-   "q": "En invierno ___ mucho. (nevar)",
-   "de": "Im Winter schneite es viel.",
+   "q": "En invierno siempre ___ mucho. (nevar)",
+   "de": "Im Winter schneite es immer viel.",
    "answers": [
     "nevaba"
    ],
    "why": "Eine regelmäßige Sache steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-12",
    "t": "order",
    "de": "Früher trank ich viel Kaffee.",
    "answers": [
-    "Antes bebía mucho café."
+    "Antes bebía mucho café.",
+    "Bebía mucho café antes."
    ],
    "extra": [
     "bebí"
    ],
    "why": "Eine frühere Gewohnheit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-13",
@@ -262,13 +263,15 @@
    "de": "Als Kind mochte ich keinen Fisch.",
    "answers": [
     "De niño no me gustaba el pescado.",
-    "No me gustaba el pescado de niño."
+    "No me gustaba el pescado de niño.",
+    "De niño el pescado no me gustaba.",
+    "El pescado no me gustaba de niño."
    ],
    "extra": [
     "gustó"
    ],
    "why": "Ein Dauerzustand steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-14",
@@ -282,7 +285,7 @@
     "fue"
    ],
    "why": "Eine Beschreibung steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-15",
@@ -296,7 +299,7 @@
     "era"
    ],
    "why": "Wetter als Hintergrund steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-16",
@@ -306,13 +309,16 @@
     "Todos los días íbamos andando al colegio.",
     "Íbamos andando al colegio todos los días.",
     "Todos los días íbamos al colegio andando.",
-    "Íbamos al colegio andando todos los días."
+    "Íbamos al colegio andando todos los días.",
+    "Íbamos todos los días andando al colegio.",
+    "Íbamos todos los días al colegio andando.",
+    "Íbamos andando todos los días al colegio."
    ],
    "extra": [
     "fuimos"
    ],
    "why": "Eine Gewohnheit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-17",
@@ -320,10 +326,15 @@
    "de": "Früher wohnte ich in Hamburg.",
    "answers": [
     "Antes vivía en Hamburgo.",
-    "Antes yo vivía en Hamburgo."
+    "Antes yo vivía en Hamburgo.",
+    "Yo antes vivía en Hamburgo.",
+    "Vivía en Hamburgo antes.",
+    "Yo vivía en Hamburgo antes.",
+    "Vivía antes en Hamburgo.",
+    "Yo vivía antes en Hamburgo."
    ],
    "why": "Ein früherer Dauerzustand steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-18",
@@ -331,10 +342,11 @@
    "de": "Meine Großmutter war sehr freundlich.",
    "answers": [
     "Mi abuela era muy amable.",
-    "Mi abuela era muy simpática."
+    "Mi abuela era muy simpática.",
+    "Mi abuela era muy maja."
    ],
    "why": "Eine Beschreibung steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-19",
@@ -344,7 +356,7 @@
     "Eran las diez."
    ],
    "why": "Die Uhrzeit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-20",
@@ -352,28 +364,58 @@
    "de": "Als Kinder spielten wir jeden Tag. (wir: Jungen oder gemischt)",
    "answers": [
     "De niños jugábamos todos los días.",
-    "De pequeños jugábamos todos los días.",
-    "De chicos jugábamos todos los días.",
-    "Cuando éramos niños, jugábamos todos los días.",
-    "Cuando éramos pequeños, jugábamos todos los días.",
+    "De niños nosotros jugábamos todos los días.",
     "De niños jugábamos cada día.",
+    "De niños nosotros jugábamos cada día.",
+    "De pequeños jugábamos todos los días.",
+    "De pequeños nosotros jugábamos todos los días.",
     "De pequeños jugábamos cada día.",
+    "De pequeños nosotros jugábamos cada día.",
+    "De chicos jugábamos todos los días.",
+    "De chicos nosotros jugábamos todos los días.",
+    "De chicos jugábamos cada día.",
+    "De chicos nosotros jugábamos cada día.",
+    "Cuando éramos niños, jugábamos todos los días.",
+    "Cuando éramos niños, nosotros jugábamos todos los días.",
     "Cuando éramos niños, jugábamos cada día.",
-    "Cuando éramos pequeños, jugábamos cada día."
+    "Cuando éramos niños, nosotros jugábamos cada día.",
+    "Cuando éramos pequeños, jugábamos todos los días.",
+    "Cuando éramos pequeños, nosotros jugábamos todos los días.",
+    "Cuando éramos pequeños, jugábamos cada día.",
+    "Cuando éramos pequeños, nosotros jugábamos cada día.",
+    "Cuando éramos chicos, jugábamos todos los días.",
+    "Cuando éramos chicos, nosotros jugábamos todos los días.",
+    "Cuando éramos chicos, jugábamos cada día.",
+    "Cuando éramos chicos, nosotros jugábamos cada día.",
+    "De niños, todos los días jugábamos.",
+    "De pequeños, todos los días jugábamos.",
+    "Jugábamos todos los días cuando éramos niños.",
+    "Jugábamos todos los días cuando éramos pequeños.",
+    "Jugábamos cada día cuando éramos niños.",
+    "Jugábamos cada día cuando éramos pequeños.",
+    "Jugábamos todos los días de niños.",
+    "Jugábamos todos los días de pequeños."
    ],
    "why": "Eine Gewohnheit steht im Imperfecto.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-05-21",
    "t": "translate",
-   "de": "Es gab viele Leute.",
+   "de": "Es waren immer viele Leute da.",
    "answers": [
-    "Había mucha gente.",
-    "Había muchas personas."
+    "Siempre había mucha gente.",
+    "Siempre había mucha gente allí.",
+    "Siempre había mucha gente ahí.",
+    "Siempre había muchas personas.",
+    "Siempre había muchas personas allí.",
+    "Siempre había muchas personas ahí.",
+    "Había siempre mucha gente.",
+    "Había siempre muchas personas.",
+    "Allí siempre había mucha gente."
    ],
    "why": "*había* bleibt in der Einzahl.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -397,5 +439,5 @@
    "De pequeños íbamos a casa de mis abuelos y nos gustaba bañarnos en el río."
   ]
  },
- "checked": false
+ "checked": true
 }

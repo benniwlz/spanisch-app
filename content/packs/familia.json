@@ -1,0 +1,362 @@
+{
+ "id": "familia",
+ "title": "Familie",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "A1",
+ "order": 10,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es tu familia?",
+  "de": "Stell deine Familie vor.",
+  "words": [
+   "tengo",
+   "se llama",
+   "mayor"
+  ],
+  "model": "Tengo una familia pequeña. Mi hermana mayor se llama Lena. Mis padres viven en Bremen y mis abuelos viven cerca.",
+  "modelDe": "Ich habe eine kleine Familie. Meine ältere Schwester heißt Lena. Meine Eltern leben in Bremen und meine Großeltern leben in der Nähe."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "familia-001",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la familia",
+   "mark": "la",
+   "de": "die Familie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi familia vive en Sevilla.",
+    "de": "Meine Familie lebt in Sevilla."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-002",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el padre",
+   "mark": "el",
+   "de": "der Vater",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre es profesor.",
+    "de": "Mein Vater ist Lehrer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-003",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la madre",
+   "mark": "la",
+   "de": "die Mutter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi madre se llama Rosa.",
+    "de": "Meine Mutter heißt Rosa."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-004",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "los padres",
+   "mark": "los",
+   "de": "die Eltern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis padres están de vacaciones.",
+    "de": "Meine Eltern sind im Urlaub."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-005",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el hermano",
+   "mark": "el",
+   "de": "der Bruder",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermano tiene quince años.",
+    "de": "Mein Bruder ist fünfzehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-006",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la hermana",
+   "mark": "la",
+   "de": "die Schwester",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una hermana mayor.",
+    "de": "Ich habe eine ältere Schwester."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-007",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "los hermanos",
+   "mark": "los",
+   "de": "die Geschwister",
+   "hint": "Auch: die Brüder",
+   "forms": null,
+   "example": {
+    "es": "¿Tienes hermanos?",
+    "de": "Hast du Geschwister?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-008",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el hijo",
+   "mark": "el",
+   "de": "der Sohn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su hijo estudia en Granada.",
+    "de": "Ihr Sohn studiert in Granada."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-009",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la hija",
+   "mark": "la",
+   "de": "die Tochter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nuestra hija tiene tres años.",
+    "de": "Unsere Tochter ist drei Jahre alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-010",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "los hijos",
+   "mark": "los",
+   "de": "die Kinder, eigene",
+   "hint": "Kinder allgemein: los niños",
+   "forms": null,
+   "example": {
+    "es": "Tienen dos hijos.",
+    "de": "Sie haben zwei Kinder."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-011",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el abuelo",
+   "mark": "el",
+   "de": "der Großvater, der Opa",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo cuenta muchas historias.",
+    "de": "Mein Opa erzählt viele Geschichten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-012",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la abuela",
+   "mark": "la",
+   "de": "die Großmutter, die Oma",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela cocina muy bien.",
+    "de": "Meine Oma kocht sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-013",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tío",
+   "mark": "el",
+   "de": "der Onkel",
+   "hint": "In Spanien umgangssprachlich auch: der Typ",
+   "forms": null,
+   "example": {
+    "es": "Mi tío vive en Bilbao.",
+    "de": "Mein Onkel lebt in Bilbao."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-014",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la tía",
+   "mark": "la",
+   "de": "die Tante",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los domingos comemos con mi tía.",
+    "de": "Sonntags essen wir mit meiner Tante."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-015",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el primo",
+   "mark": "el",
+   "de": "der Cousin",
+   "hint": "Die Cousine: la prima",
+   "forms": null,
+   "example": {
+    "es": "Mi primo es muy divertido.",
+    "de": "Mein Cousin ist sehr lustig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-016",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el marido",
+   "mark": "el",
+   "de": "der Ehemann",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su marido trabaja en casa.",
+    "de": "Ihr Mann arbeitet zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-017",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "la mujer",
+   "mark": "la",
+   "de": "die Frau, die Ehefrau",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi mujer es italiana.",
+    "de": "Meine Frau ist Italienerin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-018",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el nieto",
+   "mark": "el",
+   "de": "der Enkel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela tiene cinco nietos.",
+    "de": "Meine Oma hat fünf Enkel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-019",
+   "pack": "familia",
+   "level": "A1",
+   "type": "noun",
+   "es": "el novio",
+   "mark": "el",
+   "de": "der feste Freund, der Bräutigam",
+   "hint": "Die feste Freundin: la novia",
+   "forms": null,
+   "example": {
+    "es": "Ana vive con su novio.",
+    "de": "Ana lebt mit ihrem Freund zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "familia-020",
+   "pack": "familia",
+   "level": "A1",
+   "type": "adj",
+   "es": "casado",
+   "mark": "o",
+   "de": "verheiratet",
+   "hint": "Mit: estar",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana está casada.",
+    "de": "Meine Schwester ist verheiratet."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

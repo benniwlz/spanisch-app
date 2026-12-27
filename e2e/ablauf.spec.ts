@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import fs from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 import { fact, home, learn, ready } from './hilfe.ts'
@@ -64,4 +65,37 @@ test('Eigene Karte anlegen, sie kommt zuerst dran', async ({ page }) => {
   await expect(page.getByText('cool sein')).toBeVisible()
   await home(page); await page.getByText('Weiterlernen').click()
   await expect(page.locator('.run')).toContainText('molar')
+})
+
+test('Eine ganze Lektion richtig lösen, mit Sprechaufgabe und Abschluss', async ({ page }) => {
+  const l = JSON.parse(readFileSync('content/lessons/a1-12.json', 'utf8')) as { exercises: { t: string; q?: string; de?: string; options?: string[]; answers?: string[] }[] }
+  await page.goto('/spanisch-app/#/grammatik/a1-12')
+  await page.getByRole('button', { name: 'Mit Sätzen üben' }).click()
+  const flat = (s: string) => s.replace(/\([^)]*\)\s*$/, '').replace(/[_\s]+/g, '').toLowerCase()
+  let solved = 0, spoken = false
+  for (let i = 0; i < 45; i++) {
+    await page.locator('.run, .end').first().waitFor({ timeout: 8000 })
+    if (!await page.getByRole('button', { name: 'Beenden', exact: true }).isVisible()) break
+    const btn = (name: string | RegExp) => page.getByRole('button', { name, exact: true })
+    const text = flat(await page.locator('.run').innerText())
+    const ex = l.exercises.find((e) => text.includes(flat(e.q ?? e.de!)) && (!e.q || !e.de || text.includes(flat(e.de))))
+    if (ex) {
+      if (ex.t === 'choice') await page.locator('.options button', { hasText: new RegExp(`^${ex.options![0]}$`) }).first().click()
+      else {
+        if (ex.t === 'order') for (const w of ex.answers![0]!.replace(/[.,;:!?¿¡]/g, '').split(' ')) await page.locator('.chips button:not([disabled])', { hasText: new RegExp(`^${w}$`, 'i') }).first().click()
+        else await page.locator('.run .field').fill(ex.answers![0]!)
+        await btn('Prüfen').click()
+      }
+      await expect(page.getByText('Richtig', { exact: true })).toBeVisible(); solved++
+      await btn('Weiter').click()
+    } else {
+      spoken = true
+      const show = btn(/ufdecken$|ansehen$/)
+      if (await show.isVisible()) await show.click()
+      await btn(/^(Gut|Weiter)$/).first().click()
+    }
+    await page.waitForTimeout(300)
+  }
+  expect(solved).toBe(l.exercises.length); expect(spoken).toBe(true)
+  await page.screenshot({ path: `test-results/abschluss-${test.info().project.name}.png` })
 })

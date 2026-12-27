@@ -8,7 +8,7 @@
   "*para* blickt nach vorn: Ziel, Zweck, Empfänger, Frist. *Es para ti*, *estudio para aprender*, *para el lunes*.",
   "*por* blickt zurück oder hindurch: Grund, Weg, Mittel, Tausch, Häufigkeit. *Por la lluvia*, *por el parque*, *por correo*, *por diez euros*, *dos veces por semana*.",
   "„Um zu“ heißt *para* mit Infinitiv: *Ahorro para viajar*. Auf die Frage „Warum?“ antwortest du mit *porque* und einem Satz oder mit *por* und einem Substantiv.",
-  "Tageszeiten ohne Uhrzeit stehen mit *por*: *por la mañana*. Mit Uhrzeit steht *de*: *a las ocho de la mañana*.",
+  "Tageszeiten ohne Uhrzeit stehen mit *por*: *por la mañana*. Nur mittags heißt es *a mediodía*. Mit Uhrzeit steht *de*: *a las ocho de la mañana*.",
   "Feste Wendungen lernst du am besten ganz: *por favor*, *por fin*, *por ejemplo*, *por eso*, *por supuesto*, *para siempre*."
  ],
  "hero": {
@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "why": "Marta bekommt den Kaffee, sie ist die Empfängerin.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-02",
@@ -103,8 +103,8 @@
     "de"
    ],
    "answer": 0,
-   "why": "*gracias* steht immer mit *por*.",
-   "checked": false
+   "why": "Wofür du dankst, steht nach *gracias* mit *por*.",
+   "checked": true
   },
   {
    "id": "a2-11-03",
@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "why": "Sevilla ist das Ziel der Reise.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-04",
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "why": "Das Mittel steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-05",
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "why": "Eine Frist steht mit *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-06",
@@ -157,7 +157,7 @@
     "para"
    ],
    "why": "„Um zu“ heißt *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-07",
@@ -168,7 +168,7 @@
     "por"
    ],
    "why": "Tageszeiten ohne Uhrzeit stehen mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-08",
@@ -179,7 +179,7 @@
     "por"
    ],
    "why": "Bei Preisen und Tausch steht *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-09",
@@ -190,7 +190,7 @@
     "por"
    ],
    "why": "Der Weg führt hindurch, also *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-10",
@@ -201,7 +201,7 @@
     "por"
    ],
    "why": "Ein Grund steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-11",
@@ -212,7 +212,7 @@
     "para"
    ],
    "why": "Der Zweck steht mit *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-12",
@@ -225,7 +225,7 @@
     "por"
    ],
    "why": "Der Empfänger steht mit *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-13",
@@ -238,7 +238,7 @@
     "para"
    ],
    "why": "Der Weg steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-14",
@@ -251,7 +251,7 @@
     "por"
    ],
    "why": "„Um zu“ heißt *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-15",
@@ -259,13 +259,14 @@
    "de": "Ich gehe einmal pro Woche schwimmen.",
    "answers": [
     "Voy a nadar una vez por semana.",
-    "Una vez por semana voy a nadar."
+    "Una vez por semana voy a nadar.",
+    "Voy una vez por semana a nadar."
    ],
    "extra": [
     "para"
    ],
    "why": "Häufigkeit steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-16",
@@ -278,7 +279,7 @@
     "para"
    ],
    "why": "*gracias* steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-17",
@@ -290,18 +291,18 @@
     "Eso es para ti."
    ],
    "why": "Nach *para* heißt es *ti*, ohne Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-18",
    "t": "translate",
-   "de": "Ich brauche es bis morgen. (das Auto)",
+   "de": "Ich brauche ihn bis morgen. (den Bericht, el informe; morgen ist die Frist)",
    "answers": [
     "lo necesito para mañana.",
     "Yo lo necesito para mañana."
    ],
    "why": "Eine Frist steht mit *para*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-19",
@@ -314,7 +315,7 @@
     "Muchas gracias por ayudarme."
    ],
    "why": "*gracias* steht mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-20",
@@ -322,24 +323,28 @@
    "de": "Morgens trinke ich Kaffee.",
    "answers": [
     "Por la mañana bebo café.",
-    "Por la mañana yo bebo café.",
+    "Yo por la mañana bebo café.",
     "Por la mañana tomo café.",
-    "Por la mañana yo tomo café.",
+    "Yo por la mañana tomo café.",
     "Por las mañanas bebo café.",
-    "Por las mañanas yo bebo café.",
+    "Yo por las mañanas bebo café.",
     "Por las mañanas tomo café.",
+    "Yo por las mañanas tomo café.",
+    "Por la mañana yo bebo café.",
+    "Por la mañana yo tomo café.",
+    "Por las mañanas yo bebo café.",
     "Por las mañanas yo tomo café.",
     "Bebo café por la mañana.",
     "Yo bebo café por la mañana.",
-    "Tomo café por la mañana.",
-    "Yo tomo café por la mañana.",
     "Bebo café por las mañanas.",
     "Yo bebo café por las mañanas.",
+    "Tomo café por la mañana.",
+    "Yo tomo café por la mañana.",
     "Tomo café por las mañanas.",
     "Yo tomo café por las mañanas."
    ],
    "why": "Tageszeiten stehen mit *por*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a2-11-21",
@@ -347,10 +352,16 @@
    "de": "Ich lerne, um die Prüfung zu bestehen.",
    "answers": [
     "Estudio para aprobar el examen.",
-    "Yo estudio para aprobar el examen."
+    "Yo estudio para aprobar el examen.",
+    "Estudio para pasar el examen.",
+    "Yo estudio para pasar el examen.",
+    "Estoy estudiando para aprobar el examen.",
+    "Yo estoy estudiando para aprobar el examen.",
+    "Estoy estudiando para pasar el examen.",
+    "Yo estoy estudiando para pasar el examen."
    ],
    "why": "„Um zu“ heißt *para*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -365,9 +376,9 @@
   "de": "Sag, wozu du Spanisch lernst und aus welchem Grund du damit angefangen hast.",
   "examples": [
    "Aprendo español para hablar con la gente y por mis amigos de Valencia.",
-   "Ahorro para viajar a Cádiz y por la tarde trabajo en un bar.",
-   "Voy al gimnasio dos veces por semana para estar en forma."
+   "Aprendo español para viajar a Cádiz y por la música.",
+   "Aprendo español para trabajar en España y por mi novia."
   ]
  },
- "checked": false
+ "checked": true
 }
