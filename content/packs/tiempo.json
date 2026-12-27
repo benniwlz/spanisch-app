@@ -1,0 +1,362 @@
+{
+ "id": "tiempo",
+ "title": "Wetter und Natur",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "A1",
+ "order": 27,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué tiempo hace hoy?",
+  "de": "Beschreib das Wetter heute und welches Wetter du magst.",
+  "words": [
+   "hace",
+   "llover",
+   "me gusta"
+  ],
+  "model": "Hoy hace sol, pero también hace viento. En mi ciudad llueve mucho en otoño. Me gusta la primavera porque hay muchas flores.",
+  "modelDe": "Heute ist es sonnig, aber es ist auch windig. In meiner Stadt regnet es im Herbst viel. Ich mag den Frühling, weil es viele Blumen gibt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "tiempo-001",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tiempo",
+   "mark": "el",
+   "de": "das Wetter, die Zeit",
+   "hint": "Heißt beides",
+   "forms": null,
+   "example": {
+    "es": "Hoy hace muy buen tiempo.",
+    "de": "Heute ist sehr schönes Wetter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-002",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hace sol",
+   "mark": null,
+   "de": "die Sonne scheint",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy hace sol y calor.",
+    "de": "Heute ist es sonnig und heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-003",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hace frío",
+   "mark": null,
+   "de": "es ist kalt",
+   "hint": "Beim Wetter mit *hacer*, nicht mit *ser*",
+   "forms": null,
+   "example": {
+    "es": "En enero hace frío.",
+    "de": "Im Januar ist es kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-004",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hace calor",
+   "mark": null,
+   "de": "es ist heiß, es ist warm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En agosto hace mucho calor.",
+    "de": "Im August ist es sehr heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-005",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hace viento",
+   "mark": null,
+   "de": "es ist windig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hace viento en la playa.",
+    "de": "Am Strand ist es windig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-006",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "verb",
+   "es": "llover",
+   "mark": "er",
+   "de": "regnen",
+   "hint": "Unregelmäßig: llueve",
+   "forms": null,
+   "example": {
+    "es": "En Galicia llueve mucho.",
+    "de": "In Galicien regnet es viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-007",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "verb",
+   "es": "nevar",
+   "mark": "ar",
+   "de": "schneien",
+   "hint": "Unregelmäßig: nieva",
+   "forms": null,
+   "example": {
+    "es": "En la montaña nieva mucho.",
+    "de": "In den Bergen schneit es viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-008",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lluvia",
+   "mark": "la",
+   "de": "der Regen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No me gusta la lluvia.",
+    "de": "Ich mag keinen Regen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-009",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la nieve",
+   "mark": "la",
+   "de": "der Schnee",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños juegan en la nieve.",
+    "de": "Die Kinder spielen im Schnee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-010",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la nube",
+   "mark": "la",
+   "de": "die Wolke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No hay ni una nube.",
+    "de": "Es ist keine einzige Wolke da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-011",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cielo",
+   "mark": "el",
+   "de": "der Himmel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cielo está muy azul.",
+    "de": "Der Himmel ist sehr blau."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-012",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el sol",
+   "mark": "el",
+   "de": "die Sonne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sol sale a las siete.",
+    "de": "Die Sonne geht um sieben auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-013",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la luna",
+   "mark": "la",
+   "de": "der Mond",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La luna está muy bonita hoy.",
+    "de": "Der Mond ist heute sehr schön."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-014",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el mar",
+   "mark": "el",
+   "de": "das Meer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El mar está tranquilo.",
+    "de": "Das Meer ist ruhig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-015",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la playa",
+   "mark": "la",
+   "de": "der Strand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vamos a la playa en verano.",
+    "de": "Im Sommer gehen wir an den Strand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-016",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la montaña",
+   "mark": "la",
+   "de": "der Berg, das Gebirge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivimos cerca de la montaña.",
+    "de": "Wir wohnen in der Nähe der Berge."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-017",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el río",
+   "mark": "el",
+   "de": "der Fluss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El río pasa por la ciudad.",
+    "de": "Der Fluss fließt durch die Stadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-018",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el árbol",
+   "mark": "el",
+   "de": "der Baum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un árbol en la plaza.",
+    "de": "Auf dem Platz steht ein Baum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-019",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la flor",
+   "mark": "la",
+   "de": "die Blume",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estas flores son para ti.",
+    "de": "Diese Blumen sind für dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiempo-020",
+   "pack": "tiempo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el campo",
+   "mark": "el",
+   "de": "das Land, das Feld",
+   "hint": "Im Gegensatz zur Stadt",
+   "forms": null,
+   "example": {
+    "es": "Mis tíos viven en el campo.",
+    "de": "Mein Onkel und meine Tante leben auf dem Land."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

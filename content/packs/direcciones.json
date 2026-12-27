@@ -1,0 +1,362 @@
+{
+ "id": "direcciones",
+ "title": "Nach dem Weg fragen",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "A1",
+ "order": 17,
+ "version": 1,
+ "speak": {
+  "q": "Perdone, ¿dónde está la estación?",
+  "de": "Erklär einer fremden Person den Weg.",
+  "words": [
+   "todo recto",
+   "a la derecha",
+   "al lado de"
+  ],
+  "model": "Está cerca. Tiene que ir todo recto y girar en la segunda calle a la derecha. La estación está al lado del parque.",
+  "modelDe": "Er ist in der Nähe. Sie müssen geradeaus gehen und in der zweiten Straße rechts abbiegen. Der Bahnhof ist neben dem Park."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "direcciones-001",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "a la derecha",
+   "mark": null,
+   "de": "rechts, nach rechts",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El banco está a la derecha.",
+    "de": "Die Bank ist rechts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-002",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "a la izquierda",
+   "mark": null,
+   "de": "links, nach links",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El baño está a la izquierda.",
+    "de": "Die Toilette ist links."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-003",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "todo recto",
+   "mark": null,
+   "de": "geradeaus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes que ir todo recto.",
+    "de": "Du musst geradeaus gehen."
+   },
+   "region": "In Lateinamerika meist: *derecho*",
+   "checked": true
+  },
+  {
+   "id": "direcciones-004",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "verb",
+   "es": "girar",
+   "mark": "ar",
+   "de": "abbiegen, drehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tienes que girar en la plaza.",
+    "de": "Du musst am Platz abbiegen."
+   },
+   "region": "In Lateinamerika oft: *doblar*",
+   "checked": true
+  },
+  {
+   "id": "direcciones-005",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "verb",
+   "es": "cruzar",
+   "mark": "ar",
+   "de": "überqueren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cruzamos la calle.",
+    "de": "Wir überqueren die Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-006",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "verb",
+   "es": "seguir",
+   "mark": "ir",
+   "de": "weitergehen, folgen",
+   "hint": "Unregelmäßig: yo sigo",
+   "forms": null,
+   "example": {
+    "es": "Sigo por esta calle.",
+    "de": "Ich gehe diese Straße weiter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-007",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "cerca de",
+   "mark": null,
+   "de": "in der Nähe von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivo cerca de la playa.",
+    "de": "Ich wohne in der Nähe des Strands."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-008",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "lejos de",
+   "mark": null,
+   "de": "weit weg von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hotel está lejos del centro.",
+    "de": "Das Hotel ist weit vom Zentrum entfernt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-009",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "al lado de",
+   "mark": null,
+   "de": "neben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La farmacia está al lado del bar.",
+    "de": "Die Apotheke ist neben der Bar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-010",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "enfrente de",
+   "mark": null,
+   "de": "gegenüber von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivo enfrente del parque.",
+    "de": "Ich wohne gegenüber vom Park."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-011",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "delante de",
+   "mark": null,
+   "de": "vor",
+   "hint": "Räumlich. Zeitlich: antes de",
+   "forms": null,
+   "example": {
+    "es": "El coche está delante de la casa.",
+    "de": "Das Auto steht vor dem Haus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-012",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "detrás de",
+   "mark": null,
+   "de": "hinter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay un jardín detrás de la casa.",
+    "de": "Hinter dem Haus ist ein Garten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-013",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "entre",
+   "mark": null,
+   "de": "zwischen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bar está entre dos tiendas.",
+    "de": "Die Bar ist zwischen zwei Läden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-014",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "encima de",
+   "mark": null,
+   "de": "auf, über",
+   "hint": "Räumlich. Auch: sobre",
+   "forms": null,
+   "example": {
+    "es": "El gato está encima de la mesa.",
+    "de": "Die Katze ist auf dem Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-015",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "debajo de",
+   "mark": null,
+   "de": "unter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tus zapatos están debajo de la cama.",
+    "de": "Deine Schuhe sind unter dem Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-016",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "adv",
+   "es": "aquí",
+   "mark": null,
+   "de": "hier",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí hay mucha gente.",
+    "de": "Hier sind viele Leute."
+   },
+   "region": "In Lateinamerika oft: *acá*",
+   "checked": true
+  },
+  {
+   "id": "direcciones-017",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "adv",
+   "es": "allí",
+   "mark": null,
+   "de": "dort",
+   "hint": "Weiter weg. Beim Gesprächspartner: ahí",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana vive allí.",
+    "de": "Meine Schwester wohnt dort."
+   },
+   "region": "In Lateinamerika oft: *allá*",
+   "checked": true
+  },
+  {
+   "id": "direcciones-018",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la esquina",
+   "mark": "la",
+   "de": "die Ecke",
+   "hint": "Außen, an der Straße. Innen: el rincón",
+   "forms": null,
+   "example": {
+    "es": "Hay una panadería en la esquina.",
+    "de": "An der Ecke ist eine Bäckerei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-019",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el semáforo",
+   "mark": "el",
+   "de": "die Ampel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El semáforo está en rojo.",
+    "de": "Die Ampel ist rot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "direcciones-020",
+   "pack": "direcciones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el mapa",
+   "mark": "el",
+   "de": "die Landkarte, der Stadtplan",
+   "hint": "Männlich trotz -a. Stadtplan auch: el plano",
+   "forms": null,
+   "example": {
+    "es": "No entiendo este mapa.",
+    "de": "Ich verstehe diese Karte nicht."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

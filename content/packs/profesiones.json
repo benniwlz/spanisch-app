@@ -1,0 +1,362 @@
+{
+ "id": "profesiones",
+ "title": "Berufe",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "A1",
+ "order": 24,
+ "version": 1,
+ "speak": {
+  "q": "¿A qué te dedicas?",
+  "de": "Erzähl, was du beruflich machst oder machen möchtest.",
+  "words": [
+   "soy",
+   "trabajar en",
+   "me gusta"
+  ],
+  "model": "Soy enfermera y trabajo en un hospital. Mi trabajo es difícil, pero me gusta. Mi marido es cocinero.",
+  "modelDe": "Ich bin Krankenschwester und arbeite in einem Krankenhaus. Meine Arbeit ist schwer, aber sie gefällt mir. Mein Mann ist Koch."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "profesiones-001",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el trabajo",
+   "mark": "el",
+   "de": "die Arbeit, der Job",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi trabajo es interesante.",
+    "de": "Meine Arbeit ist interessant."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-002",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la profesión",
+   "mark": "la",
+   "de": "der Beruf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es tu profesión?",
+    "de": "Was ist dein Beruf?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-003",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el médico",
+   "mark": "el",
+   "de": "der Arzt",
+   "hint": "Die Ärztin: la médica, oft auch: la médico",
+   "forms": null,
+   "example": {
+    "es": "El médico habla alemán.",
+    "de": "Der Arzt spricht Deutsch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-004",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el enfermero",
+   "mark": "el",
+   "de": "der Krankenpfleger",
+   "hint": "Die Krankenschwester: la enfermera",
+   "forms": null,
+   "example": {
+    "es": "El enfermero trabaja de noche.",
+    "de": "Der Krankenpfleger arbeitet nachts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-005",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el profesor",
+   "mark": "el",
+   "de": "der Lehrer",
+   "hint": "Die Lehrerin: la profesora. In der Grundschule meist: el maestro",
+   "forms": null,
+   "example": {
+    "es": "Mi profesor es de Málaga.",
+    "de": "Mein Lehrer ist aus Málaga."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-006",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el abogado",
+   "mark": "el",
+   "de": "der Rechtsanwalt",
+   "hint": "Die Anwältin: la abogada",
+   "forms": null,
+   "example": {
+    "es": "Necesito un buen abogado.",
+    "de": "Ich brauche einen guten Anwalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-007",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cocinero",
+   "mark": "el",
+   "de": "der Koch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cocinero prepara la cena.",
+    "de": "Der Koch bereitet das Abendessen zu."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-008",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el ingeniero",
+   "mark": "el",
+   "de": "der Ingenieur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermano es ingeniero.",
+    "de": "Mein Bruder ist Ingenieur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-009",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el vendedor",
+   "mark": "el",
+   "de": "der Verkäufer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El vendedor es muy simpático.",
+    "de": "Der Verkäufer ist sehr nett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-010",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el peluquero",
+   "mark": "el",
+   "de": "der Friseur",
+   "hint": "Die Friseurin: la peluquera",
+   "forms": null,
+   "example": {
+    "es": "Voy al peluquero cada mes.",
+    "de": "Ich gehe jeden Monat zum Friseur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-011",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el bombero",
+   "mark": "el",
+   "de": "der Feuerwehrmann",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los bomberos llegan muy rápido.",
+    "de": "Die Feuerwehrleute kommen sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-012",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el periodista",
+   "mark": null,
+   "de": "der Journalist",
+   "hint": "Die Journalistin: la periodista",
+   "forms": null,
+   "example": {
+    "es": "Mi vecina es periodista.",
+    "de": "Meine Nachbarin ist Journalistin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-013",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el jefe",
+   "mark": "el",
+   "de": "der Chef",
+   "hint": "Die Chefin: la jefa",
+   "forms": null,
+   "example": {
+    "es": "Mi jefe habla mucho.",
+    "de": "Mein Chef redet viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-014",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el compañero",
+   "mark": "el",
+   "de": "der Kollege, der Kamerad",
+   "hint": "Auch Mitschüler oder Mitbewohner",
+   "forms": null,
+   "example": {
+    "es": "Como con mis compañeros.",
+    "de": "Ich esse mit meinen Kollegen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-015",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la empresa",
+   "mark": "la",
+   "de": "die Firma",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La empresa tiene veinte empleados.",
+    "de": "Die Firma hat zwanzig Angestellte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-016",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la oficina",
+   "mark": "la",
+   "de": "das Büro",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajo en una oficina.",
+    "de": "Ich arbeite in einem Büro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-017",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la fábrica",
+   "mark": "la",
+   "de": "die Fabrik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre trabaja en una fábrica.",
+    "de": "Mein Vater arbeitet in einer Fabrik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-018",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "trabajar de",
+   "mark": null,
+   "de": "arbeiten als",
+   "hint": "Auch: trabajar como",
+   "forms": null,
+   "example": {
+    "es": "Trabajo de camarera.",
+    "de": "Ich arbeite als Kellnerin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-019",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "dedicarse a",
+   "mark": null,
+   "de": "beruflich machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿A qué te dedicas?",
+    "de": "Was machst du beruflich?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "profesiones-020",
+   "pack": "profesiones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "estar en paro",
+   "mark": null,
+   "de": "arbeitslos sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi primo está en paro.",
+    "de": "Mein Cousin ist arbeitslos."
+   },
+   "region": "In Lateinamerika: *estar desempleado*",
+   "checked": true
+  }
+ ]
+}

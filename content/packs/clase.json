@@ -1,0 +1,362 @@
+{
+ "id": "clase",
+ "title": "Im Unterricht",
+ "topic": "Schule, Studium, Lernen",
+ "level": "A1",
+ "order": 29,
+ "version": 1,
+ "speak": {
+  "q": "¿Por qué aprendes español?",
+  "de": "Erzähl, warum und wie du Spanisch lernst.",
+  "words": [
+   "aprender",
+   "la palabra",
+   "difícil"
+  ],
+  "model": "Aprendo español porque me gusta mucho España. Estudio palabras nuevas todos los días. La pronunciación es fácil, pero la gramática es difícil.",
+  "modelDe": "Ich lerne Spanisch, weil mir Spanien sehr gefällt. Ich lerne jeden Tag neue Wörter. Die Aussprache ist leicht, aber die Grammatik ist schwer."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "clase-001",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la clase",
+   "mark": "la",
+   "de": "der Unterricht, die Klasse",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La clase empieza a las nueve.",
+    "de": "Der Unterricht beginnt um neun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-002",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la escuela",
+   "mark": "la",
+   "de": "die Schule",
+   "hint": "Allgemein. Die Schule für Kinder heißt in Spanien meist: el colegio",
+   "forms": null,
+   "example": {
+    "es": "La escuela está cerca.",
+    "de": "Die Schule ist in der Nähe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-003",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el alumno",
+   "mark": "el",
+   "de": "der Schüler",
+   "hint": "Die Schülerin: la alumna",
+   "forms": null,
+   "example": {
+    "es": "Los alumnos hacen un examen.",
+    "de": "Die Schüler schreiben eine Prüfung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-004",
+   "pack": "clase",
+   "level": "A1",
+   "type": "verb",
+   "es": "estudiar",
+   "mark": "ar",
+   "de": "lernen, studieren",
+   "hint": "Mit Buch und Heft. Etwas neu können: aprender",
+   "forms": null,
+   "example": {
+    "es": "Estudio todos los días.",
+    "de": "Ich lerne jeden Tag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-005",
+   "pack": "clase",
+   "level": "A1",
+   "type": "verb",
+   "es": "aprender",
+   "mark": "er",
+   "de": "lernen, erlernen",
+   "hint": "Etwas neu können. Mit Buch und Heft: estudiar",
+   "forms": null,
+   "example": {
+    "es": "Aprendo mucho en esta clase.",
+    "de": "Ich lerne viel in diesem Unterricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-006",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la palabra",
+   "mark": "la",
+   "de": "das Wort",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No conozco esa palabra.",
+    "de": "Dieses Wort kenne ich nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-007",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la frase",
+   "mark": "la",
+   "de": "der Satz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribo una frase con «casa».",
+    "de": "Ich schreibe einen Satz mit „casa“."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-008",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la pregunta",
+   "mark": "la",
+   "de": "die Frage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una pregunta.",
+    "de": "Ich habe eine Frage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-009",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la respuesta",
+   "mark": "la",
+   "de": "die Antwort",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La respuesta es correcta.",
+    "de": "Die Antwort ist richtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-010",
+   "pack": "clase",
+   "level": "A1",
+   "type": "verb",
+   "es": "responder",
+   "mark": "er",
+   "de": "antworten",
+   "hint": "Auch: contestar",
+   "forms": null,
+   "example": {
+    "es": "Luis no responde.",
+    "de": "Luis antwortet nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-011",
+   "pack": "clase",
+   "level": "A1",
+   "type": "verb",
+   "es": "repetir",
+   "mark": "ir",
+   "de": "wiederholen",
+   "hint": "Unregelmäßig: yo repito",
+   "forms": null,
+   "example": {
+    "es": "¿Puede repetir la pregunta?",
+    "de": "Können Sie die Frage wiederholen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-012",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "los deberes",
+   "mark": "los",
+   "de": "die Hausaufgaben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños hacen los deberes.",
+    "de": "Die Kinder machen die Hausaufgaben."
+   },
+   "region": "In Lateinamerika meist: *la tarea*",
+   "checked": true
+  },
+  {
+   "id": "clase-013",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el examen",
+   "mark": "el",
+   "de": "die Prüfung",
+   "hint": "Mehrzahl mit Akzent: exámenes",
+   "forms": null,
+   "example": {
+    "es": "El examen es el viernes.",
+    "de": "Die Prüfung ist am Freitag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-014",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cuaderno",
+   "mark": "el",
+   "de": "das Heft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribo en mi cuaderno.",
+    "de": "Ich schreibe in mein Heft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-015",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el bolígrafo",
+   "mark": "el",
+   "de": "der Kugelschreiber",
+   "hint": "Kurz: el boli",
+   "forms": null,
+   "example": {
+    "es": "¿Tienes un bolígrafo?",
+    "de": "Hast du einen Kugelschreiber?"
+   },
+   "region": "In Lateinamerika oft: *la lapicera*, *el lapicero*",
+   "checked": true
+  },
+  {
+   "id": "clase-016",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el lápiz",
+   "mark": "el",
+   "de": "der Bleistift",
+   "hint": "Mehrzahl: lápices",
+   "forms": null,
+   "example": {
+    "es": "Dibujo con lápiz.",
+    "de": "Ich zeichne mit Bleistift."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-017",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "la página",
+   "mark": "la",
+   "de": "die Seite im Buch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estamos en la página diez.",
+    "de": "Wir sind auf Seite zehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-018",
+   "pack": "clase",
+   "level": "A1",
+   "type": "noun",
+   "es": "el idioma",
+   "mark": "el",
+   "de": "die Sprache",
+   "hint": "Männlich trotz -a. Auch: la lengua",
+   "forms": null,
+   "example": {
+    "es": "El español es un idioma bonito.",
+    "de": "Spanisch ist eine schöne Sprache."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-019",
+   "pack": "clase",
+   "level": "A1",
+   "type": "adj",
+   "es": "fácil",
+   "mark": null,
+   "de": "leicht, einfach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ejercicio es muy fácil.",
+    "de": "Die Übung ist sehr leicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "clase-020",
+   "pack": "clase",
+   "level": "A1",
+   "type": "adj",
+   "es": "difícil",
+   "mark": null,
+   "de": "schwer, schwierig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El examen es difícil.",
+    "de": "Die Prüfung ist schwer."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

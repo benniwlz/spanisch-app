@@ -1,0 +1,362 @@
+{
+ "id": "cuerpo",
+ "title": "Körper",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "A1",
+ "order": 26,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te duele?",
+  "de": "Du bist beim Arzt. Sag, was dir wehtut.",
+  "words": [
+   "me duele",
+   "la cabeza",
+   "desde"
+  ],
+  "model": "Buenos días. Me duele la cabeza y también me duelen los ojos. Estoy muy cansada. ¿Qué puedo hacer?",
+  "modelDe": "Guten Tag. Mir tut der Kopf weh, und auch die Augen tun mir weh. Ich bin sehr müde. Was kann ich tun?"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "cuerpo-001",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cuerpo",
+   "mark": "el",
+   "de": "der Körper",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cuerpo necesita agua.",
+    "de": "Der Körper braucht Wasser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-002",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cabeza",
+   "mark": "la",
+   "de": "der Kopf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele la cabeza.",
+    "de": "Ich habe Kopfschmerzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-003",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cara",
+   "mark": "la",
+   "de": "das Gesicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me lavo la cara.",
+    "de": "Ich wasche mir das Gesicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-004",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el ojo",
+   "mark": "el",
+   "de": "das Auge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Marta tiene los ojos verdes.",
+    "de": "Marta hat grüne Augen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-005",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la nariz",
+   "mark": "la",
+   "de": "die Nase",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El niño tiene la nariz roja.",
+    "de": "Das Kind hat eine rote Nase."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-006",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la boca",
+   "mark": "la",
+   "de": "der Mund",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El perro tiene la boca abierta.",
+    "de": "Der Hund hat das Maul offen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-007",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el diente",
+   "mark": "el",
+   "de": "der Zahn",
+   "hint": "Backenzahn: la muela",
+   "forms": null,
+   "example": {
+    "es": "El bebé ya tiene un diente.",
+    "de": "Das Baby hat schon einen Zahn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-008",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la oreja",
+   "mark": "la",
+   "de": "das Ohr",
+   "hint": "Außen. Innen, auch bei Ohrenschmerzen: el oído",
+   "forms": null,
+   "example": {
+    "es": "El gato tiene las orejas negras.",
+    "de": "Die Katze hat schwarze Ohren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-009",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cuello",
+   "mark": "el",
+   "de": "der Hals",
+   "hint": "Außen. Innen: la garganta",
+   "forms": null,
+   "example": {
+    "es": "La jirafa tiene el cuello muy largo.",
+    "de": "Die Giraffe hat einen sehr langen Hals."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-010",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el brazo",
+   "mark": "el",
+   "de": "der Arm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo el brazo roto.",
+    "de": "Mein Arm ist gebrochen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-011",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la mano",
+   "mark": "la",
+   "de": "die Hand",
+   "hint": "Weiblich trotz -o",
+   "forms": null,
+   "example": {
+    "es": "Me lavo las manos.",
+    "de": "Ich wasche mir die Hände."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-012",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el dedo",
+   "mark": "el",
+   "de": "der Finger",
+   "hint": "Auch: der Zeh",
+   "forms": null,
+   "example": {
+    "es": "Me duele este dedo.",
+    "de": "Dieser Finger tut mir weh."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-013",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la espalda",
+   "mark": "la",
+   "de": "der Rücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele mucho la espalda.",
+    "de": "Mir tut der Rücken sehr weh."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-014",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el estómago",
+   "mark": "el",
+   "de": "der Magen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele el estómago.",
+    "de": "Ich habe Magenschmerzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-015",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la barriga",
+   "mark": "la",
+   "de": "der Bauch",
+   "hint": "Umgangssprachlich",
+   "forms": null,
+   "example": {
+    "es": "El niño tiene la barriga llena.",
+    "de": "Das Kind hat den Bauch voll."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-016",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la pierna",
+   "mark": "la",
+   "de": "das Bein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene las piernas muy largas.",
+    "de": "Er hat sehr lange Beine."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-017",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "la rodilla",
+   "mark": "la",
+   "de": "das Knie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me duele la rodilla derecha.",
+    "de": "Mir tut das rechte Knie weh."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-018",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pie",
+   "mark": "el",
+   "de": "der Fuß",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este zapato es para el pie izquierdo.",
+    "de": "Dieser Schuh ist für den linken Fuß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-019",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "noun",
+   "es": "el corazón",
+   "mark": "el",
+   "de": "das Herz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El corazón está a la izquierda.",
+    "de": "Das Herz ist links."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cuerpo-020",
+   "pack": "cuerpo",
+   "level": "A1",
+   "type": "verb",
+   "es": "doler",
+   "mark": "er",
+   "de": "wehtun, schmerzen",
+   "hint": "Wie gustar: me duele, me duelen",
+   "forms": null,
+   "example": {
+    "es": "Me duelen los pies.",
+    "de": "Mir tun die Füße weh."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

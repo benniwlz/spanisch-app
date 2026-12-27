@@ -1,0 +1,362 @@
+{
+ "id": "dias",
+ "title": "Tage, Monate, Jahreszeiten",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "A1",
+ "order": 22,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces esta semana?",
+  "de": "Erzähl, was du an verschiedenen Tagen machst.",
+  "words": [
+   "el lunes",
+   "el fin de semana",
+   "hoy"
+  ],
+  "model": "Hoy trabajo hasta las cinco. El martes voy al gimnasio y el jueves ceno con mi hermana. El fin de semana no hago nada.",
+  "modelDe": "Heute arbeite ich bis fünf. Am Dienstag gehe ich ins Fitnessstudio, und am Donnerstag esse ich mit meiner Schwester zu Abend. Am Wochenende mache ich nichts."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "dias-001",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el lunes",
+   "mark": "el",
+   "de": "der Montag, am Montag",
+   "hint": "Tage immer klein geschrieben",
+   "forms": null,
+   "example": {
+    "es": "El lunes tengo clase.",
+    "de": "Am Montag habe ich Unterricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-002",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el miércoles",
+   "mark": "el",
+   "de": "der Mittwoch, am Mittwoch",
+   "hint": "Davor kommt: el martes, der Dienstag",
+   "forms": null,
+   "example": {
+    "es": "El miércoles voy al médico.",
+    "de": "Am Mittwoch gehe ich zum Arzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-003",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el jueves",
+   "mark": "el",
+   "de": "der Donnerstag, am Donnerstag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El jueves juego al tenis.",
+    "de": "Am Donnerstag spiele ich Tennis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-004",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el viernes",
+   "mark": "el",
+   "de": "der Freitag, am Freitag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El viernes salgo con amigos.",
+    "de": "Am Freitag gehe ich mit Freunden aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-005",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el sábado",
+   "mark": "el",
+   "de": "der Samstag, am Samstag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sábado dormimos mucho.",
+    "de": "Am Samstag schlafen wir viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-006",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el domingo",
+   "mark": "el",
+   "de": "der Sonntag, am Sonntag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El domingo comemos en familia.",
+    "de": "Am Sonntag essen wir mit der Familie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-007",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el día",
+   "mark": "el",
+   "de": "der Tag",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Hoy es un día muy bonito.",
+    "de": "Heute ist ein sehr schöner Tag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-008",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "la semana",
+   "mark": "la",
+   "de": "die Woche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Esta semana trabajo mucho.",
+    "de": "Diese Woche arbeite ich viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-009",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el fin de semana",
+   "mark": "el",
+   "de": "das Wochenende",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué haces el fin de semana?",
+    "de": "Was machst du am Wochenende?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-010",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el mes",
+   "mark": "el",
+   "de": "der Monat",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este mes voy a Cádiz.",
+    "de": "Diesen Monat fahre ich nach Cádiz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-011",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el año",
+   "mark": "el",
+   "de": "das Jahr",
+   "hint": "Das ñ ist wichtig: *ano* heißt After",
+   "forms": null,
+   "example": {
+    "es": "El año tiene doce meses.",
+    "de": "Das Jahr hat zwölf Monate."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-012",
+   "pack": "dias",
+   "level": "A1",
+   "type": "adv",
+   "es": "hoy",
+   "mark": null,
+   "de": "heute",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy no trabajo.",
+    "de": "Heute arbeite ich nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-013",
+   "pack": "dias",
+   "level": "A1",
+   "type": "adv",
+   "es": "mañana",
+   "mark": null,
+   "de": "morgen",
+   "hint": "*la mañana* heißt: der Morgen",
+   "forms": null,
+   "example": {
+    "es": "Mañana voy a la playa.",
+    "de": "Morgen gehe ich an den Strand."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-014",
+   "pack": "dias",
+   "level": "A1",
+   "type": "adv",
+   "es": "ayer",
+   "mark": null,
+   "de": "gestern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este pan es de ayer.",
+    "de": "Dieses Brot ist von gestern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-015",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "la primavera",
+   "mark": "la",
+   "de": "der Frühling",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En primavera hay muchas flores.",
+    "de": "Im Frühling gibt es viele Blumen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-016",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el verano",
+   "mark": "el",
+   "de": "der Sommer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En verano hace mucho calor.",
+    "de": "Im Sommer ist es sehr heiß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-017",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el otoño",
+   "mark": "el",
+   "de": "der Herbst",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En otoño llueve mucho.",
+    "de": "Im Herbst regnet es viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-018",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el invierno",
+   "mark": "el",
+   "de": "der Winter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En invierno hace frío.",
+    "de": "Im Winter ist es kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-019",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cumpleaños",
+   "mark": "el",
+   "de": "der Geburtstag",
+   "hint": "Einzahl und Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "Mi cumpleaños es en agosto.",
+    "de": "Mein Geburtstag ist im August."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dias-020",
+   "pack": "dias",
+   "level": "A1",
+   "type": "noun",
+   "es": "la fecha",
+   "mark": "la",
+   "de": "das Datum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué fecha es hoy?",
+    "de": "Welches Datum ist heute?"
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

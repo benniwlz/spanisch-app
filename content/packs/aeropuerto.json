@@ -1,0 +1,362 @@
+{
+ "id": "aeropuerto",
+ "title": "Am Flughafen",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "A2",
+ "order": 5,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué ha pasado con su vuelo?",
+  "de": "Dein Flug hat Verspätung. Erklär dein Problem am Schalter.",
+  "words": [
+   "el vuelo",
+   "el retraso",
+   "la maleta"
+  ],
+  "model": "Mi vuelo a Hamburgo tiene dos horas de retraso y voy a perder el siguiente avión. Ya he facturado la maleta. ¿Hay otro vuelo esta noche?",
+  "modelDe": "Mein Flug nach Hamburg hat zwei Stunden Verspätung, und ich werde den nächsten Flug verpassen. Ich habe den Koffer schon aufgegeben. Gibt es heute Abend noch einen anderen Flug?"
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "aeropuerto-001",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el aeropuerto",
+   "mark": "el",
+   "de": "der Flughafen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vamos al aeropuerto en taxi.",
+    "de": "Wir fahren mit dem Taxi zum Flughafen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-002",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el vuelo",
+   "mark": "el",
+   "de": "der Flug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El vuelo dura tres horas.",
+    "de": "Der Flug dauert drei Stunden."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-003",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la maleta",
+   "mark": "la",
+   "de": "der Koffer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi maleta pesa veinte kilos.",
+    "de": "Mein Koffer wiegt zwanzig Kilo."
+   },
+   "region": "In Teilen Lateinamerikas: *la valija*",
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-004",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el equipaje",
+   "mark": "el",
+   "de": "das Gepäck",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo llevo equipaje de mano.",
+    "de": "Ich habe nur Handgepäck dabei."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-005",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la mochila",
+   "mark": "la",
+   "de": "der Rucksack",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido mi mochila.",
+    "de": "Ich habe meinen Rucksack verloren."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-006",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "verb",
+   "es": "facturar",
+   "mark": "ar",
+   "de": "Gepäck aufgeben",
+   "hint": "Heißt auch: in Rechnung stellen",
+   "forms": null,
+   "example": {
+    "es": "¿Va a facturar la maleta?",
+    "de": "Geben Sie den Koffer auf?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-007",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la tarjeta de embarque",
+   "mark": null,
+   "de": "die Bordkarte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí tiene mi tarjeta de embarque.",
+    "de": "Hier ist meine Bordkarte."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-008",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el pasaporte",
+   "mark": "el",
+   "de": "der Reisepass",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He olvidado el pasaporte en casa.",
+    "de": "Ich habe den Reisepass zu Hause vergessen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-009",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "phrase",
+   "es": "el carné de identidad",
+   "mark": null,
+   "de": "der Personalausweis",
+   "hint": "In Spanien kurz: el DNI",
+   "forms": null,
+   "example": {
+    "es": "¿Me enseña su carné de identidad?",
+    "de": "Zeigen Sie mir Ihren Personalausweis?"
+   },
+   "region": "In Lateinamerika oft: *la cédula*",
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-010",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la salida",
+   "mark": "la",
+   "de": "der Ausgang, der Abflug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La salida está a la derecha.",
+    "de": "Der Ausgang ist rechts."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-011",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la llegada",
+   "mark": "la",
+   "de": "die Ankunft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La llegada es a las nueve.",
+    "de": "Die Ankunft ist um neun."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-012",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el retraso",
+   "mark": "el",
+   "de": "die Verspätung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren tiene una hora de retraso.",
+    "de": "Der Zug hat eine Stunde Verspätung."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-013",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "verb",
+   "es": "cancelar",
+   "mark": "ar",
+   "de": "absagen, stornieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Han cancelado nuestro vuelo.",
+    "de": "Unser Flug wurde gestrichen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-014",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "verb",
+   "es": "despegar",
+   "mark": "ar",
+   "de": "starten, abheben",
+   "hint": "Beim Flugzeug",
+   "forms": null,
+   "example": {
+    "es": "El avión despega en diez minutos.",
+    "de": "Das Flugzeug startet in zehn Minuten."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-015",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "verb",
+   "es": "aterrizar",
+   "mark": "ar",
+   "de": "landen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos aterrizado en Málaga.",
+    "de": "Wir sind in Málaga gelandet."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-016",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el asiento",
+   "mark": "el",
+   "de": "der Sitzplatz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Está libre este asiento?",
+    "de": "Ist dieser Platz frei?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-017",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la ventanilla",
+   "mark": "la",
+   "de": "das Fenster im Zug, der Schalter",
+   "hint": "Im Fahrzeug und am Schalter",
+   "forms": null,
+   "example": {
+    "es": "Prefiero un asiento de ventanilla.",
+    "de": "Ich nehme lieber einen Fensterplatz."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-018",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "el pasillo",
+   "mark": "el",
+   "de": "der Gang, der Flur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay maletas en el pasillo.",
+    "de": "Im Gang stehen Koffer."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-019",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "noun",
+   "es": "la cola",
+   "mark": "la",
+   "de": "die Warteschlange",
+   "hint": "Heißt auch: der Schwanz",
+   "forms": null,
+   "example": {
+    "es": "Hay mucha cola en el control.",
+    "de": "Bei der Kontrolle ist eine lange Schlange."
+   },
+   "region": "In Lateinamerika oft: *la fila*",
+   "checked": false
+  },
+  {
+   "id": "aeropuerto-020",
+   "pack": "aeropuerto",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer escala",
+   "mark": null,
+   "de": "zwischenlanden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hacemos escala en París.",
+    "de": "Wir machen in Paris einen Zwischenstopp."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "cantidades",
+ "title": "Mengen",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "A1",
+ "order": 28,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué hay en tu nevera?",
+  "de": "Erzähl, was du zu Hause hast und wie viel davon.",
+  "words": [
+   "un poco de",
+   "mucho",
+   "bastante"
+  ],
+  "model": "En mi nevera hay un poco de queso, dos botellas de agua y muchos tomates. Hay bastante leche, pero no hay huevos.",
+  "modelDe": "In meinem Kühlschrank sind ein bisschen Käse, zwei Flaschen Wasser und viele Tomaten. Es gibt genug Milch, aber keine Eier."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "cantidades-001",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "other",
+   "es": "mucho",
+   "mark": null,
+   "de": "viel",
+   "hint": "Vor Substantiven angeglichen: muchas cosas",
+   "forms": null,
+   "example": {
+    "es": "Tenemos mucho tiempo.",
+    "de": "Wir haben viel Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-002",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "other",
+   "es": "poco",
+   "mark": null,
+   "de": "wenig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay poca gente hoy.",
+    "de": "Heute sind wenige Leute da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-003",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "phrase",
+   "es": "un poco de",
+   "mark": null,
+   "de": "ein bisschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero un poco de agua.",
+    "de": "Ich möchte ein bisschen Wasser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-004",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "bastante",
+   "mark": null,
+   "de": "ziemlich, genug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El examen es bastante fácil.",
+    "de": "Die Prüfung ist ziemlich leicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-005",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "demasiado",
+   "mark": null,
+   "de": "zu, zu viel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajas demasiado.",
+    "de": "Du arbeitest zu viel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-006",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "muy",
+   "mark": null,
+   "de": "sehr",
+   "hint": "Vor Adjektiven und Adverbien. Beim Verb: mucho",
+   "forms": null,
+   "example": {
+    "es": "La casa es muy grande.",
+    "de": "Das Haus ist sehr groß."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-007",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "más",
+   "mark": null,
+   "de": "mehr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quieres más café?",
+    "de": "Möchtest du mehr Kaffee?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-008",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "menos",
+   "mark": null,
+   "de": "weniger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo menos tiempo que tú.",
+    "de": "Ich habe weniger Zeit als du."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-009",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "phrase",
+   "es": "la mitad de",
+   "mark": null,
+   "de": "die Hälfte von",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La mitad de la clase está enferma.",
+    "de": "Die Hälfte der Klasse ist krank."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-010",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "other",
+   "es": "medio",
+   "mark": null,
+   "de": "halb",
+   "hint": "Ohne *un*: medio kilo",
+   "forms": null,
+   "example": {
+    "es": "Medio kilo de fresas, por favor.",
+    "de": "Ein halbes Kilo Erdbeeren, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-011",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "noun",
+   "es": "el kilo",
+   "mark": "el",
+   "de": "das Kilo",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un kilo de naranjas, por favor.",
+    "de": "Ein Kilo Orangen, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-012",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "noun",
+   "es": "el litro",
+   "mark": "el",
+   "de": "der Liter",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Bebo dos litros de agua.",
+    "de": "Ich trinke zwei Liter Wasser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-013",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "noun",
+   "es": "el trozo",
+   "mark": "el",
+   "de": "das Stück",
+   "hint": "Ein abgeschnittener Teil. Auch: el pedazo",
+   "forms": null,
+   "example": {
+    "es": "¿Quieres un trozo de tarta?",
+    "de": "Möchtest du ein Stück Kuchen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-014",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lata",
+   "mark": "la",
+   "de": "die Dose",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compro dos latas de atún.",
+    "de": "Ich kaufe zwei Dosen Thunfisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-015",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "noun",
+   "es": "el paquete",
+   "mark": "el",
+   "de": "die Packung, das Paket",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito un paquete de arroz.",
+    "de": "Ich brauche eine Packung Reis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-016",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "other",
+   "es": "todo",
+   "mark": null,
+   "de": "alles, ganz",
+   "hint": "Mit Artikel: todo el día, todos los niños",
+   "forms": null,
+   "example": {
+    "es": "Todo está muy bueno.",
+    "de": "Alles schmeckt sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-017",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "algo",
+   "mark": null,
+   "de": "etwas",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quieres algo de beber?",
+    "de": "Möchtest du etwas zu trinken?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-018",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "nada",
+   "mark": null,
+   "de": "nichts",
+   "hint": "Nach dem Verb mit *no* davor",
+   "forms": null,
+   "example": {
+    "es": "No veo nada.",
+    "de": "Ich sehe nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-019",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "other",
+   "es": "otro",
+   "mark": null,
+   "de": "anderer, noch einer",
+   "hint": "Ohne *un* davor",
+   "forms": null,
+   "example": {
+    "es": "Otra cerveza, por favor.",
+    "de": "Noch ein Bier, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cantidades-020",
+   "pack": "cantidades",
+   "level": "A1",
+   "type": "adv",
+   "es": "casi",
+   "mark": null,
+   "de": "fast",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Son casi las diez.",
+    "de": "Es ist fast zehn Uhr."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

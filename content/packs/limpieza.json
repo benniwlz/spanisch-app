@@ -1,0 +1,362 @@
+{
+ "id": "limpieza",
+ "title": "Hausarbeit",
+ "topic": "Alltag und Zuhause",
+ "level": "A2",
+ "order": 2,
+ "version": 1,
+ "speak": {
+  "q": "¿Quién hace las tareas en tu casa?",
+  "de": "Erzähl, wer bei dir zu Hause was macht.",
+  "words": [
+   "limpiar",
+   "la basura",
+   "me toca"
+  ],
+  "model": "En casa hacemos las tareas entre todos. Yo limpio el baño y saco la basura. Mi pareja plancha, y los sábados me toca a mí cocinar.",
+  "modelDe": "Zu Hause teilen wir uns die Hausarbeit. Ich putze das Bad und bringe den Müll raus. Mein Partner bügelt, und samstags bin ich mit Kochen dran."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "limpieza-001",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "las tareas de casa",
+   "mark": "las",
+   "de": "die Hausarbeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Odio las tareas de casa.",
+    "de": "Ich hasse Hausarbeit."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-002",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "limpiar",
+   "mark": "ar",
+   "de": "putzen, sauber machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Limpio la cocina los viernes.",
+    "de": "Freitags putze ich die Küche."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-003",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "fregar",
+   "mark": "ar",
+   "de": "wischen, abspülen",
+   "hint": "Unregelmäßig: yo friego",
+   "forms": null,
+   "example": {
+    "es": "¿Quién friega los platos?",
+    "de": "Wer spült das Geschirr?"
+   },
+   "region": "In Lateinamerika meist: *lavar los platos*, *trapear*",
+   "checked": false
+  },
+  {
+   "id": "limpieza-004",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "barrer",
+   "mark": "er",
+   "de": "fegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He barrido la terraza.",
+    "de": "Ich habe die Terrasse gefegt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-005",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "planchar",
+   "mark": "ar",
+   "de": "bügeln",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre plancha sus camisas.",
+    "de": "Mein Vater bügelt seine Hemden."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-006",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "phrase",
+   "es": "poner la lavadora",
+   "mark": null,
+   "de": "die Waschmaschine anstellen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Voy a poner la lavadora.",
+    "de": "Ich stelle gleich die Waschmaschine an."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-007",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "tender",
+   "mark": "er",
+   "de": "Wäsche aufhängen",
+   "hint": "Unregelmäßig: yo tiendo",
+   "forms": null,
+   "example": {
+    "es": "Tiendo la ropa en el balcón.",
+    "de": "Ich hänge die Wäsche auf dem Balkon auf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-008",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer la cama",
+   "mark": null,
+   "de": "das Bett machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Todavía no he hecho la cama.",
+    "de": "Ich habe das Bett noch nicht gemacht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-009",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "ordenar",
+   "mark": "ar",
+   "de": "aufräumen, ordnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ordena tu habitación, por favor.",
+    "de": "Räum bitte dein Zimmer auf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-010",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "recoger",
+   "mark": "er",
+   "de": "aufräumen, abholen",
+   "hint": "Unregelmäßig: yo recojo",
+   "forms": null,
+   "example": {
+    "es": "Recogemos la mesa después de cenar.",
+    "de": "Nach dem Abendessen räumen wir den Tisch ab."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-011",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "la basura",
+   "mark": "la",
+   "de": "der Müll",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Has sacado la basura?",
+    "de": "Hast du den Müll rausgebracht?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-012",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cubo",
+   "mark": "el",
+   "de": "der Eimer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cubo está debajo del fregadero.",
+    "de": "Der Eimer ist unter der Spüle."
+   },
+   "region": "In Lateinamerika oft: *el balde*",
+   "checked": false
+  },
+  {
+   "id": "limpieza-013",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "la escoba",
+   "mark": "la",
+   "de": "der Besen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La escoba está detrás de la puerta.",
+    "de": "Der Besen ist hinter der Tür."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-014",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "la aspiradora",
+   "mark": "la",
+   "de": "der Staubsauger",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La aspiradora hace mucho ruido.",
+    "de": "Der Staubsauger macht viel Lärm."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-015",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "el polvo",
+   "mark": "el",
+   "de": "der Staub",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay polvo en la estantería.",
+    "de": "Auf dem Regal liegt Staub."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-016",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "el jabón",
+   "mark": "el",
+   "de": "die Seife",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No queda jabón en el baño.",
+    "de": "Im Bad ist keine Seife mehr."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-017",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "el detergente",
+   "mark": "el",
+   "de": "das Waschmittel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que comprar detergente.",
+    "de": "Wir müssen Waschmittel kaufen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-018",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "noun",
+   "es": "el lavavajillas",
+   "mark": "el",
+   "de": "die Spülmaschine",
+   "hint": "Einzahl und Mehrzahl gleich",
+   "forms": null,
+   "example": {
+    "es": "El lavavajillas está lleno.",
+    "de": "Die Spülmaschine ist voll."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-019",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "verb",
+   "es": "arreglar",
+   "mark": "ar",
+   "de": "reparieren, in Ordnung bringen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi tío ha arreglado la lámpara.",
+    "de": "Mein Onkel hat die Lampe repariert."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "limpieza-020",
+   "pack": "limpieza",
+   "level": "A2",
+   "type": "phrase",
+   "es": "me toca a mí",
+   "mark": null,
+   "de": "ich bin dran",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy me toca a mí cocinar.",
+    "de": "Heute bin ich mit Kochen dran."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

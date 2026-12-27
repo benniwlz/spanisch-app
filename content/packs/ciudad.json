@@ -1,0 +1,362 @@
+{
+ "id": "ciudad",
+ "title": "In der Stadt",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "A1",
+ "order": 15,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué hay en tu barrio?",
+  "de": "Beschreib dein Viertel.",
+  "words": [
+   "el barrio",
+   "hay",
+   "cerca"
+  ],
+  "model": "Vivo en un barrio tranquilo. Hay un parque, una farmacia y muchos bares. Cerca de mi casa hay un mercado muy bonito.",
+  "modelDe": "Ich wohne in einem ruhigen Viertel. Es gibt einen Park, eine Apotheke und viele Bars. In der Nähe meiner Wohnung gibt es einen sehr schönen Markt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "ciudad-001",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ciudad",
+   "mark": "la",
+   "de": "die Stadt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Valencia es una ciudad muy bonita.",
+    "de": "Valencia ist eine sehr schöne Stadt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-002",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el pueblo",
+   "mark": "el",
+   "de": "das Dorf",
+   "hint": "Heißt auch: das Volk",
+   "forms": null,
+   "example": {
+    "es": "Mis abuelos viven en un pueblo.",
+    "de": "Meine Großeltern leben in einem Dorf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-003",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el barrio",
+   "mark": "el",
+   "de": "das Stadtviertel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta mucho mi barrio.",
+    "de": "Mein Viertel gefällt mir sehr."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-004",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la calle",
+   "mark": "la",
+   "de": "die Straße",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños juegan en la calle.",
+    "de": "Die Kinder spielen auf der Straße."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-005",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la plaza",
+   "mark": "la",
+   "de": "der Platz in der Stadt",
+   "hint": "Sitzplatz: el asiento",
+   "forms": null,
+   "example": {
+    "es": "Quedamos en la plaza.",
+    "de": "Wir treffen uns auf dem Platz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-006",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el centro",
+   "mark": "el",
+   "de": "das Zentrum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajo en el centro.",
+    "de": "Ich arbeite im Zentrum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-007",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el parque",
+   "mark": "el",
+   "de": "der Park",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Corro en el parque.",
+    "de": "Ich laufe im Park."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-008",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el banco",
+   "mark": "el",
+   "de": "die Bank",
+   "hint": "Das Geldinstitut und die Sitzbank",
+   "forms": null,
+   "example": {
+    "es": "El banco cierra a las dos.",
+    "de": "Die Bank schließt um zwei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-009",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el puente",
+   "mark": "el",
+   "de": "die Brücke",
+   "hint": "Heißt auch: verlängertes Wochenende",
+   "forms": null,
+   "example": {
+    "es": "El puente es muy antiguo.",
+    "de": "Die Brücke ist sehr alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-010",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la iglesia",
+   "mark": "la",
+   "de": "die Kirche",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La iglesia está en la plaza.",
+    "de": "Die Kirche ist am Platz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-011",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el ayuntamiento",
+   "mark": "el",
+   "de": "das Rathaus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ayuntamiento está en el centro.",
+    "de": "Das Rathaus ist im Zentrum."
+   },
+   "region": "In Lateinamerika oft: *la municipalidad* oder *la alcaldía*",
+   "checked": true
+  },
+  {
+   "id": "ciudad-012",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el mercado",
+   "mark": "el",
+   "de": "der Markt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compramos fruta en el mercado.",
+    "de": "Wir kaufen Obst auf dem Markt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-013",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la farmacia",
+   "mark": "la",
+   "de": "die Apotheke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Hay una farmacia cerca?",
+    "de": "Gibt es eine Apotheke in der Nähe?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-014",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la panadería",
+   "mark": "la",
+   "de": "die Bäckerei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La panadería abre a las siete.",
+    "de": "Die Bäckerei öffnet um sieben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-015",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el supermercado",
+   "mark": "el",
+   "de": "der Supermarkt",
+   "hint": "Kurz: el súper",
+   "forms": null,
+   "example": {
+    "es": "El supermercado está abierto.",
+    "de": "Der Supermarkt ist offen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-016",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "el hospital",
+   "mark": "el",
+   "de": "das Krankenhaus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi madre trabaja en un hospital.",
+    "de": "Meine Mutter arbeitet in einem Krankenhaus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-017",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "phrase",
+   "es": "la oficina de correos",
+   "mark": "la",
+   "de": "das Postamt",
+   "hint": "Kurz sagt man: Correos",
+   "forms": null,
+   "example": {
+    "es": "La oficina de correos está cerrada.",
+    "de": "Das Postamt ist geschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-018",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "noun",
+   "es": "la policía",
+   "mark": "la",
+   "de": "die Polizei",
+   "hint": "Einzelne Person: el policía, la policía",
+   "forms": null,
+   "example": {
+    "es": "La policía llega en cinco minutos.",
+    "de": "Die Polizei kommt in fünf Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-019",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "adj",
+   "es": "abierto",
+   "mark": "o",
+   "de": "offen, geöffnet",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El museo está abierto.",
+    "de": "Das Museum ist geöffnet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "ciudad-020",
+   "pack": "ciudad",
+   "level": "A1",
+   "type": "adj",
+   "es": "cerrado",
+   "mark": "o",
+   "de": "geschlossen, zu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los domingos está cerrado.",
+    "de": "Sonntags ist geschlossen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

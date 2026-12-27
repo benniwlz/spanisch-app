@@ -1,0 +1,362 @@
+{
+ "id": "caracter",
+ "title": "Charakter",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "A2",
+ "order": 7,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo eres?",
+  "de": "Beschreib deinen Charakter mit Stärken und einer Schwäche.",
+  "words": [
+   "soy",
+   "a veces",
+   "paciente"
+  ],
+  "model": "Creo que soy una persona abierta y trabajadora. Con los niños soy muy paciente. A veces soy un poco desordenado y llego tarde.",
+  "modelDe": "Ich glaube, ich bin ein offener und fleißiger Mensch. Mit Kindern bin ich sehr geduldig. Manchmal bin ich ein bisschen unordentlich und komme zu spät."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "caracter-001",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "noun",
+   "es": "el carácter",
+   "mark": "el",
+   "de": "der Charakter",
+   "hint": "Mehrzahl: caracteres",
+   "forms": null,
+   "example": {
+    "es": "Mi abuela tiene mucho carácter.",
+    "de": "Meine Oma hat viel Charakter."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-002",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "amable",
+   "mark": null,
+   "de": "freundlich, nett",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El conductor fue muy amable.",
+    "de": "Der Fahrer war sehr freundlich."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-003",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "tímido",
+   "mark": "o",
+   "de": "schüchtern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De niño era muy tímido.",
+    "de": "Als Kind war ich sehr schüchtern."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-004",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "trabajador",
+   "mark": null,
+   "de": "fleißig",
+   "hint": "Weiblich: trabajadora",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana es muy trabajadora.",
+    "de": "Meine Schwester ist sehr fleißig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-005",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "vago",
+   "mark": "o",
+   "de": "faul",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy un poco vago los domingos.",
+    "de": "Sonntags bin ich ein bisschen faul."
+   },
+   "region": "In Lateinamerika meist: *flojo*",
+   "checked": false
+  },
+  {
+   "id": "caracter-006",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "generoso",
+   "mark": "o",
+   "de": "großzügig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu padre es muy generoso.",
+    "de": "Dein Vater ist sehr großzügig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-007",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "egoísta",
+   "mark": null,
+   "de": "egoistisch",
+   "hint": "Männlich und weiblich gleich",
+   "forms": null,
+   "example": {
+    "es": "Mi primo es un poco egoísta.",
+    "de": "Mein Cousin ist ein bisschen egoistisch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-008",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "sincero",
+   "mark": "o",
+   "de": "ehrlich, aufrichtig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una persona muy sincera.",
+    "de": "Er ist ein sehr aufrichtiger Mensch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-009",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "inteligente",
+   "mark": null,
+   "de": "intelligent",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu hija es muy inteligente.",
+    "de": "Deine Tochter ist sehr intelligent."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-010",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "tonto",
+   "mark": "o",
+   "de": "dumm, albern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No es tonto, es tímido.",
+    "de": "Er ist nicht dumm, er ist schüchtern."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-011",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "serio",
+   "mark": "o",
+   "de": "ernst, seriös",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi jefa es bastante seria.",
+    "de": "Meine Chefin ist ziemlich ernst."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-012",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "alegre",
+   "mark": null,
+   "de": "fröhlich",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un niño muy alegre.",
+    "de": "Er ist ein sehr fröhliches Kind."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-013",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "gracioso",
+   "mark": "o",
+   "de": "witzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tu primo es muy gracioso.",
+    "de": "Dein Cousin ist sehr witzig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-014",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "paciente",
+   "mark": null,
+   "de": "geduldig",
+   "hint": "Als Substantiv: der Patient",
+   "forms": null,
+   "example": {
+    "es": "Hay que ser paciente.",
+    "de": "Man muss geduldig sein."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-015",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "educado",
+   "mark": "o",
+   "de": "höflich, gut erzogen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los alumnos son muy educados.",
+    "de": "Die Schüler sind sehr höflich."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-016",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "raro",
+   "mark": "o",
+   "de": "seltsam, selten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Qué raro! No contesta.",
+    "de": "Wie seltsam! Er geht nicht ran."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-017",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "valiente",
+   "mark": null,
+   "de": "mutig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Fuiste muy valiente.",
+    "de": "Du warst sehr mutig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-018",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "ordenado",
+   "mark": "o",
+   "de": "ordentlich",
+   "hint": "Gegenteil: desordenado",
+   "forms": null,
+   "example": {
+    "es": "Mi compañero de piso es ordenado.",
+    "de": "Mein Mitbewohner ist ordentlich."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-019",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "adj",
+   "es": "terco",
+   "mark": "o",
+   "de": "stur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo es muy terco.",
+    "de": "Mein Opa ist sehr stur."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "caracter-020",
+   "pack": "caracter",
+   "level": "A2",
+   "type": "phrase",
+   "es": "llevarse bien",
+   "mark": null,
+   "de": "sich gut verstehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me llevo bien con mis vecinos.",
+    "de": "Ich verstehe mich gut mit meinen Nachbarn."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

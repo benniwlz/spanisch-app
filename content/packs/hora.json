@@ -1,0 +1,362 @@
+{
+ "id": "hora",
+ "title": "Uhrzeit und Tagesablauf",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "A1",
+ "order": 23,
+ "version": 1,
+ "speak": {
+  "q": "¿Quedamos mañana?",
+  "de": "Verabrede dich: Tag, Uhrzeit, Ort.",
+  "words": [
+   "quedar",
+   "a las siete",
+   "por la tarde"
+  ],
+  "model": "Sí, mañana por la tarde tengo tiempo. ¿Quedamos a las siete y media en la plaza? Si llegas tarde, me llamas.",
+  "modelDe": "Ja, morgen Abend habe ich Zeit. Treffen wir uns um halb acht auf dem Platz? Wenn du zu spät kommst, rufst du mich an."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "hora-001",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿qué hora es?",
+   "mark": null,
+   "de": "wie spät ist es?",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Perdón, ¿qué hora es?",
+    "de": "Entschuldigung, wie spät ist es?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-002",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "son las dos",
+   "mark": null,
+   "de": "es ist zwei Uhr",
+   "hint": "Nur bei eins: es la una",
+   "forms": null,
+   "example": {
+    "es": "Son las dos de la tarde.",
+    "de": "Es ist zwei Uhr nachmittags."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-003",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "y media",
+   "mark": null,
+   "de": "halb, dreißig Minuten nach",
+   "hint": "Spanisch zählt nach: siete y media heißt halb acht",
+   "forms": null,
+   "example": {
+    "es": "Son las siete y media.",
+    "de": "Es ist halb acht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-004",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "y cuarto",
+   "mark": null,
+   "de": "Viertel nach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Son las tres y cuarto.",
+    "de": "Es ist Viertel nach drei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-005",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "menos cuarto",
+   "mark": null,
+   "de": "Viertel vor",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Son las nueve menos cuarto.",
+    "de": "Es ist Viertel vor neun."
+   },
+   "region": "In Lateinamerika oft: *un cuarto para las nueve*",
+   "checked": true
+  },
+  {
+   "id": "hora-006",
+   "pack": "hora",
+   "level": "A1",
+   "type": "noun",
+   "es": "la hora",
+   "mark": "la",
+   "de": "die Stunde, die Uhrzeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La película dura dos horas.",
+    "de": "Der Film dauert zwei Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-007",
+   "pack": "hora",
+   "level": "A1",
+   "type": "noun",
+   "es": "el minuto",
+   "mark": "el",
+   "de": "die Minute",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vuelvo en cinco minutos.",
+    "de": "Ich bin in fünf Minuten zurück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-008",
+   "pack": "hora",
+   "level": "A1",
+   "type": "noun",
+   "es": "el reloj",
+   "mark": "el",
+   "de": "die Uhr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi reloj no funciona.",
+    "de": "Meine Uhr funktioniert nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-009",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "por la mañana",
+   "mark": null,
+   "de": "morgens, am Vormittag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por la mañana tomo café.",
+    "de": "Morgens trinke ich Kaffee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-010",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "por la tarde",
+   "mark": null,
+   "de": "nachmittags, am Nachmittag",
+   "hint": "Reicht bis in den frühen Abend, etwa bis es dunkel wird",
+   "forms": null,
+   "example": {
+    "es": "Por la tarde estudio español.",
+    "de": "Nachmittags lerne ich Spanisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-011",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "por la noche",
+   "mark": null,
+   "de": "abends, nachts",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Por la noche leo un libro.",
+    "de": "Abends lese ich ein Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-012",
+   "pack": "hora",
+   "level": "A1",
+   "type": "noun",
+   "es": "el mediodía",
+   "mark": "el",
+   "de": "der Mittag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Como en casa a mediodía.",
+    "de": "Mittags esse ich zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-013",
+   "pack": "hora",
+   "level": "A1",
+   "type": "noun",
+   "es": "la medianoche",
+   "mark": "la",
+   "de": "die Mitternacht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La fiesta termina a medianoche.",
+    "de": "Die Party endet um Mitternacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-014",
+   "pack": "hora",
+   "level": "A1",
+   "type": "adv",
+   "es": "ahora",
+   "mark": null,
+   "de": "jetzt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ahora no tengo tiempo.",
+    "de": "Ich habe jetzt keine Zeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-015",
+   "pack": "hora",
+   "level": "A1",
+   "type": "adv",
+   "es": "pronto",
+   "mark": null,
+   "de": "bald, früh",
+   "hint": "Früh auch: temprano",
+   "forms": null,
+   "example": {
+    "es": "Pronto es mi cumpleaños.",
+    "de": "Bald ist mein Geburtstag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-016",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "a veces",
+   "mark": null,
+   "de": "manchmal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A veces como en el trabajo.",
+    "de": "Manchmal esse ich bei der Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-017",
+   "pack": "hora",
+   "level": "A1",
+   "type": "adv",
+   "es": "nunca",
+   "mark": null,
+   "de": "nie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nunca llego tarde.",
+    "de": "Ich komme nie zu spät."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-018",
+   "pack": "hora",
+   "level": "A1",
+   "type": "phrase",
+   "es": "llegar tarde",
+   "mark": null,
+   "de": "zu spät kommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo siento, llego tarde.",
+    "de": "Tut mir leid, ich komme zu spät."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-019",
+   "pack": "hora",
+   "level": "A1",
+   "type": "verb",
+   "es": "quedar",
+   "mark": "ar",
+   "de": "sich verabreden, sich treffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quedamos a las ocho?",
+    "de": "Treffen wir uns um acht?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "hora-020",
+   "pack": "hora",
+   "level": "A1",
+   "type": "verb",
+   "es": "durar",
+   "mark": "ar",
+   "de": "dauern",
+   "hint": "Bei Ereignissen. Zeit brauchen: tardar",
+   "forms": null,
+   "example": {
+    "es": "La clase dura una hora.",
+    "de": "Der Unterricht dauert eine Stunde."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

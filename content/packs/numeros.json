@@ -1,0 +1,362 @@
+{
+ "id": "numeros",
+ "title": "Zahlen",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "A1",
+ "order": 21,
+ "version": 1,
+ "speak": {
+  "q": "¿Cuántos años tienes y cuántas personas hay en tu familia?",
+  "de": "Sag ein paar Zahlen aus deinem Leben.",
+  "words": [
+   "tengo",
+   "somos",
+   "el número"
+  ],
+  "model": "Tengo veinticinco años. En mi familia somos cinco. Vivo en el número doce y mi teléfono termina en treinta y uno.",
+  "modelDe": "Ich bin fünfundzwanzig Jahre alt. In meiner Familie sind wir fünf. Ich wohne in der Nummer zwölf, und meine Telefonnummer endet auf einunddreißig."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "numeros-001",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "uno",
+   "mark": null,
+   "de": "eins",
+   "hint": "Vor männlichem Wort: un. Vor weiblichem: una",
+   "forms": null,
+   "example": {
+    "es": "Uno, dos, tres: ¡ya!",
+    "de": "Eins, zwei, drei: los!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-002",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "cinco",
+   "mark": null,
+   "de": "fünf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Somos cinco en casa.",
+    "de": "Wir sind zu fünft zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-003",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "siete",
+   "mark": null,
+   "de": "sieben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La clase es a las siete.",
+    "de": "Der Unterricht ist um sieben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-004",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "diez",
+   "mark": null,
+   "de": "zehn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Espero diez minutos más.",
+    "de": "Ich warte noch zehn Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-005",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "quince",
+   "mark": null,
+   "de": "fünfzehn",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi primo tiene quince años.",
+    "de": "Mein Cousin ist fünfzehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-006",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "dieciséis",
+   "mark": null,
+   "de": "sechzehn",
+   "hint": "In einem Wort, mit Akzent",
+   "forms": null,
+   "example": {
+    "es": "Ana tiene dieciséis años.",
+    "de": "Ana ist sechzehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-007",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "veinte",
+   "mark": null,
+   "de": "zwanzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El libro cuesta veinte euros.",
+    "de": "Das Buch kostet zwanzig Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-008",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "veintidós",
+   "mark": null,
+   "de": "zweiundzwanzig",
+   "hint": "Bis 29 in einem Wort",
+   "forms": null,
+   "example": {
+    "es": "Hoy es veintidós de mayo.",
+    "de": "Heute ist der zweiundzwanzigste Mai."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-009",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "treinta y uno",
+   "mark": null,
+   "de": "einunddreißig",
+   "hint": "Ab 31 mit *y* und getrennt. Vor männlichem Wort: treinta y un",
+   "forms": null,
+   "example": {
+    "es": "Enero tiene treinta y un días.",
+    "de": "Der Januar hat einunddreißig Tage."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-010",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "cincuenta",
+   "mark": null,
+   "de": "fünfzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi tía tiene cincuenta años.",
+    "de": "Meine Tante ist fünfzig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-011",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "sesenta",
+   "mark": null,
+   "de": "sechzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Una hora tiene sesenta minutos.",
+    "de": "Eine Stunde hat sechzig Minuten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-012",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "setenta",
+   "mark": null,
+   "de": "siebzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo tiene setenta años.",
+    "de": "Mein Opa ist siebzig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-013",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "noventa",
+   "mark": null,
+   "de": "neunzig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La habitación cuesta noventa euros.",
+    "de": "Das Zimmer kostet neunzig Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-014",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "cien",
+   "mark": null,
+   "de": "hundert",
+   "hint": "Ab 101: ciento uno",
+   "forms": null,
+   "example": {
+    "es": "Hay cien personas en la sala.",
+    "de": "Im Saal sind hundert Personen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-015",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "quinientos",
+   "mark": null,
+   "de": "fünfhundert",
+   "hint": "Weiblich: quinientas",
+   "forms": null,
+   "example": {
+    "es": "El alquiler son quinientos euros.",
+    "de": "Die Miete beträgt fünfhundert Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-016",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "mil",
+   "mark": null,
+   "de": "tausend",
+   "hint": "Ohne *un* davor",
+   "forms": null,
+   "example": {
+    "es": "El coche cuesta diez mil euros.",
+    "de": "Das Auto kostet zehntausend Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-017",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "phrase",
+   "es": "un millón de",
+   "mark": null,
+   "de": "eine Million",
+   "hint": "Das *de* steht nur vor einem Substantiv. Sonst: un millón",
+   "forms": null,
+   "example": {
+    "es": "Un millón de personas vive aquí.",
+    "de": "Eine Million Menschen lebt hier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-018",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "noun",
+   "es": "el número",
+   "mark": "el",
+   "de": "die Zahl, die Nummer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es tu número de teléfono?",
+    "de": "Wie ist deine Telefonnummer?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-019",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "primero",
+   "mark": "o",
+   "de": "erste",
+   "hint": "Vor männlichem Wort: primer",
+   "forms": null,
+   "example": {
+    "es": "Vivo en el primer piso.",
+    "de": "Ich wohne im ersten Stock."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "numeros-020",
+   "pack": "numeros",
+   "level": "A1",
+   "type": "other",
+   "es": "segundo",
+   "mark": "o",
+   "de": "zweite",
+   "hint": "Heißt auch: die Sekunde",
+   "forms": null,
+   "example": {
+    "es": "Es la segunda calle a la derecha.",
+    "de": "Es ist die zweite Straße rechts."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "compras",
+ "title": "Einkaufen",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "A1",
+ "order": 20,
+ "version": 1,
+ "speak": {
+  "q": "Hola, ¿qué desea?",
+  "de": "Du bist in einem Laden. Sag, was du suchst, und frag nach dem Preis.",
+  "words": [
+   "busco",
+   "probarse",
+   "¿cuánto cuesta?"
+  ],
+  "model": "Buenas tardes. Busco una camisa azul. ¿Puedo probarme esta? Tengo la talla 40. ¿Cuánto cuesta?",
+  "modelDe": "Guten Tag. Ich suche ein blaues Hemd. Kann ich dieses anprobieren? Ich habe Größe 40. Wie viel kostet es?"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "compras-001",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "la tienda",
+   "mark": "la",
+   "de": "der Laden, das Geschäft",
+   "hint": "Heißt auch: das Zelt",
+   "forms": null,
+   "example": {
+    "es": "La tienda está cerrada.",
+    "de": "Der Laden ist geschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-002",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "el precio",
+   "mark": "el",
+   "de": "der Preis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El precio es muy bueno.",
+    "de": "Der Preis ist sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-003",
+   "pack": "compras",
+   "level": "A1",
+   "type": "adj",
+   "es": "caro",
+   "mark": "o",
+   "de": "teuer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este bolso es demasiado caro.",
+    "de": "Diese Tasche ist zu teuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-004",
+   "pack": "compras",
+   "level": "A1",
+   "type": "adj",
+   "es": "barato",
+   "mark": "o",
+   "de": "billig, günstig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La fruta es barata aquí.",
+    "de": "Obst ist hier günstig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-005",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "la bolsa",
+   "mark": "la",
+   "de": "die Tüte, der Beutel",
+   "hint": "Handtasche: el bolso",
+   "forms": null,
+   "example": {
+    "es": "¿Quiere una bolsa?",
+    "de": "Möchten Sie eine Tüte?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-006",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "la tarjeta",
+   "mark": "la",
+   "de": "die Karte",
+   "hint": "Bankkarte, Visitenkarte. Fahrkarte: el billete. Speisekarte: la carta",
+   "forms": null,
+   "example": {
+    "es": "Pago con tarjeta.",
+    "de": "Ich zahle mit Karte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-007",
+   "pack": "compras",
+   "level": "A1",
+   "type": "phrase",
+   "es": "en efectivo",
+   "mark": null,
+   "de": "bar",
+   "hint": "Beim Bezahlen",
+   "forms": null,
+   "example": {
+    "es": "¿Paga en efectivo o con tarjeta?",
+    "de": "Zahlen Sie bar oder mit Karte?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-008",
+   "pack": "compras",
+   "level": "A1",
+   "type": "verb",
+   "es": "vender",
+   "mark": "er",
+   "de": "verkaufen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí venden pan muy bueno.",
+    "de": "Hier verkaufen sie sehr gutes Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-009",
+   "pack": "compras",
+   "level": "A1",
+   "type": "verb",
+   "es": "costar",
+   "mark": "ar",
+   "de": "kosten",
+   "hint": "Unregelmäßig: cuesta",
+   "forms": null,
+   "example": {
+    "es": "El billete cuesta dos euros.",
+    "de": "Die Fahrkarte kostet zwei Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-010",
+   "pack": "compras",
+   "level": "A1",
+   "type": "verb",
+   "es": "probarse",
+   "mark": "arse",
+   "de": "anprobieren",
+   "hint": "Unregelmäßig: me pruebo",
+   "forms": null,
+   "example": {
+    "es": "¿Puedo probarme estos zapatos?",
+    "de": "Kann ich diese Schuhe anprobieren?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-011",
+   "pack": "compras",
+   "level": "A1",
+   "type": "phrase",
+   "es": "ir de compras",
+   "mark": null,
+   "de": "shoppen gehen",
+   "hint": "Lebensmittel einkaufen: hacer la compra",
+   "forms": null,
+   "example": {
+    "es": "Los sábados vamos de compras.",
+    "de": "Samstags gehen wir shoppen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-012",
+   "pack": "compras",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hacer la compra",
+   "mark": null,
+   "de": "Lebensmittel einkaufen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hago la compra los viernes.",
+    "de": "Ich mache freitags den Einkauf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-013",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "la lista",
+   "mark": "la",
+   "de": "die Liste",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La leche está en la lista.",
+    "de": "Die Milch steht auf der Liste."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-014",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "el regalo",
+   "mark": "el",
+   "de": "das Geschenk",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Busco un regalo para Ana.",
+    "de": "Ich suche ein Geschenk für Ana."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-015",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "la oferta",
+   "mark": "la",
+   "de": "das Angebot",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La oferta termina hoy.",
+    "de": "Das Angebot endet heute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-016",
+   "pack": "compras",
+   "level": "A1",
+   "type": "noun",
+   "es": "el probador",
+   "mark": "el",
+   "de": "die Umkleidekabine",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde están los probadores?",
+    "de": "Wo sind die Umkleidekabinen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-017",
+   "pack": "compras",
+   "level": "A1",
+   "type": "adj",
+   "es": "nuevo",
+   "mark": "o",
+   "de": "neu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo un móvil nuevo.",
+    "de": "Ich habe ein neues Handy."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-018",
+   "pack": "compras",
+   "level": "A1",
+   "type": "adj",
+   "es": "bonito",
+   "mark": "o",
+   "de": "schön, hübsch",
+   "hint": "Bei Personen meist: guapo",
+   "forms": null,
+   "example": {
+    "es": "Es una ciudad muy bonita.",
+    "de": "Das ist eine sehr schöne Stadt."
+   },
+   "region": "In Lateinamerika oft: *lindo*",
+   "checked": true
+  },
+  {
+   "id": "compras-019",
+   "pack": "compras",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿algo más?",
+   "mark": null,
+   "de": "sonst noch etwas?",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí tiene. ¿Algo más?",
+    "de": "Bitte sehr. Sonst noch etwas?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "compras-020",
+   "pack": "compras",
+   "level": "A1",
+   "type": "phrase",
+   "es": "nada más",
+   "mark": null,
+   "de": "nichts weiter, das ist alles",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nada más, gracias.",
+    "de": "Das ist alles, danke."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

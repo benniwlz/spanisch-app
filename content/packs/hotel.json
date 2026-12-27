@@ -1,0 +1,362 @@
+{
+ "id": "hotel",
+ "title": "Im Hotel",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "A2",
+ "order": 4,
+ "version": 1,
+ "speak": {
+  "q": "Buenas tardes, ¿en qué puedo ayudarle?",
+  "de": "Du kommst im Hotel an. Nenn deine Reservierung und frag nach zwei Dingen.",
+  "words": [
+   "la reserva",
+   "la habitación doble",
+   "incluido"
+  ],
+  "model": "Buenas tardes. Tengo una reserva a nombre de Weber, una habitación doble para tres noches. ¿Está incluido el desayuno? ¿Y a qué hora hay que dejar la habitación?",
+  "modelDe": "Guten Tag. Ich habe eine Reservierung auf den Namen Weber, ein Doppelzimmer für drei Nächte. Ist das Frühstück inbegriffen? Und um wie viel Uhr muss man das Zimmer verlassen?"
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "hotel-001",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "el hotel",
+   "mark": "el",
+   "de": "das Hotel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El hotel está al lado de la playa.",
+    "de": "Das Hotel ist direkt am Strand."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-002",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la recepción",
+   "mark": "la",
+   "de": "die Rezeption",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La recepción está abierta toda la noche.",
+    "de": "Die Rezeption ist die ganze Nacht geöffnet."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-003",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la reserva",
+   "mark": "la",
+   "de": "die Reservierung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He hecho una reserva por internet.",
+    "de": "Ich habe im Internet eine Reservierung gemacht."
+   },
+   "region": "In Lateinamerika auch: *la reservación*",
+   "checked": false
+  },
+  {
+   "id": "hotel-004",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la habitación individual",
+   "mark": null,
+   "de": "das Einzelzimmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero una habitación individual.",
+    "de": "Ich möchte ein Einzelzimmer."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-005",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la habitación doble",
+   "mark": null,
+   "de": "das Doppelzimmer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Solo quedan habitaciones dobles.",
+    "de": "Es gibt nur noch Doppelzimmer."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-006",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la noche",
+   "mark": "la",
+   "de": "die Nacht, der Abend",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos quedamos dos noches.",
+    "de": "Wir bleiben zwei Nächte."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-007",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "adj",
+   "es": "incluido",
+   "mark": "o",
+   "de": "inbegriffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El desayuno está incluido.",
+    "de": "Das Frühstück ist inbegriffen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-008",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la media pensión",
+   "mark": null,
+   "de": "die Halbpension",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos reservado media pensión.",
+    "de": "Wir haben Halbpension gebucht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-009",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la planta",
+   "mark": "la",
+   "de": "das Stockwerk, die Pflanze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Su habitación está en la segunda planta.",
+    "de": "Ihr Zimmer ist im zweiten Stock."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-010",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la planta baja",
+   "mark": null,
+   "de": "das Erdgeschoss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El comedor está en la planta baja.",
+    "de": "Der Speisesaal ist im Erdgeschoss."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-011",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "el huésped",
+   "mark": "el",
+   "de": "der Gast im Hotel",
+   "hint": "Gast im Restaurant oder Laden: el cliente",
+   "forms": null,
+   "example": {
+    "es": "Los huéspedes desayunan en la terraza.",
+    "de": "Die Gäste frühstücken auf der Terrasse."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-012",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la vista",
+   "mark": "la",
+   "de": "die Aussicht, die Sicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La habitación tiene vistas al mar.",
+    "de": "Das Zimmer hat Meerblick."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-013",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "el aire acondicionado",
+   "mark": "el",
+   "de": "die Klimaanlage",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El aire acondicionado no funciona.",
+    "de": "Die Klimaanlage funktioniert nicht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-014",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la calefacción",
+   "mark": "la",
+   "de": "die Heizung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puede encender la calefacción?",
+    "de": "Können Sie die Heizung anmachen?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-015",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la sábana",
+   "mark": "la",
+   "de": "das Bettlaken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Nos puede cambiar las sábanas?",
+    "de": "Können Sie uns die Bettwäsche wechseln?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-016",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "la queja",
+   "mark": "la",
+   "de": "die Beschwerde",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una queja sobre la habitación.",
+    "de": "Ich habe eine Beschwerde zum Zimmer."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-017",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "verb",
+   "es": "quejarse",
+   "mark": "arse",
+   "de": "sich beschweren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos hemos quejado del ruido.",
+    "de": "Wir haben uns über den Lärm beschwert."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-018",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "verb",
+   "es": "funcionar",
+   "mark": "ar",
+   "de": "funktionieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ducha no funciona bien.",
+    "de": "Die Dusche funktioniert nicht richtig."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-019",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar completo",
+   "mark": "completo",
+   "de": "ausgebucht sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Lo siento, el hotel está completo.",
+    "de": "Tut mir leid, das Hotel ist ausgebucht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "hotel-020",
+   "pack": "hotel",
+   "level": "A2",
+   "type": "noun",
+   "es": "el albergue",
+   "mark": "el",
+   "de": "die Herberge, das Hostel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos dormido en un albergue.",
+    "de": "Wir haben in einer Herberge übernachtet."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

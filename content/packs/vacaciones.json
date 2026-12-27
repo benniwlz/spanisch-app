@@ -1,0 +1,362 @@
+{
+ "id": "vacaciones",
+ "title": "Urlaub",
+ "topic": "Reisen, Verkehr, Unterkunft",
+ "level": "A2",
+ "order": 6,
+ "version": 1,
+ "speak": {
+  "q": "¿Adónde fuiste en tus últimas vacaciones?",
+  "de": "Erzähl von deinem letzten Urlaub.",
+  "words": [
+   "el viaje",
+   "alojarse",
+   "disfrutar"
+  ],
+  "model": "El verano pasado fui a Asturias con mi hermana. Nos alojamos en una casa en el campo. Hicimos excursiones y disfrutamos mucho del paisaje. Fue un viaje perfecto.",
+  "modelDe": "Letzten Sommer war ich mit meiner Schwester in Asturien. Wir wohnten in einem Haus auf dem Land. Wir machten Ausflüge und genossen die Landschaft sehr. Es war eine perfekte Reise."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "vacaciones-001",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "las vacaciones",
+   "mark": "las",
+   "de": "der Urlaub, die Ferien",
+   "hint": "Im Spanischen Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "Estamos de vacaciones en Cádiz.",
+    "de": "Wir sind im Urlaub in Cádiz."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-002",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el viaje",
+   "mark": "el",
+   "de": "die Reise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El viaje fue muy largo.",
+    "de": "Die Reise war sehr lang."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-003",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el turista",
+   "mark": null,
+   "de": "der Tourist",
+   "hint": "Die Touristin: la turista",
+   "forms": null,
+   "example": {
+    "es": "Hay muchos turistas en agosto.",
+    "de": "Im August sind viele Touristen da."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-004",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la excursión",
+   "mark": "la",
+   "de": "der Ausflug",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hicimos una excursión a la montaña.",
+    "de": "Wir haben einen Ausflug in die Berge gemacht."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-005",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el paisaje",
+   "mark": "el",
+   "de": "die Landschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El paisaje es precioso.",
+    "de": "Die Landschaft ist wunderschön."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-006",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la isla",
+   "mark": "la",
+   "de": "die Insel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mallorca es una isla grande.",
+    "de": "Mallorca ist eine große Insel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-007",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la costa",
+   "mark": "la",
+   "de": "die Küste",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Viajamos por la costa.",
+    "de": "Wir sind an der Küste entlanggereist."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-008",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la arena",
+   "mark": "la",
+   "de": "der Sand",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo arena en los zapatos.",
+    "de": "Ich habe Sand in den Schuhen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-009",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la ola",
+   "mark": "la",
+   "de": "die Welle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy las olas son muy altas.",
+    "de": "Heute sind die Wellen sehr hoch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-010",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "tomar el sol",
+   "mark": null,
+   "de": "sich sonnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta tomar el sol.",
+    "de": "Ich sonne mich gern."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-011",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "bañarse",
+   "mark": "arse",
+   "de": "baden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos bañamos en el río.",
+    "de": "Wir haben im Fluss gebadet."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-012",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el bañador",
+   "mark": "el",
+   "de": "der Badeanzug, die Badehose",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No encuentro mi bañador.",
+    "de": "Ich finde meine Badehose nicht."
+   },
+   "region": "In Lateinamerika meist: *el traje de baño*",
+   "checked": false
+  },
+  {
+   "id": "vacaciones-013",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la crema solar",
+   "mark": null,
+   "de": "die Sonnencreme",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Has traído la crema solar?",
+    "de": "Hast du die Sonnencreme mitgebracht?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-014",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el extranjero",
+   "mark": "el",
+   "de": "das Ausland, der Ausländer",
+   "hint": "Im Ausland: en el extranjero",
+   "forms": null,
+   "example": {
+    "es": "Nunca he vivido en el extranjero.",
+    "de": "Ich habe nie im Ausland gelebt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-015",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "visitar",
+   "mark": "ar",
+   "de": "besuchen, besichtigen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Visitamos el museo del Prado.",
+    "de": "Wir haben den Prado besichtigt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-016",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "alojarse",
+   "mark": "arse",
+   "de": "unterkommen, übernachten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos alojamos en un hotel pequeño.",
+    "de": "Wir übernachten in einem kleinen Hotel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-017",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "disfrutar",
+   "mark": "ar",
+   "de": "genießen",
+   "hint": "Oft mit *de*",
+   "forms": null,
+   "example": {
+    "es": "Disfruta de tus vacaciones.",
+    "de": "Genieß deinen Urlaub."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-018",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el recuerdo",
+   "mark": "el",
+   "de": "die Erinnerung, das Andenken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo muy buenos recuerdos de Perú.",
+    "de": "Ich habe sehr schöne Erinnerungen an Peru."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-019",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer la maleta",
+   "mark": null,
+   "de": "den Koffer packen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Todavía no he hecho la maleta.",
+    "de": "Ich habe den Koffer noch nicht gepackt."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "vacaciones-020",
+   "pack": "vacaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "¡buen viaje!",
+   "mark": null,
+   "de": "gute Reise!",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Buen viaje, Elena!",
+    "de": "Gute Reise, Elena!"
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

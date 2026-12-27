@@ -1,0 +1,362 @@
+{
+ "id": "aficiones",
+ "title": "Freizeit und Hobbys",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "A1",
+ "order": 25,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces en tu tiempo libre?",
+  "de": "Erzähl von deinen Hobbys.",
+  "words": [
+   "me gusta",
+   "tocar",
+   "a veces"
+  ],
+  "model": "Me gusta mucho la música. Toco la guitarra y a veces canto con mis amigos. También me gusta cocinar y ver películas.",
+  "modelDe": "Ich mag Musik sehr. Ich spiele Gitarre, und manchmal singe ich mit meinen Freunden. Ich koche auch gern und sehe gern Filme."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "aficiones-001",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tiempo libre",
+   "mark": "el",
+   "de": "die Freizeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo poco tiempo libre.",
+    "de": "Ich habe wenig Freizeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-002",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la música",
+   "mark": "la",
+   "de": "die Musik",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta la música alta.",
+    "de": "Ich mag laute Musik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-003",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la película",
+   "mark": "la",
+   "de": "der Film",
+   "hint": "Kurz: la peli",
+   "forms": null,
+   "example": {
+    "es": "La película empieza ahora.",
+    "de": "Der Film fängt jetzt an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-004",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cine",
+   "mark": "el",
+   "de": "das Kino",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Vamos al cine esta noche?",
+    "de": "Gehen wir heute Abend ins Kino?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-005",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el libro",
+   "mark": "el",
+   "de": "das Buch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo un libro muy bueno.",
+    "de": "Ich lese ein sehr gutes Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-006",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la fiesta",
+   "mark": "la",
+   "de": "die Party, das Fest",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La fiesta es en mi casa.",
+    "de": "Die Party ist bei mir zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-007",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "la foto",
+   "mark": "la",
+   "de": "das Foto",
+   "hint": "Weiblich, von: la fotografía",
+   "forms": null,
+   "example": {
+    "es": "¿Haces una foto?",
+    "de": "Machst du ein Foto?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-008",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "cantar",
+   "mark": "ar",
+   "de": "singen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermana canta muy bien.",
+    "de": "Meine Schwester singt sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-009",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "bailar",
+   "mark": "ar",
+   "de": "tanzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No sé bailar.",
+    "de": "Ich kann nicht tanzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-010",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "cocinar",
+   "mark": "ar",
+   "de": "kochen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi novio cocina todos los días.",
+    "de": "Mein Freund kocht jeden Tag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-011",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "dibujar",
+   "mark": "ar",
+   "de": "zeichnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "A Marta le gusta dibujar.",
+    "de": "Marta zeichnet gern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-012",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "jugar",
+   "mark": "ar",
+   "de": "spielen",
+   "hint": "Spiel und Sport. Instrument: tocar. Unregelmäßig: yo juego",
+   "forms": null,
+   "example": {
+    "es": "Los niños juegan en casa.",
+    "de": "Die Kinder spielen zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-013",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "tocar la guitarra",
+   "mark": null,
+   "de": "Gitarre spielen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Toco la guitarra desde niño.",
+    "de": "Ich spiele Gitarre, seit ich ein Kind bin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-014",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "phrase",
+   "es": "dar un paseo",
+   "mark": null,
+   "de": "einen Spaziergang machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Damos un paseo por el parque.",
+    "de": "Wir machen einen Spaziergang durch den Park."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-015",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "viajar",
+   "mark": "ar",
+   "de": "reisen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta viajar en tren.",
+    "de": "Ich reise gern mit dem Zug."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-016",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "nadar",
+   "mark": "ar",
+   "de": "schwimmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nado en el mar.",
+    "de": "Ich schwimme im Meer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-017",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "quedarse",
+   "mark": "arse",
+   "de": "bleiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hoy me quedo en casa.",
+    "de": "Heute bleibe ich zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-018",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "verb",
+   "es": "invitar",
+   "mark": "ar",
+   "de": "einladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Invito a mis amigos a cenar.",
+    "de": "Ich lade meine Freunde zum Abendessen ein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-019",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "adj",
+   "es": "divertido",
+   "mark": "o",
+   "de": "lustig, unterhaltsam",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un juego muy divertido.",
+    "de": "Das ist ein sehr lustiges Spiel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "aficiones-020",
+   "pack": "aficiones",
+   "level": "A1",
+   "type": "noun",
+   "es": "el juego",
+   "mark": "el",
+   "de": "das Spiel",
+   "hint": "Sportspiel: el partido",
+   "forms": null,
+   "example": {
+    "es": "Conozco un juego nuevo.",
+    "de": "Ich kenne ein neues Spiel."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

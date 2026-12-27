@@ -1,0 +1,362 @@
+{
+ "id": "cocinar",
+ "title": "Kochen und Rezepte",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "A2",
+ "order": 3,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo haces tu plato favorito?",
+  "de": "Erklär in ein paar Schritten ein Rezept.",
+  "words": [
+   "cortar",
+   "añadir",
+   "la sartén"
+  ],
+  "model": "Primero corto las patatas y la cebolla. Las frío en la sartén con aceite. Después añado los huevos y un poco de sal, y ya está la tortilla.",
+  "modelDe": "Zuerst schneide ich die Kartoffeln und die Zwiebel. Ich brate sie in der Pfanne mit Öl. Danach gebe ich die Eier und ein bisschen Salz dazu, und schon ist die Tortilla fertig."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "cocinar-001",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la receta",
+   "mark": "la",
+   "de": "das Rezept",
+   "hint": "Beim Kochen und beim Arzt",
+   "forms": null,
+   "example": {
+    "es": "Esta receta es de mi abuela.",
+    "de": "Dieses Rezept ist von meiner Oma."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-002",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "el ingrediente",
+   "mark": "el",
+   "de": "die Zutat",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienes todos los ingredientes?",
+    "de": "Hast du alle Zutaten?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-003",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "cortar",
+   "mark": "ar",
+   "de": "schneiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Corta el pan, por favor.",
+    "de": "Schneid bitte das Brot."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-004",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "pelar",
+   "mark": "ar",
+   "de": "schälen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy pelando las patatas.",
+    "de": "Ich schäle gerade die Kartoffeln."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-005",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "añadir",
+   "mark": "ir",
+   "de": "hinzufügen, dazugeben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Añade un poco de sal.",
+    "de": "Gib ein bisschen Salz dazu."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-006",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "mezclar",
+   "mark": "ar",
+   "de": "mischen, verrühren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mezcla la harina con la leche.",
+    "de": "Verrühr das Mehl mit der Milch."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-007",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "freír",
+   "mark": "ír",
+   "de": "braten, frittieren",
+   "hint": "In Öl. Unregelmäßig: yo frío",
+   "forms": null,
+   "example": {
+    "es": "Frío el pescado en aceite.",
+    "de": "Ich brate den Fisch in Öl."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-008",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "hervir",
+   "mark": "ir",
+   "de": "kochen, sieden",
+   "hint": "Nur Flüssigkeit. Unregelmäßig: hierve",
+   "forms": null,
+   "example": {
+    "es": "El agua ya hierve.",
+    "de": "Das Wasser kocht schon."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-009",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "calentar",
+   "mark": "ar",
+   "de": "erhitzen, aufwärmen",
+   "hint": "Unregelmäßig: yo caliento",
+   "forms": null,
+   "example": {
+    "es": "¿Te caliento la sopa?",
+    "de": "Soll ich dir die Suppe aufwärmen?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-010",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "verb",
+   "es": "probar",
+   "mark": "ar",
+   "de": "probieren",
+   "hint": "Unregelmäßig: yo pruebo",
+   "forms": null,
+   "example": {
+    "es": "Prueba esta salsa.",
+    "de": "Probier diese Soße."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-011",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la sartén",
+   "mark": "la",
+   "de": "die Pfanne",
+   "hint": "In Spanien weiblich",
+   "forms": null,
+   "example": {
+    "es": "La sartén está muy caliente.",
+    "de": "Die Pfanne ist sehr heiß."
+   },
+   "region": "In Teilen Lateinamerikas männlich: *el sartén*",
+   "checked": false
+  },
+  {
+   "id": "cocinar-012",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la olla",
+   "mark": "la",
+   "de": "der Kochtopf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pon agua en la olla.",
+    "de": "Gib Wasser in den Topf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-013",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "el fuego",
+   "mark": "el",
+   "de": "das Feuer, die Herdplatte",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Baja el fuego, por favor.",
+    "de": "Stell bitte die Hitze runter."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-014",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la harina",
+   "mark": "la",
+   "de": "das Mehl",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito medio kilo de harina.",
+    "de": "Ich brauche ein halbes Kilo Mehl."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-015",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pimienta",
+   "mark": "la",
+   "de": "der Pfeffer",
+   "hint": "Das Gemüse Paprika: el pimiento",
+   "forms": null,
+   "example": {
+    "es": "¿Le pones pimienta?",
+    "de": "Gibst du Pfeffer dazu?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-016",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la salsa",
+   "mark": "la",
+   "de": "die Soße",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La salsa está muy picante.",
+    "de": "Die Soße ist sehr scharf."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-017",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "noun",
+   "es": "la tarta",
+   "mark": "la",
+   "de": "die Torte, der Kuchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi hermano ha hecho una tarta.",
+    "de": "Mein Bruder hat einen Kuchen gebacken."
+   },
+   "region": "In Lateinamerika meist: *la torta*, *el pastel*",
+   "checked": false
+  },
+  {
+   "id": "cocinar-018",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "adj",
+   "es": "crudo",
+   "mark": "o",
+   "de": "roh",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El pollo todavía está crudo.",
+    "de": "Das Hähnchen ist noch roh."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-019",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "adj",
+   "es": "rico",
+   "mark": "o",
+   "de": "lecker, reich",
+   "hint": "Beim Essen mit *estar*, von Geld mit *ser*",
+   "forms": null,
+   "example": {
+    "es": "Esta sopa está muy rica.",
+    "de": "Diese Suppe ist sehr lecker."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "cocinar-020",
+   "pack": "cocinar",
+   "level": "A2",
+   "type": "adj",
+   "es": "salado",
+   "mark": "o",
+   "de": "salzig, versalzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las patatas están muy saladas.",
+    "de": "Die Kartoffeln sind sehr salzig."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

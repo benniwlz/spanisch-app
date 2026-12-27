@@ -1,0 +1,362 @@
+{
+ "id": "verbos3",
+ "title": "Wichtige Verben 3",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "A2",
+ "order": 1,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué has hecho esta semana?",
+  "de": "Erzähl, was du diese Woche geschafft und was du vergessen hast.",
+  "words": [
+   "conseguir",
+   "olvidar",
+   "intentar"
+  ],
+  "model": "Esta semana he conseguido dos entradas para el teatro. He intentado llamar a mi abuela, pero no contesta. Y he olvidado el cumpleaños de Luis.",
+  "modelDe": "Diese Woche habe ich zwei Karten fürs Theater bekommen. Ich habe versucht, meine Oma anzurufen, aber sie geht nicht ran. Und ich habe Luis’ Geburtstag vergessen."
+ },
+ "speakChecked": false,
+ "cards": [
+  {
+   "id": "verbos3-001",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "olvidar",
+   "mark": "ar",
+   "de": "vergessen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He olvidado las llaves.",
+    "de": "Ich habe die Schlüssel vergessen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-002",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "recordar",
+   "mark": "ar",
+   "de": "sich erinnern an, erinnern",
+   "hint": "Unregelmäßig: yo recuerdo",
+   "forms": null,
+   "example": {
+    "es": "No recuerdo su nombre.",
+    "de": "Ich erinnere mich nicht an seinen Namen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-003",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "intentar",
+   "mark": "ar",
+   "de": "versuchen",
+   "hint": "Mit Infinitiv ohne *de*",
+   "forms": null,
+   "example": {
+    "es": "Intento dormir más.",
+    "de": "Ich versuche, mehr zu schlafen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-004",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "conseguir",
+   "mark": "ir",
+   "de": "erreichen, bekommen",
+   "hint": "Etwas mit Mühe schaffen. Unregelmäßig: yo consigo",
+   "forms": null,
+   "example": {
+    "es": "He conseguido el trabajo.",
+    "de": "Ich habe die Stelle bekommen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-005",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "dejar",
+   "mark": "ar",
+   "de": "lassen, leihen",
+   "hint": "Mit *de* und Infinitiv: aufhören",
+   "forms": null,
+   "example": {
+    "es": "¿Me dejas tu bolígrafo?",
+    "de": "Leihst du mir deinen Kugelschreiber?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-006",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "phrase",
+   "es": "seguir trabajando",
+   "mark": null,
+   "de": "weiterarbeiten, immer noch arbeiten",
+   "hint": "*seguir* mit Gerundio: etwas weiter tun",
+   "forms": null,
+   "example": {
+    "es": "Sigo trabajando en el banco.",
+    "de": "Ich arbeite immer noch bei der Bank."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-007",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "perder",
+   "mark": "er",
+   "de": "verlieren, verpassen",
+   "hint": "Unregelmäßig: yo pierdo",
+   "forms": null,
+   "example": {
+    "es": "He perdido el tren.",
+    "de": "Ich habe den Zug verpasst."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-008",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "ganar",
+   "mark": "ar",
+   "de": "gewinnen, verdienen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi equipo ha ganado.",
+    "de": "Meine Mannschaft hat gewonnen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-009",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "elegir",
+   "mark": "ir",
+   "de": "wählen, aussuchen",
+   "hint": "Unregelmäßig: yo elijo",
+   "forms": null,
+   "example": {
+    "es": "¿Has elegido ya el postre?",
+    "de": "Hast du den Nachtisch schon ausgesucht?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-010",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "decidir",
+   "mark": "ir",
+   "de": "entscheiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos decidido vender el coche.",
+    "de": "Wir haben entschieden, das Auto zu verkaufen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-011",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "explicar",
+   "mark": "ar",
+   "de": "erklären",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La profesora explica la regla.",
+    "de": "Die Lehrerin erklärt die Regel."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-012",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "contar",
+   "mark": "ar",
+   "de": "erzählen, zählen",
+   "hint": "Unregelmäßig: yo cuento",
+   "forms": null,
+   "example": {
+    "es": "Cuéntame qué ha pasado.",
+    "de": "Erzähl mir, was passiert ist."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-013",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "enseñar",
+   "mark": "ar",
+   "de": "zeigen, unterrichten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me enseñas las fotos?",
+    "de": "Zeigst du mir die Fotos?"
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-014",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "prestar",
+   "mark": "ar",
+   "de": "leihen, verleihen",
+   "hint": "Sich etwas leihen: pedir prestado",
+   "forms": null,
+   "example": {
+    "es": "Te presto mi paraguas.",
+    "de": "Ich leihe dir meinen Schirm."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-015",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "devolver",
+   "mark": "er",
+   "de": "zurückgeben",
+   "hint": "Unregelmäßig: yo devuelvo. Partizip: devuelto",
+   "forms": null,
+   "example": {
+    "es": "Mañana te devuelvo el libro.",
+    "de": "Morgen gebe ich dir das Buch zurück."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-016",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "recibir",
+   "mark": "ir",
+   "de": "bekommen, empfangen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He recibido tu mensaje.",
+    "de": "Ich habe deine Nachricht bekommen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-017",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "enviar",
+   "mark": "ar",
+   "de": "schicken, senden",
+   "hint": "Auch: mandar",
+   "forms": null,
+   "example": {
+    "es": "Te envío la dirección.",
+    "de": "Ich schicke dir die Adresse."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-018",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "parecer",
+   "mark": "er",
+   "de": "scheinen, aussehen wie",
+   "hint": "Unregelmäßig: yo parezco",
+   "forms": null,
+   "example": {
+    "es": "Pareces cansada.",
+    "de": "Du siehst müde aus."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-019",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "caerse",
+   "mark": "erse",
+   "de": "hinfallen, herunterfallen",
+   "hint": "Unregelmäßig: me caigo",
+   "forms": null,
+   "example": {
+    "es": "Me he caído en la calle.",
+    "de": "Ich bin auf der Straße hingefallen."
+   },
+   "region": null,
+   "checked": false
+  },
+  {
+   "id": "verbos3-020",
+   "pack": "verbos3",
+   "level": "A2",
+   "type": "verb",
+   "es": "romper",
+   "mark": "er",
+   "de": "kaputt machen, zerbrechen",
+   "hint": "Partizip: roto",
+   "forms": null,
+   "example": {
+    "es": "El niño ha roto un vaso.",
+    "de": "Das Kind hat ein Glas zerbrochen."
+   },
+   "region": null,
+   "checked": false
+  }
+ ]
+}

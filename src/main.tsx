@@ -20,9 +20,14 @@ async function startWorker() {
   const first = !sessionStorage.getItem('spanisch-app:update')
   if (reg?.waiting && !sessionStorage.getItem('spanisch-app:update')) {
     sessionStorage.setItem('spanisch-app:update', '1')
-    const changed = new Promise<boolean>((r) => { navigator.serviceWorker.addEventListener('controllerchange', () => r(true), { once: true }); setTimeout(() => r(false), 2500) })
-    reg.waiting.postMessage({ type: 'SKIP_WAITING' })
-    if (await changed) { location.reload(); await new Promise(() => undefined) }
+    const changed = new Promise<boolean>((r) => { navigator.serviceWorker.addEventListener('controllerchange', () => r(true), { once: true }); setTimeout(() => r(false), 3000) })
+    // Ist der alte Stand gerade beschäftigt, geht die erste Bitte ins Leere. Deshalb mehrmals
+    const ask = () => reg.waiting?.postMessage({ type: 'SKIP_WAITING' })
+    ask()
+    const again = setInterval(ask, 400)
+    const ok = await changed
+    clearInterval(again)
+    if (ok) { location.reload(); await new Promise(() => undefined) }
   }
   // Manche Browser aktivieren den neuen Stand beim Neuladen selbst und zeigen trotzdem noch die alte Seite
   const own = document.querySelector<HTMLScriptElement>('script[src*="/assets/index"]')?.src.split('/').pop()
