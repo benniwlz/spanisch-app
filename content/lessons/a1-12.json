@@ -1,0 +1,370 @@
+{
+ "id": "a1-12",
+ "level": "A1",
+ "n": 12,
+ "title": "gustar und ähnliche Verben",
+ "short": "gustar",
+ "rule": [
+  "*Me gusta el café* heißt wörtlich „Der Kaffee gefällt mir“. Das Subjekt ist also das, was gefällt. Deshalb richtet sich das Verb danach: *me gusta* bei einer Sache, *me gustan* bei mehreren.",
+  "Vor *gustar* steht, wem etwas gefällt: *me*, *te*, *le*, *nos*, *os*, *les*. Tust du etwas gern, folgt ein Infinitiv, und das Verb bleibt in der Einzahl: *Me gusta cocinar y leer*.",
+  "Zur Betonung oder Klärung kommt *a* dazu: *A mí me gusta, a Ana no le gusta*. Das kurze *me* oder *le* bleibt trotzdem stehen.",
+  "Das Substantiv behält seinen Artikel: *Me gusta la música*. „Sehr“ heißt hier *mucho*: *Me gusta mucho*. Genauso funktionieren *encantar* (sehr gern mögen), *interesar* (interessieren) und *doler* (wehtun).",
+  "Zustimmen: *a mí también* (mir auch) und *a mí tampoco* (mir auch nicht)."
+ ],
+ "hero": {
+  "es": "Me gust[a] el mar y me gust[an] las montañas.",
+  "de": "Ich mag das Meer, und ich mag die Berge."
+ },
+ "tables": [
+  {
+   "title": "Wem gefällt es?",
+   "head": [
+    "Person",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "mir",
+     "*(a mí) me gusta*"
+    ],
+    [
+     "dir",
+     "*(a ti) te gusta*"
+    ],
+    [
+     "ihm, ihr, Ihnen",
+     "*(a él, a ella, a usted) le gusta*"
+    ],
+    [
+     "uns",
+     "*(a nosotros) nos gusta*"
+    ],
+    [
+     "euch",
+     "*(a vosotros) os gusta*"
+    ],
+    [
+     "ihnen, Ihnen",
+     "*(a ellos, a ustedes) les gusta*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Man denkt an „ich mag“ und nimmt *yo* und die Ich-Form.",
+  "wrong": "Yo gusto los perros.",
+  "right": "[Me] gust[an] los perros."
+ },
+ "examples": [
+  {
+   "es": "Me gust[a] mucho esta canción.",
+   "de": "Dieses Lied gefällt mir sehr."
+  },
+  {
+   "es": "¿Te gust[an] los gatos?",
+   "de": "Magst du Katzen?"
+  },
+  {
+   "es": "A mi padre [le] gust[a] cocinar.",
+   "de": "Mein Vater kocht gern."
+  },
+  {
+   "es": "Nos encant[a] la playa.",
+   "de": "Wir lieben den Strand."
+  },
+  {
+   "es": "Me duel[en] los pies.",
+   "de": "Mir tun die Füße weh."
+  },
+  {
+   "es": "A mis hijos no [les] gust[a] el pescado.",
+   "de": "Meine Kinder mögen keinen Fisch."
+  },
+  {
+   "es": "¿Os interes[a] la historia?",
+   "de": "Interessiert ihr euch für Geschichte?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-12-01",
+   "t": "choice",
+   "q": "Me ___ las flores.",
+   "de": "Ich mag Blumen.",
+   "options": [
+    "gustan",
+    "gusta",
+    "gusto"
+   ],
+   "answer": 0,
+   "why": "*las flores* ist Mehrzahl, also *gustan*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-02",
+   "t": "choice",
+   "q": "A Marta ___ gusta bailar.",
+   "de": "Marta tanzt gern.",
+   "options": [
+    "le",
+    "se",
+    "la"
+   ],
+   "answer": 0,
+   "why": "Für eine dritte Person steht *le*, auch wenn der Name schon genannt ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-03",
+   "t": "choice",
+   "q": "Nos gusta ___ y leer.",
+   "de": "Wir reisen und lesen gern.",
+   "options": [
+    "viajar",
+    "viajamos",
+    "viajando"
+   ],
+   "answer": 0,
+   "why": "Nach *gustar* folgt der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-04",
+   "t": "choice",
+   "q": "–Me gusta el chocolate. –___.",
+   "de": "Ich mag Schokolade. – Ich auch.",
+   "options": [
+    "A mí también",
+    "Yo también",
+    "A mí tampoco"
+   ],
+   "answer": 0,
+   "why": "Weil es *me gusta* heißt, antwortest du mit *a mí*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-05",
+   "t": "choice",
+   "q": "Me gusta ___ esta ciudad.",
+   "de": "Diese Stadt gefällt mir sehr.",
+   "options": [
+    "mucho",
+    "muy",
+    "mucha"
+   ],
+   "answer": 0,
+   "why": "Beim Verb steht *mucho*, *muy* nur vor Adjektiven und Adverbien.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-06",
+   "t": "gap",
+   "q": "¿A vosotros ___ gusta el fútbol?",
+   "de": "Mögt ihr Fußball?",
+   "answers": [
+    "os"
+   ],
+   "why": "Zu *a vosotros* gehört *os*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-07",
+   "t": "gap",
+   "q": "A mis padres ___ gusta el teatro.",
+   "de": "Meine Eltern mögen Theater.",
+   "answers": [
+    "les"
+   ],
+   "why": "Zu *a mis padres* gehört *les*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-08",
+   "t": "gap",
+   "q": "¿Te ___ estos zapatos? (gustar)",
+   "de": "Gefallen dir diese Schuhe?",
+   "answers": [
+    "gustan"
+   ],
+   "why": "*estos zapatos* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-09",
+   "t": "gap",
+   "q": "A Luis le ___ la cabeza. (doler)",
+   "de": "Luis hat Kopfschmerzen.",
+   "answers": [
+    "duele"
+   ],
+   "why": "*la cabeza* ist Einzahl, *doler*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-10",
+   "t": "gap",
+   "q": "Me ___ las películas antiguas. (encantar)",
+   "de": "Ich liebe alte Filme.",
+   "answers": [
+    "encantan"
+   ],
+   "why": "*las películas* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-11",
+   "t": "gap",
+   "q": "–No me gusta el café. –A mí ___.",
+   "de": "Ich mag keinen Kaffee. – Ich auch nicht.",
+   "answers": [
+    "tampoco"
+   ],
+   "why": "Zu einem verneinten Satz passt *tampoco*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-12",
+   "t": "order",
+   "de": "Mein Bruder mag keinen Fisch.",
+   "answers": [
+    "A mi hermano no le gusta el pescado.",
+    "No le gusta el pescado a mi hermano."
+   ],
+   "extra": [
+    "gustan"
+   ],
+   "why": "Mit *a mi hermano* steht zusätzlich *le*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-13",
+   "t": "order",
+   "de": "Wir gehen gern ins Kino.",
+   "answers": [
+    "Nos gusta ir al cine."
+   ],
+   "extra": [
+    "gustamos"
+   ],
+   "why": "Nach *gustar* folgt der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-14",
+   "t": "order",
+   "de": "Magst du spanische Musik?",
+   "answers": [
+    "¿Te gusta la música española?"
+   ],
+   "extra": [
+    "tú"
+   ],
+   "why": "Vor *música* bleibt der Artikel stehen.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-15",
+   "t": "order",
+   "de": "Mir tun die Augen weh.",
+   "answers": [
+    "Me duelen los ojos."
+   ],
+   "extra": [
+    "duele"
+   ],
+   "why": "*los ojos* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-16",
+   "t": "order",
+   "de": "Meine Kinder lieben Tiere.",
+   "answers": [
+    "A mis hijos les encantan los animales."
+   ],
+   "extra": [
+    "encanta"
+   ],
+   "why": "*los animales* ist Mehrzahl, also *encantan*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-17",
+   "t": "translate",
+   "de": "Ich mag das Meer.",
+   "answers": [
+    "Me gusta el mar.",
+    "A mí me gusta el mar."
+   ],
+   "why": "*el mar* ist Einzahl, also *gusta*.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-18",
+   "t": "translate",
+   "de": "Magst du Hunde?",
+   "answers": [
+    "¿Te gustan los perros?",
+    "¿A ti te gustan los perros?"
+   ],
+   "why": "*los perros* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-19",
+   "t": "translate",
+   "de": "Ich lese gern.",
+   "answers": [
+    "Me gusta leer.",
+    "A mí me gusta leer."
+   ],
+   "why": "„Gern tun“ heißt *gustar* mit Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-20",
+   "t": "translate",
+   "de": "Ana mag keinen Käse.",
+   "answers": [
+    "A Ana no le gusta el queso."
+   ],
+   "why": "*no* steht vor *le gusta*, der Artikel bleibt.",
+   "checked": false
+  },
+  {
+   "id": "a1-12-21",
+   "t": "translate",
+   "de": "Uns gefällt dieses Hotel sehr.",
+   "answers": [
+    "Nos gusta mucho este hotel.",
+    "A nosotros nos gusta mucho este hotel.",
+    "A nosotras nos gusta mucho este hotel.",
+    "Este hotel nos gusta mucho."
+   ],
+   "why": "„Sehr“ heißt beim Verb *mucho*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Me gusta el libro.",
+   "task": "Setz den Satz in die Mehrzahl: los libros.",
+   "to": "Me gustan los libros."
+  },
+  {
+   "from": "A mí me gusta bailar.",
+   "task": "Sag es über Pablo.",
+   "to": "A Pablo le gusta bailar."
+  }
+ ],
+ "speak": {
+  "pattern": "Me gusta …, me encantan … y no me gusta …",
+  "de": "Sag, was du magst, was du liebst und was du nicht magst.",
+  "examples": [
+   "Me gusta cocinar, me encantan los mercados y no me gusta fregar.",
+   "Me gusta el invierno, me encantan las montañas y no me gusta el calor.",
+   "Me gusta leer, me encantan los gatos y no me gusta correr."
+  ]
+ },
+ "checked": false
+}

@@ -49,3 +49,12 @@ export function minutes(ms: number): string {
   const h = Math.floor(m / 60), r = m % 60
   return `${h} ${h === 1 ? 'Stunde' : 'Stunden'}${r ? ` ${r} ${r === 1 ? 'Minute' : 'Minuten'}` : ''} gelernt`
 }
+
+/** Steht die Lücke am Satzanfang, wird groß geschrieben. */
+export const atStart = (before: string, form: string) => (/(^|[.?!…] )[¿¡]*$/.test(before) ? form.replace(/^\p{Ll}/u, (c) => c.toUpperCase()) : form)
+/** Lücke füllen. Die Vorgabe in Klammern am Ende, etwa (tener), gehört nicht zum Satz. */
+export function fillGap(q: string, form: string): string {
+  const s = q.replace(/\s*\([^)]*\)\s*$/, '')
+  const i = s.indexOf('___')
+  return i < 0 ? s : s.slice(0, i) + atStart(s.slice(0, i), form) + s.slice(i + 3)
+}

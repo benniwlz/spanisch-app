@@ -1,0 +1,389 @@
+{
+ "id": "a1-11",
+ "level": "A1",
+ "n": 11,
+ "title": "Possessiv- und Demonstrativbegleiter",
+ "short": "mein, dein, dieser",
+ "rule": [
+  "*mi*, *tu* und *su* richten sich nur nach der Zahl: *mi hermano*, *mis hermanos*. *nuestro* und *vuestro* richten sich auch nach dem Geschlecht: *nuestra casa*, *vuestros amigos*.",
+  "Entscheidend ist, was besessen wird, nicht wer besitzt. *su casa* kann „sein, ihr, Ihr Haus“ heißen. Wird es unklar, sagst du *la casa de Ana* oder *la casa de él*.",
+  "*este* zeigt auf etwas bei dir, *ese* auf etwas etwas weiter weg oder beim Gegenüber, *aquel* auf etwas weit weg. Das passt zu *aquí*, *ahí* und *allí*.",
+  "*esto* und *eso* stehen allein für eine Sache, die du nicht benennst: *¿Qué es esto?* Vor einem Substantiv stehen sie nie.",
+  "Bei Körperteilen und Kleidung nimmt Spanisch meist den Artikel statt „mein“: *Me duele la cabeza*."
+ ],
+ "hero": {
+  "es": "[Este] es mi coche y [ese] es el coche de [nuestros] vecinos.",
+  "de": "Das hier ist mein Auto, und das da ist das Auto unserer Nachbarn."
+ },
+ "tables": [
+  {
+   "title": "Besitz",
+   "head": [
+    "",
+    "ein Ding",
+    "mehrere Dinge"
+   ],
+   "rows": [
+    [
+     "mein",
+     "*mi*",
+     "*mis*"
+    ],
+    [
+     "dein",
+     "*tu*",
+     "*tus*"
+    ],
+    [
+     "sein, ihr, Ihr",
+     "*su*",
+     "*sus*"
+    ],
+    [
+     "unser",
+     "*nuestro*, *nuestra*",
+     "*nuestros*, *nuestras*"
+    ],
+    [
+     "euer",
+     "*vuestro*, *vuestra*",
+     "*vuestros*, *vuestras*"
+    ]
+   ]
+  },
+  {
+   "title": "Zeigen",
+   "head": [
+    "",
+    "hier",
+    "da",
+    "dort"
+   ],
+   "rows": [
+    [
+     "männlich",
+     "*este*",
+     "*ese*",
+     "*aquel*"
+    ],
+    [
+     "weiblich",
+     "*esta*",
+     "*esa*",
+     "*aquella*"
+    ],
+    [
+     "Mehrzahl",
+     "*estos*, *estas*",
+     "*esos*, *esas*",
+     "*aquellos*, *aquellas*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "*su* wird *sus*, wenn es mehrere Dinge sind, auch wenn nur eine Person besitzt.",
+  "wrong": "Ana vive con su hermanos.",
+  "right": "Ana vive con [sus] hermanos."
+ },
+ "examples": [
+  {
+   "es": "[Mis] padres viven en Málaga.",
+   "de": "Meine Eltern wohnen in Málaga."
+  },
+  {
+   "es": "¿Es [vuestra] maleta?",
+   "de": "Ist das euer Koffer?"
+  },
+  {
+   "es": "[Nuestro] hijo tiene seis años.",
+   "de": "Unser Sohn ist sechs Jahre alt."
+  },
+  {
+   "es": "[Esta] silla está libre.",
+   "de": "Dieser Stuhl hier ist frei."
+  },
+  {
+   "es": "¿Cuánto cuestan [esos] zapatos?",
+   "de": "Wie viel kosten die Schuhe da?"
+  },
+  {
+   "es": "[Aquella] montaña es muy alta.",
+   "de": "Der Berg dort hinten ist sehr hoch."
+  },
+  {
+   "es": "¿Qué es [eso]?",
+   "de": "Was ist das da?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-11-01",
+   "t": "choice",
+   "q": "Ana habla con ___ amigas.",
+   "de": "Ana spricht mit ihren Freundinnen.",
+   "options": [
+    "sus",
+    "su",
+    "suyas"
+   ],
+   "answer": 0,
+   "why": "*amigas* ist Mehrzahl, also *sus*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-02",
+   "t": "choice",
+   "q": "___ casa es pequeña.",
+   "de": "Unser Haus ist klein.",
+   "options": [
+    "Nuestra",
+    "Nuestro",
+    "Nuestros"
+   ],
+   "answer": 0,
+   "why": "*nuestro* richtet sich nach *casa*, also weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-03",
+   "t": "choice",
+   "q": "¿Qué es ___?",
+   "de": "Was ist das hier?",
+   "options": [
+    "esto",
+    "este",
+    "esta"
+   ],
+   "answer": 0,
+   "why": "Für eine unbenannte Sache steht *esto*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-04",
+   "t": "choice",
+   "q": "___ libro de aquí es mío.",
+   "de": "Dieses Buch hier ist meins.",
+   "options": [
+    "Este",
+    "Esto",
+    "Ese"
+   ],
+   "answer": 0,
+   "why": "Bei *aquí* steht *este*, vor einem Substantiv nie *esto*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-05",
+   "t": "choice",
+   "q": "¿Son ___ hijos, señor Gil?",
+   "de": "Sind das Ihre Kinder, Herr Gil?",
+   "options": [
+    "sus",
+    "tus",
+    "vuestros"
+   ],
+   "answer": 0,
+   "why": "Zu *usted* gehört *su*, in der Mehrzahl *sus*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-06",
+   "t": "gap",
+   "q": "___ hermanos viven en París. (mi)",
+   "de": "Meine Brüder leben in Paris.",
+   "answers": [
+    "mis"
+   ],
+   "why": "Mehrere Brüder, also *mis*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-07",
+   "t": "gap",
+   "q": "¿Dónde están ___ llaves? (vuestro)",
+   "de": "Wo sind eure Schlüssel?",
+   "answers": [
+    "vuestras"
+   ],
+   "why": "*llaves* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-08",
+   "t": "gap",
+   "q": "¿Ves ___ árbol de allí? (aquel)",
+   "de": "Siehst du den Baum dort hinten?",
+   "answers": [
+    "aquel"
+   ],
+   "why": "Zu *allí* passt *aquel*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-09",
+   "t": "gap",
+   "q": "___ semana tengo mucho trabajo. (este)",
+   "de": "Diese Woche habe ich viel Arbeit.",
+   "answers": [
+    "esta"
+   ],
+   "why": "*semana* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-10",
+   "t": "gap",
+   "q": "¿Me das ___ vasos de ahí? (ese)",
+   "de": "Gibst du mir die Gläser da?",
+   "answers": [
+    "esos"
+   ],
+   "why": "Zu *ahí* passt *ese*, hier in der Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-11",
+   "t": "gap",
+   "q": "¿Cómo se llama ___ perro, Pablo? (tu)",
+   "de": "Wie heißt dein Hund, Pablo?",
+   "answers": [
+    "tu"
+   ],
+   "why": "*tu* ohne Akzent heißt dein.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-12",
+   "t": "order",
+   "de": "Unsere Freunde sind aus Portugal.",
+   "answers": [
+    "Nuestros amigos son de Portugal."
+   ],
+   "extra": [
+    "nuestras"
+   ],
+   "why": "*amigos* ist männlich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-13",
+   "t": "order",
+   "de": "Dieses Hemd ist sehr teuer.",
+   "answers": [
+    "Esta camisa es muy cara."
+   ],
+   "extra": [
+    "esto"
+   ],
+   "why": "*camisa* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-14",
+   "t": "order",
+   "de": "Das ist das Auto meiner Schwester.",
+   "answers": [
+    "Este es el coche de mi hermana."
+   ],
+   "extra": [
+    "del"
+   ],
+   "why": "Besitz bei Personen steht mit *de*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-15",
+   "t": "order",
+   "de": "Ist das euer Haus?",
+   "answers": [
+    "¿Es vuestra casa?"
+   ],
+   "extra": [
+    "vuestro"
+   ],
+   "why": "*casa* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-16",
+   "t": "order",
+   "de": "Die Schuhe da sind schön.",
+   "answers": [
+    "Esos zapatos son bonitos."
+   ],
+   "extra": [
+    "eso"
+   ],
+   "why": "*zapatos* ist männlich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-17",
+   "t": "translate",
+   "de": "mein Bruder und meine Schwestern",
+   "answers": [
+    "mi hermano y mis hermanas"
+   ],
+   "why": "Einzahl *mi*, Mehrzahl *mis*.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-18",
+   "t": "translate",
+   "de": "Wo ist dein Handy?",
+   "answers": [
+    "¿Dónde está tu móvil?"
+   ],
+   "why": "*tu* ohne Akzent heißt dein.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-19",
+   "t": "translate",
+   "de": "Was ist das hier?",
+   "answers": [
+    "¿Qué es esto?"
+   ],
+   "why": "*esto* steht allein für eine Sache.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-20",
+   "t": "translate",
+   "de": "Unsere Tochter lebt in Berlin.",
+   "answers": [
+    "Nuestra hija vive en Berlín."
+   ],
+   "why": "*hija* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-11-21",
+   "t": "translate",
+   "de": "diese Woche",
+   "answers": [
+    "esta semana"
+   ],
+   "why": "*semana* ist weiblich, gemeint ist die jetzige.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Mi amigo vive aquí.",
+   "task": "Setz den Satz in die Mehrzahl.",
+   "to": "Mis amigos viven aquí."
+  }
+ ],
+ "speak": {
+  "pattern": "Este es mi … y estos son mis …",
+  "de": "Zeig auf drei Dinge oder Fotos und sag, wem sie gehören.",
+  "examples": [
+   "Esta es mi madre y estos son mis hermanos.",
+   "Este es mi libro y ese es el libro de Ana.",
+   "Esta es nuestra casa y aquellos son nuestros vecinos."
+  ]
+ },
+ "checked": false
+}

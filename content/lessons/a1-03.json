@@ -1,0 +1,359 @@
+{
+ "id": "a1-03",
+ "level": "A1",
+ "n": 3,
+ "title": "Bestimmte und unbestimmte Artikel, al und del",
+ "short": "Artikel",
+ "rule": [
+  "Der bestimmte Artikel heißt *el*, *la*, *los*, *las*, der unbestimmte *un*, *una*. *unos* und *unas* bedeuten „einige“ oder bei Zahlen „ungefähr“.",
+  "*a* und *el* verschmelzen zu *al*, *de* und *el* zu *del*: *Voy al cine*, *Vengo del trabajo*. Mit *la*, *los* und *las* passiert nichts. Auch beim Pronomen *él* mit Akzent nicht: *Es de él*.",
+  "Anders als im Deutschen steht der Artikel bei allgemeinen Aussagen: *Los gatos duermen mucho* heißt „Katzen schlafen viel“. Auch vor *señor* und *señora* steht er, wenn man über jemanden spricht: *La señora Gil es amable*. In der Anrede fällt er weg.",
+  "Kein Artikel steht meist beim Beruf nach *ser*: *Soy médica*. Auch *otro* steht ohne *un*: *otro café* heißt „noch ein Kaffee“.",
+  "Vor weiblichen Wörtern mit betontem a am Anfang steht in der Einzahl *el* und meist *un*: *el agua fría*. Das Wort bleibt weiblich: *las aguas*."
+ ],
+ "hero": {
+  "es": "Voy a[l] cine con [la] hermana de[l] profesor.",
+  "de": "Ich gehe mit der Schwester des Lehrers ins Kino."
+ },
+ "tables": [
+  {
+   "title": "Artikel",
+   "head": [
+    "",
+    "männlich",
+    "weiblich"
+   ],
+   "rows": [
+    [
+     "der, die",
+     "*el libro*",
+     "*la mesa*"
+    ],
+    [
+     "die (Mehrzahl)",
+     "*los libros*",
+     "*las mesas*"
+    ],
+    [
+     "ein, eine",
+     "*un libro*",
+     "*una mesa*"
+    ],
+    [
+     "einige",
+     "*unos libros*",
+     "*unas mesas*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Noch ein“ übersetzt man leicht Wort für Wort. Vor *otro* steht aber nie *un*.",
+  "wrong": "Quiero un otro café.",
+  "right": "Quiero [otro] café."
+ },
+ "examples": [
+  {
+   "es": "Vengo de[l] supermercado.",
+   "de": "Ich komme vom Supermarkt."
+  },
+  {
+   "es": "Vamos a [la] playa.",
+   "de": "Wir gehen an den Strand."
+  },
+  {
+   "es": "Soy profesor.",
+   "de": "Ich bin Lehrer."
+  },
+  {
+   "es": "[Los] niños comen mucha fruta.",
+   "de": "Kinder essen viel Obst."
+  },
+  {
+   "es": "[La] señora López está en casa.",
+   "de": "Frau López ist zu Hause."
+  },
+  {
+   "es": "[El] agua está fría.",
+   "de": "Das Wasser ist kalt."
+  },
+  {
+   "es": "Hay unas veinte personas.",
+   "de": "Es sind ungefähr zwanzig Leute da."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-03-01",
+   "t": "choice",
+   "q": "Voy ___ trabajo en metro.",
+   "de": "Ich fahre mit der U-Bahn zur Arbeit.",
+   "options": [
+    "al",
+    "a el",
+    "a la"
+   ],
+   "answer": 0,
+   "why": "*a* und *el* verschmelzen zu *al*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-02",
+   "t": "choice",
+   "q": "Es el coche ___ profesor.",
+   "de": "Das ist das Auto des Lehrers.",
+   "options": [
+    "del",
+    "de el",
+    "de la"
+   ],
+   "answer": 0,
+   "why": "*de* und *el* verschmelzen zu *del*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-03",
+   "t": "choice",
+   "q": "___ agua está en la mesa.",
+   "de": "Das Wasser steht auf dem Tisch.",
+   "options": [
+    "El",
+    "La",
+    "Los"
+   ],
+   "answer": 0,
+   "why": "Vor betontem a am Anfang steht in der Einzahl *el*, obwohl *agua* weiblich ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-04",
+   "t": "choice",
+   "q": "¿Me trae ___ cerveza, por favor?",
+   "de": "Bringen Sie mir bitte noch ein Bier?",
+   "options": [
+    "otra",
+    "una otra",
+    "un otro"
+   ],
+   "answer": 0,
+   "why": "Vor *otro* und *otra* steht kein *un* oder *una*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-05",
+   "t": "choice",
+   "q": "Mi madre es ___.",
+   "de": "Meine Mutter ist Ärztin.",
+   "options": [
+    "médica",
+    "una médica",
+    "la médica"
+   ],
+   "answer": 0,
+   "why": "Beim bloßen Beruf nach *ser* steht kein Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-06",
+   "t": "gap",
+   "q": "Vamos ___ playa.",
+   "de": "Wir gehen an den Strand.",
+   "answers": [
+    "a la"
+   ],
+   "why": "Nur *a* und *el* verschmelzen, *a la* bleibt getrennt.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-07",
+   "t": "gap",
+   "q": "Vengo ___ supermercado.",
+   "de": "Ich komme vom Supermarkt.",
+   "answers": [
+    "del"
+   ],
+   "why": "*de* und *el* werden zu *del*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-08",
+   "t": "gap",
+   "q": "___ señora Ruiz no está.",
+   "de": "Frau Ruiz ist nicht da.",
+   "answers": [
+    "la"
+   ],
+   "why": "Spricht man über jemanden, steht vor *señora* der Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-09",
+   "t": "gap",
+   "q": "Buenos días, ___ García.",
+   "de": "Guten Tag, Herr García.",
+   "answers": [
+    "señor"
+   ],
+   "why": "In der Anrede steht *señor* ohne Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-10",
+   "t": "gap",
+   "q": "Necesito ___ silla.",
+   "de": "Ich brauche einen Stuhl.",
+   "answers": [
+    "una"
+   ],
+   "why": "*silla* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-11",
+   "t": "gap",
+   "q": "___ gatos duermen mucho.",
+   "de": "Katzen schlafen viel.",
+   "answers": [
+    "los"
+   ],
+   "why": "Bei allgemeinen Aussagen steht der bestimmte Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-12",
+   "t": "order",
+   "de": "Ich gehe mit Ana ins Kino.",
+   "answers": [
+    "Voy al cine con Ana.",
+    "Voy con Ana al cine."
+   ],
+   "extra": [
+    "a"
+   ],
+   "why": "*a* und *el* verschmelzen zu *al*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-13",
+   "t": "order",
+   "de": "Das Auto des Kellners ist rot.",
+   "answers": [
+    "El coche del camarero es rojo."
+   ],
+   "extra": [
+    "de"
+   ],
+   "why": "*de* und *el* verschmelzen zu *del*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-14",
+   "t": "order",
+   "de": "Kinder trinken Milch.",
+   "answers": [
+    "Los niños beben leche."
+   ],
+   "extra": [
+    "unos"
+   ],
+   "why": "Es geht um Kinder allgemein, also *los*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-15",
+   "t": "order",
+   "de": "Ich möchte noch einen Kaffee.",
+   "answers": [
+    "Quiero otro café."
+   ],
+   "extra": [
+    "un"
+   ],
+   "why": "Vor *otro* steht kein *un*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-16",
+   "t": "order",
+   "de": "Das Wasser ist kalt.",
+   "answers": [
+    "El agua está fría."
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "*el* steht nur wegen des Klangs, das Adjektiv ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-17",
+   "t": "translate",
+   "de": "Ich bin Lehrer.",
+   "answers": [
+    "Soy profesor.",
+    "Yo soy profesor."
+   ],
+   "why": "Beim Beruf nach *ser* steht kein Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-18",
+   "t": "translate",
+   "de": "die Tür des Hotels",
+   "answers": [
+    "la puerta del hotel"
+   ],
+   "why": "*de* und *el* werden zu *del*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-19",
+   "t": "translate",
+   "de": "Wir gehen ins Restaurant.",
+   "answers": [
+    "Vamos al restaurante.",
+    "Nosotros vamos al restaurante.",
+    "Nosotras vamos al restaurante."
+   ],
+   "why": "*a* und *el* werden zu *al*.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-20",
+   "t": "translate",
+   "de": "ein Tisch und zwei Stühle",
+   "answers": [
+    "una mesa y dos sillas"
+   ],
+   "why": "*mesa* ist im Spanischen weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-03-21",
+   "t": "translate",
+   "de": "noch ein Bier",
+   "answers": [
+    "otra cerveza"
+   ],
+   "why": "*otra* steht ohne *una*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Voy a la oficina.",
+   "task": "Sag, dass du zum Supermarkt gehst.",
+   "to": "Voy al supermercado."
+  }
+ ],
+ "speak": {
+  "pattern": "Los … voy al … o a la …",
+  "de": "Sag, wohin du an bestimmten Tagen gehst. Benutz dabei al und a la.",
+  "examples": [
+   "Los lunes voy al trabajo y a la piscina.",
+   "Los sábados voy al mercado o a la playa.",
+   "Los domingos voy al parque con mi hijo."
+  ]
+ },
+ "checked": false
+}

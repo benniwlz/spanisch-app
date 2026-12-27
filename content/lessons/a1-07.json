@@ -1,0 +1,386 @@
+{
+ "id": "a1-07",
+ "level": "A1",
+ "n": 7,
+ "title": "Präsens mit Stammwechsel",
+ "short": "Stammwechsel",
+ "rule": [
+  "Bei vielen Verben ändert sich der Vokal im Stamm, sobald er betont ist. Das passiert bei ich, du, er und sie. Bei wir und ihr liegt die Betonung auf der Endung, dort bleibt der Stamm gleich.",
+  "Es gibt drei Muster: *e* wird *ie* (*querer*, *quiero*), *o* wird *ue* (*poder*, *puedo*) und *e* wird *i* (*pedir*, *pido*). Das dritte Muster gibt es nur bei Verben auf *-ir*.",
+  "Die Endungen sind ganz normal. *jugar* ist ein Sonderfall: *u* wird *ue*, also *juego*.",
+  "Welche Verben den Stamm wechseln, sieht man dem Infinitiv nicht an. Lern die Ich-Form gleich mit: *empezar*, *empiezo*."
+ ],
+ "hero": {
+  "es": "Yo qu[ie]ro un café, pero vosotros queréis té.",
+  "de": "Ich möchte einen Kaffee, aber ihr wollt Tee."
+ },
+ "tables": [
+  {
+   "title": "Drei Muster",
+   "head": [
+    "",
+    "querer",
+    "poder",
+    "pedir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*qu[ie]ro*",
+     "*p[ue]do*",
+     "*p[i]do*"
+    ],
+    [
+     "tú",
+     "*qu[ie]res*",
+     "*p[ue]des*",
+     "*p[i]des*"
+    ],
+    [
+     "él, ella, usted",
+     "*qu[ie]re*",
+     "*p[ue]de*",
+     "*p[i]de*"
+    ],
+    [
+     "nosotros",
+     "*queremos*",
+     "*podemos*",
+     "*pedimos*"
+    ],
+    [
+     "vosotros",
+     "*queréis*",
+     "*podéis*",
+     "*pedís*"
+    ],
+    [
+     "ellos, ustedes",
+     "*qu[ie]ren*",
+     "*p[ue]den*",
+     "*p[i]den*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Wer die Ich-Form gelernt hat, überträgt sie leicht auf wir. Dort bleibt der Stamm aber gleich.",
+  "wrong": "Nosotros quieremos pagar.",
+  "right": "Nosotros qu[e]remos pagar."
+ },
+ "examples": [
+  {
+   "es": "¿P[ue]des hablar más alto?",
+   "de": "Kannst du lauter sprechen?"
+  },
+  {
+   "es": "La clase emp[ie]za a las nueve.",
+   "de": "Der Unterricht fängt um neun an."
+  },
+  {
+   "es": "Siempre p[i]do lo mismo.",
+   "de": "Ich bestelle immer dasselbe."
+  },
+  {
+   "es": "Volvemos a casa a las seis.",
+   "de": "Wir kommen um sechs nach Hause."
+  },
+  {
+   "es": "¿Cuánto c[ue]sta este libro?",
+   "de": "Wie viel kostet dieses Buch?"
+  },
+  {
+   "es": "Mis hijos j[ue]gan en el parque.",
+   "de": "Meine Kinder spielen im Park."
+  },
+  {
+   "es": "No ent[ie]ndo la pregunta.",
+   "de": "Ich verstehe die Frage nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-07-01",
+   "t": "choice",
+   "q": "Yo ___ muy poco.",
+   "de": "Ich schlafe sehr wenig.",
+   "options": [
+    "duermo",
+    "dormo",
+    "duerme"
+   ],
+   "answer": 0,
+   "why": "*dormir* gehört zum Muster o wird ue, die Ich-Form endet auf *-o*.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-02",
+   "t": "choice",
+   "q": "Nosotros ___ dos cafés.",
+   "de": "Wir bestellen zwei Kaffees.",
+   "options": [
+    "pedimos",
+    "pidimos",
+    "pedemos"
+   ],
+   "answer": 0,
+   "why": "Bei wir bleibt der Stamm von *pedir* gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-03",
+   "t": "choice",
+   "q": "¿Vosotros ___ venir mañana?",
+   "de": "Könnt ihr morgen kommen?",
+   "options": [
+    "podéis",
+    "puedéis",
+    "pueden"
+   ],
+   "answer": 0,
+   "why": "Bei ihr bleibt der Stamm gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-04",
+   "t": "choice",
+   "q": "El camarero ___ la comida.",
+   "de": "Der Kellner serviert das Essen.",
+   "options": [
+    "sirve",
+    "serve",
+    "sierve"
+   ],
+   "answer": 0,
+   "why": "*servir* gehört zum Muster e wird i.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-05",
+   "t": "choice",
+   "q": "Los niños ___ al fútbol.",
+   "de": "Die Kinder spielen Fußball.",
+   "options": [
+    "juegan",
+    "jugan",
+    "jogan"
+   ],
+   "answer": 0,
+   "why": "Bei *jugar* wird *u* zu *ue*.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-06",
+   "t": "gap",
+   "q": "¿Qué ___ tú de esta idea? (pensar)",
+   "de": "Was hältst du von dieser Idee?",
+   "answers": [
+    "piensas"
+   ],
+   "why": "*pensar*: e wird ie, dazu die Endung *-as*.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-07",
+   "t": "gap",
+   "q": "Mi hermana no ___ el alemán. (entender)",
+   "de": "Meine Schwester versteht kein Deutsch.",
+   "answers": [
+    "entiende"
+   ],
+   "why": "*entender*: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-08",
+   "t": "gap",
+   "q": "Yo ___ a casa a las ocho. (volver)",
+   "de": "Ich komme um acht nach Hause.",
+   "answers": [
+    "vuelvo"
+   ],
+   "why": "*volver*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-09",
+   "t": "gap",
+   "q": "Nosotros ___ a las diez. (empezar)",
+   "de": "Wir fangen um zehn an.",
+   "answers": [
+    "empezamos"
+   ],
+   "why": "Bei wir gibt es keinen Stammwechsel.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-10",
+   "t": "gap",
+   "q": "Ellos ___ una mesa para cuatro. (pedir)",
+   "de": "Sie bitten um einen Tisch für vier.",
+   "answers": [
+    "piden"
+   ],
+   "why": "*pedir*: e wird i.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-11",
+   "t": "gap",
+   "q": "¿Cuánto ___ las entradas? (costar)",
+   "de": "Wie viel kosten die Eintrittskarten?",
+   "answers": [
+    "cuestan"
+   ],
+   "why": "*costar*: o wird ue, *las entradas* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-12",
+   "t": "order",
+   "de": "Ich kann heute nicht kommen.",
+   "answers": [
+    "Hoy no puedo venir.",
+    "No puedo venir hoy."
+   ],
+   "extra": [
+    "podo"
+   ],
+   "why": "*poder* hat in der Ich-Form *ue*.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-13",
+   "t": "order",
+   "de": "Wir wollen einen Tisch reservieren.",
+   "answers": [
+    "Queremos reservar una mesa."
+   ],
+   "extra": [
+    "quieremos"
+   ],
+   "why": "Bei wir bleibt der Stamm *quer-*.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-14",
+   "t": "order",
+   "de": "Der Film fängt um zehn an.",
+   "answers": [
+    "La película empieza a las diez.",
+    "A las diez empieza la película."
+   ],
+   "extra": [
+    "empeza"
+   ],
+   "why": "*empezar*: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-15",
+   "t": "order",
+   "de": "Die Kinder schlafen zehn Stunden.",
+   "answers": [
+    "Los niños duermen diez horas."
+   ],
+   "extra": [
+    "dormen"
+   ],
+   "why": "*dormir*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-16",
+   "t": "order",
+   "de": "Wiederholst du die Frage?",
+   "answers": [
+    "¿Repites la pregunta?"
+   ],
+   "extra": [
+    "repetes"
+   ],
+   "why": "*repetir* gehört zum Muster e wird i.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-17",
+   "t": "translate",
+   "de": "Ich verstehe nicht.",
+   "answers": [
+    "No entiendo.",
+    "Yo no entiendo.",
+    "No comprendo.",
+    "Yo no comprendo."
+   ],
+   "why": "*entender*: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-18",
+   "t": "translate",
+   "de": "Kannst du kommen?",
+   "answers": [
+    "¿({Tú}) puedes venir?",
+    "¿Puedes venir?",
+    "¿Puedes venir tú?"
+   ],
+   "why": "*poder*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-19",
+   "t": "translate",
+   "de": "Wir möchten zahlen.",
+   "answers": [
+    "Queremos pagar.",
+    "Nosotros queremos pagar.",
+    "Nosotras queremos pagar."
+   ],
+   "why": "Bei wir bleibt der Stamm gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-20",
+   "t": "translate",
+   "de": "Wie viel kostet das Buch?",
+   "answers": [
+    "¿Cuánto cuesta el libro?"
+   ],
+   "why": "*costar*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-07-21",
+   "t": "translate",
+   "de": "Mein Bruder schläft.",
+   "answers": [
+    "Mi hermano duerme.",
+    "Mi hermano está durmiendo."
+   ],
+   "why": "*dormir*: o wird ue.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Quiero un café.",
+   "task": "Sag es über euch: vosotros.",
+   "to": "Queréis un café."
+  },
+  {
+   "from": "Podemos venir.",
+   "task": "Sag es über dich: yo.",
+   "to": "Puedo venir."
+  }
+ ],
+ "speak": {
+  "pattern": "Quiero …, pero no puedo porque …",
+  "de": "Sag, was du gern tun möchtest und warum es nicht geht.",
+  "examples": [
+   "Quiero dormir más, pero no puedo porque empiezo a las siete.",
+   "Quiero viajar, pero no puedo porque cuesta mucho.",
+   "Quiero jugar al tenis, pero no puedo porque llueve."
+  ]
+ },
+ "checked": false
+}

@@ -1,0 +1,394 @@
+{
+ "id": "a1-09",
+ "level": "A1",
+ "n": 9,
+ "title": "Unregelmäßige Ich-Formen: tengo, hago, voy",
+ "short": "Besondere Ich-Formen",
+ "rule": [
+  "Viele häufige Verben sind nur in der Ich-Form unregelmäßig. Die anderen Personen folgen den bekannten Endungen: *hago*, aber *haces*, *hace*, *hacemos*.",
+  "Eine große Gruppe hat *-go*: *hago*, *pongo*, *salgo*, *traigo*, *digo*, *tengo*, *vengo*, *oigo*. Verben auf *-cer* und *-cir* mit Vokal davor haben meist *-zco*: *conozco*, *conduzco*. *hacer* und *decir* gehören nicht dazu.",
+  "*tener*, *venir* und *decir* wechseln außerdem den Stamm: *tienes*, *vienes*, *dices*.",
+  "Einzeln zu lernen sind *sé* (saber), *doy* (dar), *veo* (ver) und *voy* (ir). *ir* ist ganz unregelmäßig: *voy*, *vas*, *va*, *vamos*, *vais*, *van*."
+ ],
+ "hero": {
+  "es": "Sal[go] de casa a las ocho y v[oy] al trabajo.",
+  "de": "Ich gehe um acht aus dem Haus und fahre zur Arbeit."
+ },
+ "tables": [
+  {
+   "title": "Vier wichtige Verben",
+   "head": [
+    "",
+    "tener",
+    "hacer",
+    "ir",
+    "decir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*ten[go]*",
+     "*ha[go]*",
+     "*v[oy]*",
+     "*di[go]*"
+    ],
+    [
+     "tú",
+     "*tienes*",
+     "*haces*",
+     "*vas*",
+     "*dices*"
+    ],
+    [
+     "él, ella, usted",
+     "*tiene*",
+     "*hace*",
+     "*va*",
+     "*dice*"
+    ],
+    [
+     "nosotros",
+     "*tenemos*",
+     "*hacemos*",
+     "*vamos*",
+     "*decimos*"
+    ],
+    [
+     "vosotros",
+     "*tenéis*",
+     "*hacéis*",
+     "*vais*",
+     "*decís*"
+    ],
+    [
+     "ellos, ustedes",
+     "*tienen*",
+     "*hacen*",
+     "*van*",
+     "*dicen*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "*saber* und *conocer* heißen beide „kennen, wissen“. Personen und Orte stehen mit *conocer*, Wissen und Können mit *saber*.",
+  "wrong": "Sé Madrid muy bien.",
+  "right": "Cono[zco] Madrid muy bien."
+ },
+ "examples": [
+  {
+   "es": "Ha[go] deporte los martes.",
+   "de": "Dienstags mache ich Sport."
+  },
+  {
+   "es": "¿Qué haces mañana?",
+   "de": "Was machst du morgen?"
+  },
+  {
+   "es": "Pon[go] la mesa y tú traes el pan.",
+   "de": "Ich decke den Tisch, und du bringst das Brot."
+  },
+  {
+   "es": "No s[é] su nombre.",
+   "de": "Ich weiß seinen Namen nicht."
+  },
+  {
+   "es": "Cono[zco] un bar muy bueno.",
+   "de": "Ich kenne eine sehr gute Bar."
+  },
+  {
+   "es": "Vamos al cine los viernes.",
+   "de": "Freitags gehen wir ins Kino."
+  },
+  {
+   "es": "Siempre di[go] la verdad.",
+   "de": "Ich sage immer die Wahrheit."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-09-01",
+   "t": "choice",
+   "q": "Yo ___ de casa a las ocho.",
+   "de": "Ich gehe um acht aus dem Haus.",
+   "options": [
+    "salgo",
+    "salo",
+    "sale"
+   ],
+   "answer": 0,
+   "why": "*salir* hat in der Ich-Form *-go*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-02",
+   "t": "choice",
+   "q": "Yo no ___ a tu hermana.",
+   "de": "Ich kenne deine Schwester nicht.",
+   "options": [
+    "conozco",
+    "sé",
+    "conoco"
+   ],
+   "answer": 0,
+   "why": "Personen kennt man mit *conocer*, die Ich-Form endet auf *-zco*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-03",
+   "t": "choice",
+   "q": "¿Vosotros ___ a la playa?",
+   "de": "Geht ihr an den Strand?",
+   "options": [
+    "vais",
+    "váis",
+    "van"
+   ],
+   "answer": 0,
+   "why": "Die Ihr-Form von *ir* ist *vais*, ohne Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-04",
+   "t": "choice",
+   "q": "No ___ dónde está mi móvil.",
+   "de": "Ich weiß nicht, wo mein Handy ist.",
+   "options": [
+    "sé",
+    "conozco",
+    "se"
+   ],
+   "answer": 0,
+   "why": "Wissen steht mit *saber*, die Ich-Form trägt einen Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-05",
+   "t": "choice",
+   "q": "¿Tú ___ hambre?",
+   "de": "Hast du Hunger?",
+   "options": [
+    "tienes",
+    "tenes",
+    "tengo"
+   ],
+   "answer": 0,
+   "why": "*tener* wechselt den Stamm: *tienes*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-06",
+   "t": "gap",
+   "q": "Yo ___ dos hermanas. (tener)",
+   "de": "Ich habe zwei Schwestern.",
+   "answers": [
+    "tengo"
+   ],
+   "why": "Die Ich-Form von *tener* endet auf *-go*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-07",
+   "t": "gap",
+   "q": "¿Qué ___ vosotros los domingos? (hacer)",
+   "de": "Was macht ihr sonntags?",
+   "answers": [
+    "hacéis"
+   ],
+   "why": "Nur die Ich-Form von *hacer* ist unregelmäßig.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-08",
+   "t": "gap",
+   "q": "Yo ___ la mesa todos los días. (poner)",
+   "de": "Ich decke jeden Tag den Tisch.",
+   "answers": [
+    "pongo"
+   ],
+   "why": "Die Ich-Form von *poner* endet auf *-go*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-09",
+   "t": "gap",
+   "q": "Te ___ un regalo. (dar, yo)",
+   "de": "Ich gebe dir ein Geschenk.",
+   "answers": [
+    "doy"
+   ],
+   "why": "*dar* hat die Ich-Form *doy*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-10",
+   "t": "gap",
+   "q": "Mis abuelos ___ a cenar. (venir)",
+   "de": "Meine Großeltern kommen zum Abendessen.",
+   "answers": [
+    "vienen"
+   ],
+   "why": "*venir* wechselt den Stamm: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-11",
+   "t": "gap",
+   "q": "Yo ___ la televisión por la noche. (ver)",
+   "de": "Ich sehe abends fern.",
+   "answers": [
+    "veo"
+   ],
+   "why": "*ver* hat die Ich-Form *veo*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-12",
+   "t": "order",
+   "de": "Ich gehe jeden Tag in den Park.",
+   "answers": [
+    "Voy al parque todos los días.",
+    "Todos los días voy al parque."
+   ],
+   "extra": [
+    "va"
+   ],
+   "why": "*ir* hat die Ich-Form *voy*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-13",
+   "t": "order",
+   "de": "Ich mache heute das Abendessen.",
+   "answers": [
+    "Hoy hago la cena.",
+    "Hago la cena hoy."
+   ],
+   "extra": [
+    "haco"
+   ],
+   "why": "*hacer* hat die Ich-Form *hago*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-14",
+   "t": "order",
+   "de": "Ich bringe den Wein mit.",
+   "answers": [
+    "Traigo el vino."
+   ],
+   "extra": [
+    "trao"
+   ],
+   "why": "*traer* hat die Ich-Form *traigo*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-15",
+   "t": "order",
+   "de": "Was sagst du?",
+   "answers": [
+    "¿Qué dices tú?"
+   ],
+   "extra": [
+    "dizes"
+   ],
+   "why": "*decir*: e wird i.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-16",
+   "t": "order",
+   "de": "Ich komme mit meiner Freundin.",
+   "answers": [
+    "Vengo con mi amiga."
+   ],
+   "extra": [
+    "veno"
+   ],
+   "why": "*venir* hat die Ich-Form *vengo*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-17",
+   "t": "translate",
+   "de": "Ich habe ein Problem.",
+   "answers": [
+    "Tengo un problema.",
+    "Yo tengo un problema."
+   ],
+   "why": "*tener*, Ich-Form *tengo*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-18",
+   "t": "translate",
+   "de": "Ich weiß es nicht.",
+   "answers": [
+    "No lo sé.",
+    "Yo no lo sé.",
+    "No sé."
+   ],
+   "why": "*saber*, Ich-Form *sé* mit Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-19",
+   "t": "translate",
+   "de": "Ich mache viel Sport.",
+   "answers": [
+    "Hago mucho deporte.",
+    "Yo hago mucho deporte.",
+    "Practico mucho deporte.",
+    "Yo practico mucho deporte."
+   ],
+   "why": "*hacer*, Ich-Form *hago*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-20",
+   "t": "translate",
+   "de": "Wir gehen ins Zentrum.",
+   "answers": [
+    "Vamos al centro.",
+    "Nosotros vamos al centro.",
+    "Nosotras vamos al centro."
+   ],
+   "why": "Die Wir-Form von *ir* ist *vamos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-09-21",
+   "t": "translate",
+   "de": "Ich kenne Sevilla.",
+   "answers": [
+    "Conozco Sevilla.",
+    "Yo conozco Sevilla."
+   ],
+   "why": "Orte kennt man mit *conocer*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "¿Haces deporte?",
+   "task": "Antworte mit ja und in der Ich-Form.",
+   "to": "Sí, hago deporte."
+  },
+  {
+   "from": "¿Conoces a Marta?",
+   "task": "Antworte mit nein und in der Ich-Form.",
+   "to": "No, no conozco a Marta."
+  }
+ ],
+ "speak": {
+  "pattern": "Por la mañana …, después … y …",
+  "de": "Erzähl deinen Morgen mit salir, ir, hacer oder poner in der Ich-Form.",
+  "examples": [
+   "Por la mañana hago café, después salgo de casa y voy al trabajo.",
+   "Por la mañana pongo la radio, después hago la cama y salgo con el perro.",
+   "Por la mañana tengo prisa, después voy en metro y leo."
+  ]
+ },
+ "checked": false
+}

@@ -1,0 +1,349 @@
+{
+ "id": "a1-04",
+ "level": "A1",
+ "n": 4,
+ "title": "Adjektive: Angleichung und Stellung",
+ "short": "Adjektive",
+ "rule": [
+  "Das Adjektiv richtet sich immer nach dem Substantiv, auch nach *ser* und *estar*. Im Deutschen heißt es „die Häuser sind klein“, im Spanischen *las casas son pequeñas*.",
+  "Adjektive auf *-o* haben vier Formen: *pequeño*, *pequeña*, *pequeños*, *pequeñas*. Adjektive auf *-e* oder Konsonant haben meist nur zwei: *grande*, *grandes* und *fácil*, *fáciles*.",
+  "Nationalitäten auf Konsonant und Adjektive auf *-dor* bekommen trotzdem ein *-a*: *español*, *española* und *trabajador*, *trabajadora*. Bei *alemán* und *inglés* fällt dann der Akzent weg: *alemana*, *inglesa*.",
+  "Adjektive stehen meist hinter dem Substantiv: *un coche rojo*. Mengenwörter wie *mucho* und *otro* stehen davor.",
+  "*bueno*, *malo* und *grande* können davor stehen und werden dann kurz: *un buen libro*, *un mal día*, *una gran ciudad*. *gran* bedeutet eher „großartig“, *grande* dahinter „groß“."
+ ],
+ "hero": {
+  "es": "Las cas[as] blanc[as] son muy bonit[as].",
+  "de": "Die weißen Häuser sind sehr schön."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "",
+    "Einzahl",
+    "Mehrzahl"
+   ],
+   "rows": [
+    [
+     "männlich",
+     "*alto*, *grande*, *azul*",
+     "*altos*, *grandes*, *azules*"
+    ],
+    [
+     "weiblich",
+     "*alta*, *grande*, *azul*",
+     "*altas*, *grandes*, *azules*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *ser* bleibt das Adjektiv im Deutschen unverändert. Im Spanischen musst du es angleichen.",
+  "wrong": "Las casas son pequeño.",
+  "right": "Las casas son pequeñ[as]."
+ },
+ "examples": [
+  {
+   "es": "Mi hermana es alt[a].",
+   "de": "Meine Schwester ist groß."
+  },
+  {
+   "es": "Tengo un coche azul.",
+   "de": "Ich habe ein blaues Auto."
+  },
+  {
+   "es": "Los ejercicios son fácil[es].",
+   "de": "Die Übungen sind leicht."
+  },
+  {
+   "es": "Ana es español[a] y Tom es inglés.",
+   "de": "Ana ist Spanierin, und Tom ist Engländer."
+  },
+  {
+   "es": "Es un [buen] libro.",
+   "de": "Das ist ein gutes Buch."
+  },
+  {
+   "es": "Madrid es una [gran] ciudad.",
+   "de": "Madrid ist eine großartige Stadt."
+  },
+  {
+   "es": "Tenemos much[os] amigos en Bilbao.",
+   "de": "Wir haben viele Freunde in Bilbao."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-04-01",
+   "t": "choice",
+   "q": "Mis hermanas son muy ___.",
+   "de": "Meine Schwestern sind sehr groß.",
+   "options": [
+    "altas",
+    "alto",
+    "altos"
+   ],
+   "answer": 0,
+   "why": "*hermanas* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-02",
+   "t": "choice",
+   "q": "Es una mujer ___.",
+   "de": "Sie ist eine deutsche Frau.",
+   "options": [
+    "alemana",
+    "alemán",
+    "alemaná"
+   ],
+   "answer": 0,
+   "why": "Nationalitäten auf Konsonant bekommen im Weiblichen ein *-a*, der Akzent fällt weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-03",
+   "t": "choice",
+   "q": "Es un ___ amigo.",
+   "de": "Er ist ein guter Freund.",
+   "options": [
+    "buen",
+    "bueno",
+    "buena"
+   ],
+   "answer": 0,
+   "why": "Vor einem männlichen Substantiv in der Einzahl wird *bueno* zu *buen*.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-04",
+   "t": "choice",
+   "q": "La mesa es ___.",
+   "de": "Der Tisch ist groß.",
+   "options": [
+    "grande",
+    "granda",
+    "gran"
+   ],
+   "answer": 0,
+   "why": "Adjektive auf *-e* haben keine weibliche Form, *gran* steht nur vor dem Substantiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-05",
+   "t": "choice",
+   "q": "Welche Wortstellung ist üblich?",
+   "de": "ein rotes Auto",
+   "options": [
+    "un coche rojo",
+    "un rojo coche",
+    "rojo un coche"
+   ],
+   "answer": 0,
+   "why": "Farben stehen hinter dem Substantiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-06",
+   "t": "gap",
+   "q": "Las camisas son ___. (blanco)",
+   "de": "Die Hemden sind weiß.",
+   "answers": [
+    "blancas"
+   ],
+   "why": "*camisas* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-07",
+   "t": "gap",
+   "q": "Los exámenes son ___. (difícil)",
+   "de": "Die Prüfungen sind schwer.",
+   "answers": [
+    "difíciles"
+   ],
+   "why": "Adjektive auf Konsonant bekommen im Plural *-es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-08",
+   "t": "gap",
+   "q": "Mi profesora es ___. (inglés)",
+   "de": "Meine Lehrerin ist Engländerin.",
+   "answers": [
+    "inglesa"
+   ],
+   "why": "Weibliche Form mit *-a*, der Akzent fällt weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-09",
+   "t": "gap",
+   "q": "Hoy es un ___ día. (malo)",
+   "de": "Heute ist ein schlechter Tag.",
+   "answers": [
+    "mal"
+   ],
+   "why": "Vor einem männlichen Substantiv wird *malo* zu *mal*.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-10",
+   "t": "gap",
+   "q": "Tengo ___ amigas en Valencia. (mucho)",
+   "de": "Ich habe viele Freundinnen in Valencia.",
+   "answers": [
+    "muchas"
+   ],
+   "why": "*mucho* wird angeglichen, wenn es vor einem Substantiv steht.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-11",
+   "t": "gap",
+   "q": "Laura es muy ___. (trabajador)",
+   "de": "Laura ist sehr fleißig.",
+   "answers": [
+    "trabajadora"
+   ],
+   "why": "Adjektive auf *-dor* bekommen im Weiblichen ein *-a*.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-12",
+   "t": "order",
+   "de": "Ich habe ein kleines Auto.",
+   "answers": [
+    "Tengo un coche pequeño."
+   ],
+   "extra": [
+    "pequeña"
+   ],
+   "why": "Das Adjektiv steht hinter dem Substantiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-13",
+   "t": "order",
+   "de": "Die roten Blumen sind schön.",
+   "answers": [
+    "Las flores rojas son bonitas."
+   ],
+   "extra": [
+    "rojos"
+   ],
+   "why": "*flores* ist weiblich, beide Adjektive passen sich an.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-14",
+   "t": "order",
+   "de": "Meine Brüder sind sehr sympathisch.",
+   "answers": [
+    "Mis hermanos son muy simpáticos."
+   ],
+   "extra": [
+    "simpático"
+   ],
+   "why": "Das Adjektiv steht in der Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-15",
+   "t": "order",
+   "de": "Das ist eine gute Idee.",
+   "answers": [
+    "Es una buena idea."
+   ],
+   "extra": [
+    "buen"
+   ],
+   "why": "Vor weiblichen Substantiven heißt es *buena*, nicht *buen*.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-16",
+   "t": "order",
+   "de": "Wir wohnen in einem alten Haus.",
+   "answers": [
+    "Vivimos en una casa antigua."
+   ],
+   "extra": [
+    "antiguo"
+   ],
+   "why": "*casa* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-17",
+   "t": "translate",
+   "de": "ein grünes Auto",
+   "answers": [
+    "un coche verde"
+   ],
+   "why": "Die Farbe steht hinter dem Substantiv, *verde* hat keine weibliche Form.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-18",
+   "t": "translate",
+   "de": "Die Straßen sind klein.",
+   "answers": [
+    "Las calles son pequeñas."
+   ],
+   "why": "*calles* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-19",
+   "t": "translate",
+   "de": "Die Wohnung ist groß.",
+   "answers": [
+    "El piso es grande.",
+    "La casa es grande.",
+    "La vivienda es grande."
+   ],
+   "why": "*grande* ist männlich und weiblich gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-20",
+   "t": "translate",
+   "de": "zwei schwarze Katzen",
+   "answers": [
+    "dos gatos negros",
+    "dos gatas negras"
+   ],
+   "why": "Das Adjektiv steht dahinter und in der Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-04-21",
+   "t": "translate",
+   "de": "ein gutes Restaurant",
+   "answers": [
+    "un buen restaurante",
+    "un restaurante bueno"
+   ],
+   "why": "Vor dem Substantiv wird *bueno* zu *buen*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "El niño es alto.",
+   "task": "Setz den Satz in die weibliche Mehrzahl: las niñas.",
+   "to": "Las niñas son altas."
+  }
+ ],
+ "speak": {
+  "pattern": "Mi mejor amigo es … y tiene …",
+  "de": "Beschreib eine Person, die du magst.",
+  "examples": [
+   "Mi mejor amiga es alta y tiene el pelo negro.",
+   "Mi hermano es simpático y tiene los ojos verdes.",
+   "Mi mejor amigo es muy trabajador y tiene un perro pequeño."
+  ]
+ },
+ "checked": false
+}

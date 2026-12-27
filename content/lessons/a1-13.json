@@ -1,0 +1,374 @@
+{
+ "id": "a1-13",
+ "level": "A1",
+ "n": 13,
+ "title": "Reflexive Verben",
+ "short": "Reflexive Verben",
+ "rule": [
+  "Reflexive Verben erkennst du am *-se*: *levantarse*, *ducharse*. Das Pronomen wechselt mit der Person: *me levanto*, *te levantas*, *se levanta*.",
+  "Das Pronomen steht vor dem gebeugten Verb. Beim Infinitiv kann es auch angehängt werden: *Me quiero duchar* und *Quiero ducharme* sind gleich richtig.",
+  "Nicht jedes Verb ist in beiden Sprachen reflexiv. *levantarse* heißt „aufstehen“, *quedarse* „bleiben“, *llamarse* „heißen“. Umgekehrt ist „sich ausruhen“ einfach *descansar*.",
+  "Manche Verben haben mit und ohne *se* eine andere Bedeutung: *ir* heißt „gehen“, *irse* „weggehen“. *dormir* heißt „schlafen“, *dormirse* „einschlafen“.",
+  "Bei Körper und Kleidung steht der Artikel, nicht „mein“: *Me lavo las manos*."
+ ],
+ "hero": {
+  "es": "[Me] levanto a las siete y [me] ducho.",
+  "de": "Ich stehe um sieben auf und dusche."
+ },
+ "tables": [
+  {
+   "title": "levantarse",
+   "head": [
+    "Person",
+    "Form"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*[me] levanto*"
+    ],
+    [
+     "tú",
+     "*[te] levantas*"
+    ],
+    [
+     "él, ella, usted",
+     "*[se] levanta*"
+    ],
+    [
+     "nosotros",
+     "*[nos] levantamos*"
+    ],
+    [
+     "vosotros",
+     "*[os] levantáis*"
+    ],
+    [
+     "ellos, ustedes",
+     "*[se] levantan*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Ich wasche mir meine Hände“: Das *me* sagt schon, wessen Hände es sind.",
+  "wrong": "Me lavo mis manos.",
+  "right": "Me lavo [las] manos."
+ },
+ "examples": [
+  {
+   "es": "¿A qué hora [te] acuestas?",
+   "de": "Um wie viel Uhr gehst du ins Bett?"
+  },
+  {
+   "es": "Mi hijo [se] viste solo.",
+   "de": "Mein Sohn zieht sich allein an."
+  },
+  {
+   "es": "Hoy [nos] quedamos en casa.",
+   "de": "Heute bleiben wir zu Hause."
+  },
+  {
+   "es": "Los niños [se] lavan los dientes.",
+   "de": "Die Kinder putzen sich die Zähne."
+  },
+  {
+   "es": "Voy a duchar[me].",
+   "de": "Ich gehe duschen."
+  },
+  {
+   "es": "¿[Os] vais ya?",
+   "de": "Geht ihr schon?"
+  },
+  {
+   "es": "[Me] llamo Teresa.",
+   "de": "Ich heiße Teresa."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-13-01",
+   "t": "choice",
+   "q": "Nosotros ___ levantamos temprano.",
+   "de": "Wir stehen früh auf.",
+   "options": [
+    "nos",
+    "os",
+    "se"
+   ],
+   "answer": 0,
+   "why": "Zu *nosotros* gehört *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-02",
+   "t": "choice",
+   "q": "¿Cómo ___ vuestro perro?",
+   "de": "Wie heißt euer Hund?",
+   "options": [
+    "se llama",
+    "llama",
+    "os llama"
+   ],
+   "answer": 0,
+   "why": "*llamarse* ist reflexiv, der Hund ist dritte Person.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-03",
+   "t": "choice",
+   "q": "Me lavo ___ pelo.",
+   "de": "Ich wasche mir die Haare.",
+   "options": [
+    "el",
+    "mi",
+    "los"
+   ],
+   "answer": 0,
+   "why": "Bei Körperteilen steht der Artikel, *pelo* ist Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-04",
+   "t": "choice",
+   "q": "Quiero ___ pronto.",
+   "de": "Ich will früh ins Bett gehen.",
+   "options": [
+    "acostarme",
+    "acostarse",
+    "me acostar"
+   ],
+   "answer": 0,
+   "why": "Am Infinitiv steht das Pronomen der Person: ich, also *-me*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-05",
+   "t": "choice",
+   "q": "Estoy cansada, ___ en casa.",
+   "de": "Ich bin müde, ich bleibe zu Hause.",
+   "options": [
+    "me quedo",
+    "quedo",
+    "me quedar"
+   ],
+   "answer": 0,
+   "why": "„Bleiben“ heißt *quedarse*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-06",
+   "t": "gap",
+   "q": "¿A qué hora ___ vosotros? (acostarse)",
+   "de": "Um wie viel Uhr geht ihr ins Bett?",
+   "answers": [
+    "os acostáis"
+   ],
+   "why": "Bei ihr steht *os*, der Stamm bleibt gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-07",
+   "t": "gap",
+   "q": "Mi padre ___ todos los días. (afeitarse)",
+   "de": "Mein Vater rasiert sich jeden Tag.",
+   "answers": [
+    "se afeita"
+   ],
+   "why": "Dritte Person mit *se*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-08",
+   "t": "gap",
+   "q": "Yo ___ a las seis y media. (despertarse)",
+   "de": "Ich wache um halb sieben auf.",
+   "answers": [
+    "me despierto"
+   ],
+   "why": "*despertarse* wechselt den Stamm: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-09",
+   "t": "gap",
+   "q": "Los niños ___ las manos antes de comer. (lavarse)",
+   "de": "Die Kinder waschen sich vor dem Essen die Hände.",
+   "answers": [
+    "se lavan"
+   ],
+   "why": "Dritte Person Mehrzahl mit *se*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-10",
+   "t": "gap",
+   "q": "¿Tú ___ por la mañana? (ducharse)",
+   "de": "Duschst du morgens?",
+   "answers": [
+    "te duchas"
+   ],
+   "why": "Bei du steht *te*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-11",
+   "t": "gap",
+   "q": "Es tarde, nosotros ___. (irse)",
+   "de": "Es ist spät, wir gehen.",
+   "answers": [
+    "nos vamos"
+   ],
+   "why": "*irse* heißt weggehen.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-12",
+   "t": "order",
+   "de": "Ich ziehe mich an und frühstücke.",
+   "answers": [
+    "Me visto y desayuno.",
+    "Desayuno y me visto."
+   ],
+   "extra": [
+    "se"
+   ],
+   "why": "*vestirse*: e wird i.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-13",
+   "t": "order",
+   "de": "Meine Tochter putzt sich die Zähne.",
+   "answers": [
+    "Mi hija se lava los dientes."
+   ],
+   "extra": [
+    "sus"
+   ],
+   "why": "Bei Körperteilen steht der Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-14",
+   "t": "order",
+   "de": "Wir stehen samstags spät auf.",
+   "answers": [
+    "Los sábados nos levantamos tarde.",
+    "Nos levantamos tarde los sábados."
+   ],
+   "extra": [
+    "se"
+   ],
+   "why": "Zu wir gehört *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-15",
+   "t": "order",
+   "de": "Bleibst du zu Hause?",
+   "answers": [
+    "¿Te quedas en casa?"
+   ],
+   "extra": [
+    "se"
+   ],
+   "why": "Das Pronomen steht getrennt vor dem gebeugten Verb.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-16",
+   "t": "order",
+   "de": "Ich will heute duschen.",
+   "answers": [
+    "Hoy quiero ducharme.",
+    "Quiero ducharme hoy."
+   ],
+   "extra": [
+    "ducharse"
+   ],
+   "why": "Bei ich hängt *-me* am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-17",
+   "t": "translate",
+   "de": "Ich heiße Luis.",
+   "answers": [
+    "Me llamo Luis.",
+    "Yo me llamo Luis.",
+    "Mi nombre es Luis."
+   ],
+   "why": "*llamarse* mit *me*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-18",
+   "t": "translate",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "answers": [
+    "¿A qué hora te levantas?",
+    "¿A qué hora te levantas tú?"
+   ],
+   "why": "*levantarse* mit *te*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-19",
+   "t": "translate",
+   "de": "Wir bleiben hier.",
+   "answers": [
+    "Nos quedamos aquí.",
+    "Nosotros nos quedamos aquí.",
+    "Nosotras nos quedamos aquí.",
+    "Aquí nos quedamos."
+   ],
+   "why": "*quedarse* mit *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-20",
+   "t": "translate",
+   "de": "Ana duscht jeden Tag.",
+   "answers": [
+    "Ana se ducha todos los días.",
+    "Ana se ducha cada día.",
+    "Todos los días Ana se ducha."
+   ],
+   "why": "*ducharse* mit *se*.",
+   "checked": false
+  },
+  {
+   "id": "a1-13-21",
+   "t": "translate",
+   "de": "Ich wasche mir die Hände.",
+   "answers": [
+    "Me lavo las manos.",
+    "Yo me lavo las manos.",
+    "Me estoy lavando las manos.",
+    "Yo me estoy lavando las manos.",
+    "Estoy lavándome las manos.",
+    "Yo estoy lavándome las manos."
+   ],
+   "why": "Bei Körperteilen steht der Artikel.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Me levanto a las siete.",
+   "task": "Sag es über euch: vosotros.",
+   "to": "Os levantáis a las siete."
+  }
+ ],
+ "speak": {
+  "pattern": "Primero me …, después me … y a las … me …",
+  "de": "Beschreib deinen Morgen oder Abend mit drei reflexiven Verben.",
+  "examples": [
+   "Primero me levanto, después me ducho y a las ocho me voy.",
+   "Primero me lavo los dientes, después me acuesto y a las once me duermo.",
+   "Los domingos me despierto tarde, me quedo en la cama y leo."
+  ]
+ },
+ "checked": false
+}

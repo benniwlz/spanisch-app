@@ -1,0 +1,390 @@
+{
+ "id": "a1-06",
+ "level": "A1",
+ "n": 6,
+ "title": "Präsens der regelmäßigen Verben",
+ "short": "Präsens",
+ "rule": [
+  "Spanische Verben enden auf *-ar*, *-er* oder *-ir*. Du nimmst den Stamm und hängst die Endung an: *hablar*, *hablo*. Jede Person hat ihre eigene Endung.",
+  "*-er* und *-ir* unterscheiden sich nur bei wir und ihr: *comemos*, *coméis*, aber *vivimos*, *vivís*.",
+  "Das Präsens steht für Gegenwart, Gewohnheiten und nahe Zukunft: *Mañana trabajo* heißt „Morgen arbeite ich“. Mit *desde hace* sagt es, wie lange etwas schon dauert.",
+  "Betont wird bei ich, du, er und sie der Stamm (*hablo*), bei wir und ihr die Endung (*hablamos*). Die vosotros-Form trägt immer einen Akzent."
+ ],
+ "hero": {
+  "es": "Yo habl[o] y vosotros escuch[áis].",
+  "de": "Ich spreche, und ihr hört zu."
+ },
+ "tables": [
+  {
+   "title": "Endungen",
+   "head": [
+    "",
+    "hablar",
+    "comer",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*habl[o]*",
+     "*com[o]*",
+     "*viv[o]*"
+    ],
+    [
+     "tú",
+     "*habl[as]*",
+     "*com[es]*",
+     "*viv[es]*"
+    ],
+    [
+     "él, ella, usted",
+     "*habl[a]*",
+     "*com[e]*",
+     "*viv[e]*"
+    ],
+    [
+     "nosotros",
+     "*habl[amos]*",
+     "*com[emos]*",
+     "*viv[imos]*"
+    ],
+    [
+     "vosotros",
+     "*habl[áis]*",
+     "*com[éis]*",
+     "*viv[ís]*"
+    ],
+    [
+     "ellos, ustedes",
+     "*habl[an]*",
+     "*com[en]*",
+     "*viv[en]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Bei *-ir*-Verben rutscht leicht die Endung von *-er* hinein.",
+  "wrong": "Nosotros vivemos en Berlín.",
+  "right": "Nosotros viv[imos] en Berlín."
+ },
+ "examples": [
+  {
+   "es": "Trabaj[o] en un hospital.",
+   "de": "Ich arbeite in einem Krankenhaus."
+  },
+  {
+   "es": "¿Habl[as] inglés?",
+   "de": "Sprichst du Englisch?"
+  },
+  {
+   "es": "Mi hermano viv[e] en Valencia.",
+   "de": "Mein Bruder wohnt in Valencia."
+  },
+  {
+   "es": "Com[emos] a las dos.",
+   "de": "Wir essen um zwei."
+  },
+  {
+   "es": "¿Viv[ís] cerca de aquí?",
+   "de": "Wohnt ihr hier in der Nähe?"
+  },
+  {
+   "es": "Los niños le[en] un cuento.",
+   "de": "Die Kinder lesen eine Geschichte."
+  },
+  {
+   "es": "Mañana trabaj[amos] hasta las seis.",
+   "de": "Morgen arbeiten wir bis sechs."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-06-01",
+   "t": "choice",
+   "q": "Nosotros ___ en el tercer piso.",
+   "de": "Wir wohnen im dritten Stock.",
+   "options": [
+    "vivimos",
+    "vivemos",
+    "vivamos"
+   ],
+   "answer": 0,
+   "why": "Bei *-ir*-Verben endet die Wir-Form auf *-imos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-02",
+   "t": "choice",
+   "q": "¿Vosotros ___ café?",
+   "de": "Trinkt ihr Kaffee?",
+   "options": [
+    "bebéis",
+    "bebáis",
+    "beben"
+   ],
+   "answer": 0,
+   "why": "Bei *-er*-Verben endet die Ihr-Form auf *-éis*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-03",
+   "t": "choice",
+   "q": "Mis padres ___ mucho.",
+   "de": "Meine Eltern arbeiten viel.",
+   "options": [
+    "trabajan",
+    "trabajáis",
+    "trabaja"
+   ],
+   "answer": 0,
+   "why": "*mis padres* sind sie in der Mehrzahl, also *-an*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-04",
+   "t": "choice",
+   "q": "¿Usted ___ alemán?",
+   "de": "Sprechen Sie Deutsch?",
+   "options": [
+    "habla",
+    "hablas",
+    "habláis"
+   ],
+   "answer": 0,
+   "why": "*usted* steht mit der dritten Person Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-05",
+   "t": "choice",
+   "q": "Yo ___ una carta.",
+   "de": "Ich schreibe einen Brief.",
+   "options": [
+    "escribo",
+    "escribe",
+    "escribes"
+   ],
+   "answer": 0,
+   "why": "Die Ich-Form endet auf *-o*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-06",
+   "t": "gap",
+   "q": "Ana ___ en una oficina. (trabajar)",
+   "de": "Ana arbeitet in einem Büro.",
+   "answers": [
+    "trabaja"
+   ],
+   "why": "Dritte Person Einzahl bei *-ar*: *-a*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-07",
+   "t": "gap",
+   "q": "Yo ___ muchos libros. (leer)",
+   "de": "Ich lese viele Bücher.",
+   "answers": [
+    "leo"
+   ],
+   "why": "Der Stamm ist *le-*, dazu kommt *-o*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-08",
+   "t": "gap",
+   "q": "¿Dónde ___ vosotros? (vivir)",
+   "de": "Wo wohnt ihr?",
+   "answers": [
+    "vivís"
+   ],
+   "why": "Bei *-ir* endet die Ihr-Form auf *-ís*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-09",
+   "t": "gap",
+   "q": "Nosotros ___ pescado los viernes. (comer)",
+   "de": "Freitags essen wir Fisch.",
+   "answers": [
+    "comemos"
+   ],
+   "why": "Wir-Form bei *-er*: *-emos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-10",
+   "t": "gap",
+   "q": "¿Tú ___ música en el metro? (escuchar)",
+   "de": "Hörst du in der U-Bahn Musik?",
+   "answers": [
+    "escuchas"
+   ],
+   "why": "Du-Form bei *-ar*: *-as*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-11",
+   "t": "gap",
+   "q": "Los turistas ___ muchas fotos. (sacar)",
+   "de": "Die Touristen machen viele Fotos.",
+   "answers": [
+    "sacan"
+   ],
+   "why": "Dritte Person Mehrzahl bei *-ar*: *-an*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-12",
+   "t": "order",
+   "de": "Wir sprechen mit dem Lehrer.",
+   "answers": [
+    "Hablamos con el profesor."
+   ],
+   "extra": [
+    "hablan"
+   ],
+   "why": "*-amos* zeigt, dass wir gemeint ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-13",
+   "t": "order",
+   "de": "Meine Schwester wohnt in Granada.",
+   "answers": [
+    "Mi hermana vive en Granada."
+   ],
+   "extra": [
+    "vivo"
+   ],
+   "why": "Dritte Person Einzahl: *vive*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-14",
+   "t": "order",
+   "de": "Kauft ihr das Brot hier?",
+   "answers": [
+    "¿Compráis el pan aquí?",
+    "¿Compráis aquí el pan?"
+   ],
+   "extra": [
+    "compran"
+   ],
+   "why": "Die Ihr-Form endet auf *-áis*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-15",
+   "t": "order",
+   "de": "Ich trinke morgens keinen Kaffee.",
+   "answers": [
+    "No bebo café por la mañana.",
+    "Por la mañana no bebo café."
+   ],
+   "extra": [
+    "bebe"
+   ],
+   "why": "*no* steht direkt vor dem Verb.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-16",
+   "t": "order",
+   "de": "Die Kinder lernen Spanisch.",
+   "answers": [
+    "Los niños estudian español."
+   ],
+   "extra": [
+    "estudia"
+   ],
+   "why": "Mehrzahl, also *-an*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-17",
+   "t": "translate",
+   "de": "Ich wohne in Köln.",
+   "answers": [
+    "Vivo en Colonia.",
+    "Yo vivo en Colonia."
+   ],
+   "why": "Ich-Form: *vivo*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-18",
+   "t": "translate",
+   "de": "Sprichst du Spanisch?",
+   "answers": [
+    "¿({Tú}) hablas español?",
+    "¿Hablas español?",
+    "¿Hablas tú español?"
+   ],
+   "why": "Du-Form: *hablas*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-19",
+   "t": "translate",
+   "de": "Wir essen zu Hause.",
+   "answers": [
+    "Comemos en casa.",
+    "Nosotros comemos en casa.",
+    "Nosotras comemos en casa."
+   ],
+   "why": "Wir-Form bei *-er*: *comemos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-20",
+   "t": "translate",
+   "de": "Sie (Mehrzahl) arbeiten hier.",
+   "answers": [
+    "Trabajan aquí.",
+    "Ellos trabajan aquí.",
+    "Ellas trabajan aquí.",
+    "Ustedes trabajan aquí.",
+    "Aquí trabajan.",
+    "Aquí trabajan ellos.",
+    "Aquí trabajan ellas."
+   ],
+   "why": "Mehrzahl bei *-ar*: *-an*.",
+   "checked": false
+  },
+  {
+   "id": "a1-06-21",
+   "t": "translate",
+   "de": "Was schreibst du?",
+   "answers": [
+    "¿Qué escribes?",
+    "¿Qué escribes tú?"
+   ],
+   "why": "Du-Form bei *-ir*: *-es*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Vivo en Madrid.",
+   "task": "Sag es über euch: vosotros.",
+   "to": "Vivís en Madrid."
+  },
+  {
+   "from": "Trabajas mucho.",
+   "task": "Sag es über uns.",
+   "to": "Trabajamos mucho."
+  }
+ ],
+ "speak": {
+  "pattern": "Los … trabajo, … y …",
+  "de": "Beschreib mit drei Verben, was du an einem bestimmten Tag machst.",
+  "examples": [
+   "Los lunes trabajo, como en casa y leo un libro.",
+   "Los sábados compro fruta, cocino y escucho música.",
+   "Los viernes ceno con mis amigos y hablamos mucho."
+  ]
+ },
+ "checked": false
+}

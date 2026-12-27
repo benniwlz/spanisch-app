@@ -1,0 +1,390 @@
+{
+ "id": "a1-08",
+ "level": "A1",
+ "n": 8,
+ "title": "ser, estar und hay: Grundlagen",
+ "short": "ser, estar, hay",
+ "rule": [
+  "Für das deutsche „sein“ hat Spanisch zwei Verben. *ser* sagt, wer oder was etwas ist: Name, Beruf, Herkunft, Eigenschaft, Uhrzeit. *estar* sagt, wo etwas ist und wie es jemandem gerade geht.",
+  "*hay* heißt „es gibt“ oder „da ist, da sind“ und bleibt immer gleich. Es stellt etwas Neues vor und steht mit *un*, *una*, Zahlen, *mucho* oder ganz ohne Artikel: *Hay un bar*.",
+  "Geht es darum, wo etwas Bekanntes ist, nimmst du *estar*: *El bar está en la plaza*. Nach *hay* steht deshalb kein *el* oder *la*.",
+  "Eine Ausnahme beim Ort: Findet ein Ereignis statt, steht *ser*: *La fiesta es en mi casa*. Und *bien* und *mal* stehen immer mit *estar*."
+ ],
+ "hero": {
+  "es": "Ana [es] médica y hoy [está] cansada.",
+  "de": "Ana ist Ärztin, und heute ist sie müde."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "",
+    "ser",
+    "estar"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*soy*",
+     "*estoy*"
+    ],
+    [
+     "tú",
+     "*eres*",
+     "*estás*"
+    ],
+    [
+     "él, ella, usted",
+     "*es*",
+     "*está*"
+    ],
+    [
+     "nosotros",
+     "*somos*",
+     "*estamos*"
+    ],
+    [
+     "vosotros",
+     "*sois*",
+     "*estáis*"
+    ],
+    [
+     "ellos, ustedes",
+     "*son*",
+     "*están*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Hier ist eine Bank“ stellt etwas Neues vor. Dafür nimmst du *hay*, nicht *está*.",
+  "wrong": "Aquí está un banco.",
+  "right": "Aquí [hay] un banco."
+ },
+ "examples": [
+  {
+   "es": "[Soy] de Alemania.",
+   "de": "Ich bin aus Deutschland."
+  },
+  {
+   "es": "Las llaves [están] en la mesa.",
+   "de": "Die Schlüssel liegen auf dem Tisch."
+  },
+  {
+   "es": "¿[Hay] un supermercado por aquí?",
+   "de": "Gibt es hier in der Nähe einen Supermarkt?"
+  },
+  {
+   "es": "El supermercado [está] en la plaza.",
+   "de": "Der Supermarkt ist am Platz."
+  },
+  {
+   "es": "[Son] las tres.",
+   "de": "Es ist drei Uhr."
+  },
+  {
+   "es": "[Estamos] muy contentos.",
+   "de": "Wir sind sehr froh."
+  },
+  {
+   "es": "[Hay] muchos turistas en verano.",
+   "de": "Im Sommer gibt es viele Touristen."
+  },
+  {
+   "es": "El concierto [es] en el teatro.",
+   "de": "Das Konzert ist im Theater."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-08-01",
+   "t": "choice",
+   "q": "Mi hermano ___ profesor.",
+   "de": "Mein Bruder ist Lehrer.",
+   "options": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Beruf steht mit *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-02",
+   "t": "choice",
+   "q": "Madrid ___ en el centro de España.",
+   "de": "Madrid liegt in der Mitte Spaniens.",
+   "options": [
+    "está",
+    "es",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Wo etwas liegt, sagt *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-03",
+   "t": "choice",
+   "q": "En mi calle ___ dos bares.",
+   "de": "In meiner Straße gibt es zwei Bars.",
+   "options": [
+    "hay",
+    "están",
+    "son"
+   ],
+   "answer": 0,
+   "why": "Vor einer Zahl, die etwas Neues vorstellt, steht *hay*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-04",
+   "t": "choice",
+   "q": "¿Cómo ___ tus padres? – Bien, gracias.",
+   "de": "Wie geht es deinen Eltern? – Gut, danke.",
+   "options": [
+    "están",
+    "son",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Nach dem Befinden fragt man mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-05",
+   "t": "choice",
+   "q": "La fiesta ___ en casa de Marta.",
+   "de": "Die Party ist bei Marta.",
+   "options": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "answer": 0,
+   "why": "Wo ein Ereignis stattfindet, sagt *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-06",
+   "t": "choice",
+   "q": "___ la una y media.",
+   "de": "Es ist halb zwei.",
+   "options": [
+    "Es",
+    "Está",
+    "Hay"
+   ],
+   "answer": 0,
+   "why": "Die Uhrzeit steht mit *ser*, bei ein Uhr in der Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-07",
+   "t": "gap",
+   "q": "¿De dónde ___ vosotros?",
+   "de": "Woher seid ihr?",
+   "answers": [
+    "sois"
+   ],
+   "why": "Herkunft steht mit *ser*, die Ihr-Form ist *sois*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-08",
+   "t": "gap",
+   "q": "Yo ___ enferma hoy.",
+   "de": "Ich bin heute krank.",
+   "answers": [
+    "estoy"
+   ],
+   "why": "Ein momentaner Zustand steht mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-09",
+   "t": "gap",
+   "q": "¿Dónde ___ el baño?",
+   "de": "Wo ist die Toilette?",
+   "answers": [
+    "está"
+   ],
+   "why": "Nach einem bekannten Ort fragt man mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-10",
+   "t": "gap",
+   "q": "No ___ leche en la nevera.",
+   "de": "Es ist keine Milch im Kühlschrank.",
+   "answers": [
+    "hay"
+   ],
+   "why": "Ob etwas vorhanden ist, sagt *hay*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-11",
+   "t": "gap",
+   "q": "Los ojos de Pablo ___ verdes.",
+   "de": "Pablos Augen sind grün.",
+   "answers": [
+    "son"
+   ],
+   "why": "Eine Eigenschaft steht mit *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-12",
+   "t": "gap",
+   "q": "Nosotros ___ en el hotel.",
+   "de": "Wir sind im Hotel.",
+   "answers": [
+    "estamos"
+   ],
+   "why": "Der Aufenthaltsort steht mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-13",
+   "t": "order",
+   "de": "Gibt es hier eine Apotheke?",
+   "answers": [
+    "¿Hay una farmacia aquí?",
+    "¿Hay aquí una farmacia?",
+    "¿Aquí hay una farmacia?"
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "Man fragt, ob etwas vorhanden ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-14",
+   "t": "order",
+   "de": "Die Apotheke ist am Platz.",
+   "answers": [
+    "La farmacia está en la plaza."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Der Ort steht mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-15",
+   "t": "order",
+   "de": "Meine Schwester ist Ärztin.",
+   "answers": [
+    "Mi hermana es médica."
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "Der Beruf steht mit *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-16",
+   "t": "order",
+   "de": "Wir sind sehr müde.",
+   "answers": [
+    "Estamos muy cansados."
+   ],
+   "extra": [
+    "somos"
+   ],
+   "why": "Ein Zustand steht mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-17",
+   "t": "order",
+   "de": "Es gibt viele Leute in der Bar.",
+   "answers": [
+    "Hay mucha gente en el bar.",
+    "En el bar hay mucha gente."
+   ],
+   "extra": [
+    "está"
+   ],
+   "why": "*hay* mit einer Menge.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-18",
+   "t": "translate",
+   "de": "Ich bin zu Hause.",
+   "answers": [
+    "Estoy en casa.",
+    "Yo estoy en casa."
+   ],
+   "why": "Der Ort steht mit *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-19",
+   "t": "translate",
+   "de": "Es ist zwei Uhr.",
+   "answers": [
+    "Son las dos.",
+    "Son las dos en punto."
+   ],
+   "why": "Uhrzeit mit *ser*, ab zwei Uhr in der Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-20",
+   "t": "translate",
+   "de": "Gibt es ein Problem?",
+   "answers": [
+    "¿Hay algún problema?",
+    "¿Hay un problema?"
+   ],
+   "why": "*hay* bleibt immer gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-21",
+   "t": "translate",
+   "de": "Das Hotel ist sehr klein.",
+   "answers": [
+    "El hotel es muy pequeño."
+   ],
+   "why": "Eine Eigenschaft steht mit *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a1-08-22",
+   "t": "translate",
+   "de": "Wo seid ihr?",
+   "answers": [
+    "¿Dónde estáis?",
+    "¿Dónde estáis vosotros?",
+    "¿Dónde estáis vosotras?"
+   ],
+   "why": "Der Ort steht mit *estar*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hay un hotel en la plaza.",
+   "task": "Frag, wo das Hotel ist.",
+   "to": "¿Dónde está el hotel?"
+  }
+ ],
+ "speak": {
+  "pattern": "En mi ciudad hay …, … está …",
+  "de": "Beschreib deinen Ort: Was gibt es dort, wo ist es, und wie ist es?",
+  "examples": [
+   "En mi ciudad hay un río. El río está cerca de mi casa y es muy largo.",
+   "En mi barrio hay dos panaderías. La mejor está en la plaza.",
+   "En mi pueblo hay un castillo. Está en el centro y es muy antiguo."
+  ]
+ },
+ "checked": false
+}

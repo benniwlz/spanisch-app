@@ -3,7 +3,7 @@ import type { Step } from '../lib/round.ts'
 import { shuffle } from '../lib/round.ts'
 import type { Dir, Grade } from '../lib/db.ts'
 import { store, useStore } from '../lib/store.ts'
-import { compare, plain, type Verdict } from '../lib/text.ts'
+import { atStart, fillGap, compare, plain, type Verdict } from '../lib/text.ts'
 import { accepted, conjugate, explain, formText, PERSONS, TENSE_NAME } from '../lib/verbs.ts'
 import type { Card, Exercise } from '../lib/types.ts'
 import { verbs } from '../lib/content.ts'
@@ -119,7 +119,7 @@ const Verdictbox = ({ v, solution, why, children }: { v: Verdict; solution?: str
 </div>
 
 const TITLES: Record<Exercise['t'], string> = { choice: 'Was passt?', gap: 'Setz die passende Form ein', order: 'Bring die Wörter in die richtige Reihenfolge', translate: 'Übersetze ins Spanische' }
-const Gapped = ({ q, fill }: { q: string; fill?: string }) => { const [a, ...b] = q.split('___'); return <>{a}{b.length > 0 && (fill ? <span className="mark">{fill}</span> : <span aria-label="Lücke">____</span>)}{b.join('___')}</> }
+const Gapped = ({ q, fill }: { q: string; fill?: string }) => { const [a, ...b] = q.split('___'); return <>{a}{b.length > 0 && (fill ? <span className="mark">{atStart(a!, fill)}</span> : <span aria-label="Lücke">____</span>)}{b.join('___')}</> }
 
 function ExerciseStep({ step, answer, next }: StepProps & { step: Extract<Step, { k: 'ex' }> }) {
   const { ex, lesson } = step
@@ -143,8 +143,8 @@ function ExerciseStep({ step, answer, next }: StepProps & { step: Extract<Step, 
     if (ex.t === 'order') { const r = compare(built.map((i) => words[i]).join(' '), ex.answers); finish(r.verdict === 'fast' ? 'richtig' : r.verdict, r.best) }
     else if (ex.t !== 'choice' && value.trim()) { const r = compare(value, ex.answers); finish(r.verdict, r.best) }
   }
-  const solution = !res || ex.t === 'choice' ? undefined : ex.t === 'gap' ? ex.q.replace('___', res.best) : res.v === 'richtig' ? undefined : res.best
-  const spoken = ex.t === 'choice' ? (ex.q.includes('___') ? ex.q.replace('___', ex.options[ex.answer]!) : '') : ex.t === 'gap' ? ex.q.replace('___', ex.answers[0]!) : ex.answers[0]!
+  const solution = !res || ex.t === 'choice' ? undefined : ex.t === 'gap' ? fillGap(ex.q, res.best) : res.v === 'richtig' ? undefined : res.best
+  const spoken = ex.t === 'choice' ? (ex.q.includes('___') ? fillGap(ex.q, ex.options[ex.answer]!) : '') : ex.t === 'gap' ? fillGap(ex.q, ex.answers[0]!) : ex.answers[0]!
   const ready = ex.t === 'choice' ? false : ex.t === 'order' ? built.length > 0 : value.trim().length > 0
   useKeys((k) => { if (ex.t === 'choice' && !res && Number(k) >= 1 && Number(k) <= options.length) { const o = options[Number(k) - 1]!; setPicked(o.i); finish(o.i === ex.answer ? 'richtig' : 'falsch', ex.options[ex.answer]!); return true } })
   return <>
@@ -212,7 +212,7 @@ function VerbStep({ step, answer, next }: StepProps & { step: Extract<Step, { k:
       <div style={{ marginTop: 20 }}><TypeField label={`${verb.inf}, ${who}, ${TENSE_NAME[tense]}`} value={value} set={setValue} onEnter={check} disabled={!!res} /></div>
       {res && <Verdictbox v={res.v} why={<Rich text={explain(verb, tense, verbs)} />}>
         <p style={{ order: -1, marginTop: 8 }}><Es className="solution">{form.pre}{form.stem}{form.end && <span className="mark">{form.end}</span>}</Es></p>
-        <div className="tools"><Listen hotkey text={sentence ? sentence.es.replace('___', formText(form)) : formText(form)} /></div>
+        <div className="tools"><Listen hotkey text={sentence ? fillGap(sentence.es, formText(form)) : formText(form)} /></div>
       </Verdictbox>}
     </div>
     <div className="bottom">{res ? <Next onClick={() => next(res.v === 'falsch')} /> : <button type="button" className="main" disabled={!value.trim()} onClick={check}>Prüfen</button>}</div>

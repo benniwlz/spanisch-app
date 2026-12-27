@@ -1,0 +1,365 @@
+{
+ "id": "a1-02",
+ "level": "A1",
+ "n": 2,
+ "title": "Geschlecht und Plural der Substantive",
+ "short": "Geschlecht und Plural",
+ "rule": [
+  "Spanische Substantive sind männlich oder weiblich, ein „das“ gibt es nicht. Wörter auf *-o* sind meist männlich, Wörter auf *-a* meist weiblich.",
+  "Weiblich sind fast immer auch Wörter auf *-ción*, *-sión*, *-dad* und *-tad*: *la estación*, *la ciudad*. Männlich sind Wörter auf *-aje* und die meisten auf *-or*: *el viaje*, *el color*.",
+  "Ausnahmen lernst du am besten mit Artikel: *el día*, *el mapa*, *el problema*, *el tema*, *la mano*, *la foto*, *la moto*, *la flor*. Bei *-e* hilft nur Lernen: *el coche*, *la calle*.",
+  "Plural: Nach unbetontem Vokal kommt *-s*, nach Konsonant *-es*: *casas*, *hoteles*. Aus *z* wird *c*: *luz*, *luces*. Mehrsilbige Wörter mit unbetonter Endung auf *-s* ändern sich nicht: *el lunes*, *los lunes*.",
+  "Beim Plural kann der Akzent wegfallen oder dazukommen, damit die Betonung gleich bleibt: *la estación*, *las estaciones*, aber *el examen*, *los exámenes*."
+ ],
+ "hero": {
+  "es": "L[a] ciudad tiene muchas estacion[es].",
+  "de": "Die Stadt hat viele Bahnhöfe."
+ },
+ "tables": [
+  {
+   "title": "Plural",
+   "head": [
+    "Einzahl",
+    "Mehrzahl",
+    "Regel"
+   ],
+   "rows": [
+    [
+     "*el libro*",
+     "*los libro[s]*",
+     "Vokal: -s"
+    ],
+    [
+     "*el tren*",
+     "*los tren[es]*",
+     "Konsonant: -es"
+    ],
+    [
+     "*la luz*",
+     "*las lu[ces]*",
+     "z wird c"
+    ],
+    [
+     "*la canción*",
+     "*las cancion[es]*",
+     "Akzent fällt weg"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Viele Wörter auf *-ma* sehen weiblich aus, sind aber männlich.",
+  "wrong": "la problema",
+  "right": "e[l] problema"
+ },
+ "examples": [
+  {
+   "es": "Las ciudad[es] son grandes.",
+   "de": "Die Städte sind groß."
+  },
+  {
+   "es": "El problema es el tiempo.",
+   "de": "Das Problem ist die Zeit."
+  },
+  {
+   "es": "Tengo dos relo[jes].",
+   "de": "Ich habe zwei Uhren."
+  },
+  {
+   "es": "Los lunes no trabajo.",
+   "de": "Montags arbeite ich nicht."
+  },
+  {
+   "es": "La foto está en el móvil.",
+   "de": "Das Foto ist auf dem Handy."
+  },
+  {
+   "es": "Los hotel[es] son caros.",
+   "de": "Die Hotels sind teuer."
+  },
+  {
+   "es": "Compro flor[es] para mi madre.",
+   "de": "Ich kaufe Blumen für meine Mutter."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-02-01",
+   "t": "choice",
+   "q": "___ mano",
+   "de": "die Hand",
+   "options": [
+    "la",
+    "el"
+   ],
+   "answer": 0,
+   "why": "*mano* endet auf -o, ist aber weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-02",
+   "t": "choice",
+   "q": "___ día",
+   "de": "der Tag",
+   "options": [
+    "el",
+    "la"
+   ],
+   "answer": 0,
+   "why": "*día* endet auf -a, ist aber männlich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-03",
+   "t": "choice",
+   "q": "___ estación",
+   "de": "der Bahnhof",
+   "options": [
+    "la",
+    "el"
+   ],
+   "answer": 0,
+   "why": "Wörter auf *-ción* sind weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-04",
+   "t": "choice",
+   "q": "___ viaje",
+   "de": "die Reise",
+   "options": [
+    "el",
+    "la"
+   ],
+   "answer": 0,
+   "why": "Wörter auf *-aje* sind männlich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-05",
+   "t": "choice",
+   "q": "Dos ___, por favor.",
+   "de": "Zwei Kaffees, bitte.",
+   "options": [
+    "cafés",
+    "cafées",
+    "cafeses"
+   ],
+   "answer": 0,
+   "why": "Nach betontem é kommt nur *-s*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-06",
+   "t": "choice",
+   "q": "las ___",
+   "de": "die Lichter",
+   "options": [
+    "luces",
+    "luzes",
+    "luzs"
+   ],
+   "answer": 0,
+   "why": "Vor e wird *z* zu *c*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-07",
+   "t": "gap",
+   "q": "Hay dos ___ en esta calle. (hotel)",
+   "de": "In dieser Straße gibt es zwei Hotels.",
+   "answers": [
+    "hoteles"
+   ],
+   "why": "Nach Konsonant kommt *-es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-08",
+   "t": "gap",
+   "q": "Tengo tres ___. (canción)",
+   "de": "Ich habe drei Lieder.",
+   "answers": [
+    "canciones"
+   ],
+   "why": "Im Plural fällt der Akzent weg, weil die Betonung nun regelmäßig ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-09",
+   "t": "gap",
+   "q": "Los ___ estudio en casa. (lunes)",
+   "de": "Montags lerne ich zu Hause.",
+   "answers": [
+    "lunes"
+   ],
+   "why": "Mehrsilbige Wörter mit unbetonter Endung auf *-s* bleiben im Plural gleich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-10",
+   "t": "gap",
+   "q": "Mis ___ son de Sevilla. (amigo)",
+   "de": "Meine Freunde sind aus Sevilla.",
+   "answers": [
+    "amigos"
+   ],
+   "why": "Nach Vokal kommt *-s*. Männliche Mehrzahl gilt auch für gemischte Gruppen.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-11",
+   "t": "gap",
+   "q": "Tengo dos ___ esta semana. (examen)",
+   "de": "Ich habe diese Woche zwei Prüfungen.",
+   "answers": [
+    "exámenes"
+   ],
+   "why": "Im Plural kommt ein Akzent dazu, damit die Betonung gleich bleibt.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-12",
+   "t": "gap",
+   "q": "Las ___ son muy bonitas. (ciudad)",
+   "de": "Die Städte sind sehr schön.",
+   "answers": [
+    "ciudades"
+   ],
+   "why": "Nach Konsonant kommt *-es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-13",
+   "t": "order",
+   "de": "Die Fotos sind auf dem Tisch.",
+   "answers": [
+    "Las fotos están en la mesa."
+   ],
+   "extra": [
+    "los"
+   ],
+   "why": "*foto* ist weiblich, weil es die Kurzform von *fotografía* ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-14",
+   "t": "order",
+   "de": "Das Problem ist die Zeit.",
+   "answers": [
+    "El problema es el tiempo."
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "*problema* ist männlich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-15",
+   "t": "order",
+   "de": "Die Straßen sind klein.",
+   "answers": [
+    "Las calles son pequeñas."
+   ],
+   "extra": [
+    "los"
+   ],
+   "why": "*calle* ist weiblich, das Adjektiv auch.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-16",
+   "t": "order",
+   "de": "Die Züge sind schnell.",
+   "answers": [
+    "Los trenes son rápidos."
+   ],
+   "extra": [
+    "las"
+   ],
+   "why": "*tren* endet auf Konsonant, also *trenes*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-17",
+   "t": "order",
+   "de": "Die Blumen sind für Ana.",
+   "answers": [
+    "Las flores son para Ana."
+   ],
+   "extra": [
+    "los"
+   ],
+   "why": "*flor* ist trotz der Endung *-or* weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-18",
+   "t": "translate",
+   "de": "die Autos",
+   "answers": [
+    "los coches"
+   ],
+   "why": "*coche* ist männlich, der Plural endet auf *-s*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-19",
+   "t": "translate",
+   "de": "die Städte",
+   "answers": [
+    "las ciudades"
+   ],
+   "why": "Wörter auf *-dad* sind weiblich, nach Konsonant kommt *-es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-20",
+   "t": "translate",
+   "de": "die Hände",
+   "answers": [
+    "las manos"
+   ],
+   "why": "*mano* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-21",
+   "t": "translate",
+   "de": "zwei Uhren (am Arm oder an der Wand)",
+   "answers": [
+    "dos relojes"
+   ],
+   "why": "Nach dem Konsonanten j kommt *-es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-02-22",
+   "t": "translate",
+   "de": "die Probleme",
+   "answers": [
+    "los problemas"
+   ],
+   "why": "*problema* ist männlich, also *los*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "La luz está en la mesa.",
+   "task": "Setz den Satz in die Mehrzahl.",
+   "to": "Las luces están en la mesa."
+  }
+ ],
+ "speak": {
+  "pattern": "En mi casa hay …, … y …",
+  "de": "Zähl auf, was es in deiner Wohnung gibt, möglichst oft in der Mehrzahl.",
+  "examples": [
+   "En mi casa hay dos mesas, seis sillas y muchas plantas.",
+   "En mi casa hay tres camas, dos relojes y muchos libros.",
+   "En mi casa hay flores, fotos y dos sofás."
+  ]
+ },
+ "checked": false
+}

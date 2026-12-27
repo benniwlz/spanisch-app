@@ -39,12 +39,17 @@ export async function learn(page: Page, steps: number) {
   let n = 0
   for (let i = 0; i < steps; i++) {
     await page.waitForSelector('.run')
-    const good = page.getByRole('button', { name: 'Gut', exact: true })
-    const show = page.getByRole('button', { name: /ufdecken$/ })
-    const next = page.getByRole('button', { name: 'Weiter', exact: true })
-    await good.or(show).or(next).first().waitFor()
+    const btn = (name: string | RegExp) => page.getByRole('button', { name, exact: true })
+    const good = btn('Gut'), show = btn(/ufdecken$/), next = btn('Weiter'), check = btn('Prüfen'), option = page.locator('.options button').first()
+    await good.or(show).or(next).or(check).or(option).first().waitFor()
     if (await show.isVisible()) { await show.click(); await good.waitFor() }
-    if (await good.isVisible()) { await good.click(); n++ } else await next.click()
+    if (await good.isVisible()) { await good.click(); n++ }
+    else if (await option.isVisible()) { await option.click(); await next.click(); n++ }
+    else if (await check.isVisible()) {
+      const field = page.locator('.run .field')
+      if (await field.isVisible()) await field.fill('hola'); else await page.locator('.chips button').first().click()
+      await check.click(); await next.click(); n++
+    } else await next.click()
     await page.waitForTimeout(450) // Rahmen schließt sich sichtbar, erst dann kommt die nächste Karte
   }
   await page.getByRole('button', { name: 'Beenden' }).click()

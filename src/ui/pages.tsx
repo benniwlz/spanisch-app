@@ -3,7 +3,7 @@ import { cardById, exerciseById, lessonById, lessons, packById, packs, texts, TO
 import { lessonStarted, mostNeeded, nextExercises, openTenses, shuffle, usablePersons, verbSteps, buildRound, canProduce, currentLesson, currentPack, currentVerb, type Step } from '../lib/round.ts'
 import { LEVELS, type Card, type Level, type Tense, type VerbData } from '../lib/types.ts'
 import { ownAsCard, store, useStore } from '../lib/store.ts'
-import { nf, today } from '../lib/text.ts'
+import { fillGap, nf, today } from '../lib/text.ts'
 import { conjugate, explain, formText, PATTERNS, patternsOf, PERSONS, TENSES, type PatternId } from '../lib/verbs.ts'
 import { search } from '../lib/search.ts'
 import { speak } from '../lib/audio.ts'
@@ -144,7 +144,7 @@ function errorSteps(): Step[] {
   }
   return out.sort((a, b) => b.at - a.at).map((x) => x.s)
 }
-const stepText = (s: Step) => s.k === 'card' || s.k === 'say' ? { es: s.card.es, de: s.card.de } : s.k === 'verb' ? { es: formText(conjugate(s.verb, s.tense)[s.p]!), de: `${s.verb.inf}, ${TENSES.find((t) => t.id === s.tense)!.name}` } : s.k === 'ex' ? { es: s.ex.t === 'choice' ? s.ex.q.replace('___', s.ex.options[s.ex.answer]!) : s.ex.t === 'gap' ? s.ex.q.replace('___', s.ex.answers[0]!) : s.ex.answers[0]!, de: s.lesson.short } : { es: '', de: '' }
+const stepText = (s: Step) => s.k === 'card' || s.k === 'say' ? { es: s.card.es, de: s.card.de } : s.k === 'verb' ? { es: formText(conjugate(s.verb, s.tense)[s.p]!), de: `${s.verb.inf}, ${TENSES.find((t) => t.id === s.tense)!.name}` } : s.k === 'ex' ? { es: s.ex.t === 'choice' ? fillGap(s.ex.q, s.ex.options[s.ex.answer]!) : s.ex.t === 'gap' ? fillGap(s.ex.q, s.ex.answers[0]!) : s.ex.answers[0]!, de: s.lesson.short } : { es: '', de: '' }
 export function Errors() {
   useStore()
   const steps = errorSteps()
@@ -226,7 +226,7 @@ export function VerbPage({ id }: { id: string }) {
     </select><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 10l5 5 5-5" /></svg></label>
     {has ? <table lang="es" className={`conj${long ? ' long' : ''}`}><tbody>{forms.map((f, p) => f && <tr key={p}><th scope="row">{single ? <span lang="de">{t === 'ger' ? 'Gerundio' : 'Partizip'}</span> : PERSONS[p]}</th><td onClick={() => void speak(formText(f))}>{f.pre}{f.stem}{f.end && <span className="mark">{f.end}</span>}{t === 'part' && f.alt.length > 0 && <span className="soft"> / {f.alt.join(' / ')}</span>}</td></tr>)}</tbody></table> : <p className="lead-text">Diese Form gibt es im heutigen Spanisch nicht.</p>}
     {has && <p style={{ marginTop: 20 }}><Rich text={explain(v, t, verbs)} /></p>}
-    {v.sentences.length > 0 && <div className="section"><h2>Im Satz</h2>{v.sentences.map((x) => { const es = x.es.replace('___', formText(conjugate(v, x.t)[x.p]!)); return <div key={x.es} className="pair"><div><Es>{es}</Es><span className="soft small">{x.de}</span></div><Say text={es} /></div> })}</div>}
+    {v.sentences.length > 0 && <div className="section"><h2>Im Satz</h2>{v.sentences.map((x) => { const es = fillGap(x.es, formText(conjugate(v, x.t)[x.p]!)); return <div key={x.es} className="pair"><div><Es>{es}</Es><span className="soft small">{x.de}</span></div><Say text={es} /></div> })}</div>}
     <div className="bottom stick"><button type="button" className="main" onClick={() => go(`/verben/${id}/ueben`)}>Formen üben</button></div>
   </Page>
 }

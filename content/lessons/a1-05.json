@@ -1,0 +1,354 @@
+{
+ "id": "a1-05",
+ "level": "A1",
+ "n": 5,
+ "title": "Personalpronomen, tú und usted, vosotros und ustedes",
+ "short": "Personen und Anrede",
+ "rule": [
+  "Die Verbform zeigt schon, wer gemeint ist. Deshalb lässt man *yo*, *tú* und die anderen Pronomen meist weg: *Vivo en Madrid*. Du brauchst sie für Betonung, Gegensatz oder wenn sonst unklar ist, wer gemeint ist.",
+  "*tú* ist du, *vosotros* ist ihr. *usted* und *ustedes* sind das höfliche Sie und stehen mit der dritten Person: *¿Usted habla alemán?*, *¿Ustedes hablan alemán?*",
+  "In Spanien duzt man schnell, auch in Läden und Bars. Älteren Fremden, bei Ämtern und in förmlichen Situationen sagt man *usted*.",
+  "*nosotras*, *vosotras* und *ellas* stehen nur für reine Frauengruppen. Sobald ein Mann dabei ist, heißt es *nosotros*, *vosotros*, *ellos*. In Lateinamerika sagt man statt *vosotros* immer *ustedes*."
+ ],
+ "hero": {
+  "es": "¿[Vosotros] sois de aquí? [Yo] no.",
+  "de": "Seid ihr von hier? Ich nicht."
+ },
+ "tables": [
+  {
+   "title": "Pronomen",
+   "head": [
+    "Einzahl",
+    "Mehrzahl"
+   ],
+   "rows": [
+    [
+     "*yo*, ich",
+     "*nosotros*, *nosotras*, wir"
+    ],
+    [
+     "*tú*, du",
+     "*vosotros*, *vosotras*, ihr"
+    ],
+    [
+     "*él*, *ella*, er, sie",
+     "*ellos*, *ellas*, sie"
+    ],
+    [
+     "*usted*, Sie",
+     "*ustedes*, Sie (mehrere)"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "*usted* bedeutet zwar „Sie“, steht aber mit derselben Form wie *él* und *ella*.",
+  "wrong": "¿Usted eres el señor Gil?",
+  "right": "¿Usted [es] el señor Gil?"
+ },
+ "examples": [
+  {
+   "es": "Soy de Hamburgo.",
+   "de": "Ich bin aus Hamburg."
+  },
+  {
+   "es": "[Yo] soy alemana, pero [él] es suizo.",
+   "de": "Ich bin Deutsche, aber er ist Schweizer."
+  },
+  {
+   "es": "¿[Tú] eres Marta?",
+   "de": "Bist du Marta?"
+  },
+  {
+   "es": "¿[Usted] es la señora Ruiz?",
+   "de": "Sind Sie Frau Ruiz?"
+  },
+  {
+   "es": "[Vosotras] sois hermanas, ¿verdad?",
+   "de": "Ihr seid Schwestern, oder?"
+  },
+  {
+   "es": "[Ellos] están en casa.",
+   "de": "Sie sind zu Hause."
+  },
+  {
+   "es": "¿[Ustedes] son de Bilbao?",
+   "de": "Sind Sie aus Bilbao?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-05-01",
+   "t": "choice",
+   "q": "Du sprichst mit zwei Freunden. Was sagst du?",
+   "de": "Seid ihr müde?",
+   "options": [
+    "¿Estáis cansados?",
+    "¿Están cansados?",
+    "¿Estás cansado?"
+   ],
+   "answer": 0,
+   "why": "In Spanien sagt man zu Freunden in der Mehrzahl *vosotros*, also *estáis*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-02",
+   "t": "choice",
+   "q": "Du sprichst mit einer älteren Dame auf dem Amt. Was sagst du?",
+   "de": "Sind Sie Frau Gil?",
+   "options": [
+    "¿Es usted la señora Gil?",
+    "¿Eres tú la señora Gil?",
+    "¿Sois vosotras la señora Gil?"
+   ],
+   "answer": 0,
+   "why": "*usted* ist die höfliche Anrede und steht mit *es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-03",
+   "t": "choice",
+   "q": "Ana y Marta: ___ son médicas.",
+   "de": "Ana und Marta: Sie sind Ärztinnen.",
+   "options": [
+    "ellas",
+    "ellos",
+    "vosotras"
+   ],
+   "answer": 0,
+   "why": "Für eine reine Frauengruppe steht *ellas*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-04",
+   "t": "choice",
+   "q": "Luis, Ana y yo: ___ somos amigos.",
+   "de": "Luis, Ana und ich: Wir sind Freunde.",
+   "options": [
+    "nosotros",
+    "vosotros",
+    "ellos"
+   ],
+   "answer": 0,
+   "why": "„Luis, Ana und ich“ sind wir, also *nosotros*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-05",
+   "t": "choice",
+   "q": "Wann sagst du *Yo soy de Berlín* statt *Soy de Berlín*?",
+   "options": [
+    "wenn du dich von anderen abgrenzen willst",
+    "immer in höflichen Gesprächen",
+    "nur in Fragen"
+   ],
+   "answer": 0,
+   "why": "Das Pronomen betont die Person oder drückt einen Gegensatz aus.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-06",
+   "t": "gap",
+   "q": "___ soy alemán y ella es española.",
+   "de": "Ich bin Deutscher, und sie ist Spanierin.",
+   "answers": [
+    "yo"
+   ],
+   "why": "Im Gegensatz steht das Pronomen.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-07",
+   "t": "gap",
+   "q": "¿___ es el señor López?",
+   "de": "Sind Sie Herr López?",
+   "answers": [
+    "usted"
+   ],
+   "why": "Zur höflichen Anrede einer Person passt *usted* mit *es*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-08",
+   "t": "gap",
+   "q": "Chicos, ¿___ sois de Sevilla?",
+   "de": "Leute, seid ihr aus Sevilla?",
+   "answers": [
+    "vosotros"
+   ],
+   "why": "Zu mehreren Freunden sagt man in Spanien *vosotros*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-09",
+   "t": "gap",
+   "q": "¿Y ___, Pablo? ¿Eres de aquí?",
+   "de": "Und du, Pablo? Bist du von hier?",
+   "answers": [
+    "tú"
+   ],
+   "why": "*tú* mit Akzent heißt du.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-10",
+   "t": "gap",
+   "q": "Mi mujer y yo vivimos aquí. ___ somos de Suiza.",
+   "de": "Meine Frau und ich wohnen hier. Wir sind aus der Schweiz.",
+   "answers": [
+    "nosotros"
+   ],
+   "why": "„Meine Frau und ich“ ist eine gemischte oder männliche Gruppe, also *nosotros*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-11",
+   "t": "order",
+   "de": "Ich bin aus Köln, aber sie ist aus Wien.",
+   "answers": [
+    "Yo soy de Colonia pero ella es de Viena."
+   ],
+   "extra": [
+    "él"
+   ],
+   "why": "Der Gegensatz macht die Pronomen nötig.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-12",
+   "t": "order",
+   "de": "Sind Sie Frau Ruiz?",
+   "answers": [
+    "¿Es usted la señora Ruiz?",
+    "¿Usted es la señora Ruiz?"
+   ],
+   "extra": [
+    "eres"
+   ],
+   "why": "*usted* steht mit der dritten Person.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-13",
+   "t": "order",
+   "de": "Ihr seid sehr nett.",
+   "answers": [
+    "Vosotros sois muy simpáticos."
+   ],
+   "extra": [
+    "son"
+   ],
+   "why": "Zu *vosotros* gehört *sois*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-14",
+   "t": "order",
+   "de": "Sie sind in Madrid, wir sind in Berlin.",
+   "answers": [
+    "Ellos están en Madrid nosotros estamos en Berlín.",
+    "Nosotros estamos en Berlín ellos están en Madrid."
+   ],
+   "why": "*están* gehört zu *ellos*, *estamos* zu *nosotros*.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-15",
+   "t": "order",
+   "de": "Bist du Marta oder Ana?",
+   "answers": [
+    "¿Eres Marta o Ana?",
+    "¿Eres Ana o Marta?"
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "*eres* zeigt schon, dass du gemeint ist.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-16",
+   "t": "translate",
+   "de": "Ich bin aus Berlin.",
+   "answers": [
+    "Soy de Berlín.",
+    "Yo soy de Berlín."
+   ],
+   "why": "Ohne Betonung lässt man *yo* weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-17",
+   "t": "translate",
+   "de": "Seid ihr Freunde?",
+   "answers": [
+    "¿Sois amigos?",
+    "¿Vosotros sois amigos?",
+    "¿Sois amigas?",
+    "¿Vosotros sois amigas?",
+    "¿Vosotras sois amigos?",
+    "¿Vosotras sois amigas?",
+    "¿Sois vosotros amigos?",
+    "¿Sois vosotros amigas?",
+    "¿Sois vosotras amigos?",
+    "¿Sois vosotras amigas?"
+   ],
+   "why": "*sois* ist die Form für ihr.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-18",
+   "t": "translate",
+   "de": "Sind Sie Herr Gil?",
+   "answers": [
+    "¿({Usted}) es el señor Gil?",
+    "¿Es usted el señor Gil?"
+   ],
+   "why": "Höflich mit *usted* und dritter Person, vor *señor* steht der Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-19",
+   "t": "translate",
+   "de": "Sie (Ana und Marta) sind zu Hause.",
+   "answers": [
+    "Están en casa.",
+    "Ellas están en casa."
+   ],
+   "why": "Für zwei Frauen steht *ellas*, meist lässt man es weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-05-20",
+   "t": "translate",
+   "de": "Und du?",
+   "answers": [
+    "¿Y tú?"
+   ],
+   "why": "Allein stehend braucht man das Pronomen.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "¿Eres de Madrid?",
+   "task": "Frag höflich mit usted.",
+   "to": "¿Es usted de Madrid?"
+  },
+  {
+   "from": "¿Tú eres de aquí?",
+   "task": "Frag zwei Freunde.",
+   "to": "¿Vosotros sois de aquí?"
+  }
+ ],
+ "speak": {
+  "pattern": "Yo soy de …, y tú, ¿…?",
+  "de": "Stell dich vor und gib die Frage zurück, einmal mit tú und einmal mit usted.",
+  "examples": [
+   "Yo soy de Alemania. Y tú, ¿de dónde eres?",
+   "Yo soy de Austria. ¿Y usted?",
+   "Nosotros somos de Suiza. ¿Y vosotros?"
+  ]
+ },
+ "checked": false
+}

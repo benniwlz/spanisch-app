@@ -1,12 +1,12 @@
 # Stand
 
-**Aktuell:** Etappe 0 gebaut und getestet. Etappe 1 hat 5 geprüfte Pakete (100 Karten). Nächster Schritt: Verben prüfen und Etappe 2 veröffentlichen.
+**Aktuell:** Etappen 0 bis 2 fertig. Alle 200 Verben geprüft (Etappe 2 verlangt 80). Lektionen A1 geschrieben, sie werden gerade gegengelesen. Nächster Schritt: A1 übernehmen, A2 schreiben.
 
 ## Etappen
 
 - [x] 0 Grundlage: Installation, Speicherung, Abgleich, Sicherung automatisch geprüft. Ton und Aufnahme auf echten Geräten noch offen.
 - [x] 1 Karteikarten: 5 Pakete, 100 Wörter, Sicherung
-- [ ] 2 Verben: Tabellen und Trainer, 80 Verben
+- [x] 2 Verben: Tabellen und Trainer, 80 Verben
 - [ ] 3 Grammatik und Lerneinheit: A1, A2, Einstufung, Fehlerheft, Sprechen, Abschluss
 - [ ] 4 Version 1 komplett: 50 Pakete, 1.000 Karten, Suche
 - [ ] 5 Ausbau bis B2
@@ -15,7 +15,7 @@
 
 - Pakete: saludos, restaurante, verbos-basicos, conectores, rutina
 - Lektionen: noch keine
-- Verben: Formen verglichen, Sätze fehlen noch
+- Verben: alle 200, Formen verglichen, je zwei Beispielsätze gegengelesen
 
 ## Offen für die Person
 

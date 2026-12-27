@@ -62,7 +62,7 @@ function exercise(e: Exercise) {
   }
   if (!e.answers.length || e.answers.some((a) => !a.trim())) err(e.id, 'Lösung fehlt')
   if (e.t === 'gap') { if (e.q.split('___').length !== 2) err(e.id, 'genau eine Lücke nötig'); if (!e.de) err(e.id, 'Übersetzung fehlt') }
-  if (e.t === 'order' || e.t === 'translate') for (const a of e.answers) sentence(e.id, a)
+  if (e.t === 'order' || e.t === 'translate') for (const a of e.answers) sentence(e.id, a, /[.?!]$/.test(e.de))
   if (e.t === 'order') { const bag = (s: string) => normalize(s).split(' ').sort().join(' '); for (const a of e.answers) if (bag(a) !== bag(e.answers[0]!)) err(e.id, `Lösung hat andere Wörter: ${a}`); if (words(e.answers[0]!) < 3) err(e.id, 'zu wenige Wörter') }
 }
 for (const l of lessons) {

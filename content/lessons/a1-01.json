@@ -1,0 +1,344 @@
+{
+ "id": "a1-01",
+ "level": "A1",
+ "n": 1,
+ "title": "Aussprache, Betonung und Akzente",
+ "short": "Aussprache",
+ "rule": [
+  "Spanisch wird fast so gesprochen, wie es geschrieben wird. Neu für dich: *ll* und *y* klingen wie j in „ja“, *ñ* wie nj, *j* wie ch in „Bach“, *h* bleibt stumm, *v* klingt wie *b*.",
+  "In Spanien sprichst du *z* sowie *c* vor e und i mit der Zunge zwischen den Zähnen, wie englisches th: *gracias*, *zapato*. Vor a, o, u klingt *c* wie k.",
+  "*g* klingt vor e und i wie *j*: *gente*. In *gue* und *gui* bleibt das u stumm: *guitarra*. Auch in *que* und *qui* hörst du kein u: *queso*.",
+  "Betonung: Endet ein Wort auf Vokal, n oder s, betonst du die vorletzte Silbe: *casa*, *hablan*. Endet es auf einen anderen Buchstaben, betonst du die letzte: *hotel*, *Madrid*. Alles andere bekommt einen Akzent: *café*, *árbol*, *autobús*.",
+  "Manchmal unterscheidet der Akzent nur die Bedeutung: *tú* heißt du, *tu* heißt dein. Fragewörter tragen immer einen Akzent: *¿dónde?*"
+ ],
+ "hero": {
+  "es": "El caf[é] est[á] en la mesa.",
+  "de": "Der Kaffee steht auf dem Tisch."
+ },
+ "tables": [
+  {
+   "title": "So klingt es",
+   "head": [
+    "Schreibung",
+    "Klang",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "ll, y",
+     "wie j in „ja“",
+     "*calle*, *yo*"
+    ],
+    [
+     "ñ",
+     "nj",
+     "*España*"
+    ],
+    [
+     "j, ge, gi",
+     "ch in „Bach“",
+     "*trabajo*, *gente*"
+    ],
+    [
+     "z, ce, ci",
+     "wie englisches th",
+     "*plaza*, *cinco*"
+    ],
+    [
+     "h",
+     "stumm",
+     "*hola*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Der Akzent ist keine Verzierung. Er zeigt die betonte Silbe und kann ein anderes Wort ergeben.",
+  "wrong": "Hablo con él ayer.",
+  "right": "Habl[ó] con él ayer."
+ },
+ "examples": [
+  {
+   "es": "¿D[ó]nde est[á] la estaci[ó]n?",
+   "de": "Wo ist der Bahnhof?"
+  },
+  {
+   "es": "Me llamo Toño y vivo en España.",
+   "de": "Ich heiße Toño und wohne in Spanien."
+  },
+  {
+   "es": "El autob[ú]s llega a las cinco.",
+   "de": "Der Bus kommt um fünf."
+  },
+  {
+   "es": "Mi hermano trabaja en un hotel.",
+   "de": "Mein Bruder arbeitet in einem Hotel."
+  },
+  {
+   "es": "¿T[ú] tienes tu libro?",
+   "de": "Hast du dein Buch?"
+  },
+  {
+   "es": "Quiero un queso y una naranja.",
+   "de": "Ich möchte einen Käse und eine Orange."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-01-01",
+   "t": "choice",
+   "q": "Welcher Buchstabe bleibt im Spanischen immer stumm?",
+   "options": [
+    "h",
+    "j",
+    "z"
+   ],
+   "answer": 0,
+   "why": "Das *h* ist stumm: *hola* klingt wie „ola“.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-02",
+   "t": "choice",
+   "q": "Welches Wort beginnt mit einem ch-Laut wie in „Bach“?",
+   "options": [
+    "jamón",
+    "guitarra",
+    "gato"
+   ],
+   "answer": 0,
+   "why": "*j* klingt immer wie ch in „Bach“, *g* vor a und *gui* dagegen wie deutsches g.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-03",
+   "t": "choice",
+   "q": "Welche Silbe betonst du in *hablan*?",
+   "options": [
+    "ha",
+    "blan"
+   ],
+   "answer": 0,
+   "why": "Das Wort endet auf n, also liegt die Betonung auf der vorletzten Silbe.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-04",
+   "t": "choice",
+   "q": "Welche Silbe betonst du in *hotel*?",
+   "options": [
+    "tel",
+    "ho"
+   ],
+   "answer": 0,
+   "why": "Das Wort endet auf l, also betonst du die letzte Silbe.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-05",
+   "t": "choice",
+   "q": "Welche Schreibung ist richtig?",
+   "options": [
+    "la canción",
+    "la cancion",
+    "la cánción"
+   ],
+   "answer": 0,
+   "why": "Betont wird die letzte Silbe, obwohl das Wort auf n endet. Das zeigt der Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-06",
+   "t": "choice",
+   "q": "Welche Schreibung ist richtig?",
+   "options": [
+    "el árbol",
+    "el arbol",
+    "el arból"
+   ],
+   "answer": 0,
+   "why": "Betont wird die vorletzte Silbe, obwohl das Wort auf l endet. Das zeigt der Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-07",
+   "t": "gap",
+   "q": "¿___ está el baño?",
+   "de": "Wo ist die Toilette?",
+   "answers": [
+    "dónde"
+   ],
+   "why": "Fragewörter tragen einen Akzent: *dónde*.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-08",
+   "t": "gap",
+   "q": "___ eres muy amable.",
+   "de": "Du bist sehr freundlich.",
+   "answers": [
+    "tú"
+   ],
+   "why": "*tú* mit Akzent heißt du, *tu* ohne Akzent heißt dein.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-09",
+   "t": "gap",
+   "q": "Un ___ con leche, por favor.",
+   "de": "Einen Kaffee mit Milch, bitte.",
+   "answers": [
+    "café"
+   ],
+   "why": "Betont wird die letzte Silbe, obwohl das Wort auf einen Vokal endet.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-10",
+   "t": "gap",
+   "q": "Vivo en ___.",
+   "de": "Ich wohne in Spanien.",
+   "answers": [
+    "España"
+   ],
+   "why": "Den nj-Laut schreibt man *ñ*.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-11",
+   "t": "gap",
+   "q": "El ___ no llega.",
+   "de": "Der Bus kommt nicht.",
+   "answers": [
+    "autobús"
+   ],
+   "why": "Die letzte Silbe ist betont, das Wort endet auf s, also steht ein Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-12",
+   "t": "gap",
+   "q": "Sí, gracias, ___ tiene mi número.",
+   "de": "Ja, danke, er hat meine Nummer.",
+   "answers": [
+    "él"
+   ],
+   "why": "*él* mit Akzent heißt er, *el* ohne Akzent ist der Artikel.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-13",
+   "t": "order",
+   "de": "Wo ist der Bahnhof?",
+   "answers": [
+    "¿Dónde está la estación?"
+   ],
+   "why": "*dónde*, *está* und *estación* tragen einen Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-14",
+   "t": "order",
+   "de": "Ich wohne in einer kleinen Straße.",
+   "answers": [
+    "Vivo en una calle pequeña."
+   ],
+   "why": "*ll* klingt wie j, *ñ* wie nj.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-15",
+   "t": "order",
+   "de": "Der Kaffee steht auf dem Tisch.",
+   "answers": [
+    "El café está en la mesa."
+   ],
+   "why": "*está* mit Akzent ist die Form von *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-16",
+   "t": "order",
+   "de": "Mein Bruder arbeitet in Madrid.",
+   "answers": [
+    "Mi hermano trabaja en Madrid."
+   ],
+   "why": "Das *h* in *hermano* bleibt stumm.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-17",
+   "t": "order",
+   "de": "Wie heißt du?",
+   "answers": [
+    "¿Cómo te llamas?"
+   ],
+   "why": "*cómo* als Fragewort trägt einen Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-18",
+   "t": "translate",
+   "de": "der Käse",
+   "answers": [
+    "el queso"
+   ],
+   "why": "In *que* hörst du kein u.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-19",
+   "t": "translate",
+   "de": "guten Tag (am Vormittag)",
+   "answers": [
+    "buenos días"
+   ],
+   "why": "*días* trägt einen Akzent auf dem i.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-20",
+   "t": "translate",
+   "de": "danke",
+   "answers": [
+    "gracias",
+    "muchas gracias"
+   ],
+   "why": "Das *c* vor i sprichst du in Spanien wie englisches th.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-21",
+   "t": "translate",
+   "de": "Wo ist das Hotel?",
+   "answers": [
+    "¿Dónde está el hotel?"
+   ],
+   "why": "Das *h* in *hotel* ist stumm, betont wird die letzte Silbe.",
+   "checked": false
+  },
+  {
+   "id": "a1-01-22",
+   "t": "translate",
+   "de": "Der Bus kommt.",
+   "answers": [
+    "El autobús llega.",
+    "El autobús viene.",
+    "El bus llega.",
+    "El bus viene."
+   ],
+   "why": "*autobús* trägt den Akzent auf der letzten Silbe.",
+   "checked": false
+  }
+ ],
+ "speak": {
+  "pattern": "Me llamo … y vivo en …",
+  "de": "Sag deinen Namen, buchstabiere ihn langsam und nenn deinen Wohnort.",
+  "examples": [
+   "Me llamo Jorge y vivo en Zaragoza.",
+   "Me llamo Begoña y vivo en una calle pequeña.",
+   "Me llamo Cecilia y vivo cerca de la plaza."
+  ]
+ },
+ "checked": false
+}

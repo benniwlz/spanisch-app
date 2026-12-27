@@ -1,0 +1,387 @@
+{
+ "id": "a1-14",
+ "level": "A1",
+ "n": 14,
+ "title": "ir a, tener que, poder und querer mit Infinitiv",
+ "short": "Verb und Infinitiv",
+ "rule": [
+  "Mit einem gebeugten Verb und einem Infinitiv sagst du schon sehr viel. Der Infinitiv folgt direkt, anders als im Deutschen wandert er nicht ans Satzende: *Quiero comprar un coche*.",
+  "*ir a* drückt Pläne und nahe Zukunft aus: *Voy a llamar a Ana*. Das *a* darf nicht fehlen. *Vamos a* kann auch „Lass uns“ heißen.",
+  "*tener que* heißt „müssen“: *Tengo que trabajar*. Verneint bedeutet es meist „nicht müssen“: *No tienes que venir*. Allgemein sagt man *hay que*: *Hay que esperar*.",
+  "*poder* ist „können“ als Möglichkeit und „dürfen“, *saber* ist gelerntes Können: *Sé nadar, pero hoy no puedo*.",
+  "Pronomen stehen vor dem gebeugten Verb oder am Infinitiv: *Lo voy a hacer* oder *Voy a hacerlo*, nie dazwischen."
+ ],
+ "hero": {
+  "es": "Mañana voy [a] cenar con Luis.",
+  "de": "Morgen esse ich mit Luis zu Abend."
+ },
+ "tables": [
+  {
+   "title": "Vier Muster",
+   "head": [
+    "Muster",
+    "Bedeutung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "*ir a*",
+     "Plan, Zukunft",
+     "*Voy a leer.*"
+    ],
+    [
+     "*tener que*",
+     "müssen",
+     "*Tengo que salir.*"
+    ],
+    [
+     "*poder*",
+     "können, dürfen",
+     "*Puedo ayudar.*"
+    ],
+    [
+     "*querer*",
+     "wollen, möchten",
+     "*Quiero dormir.*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das deutsche „müssen“ hat keinen Zusatz. Im Spanischen gehört *que* dazu.",
+  "wrong": "Tengo ir al médico.",
+  "right": "Tengo [que] ir al médico."
+ },
+ "examples": [
+  {
+   "es": "¿Vas a [venir] a la fiesta?",
+   "de": "Kommst du zur Party?"
+  },
+  {
+   "es": "Tenemos que [comprar] leche.",
+   "de": "Wir müssen Milch kaufen."
+  },
+  {
+   "es": "¿Puedo [abrir] la ventana?",
+   "de": "Darf ich das Fenster öffnen?"
+  },
+  {
+   "es": "Mi hija quiere [estudiar] Medicina.",
+   "de": "Meine Tochter möchte Medizin studieren."
+  },
+  {
+   "es": "No tienes que [pagar] ahora.",
+   "de": "Du musst jetzt nicht bezahlen."
+  },
+  {
+   "es": "Hay que [reservar] una mesa.",
+   "de": "Man muss einen Tisch reservieren."
+  },
+  {
+   "es": "¿Sabes [conducir]?",
+   "de": "Kannst du Auto fahren?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-14-01",
+   "t": "choice",
+   "q": "Mañana ___ visitar a mis abuelos.",
+   "de": "Morgen besuche ich meine Großeltern.",
+   "options": [
+    "voy a",
+    "voy",
+    "voy de"
+   ],
+   "answer": 0,
+   "why": "Der Plan steht mit *ir a* und Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-02",
+   "t": "choice",
+   "q": "___ trabajar el sábado.",
+   "de": "Ich muss am Samstag arbeiten.",
+   "options": [
+    "Tengo que",
+    "Tengo",
+    "Tengo a"
+   ],
+   "answer": 0,
+   "why": "„Müssen“ heißt *tener que*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-03",
+   "t": "choice",
+   "q": "Mi hijo ya ___ leer.",
+   "de": "Mein Sohn kann schon lesen.",
+   "options": [
+    "sabe",
+    "puede",
+    "conoce"
+   ],
+   "answer": 0,
+   "why": "Gelerntes Können steht mit *saber*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-04",
+   "t": "choice",
+   "q": "Aquí no se ___ fumar.",
+   "de": "Hier darf man nicht rauchen.",
+   "options": [
+    "puede",
+    "sabe",
+    "quiere"
+   ],
+   "answer": 0,
+   "why": "„Dürfen“ heißt *poder*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-05",
+   "t": "choice",
+   "q": "Quiero ___ una película.",
+   "de": "Ich möchte einen Film sehen.",
+   "options": [
+    "ver",
+    "veo",
+    "a ver"
+   ],
+   "answer": 0,
+   "why": "Nach *querer* folgt direkt der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-06",
+   "t": "choice",
+   "q": "Para entrar, ___ tener entrada.",
+   "de": "Um hineinzukommen, muss man eine Karte haben.",
+   "options": [
+    "hay que",
+    "hay",
+    "tiene"
+   ],
+   "answer": 0,
+   "why": "Allgemeines „man muss“ heißt *hay que*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-07",
+   "t": "gap",
+   "q": "Esta tarde nosotros ___ a estudiar. (ir)",
+   "de": "Heute Nachmittag werden wir lernen.",
+   "answers": [
+    "vamos"
+   ],
+   "why": "*ir a* steht im Präsens der Person: *vamos*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-08",
+   "t": "gap",
+   "q": "¿Vosotros ___ que ir al banco? (tener)",
+   "de": "Müsst ihr zur Bank?",
+   "answers": [
+    "tenéis"
+   ],
+   "why": "*tener que*, Ihr-Form.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-09",
+   "t": "gap",
+   "q": "¿Tú ___ ayudarme mañana? (poder)",
+   "de": "Kannst du mir morgen helfen?",
+   "answers": [
+    "puedes"
+   ],
+   "why": "*poder*: o wird ue.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-10",
+   "t": "gap",
+   "q": "Ana no ___ venir hoy. (querer)",
+   "de": "Ana will heute nicht kommen.",
+   "answers": [
+    "quiere"
+   ],
+   "why": "*querer*: e wird ie.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-11",
+   "t": "gap",
+   "q": "¿Vas ___ comprar el pan?",
+   "de": "Kaufst du das Brot?",
+   "answers": [
+    "a"
+   ],
+   "why": "Zu *ir a* gehört immer *a*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-12",
+   "t": "gap",
+   "q": "Tenemos ___ salir ya.",
+   "de": "Wir müssen jetzt los.",
+   "answers": [
+    "que"
+   ],
+   "why": "Zu *tener que* gehört immer *que*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-13",
+   "t": "order",
+   "de": "Ich muss heute früh ins Bett gehen.",
+   "answers": [
+    "Hoy tengo que acostarme temprano.",
+    "Tengo que acostarme temprano hoy."
+   ],
+   "extra": [
+    "me"
+   ],
+   "why": "Das Pronomen hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-14",
+   "t": "order",
+   "de": "Wir werden in Valencia wohnen.",
+   "answers": [
+    "Vamos a vivir en Valencia."
+   ],
+   "extra": [
+    "vivimos"
+   ],
+   "why": "Nach *vamos a* steht der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-15",
+   "t": "order",
+   "de": "Kannst du die Tür öffnen?",
+   "answers": [
+    "¿Puedes abrir la puerta?"
+   ],
+   "extra": [
+    "abres"
+   ],
+   "why": "Nach *poder* steht der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-16",
+   "t": "order",
+   "de": "Meine Eltern wollen ein Haus kaufen.",
+   "answers": [
+    "Mis padres quieren comprar una casa."
+   ],
+   "extra": [
+    "compran"
+   ],
+   "why": "Nach *querer* steht der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-17",
+   "t": "order",
+   "de": "Du musst nicht warten.",
+   "answers": [
+    "No tienes que esperar."
+   ],
+   "extra": [
+    "hay"
+   ],
+   "why": "Verneint heißt *tener que* „nicht müssen“.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-18",
+   "t": "translate",
+   "de": "Ich muss arbeiten.",
+   "answers": [
+    "Tengo que trabajar.",
+    "Yo tengo que trabajar."
+   ],
+   "why": "„Müssen“ heißt *tener que*.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-19",
+   "t": "translate",
+   "de": "Kann ich zahlen?",
+   "answers": [
+    "¿Puedo pagar?"
+   ],
+   "why": "*poder* mit Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-20",
+   "t": "translate",
+   "de": "Wir werden morgen kochen.",
+   "answers": [
+    "Vamos a cocinar mañana.",
+    "Nosotros vamos a cocinar mañana.",
+    "Nosotras vamos a cocinar mañana.",
+    "Mañana vamos a cocinar.",
+    "Mañana nosotros vamos a cocinar.",
+    "Mañana nosotras vamos a cocinar.",
+    "Mañana cocinaremos.",
+    "Cocinaremos mañana."
+   ],
+   "why": "Pläne stehen mit *ir a* und Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-21",
+   "t": "translate",
+   "de": "Ich möchte schlafen.",
+   "answers": [
+    "Quiero dormir.",
+    "Yo quiero dormir.",
+    "Me gustaría dormir.",
+    "Quisiera dormir."
+   ],
+   "why": "*querer* mit Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a1-14-22",
+   "t": "translate",
+   "de": "Kannst du schwimmen? (Hast du es gelernt?)",
+   "answers": [
+    "¿Sabes nadar?",
+    "¿Tú sabes nadar?"
+   ],
+   "why": "Gelerntes Können steht mit *saber*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Trabajo mañana.",
+   "task": "Sag es als Plan mit ir a.",
+   "to": "Voy a trabajar mañana."
+  },
+  {
+   "from": "Estudias mucho.",
+   "task": "Sag, dass du es musst: tener que.",
+   "to": "Tienes que estudiar mucho."
+  }
+ ],
+ "speak": {
+  "pattern": "Este fin de semana voy a …, pero también tengo que …",
+  "de": "Erzähl, was du am Wochenende vorhast und was du erledigen musst.",
+  "examples": [
+   "Este fin de semana voy a visitar a una amiga, pero también tengo que limpiar.",
+   "Este fin de semana quiero dormir, pero tengo que ir al supermercado.",
+   "El sábado voy a cocinar y el domingo no voy a hacer nada."
+  ]
+ },
+ "checked": false
+}

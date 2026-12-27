@@ -1,0 +1,395 @@
+{
+ "id": "a1-10",
+ "level": "A1",
+ "n": 10,
+ "title": "Verneinung und Fragen",
+ "short": "Verneinen und fragen",
+ "rule": [
+  "*no* steht direkt vor dem Verb: *No trabajo hoy*. Es heißt sowohl „nein“ als auch „nicht“ und „kein“: *No, no tengo coche*.",
+  "*nada* (nichts), *nadie* (niemand), *nunca* (nie) und *tampoco* (auch nicht) stehen meist hinter dem Verb. Dann brauchst du vorn zusätzlich *no*: *No veo nada*. Stehen sie vor dem Verb, fällt *no* weg: *Nunca fumo*.",
+  "*ninguno* heißt „kein einziger“ und wird vor einem männlichen Substantiv zu *ningún*: *No tengo ningún problema*.",
+  "Fragen brauchen kein Hilfsverb. Oft reicht der Tonfall: *¿Vives aquí?* Fragewörter stehen am Anfang, danach kommt gleich das Verb: *¿Dónde vive Ana?* Eine Präposition steht vor dem Fragewort: *¿Con quién vives?*",
+  "*cuál* fragt nach einer Auswahl, *qué* nach einer Sache. Direkt vor einem Substantiv nimmst du in Spanien *qué*: *¿Qué libro lees?*"
+ ],
+ "hero": {
+  "es": "[No] conozco a [nadie] aquí.",
+  "de": "Ich kenne hier niemanden."
+ },
+ "tables": [
+  {
+   "title": "Fragewörter",
+   "head": [
+    "Spanisch",
+    "Deutsch"
+   ],
+   "rows": [
+    [
+     "*¿qué?*",
+     "was, welcher"
+    ],
+    [
+     "*¿quién?*, *¿quiénes?*",
+     "wer"
+    ],
+    [
+     "*¿dónde?*, *¿adónde?*",
+     "wo, wohin"
+    ],
+    [
+     "*¿cuándo?*",
+     "wann"
+    ],
+    [
+     "*¿cómo?*",
+     "wie"
+    ],
+    [
+     "*¿cuánto?*, *¿cuántos?*",
+     "wie viel, wie viele"
+    ],
+    [
+     "*¿por qué?*",
+     "warum"
+    ],
+    [
+     "*¿cuál?*, *¿cuáles?*",
+     "welcher von mehreren"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Im Deutschen reicht ein „nichts“. Im Spanischen steht vor dem Verb zusätzlich *no*.",
+  "wrong": "Entiendo nada.",
+  "right": "[No] entiendo nada."
+ },
+ "examples": [
+  {
+   "es": "[No] tengo tiempo hoy.",
+   "de": "Ich habe heute keine Zeit."
+  },
+  {
+   "es": "[Nunca] como carne.",
+   "de": "Ich esse nie Fleisch."
+  },
+  {
+   "es": "[No] hay nadie en casa.",
+   "de": "Es ist niemand zu Hause."
+  },
+  {
+   "es": "¿[De dónde] eres?",
+   "de": "Woher kommst du?"
+  },
+  {
+   "es": "¿[Cuántos] años tienes?",
+   "de": "Wie alt bist du?"
+  },
+  {
+   "es": "¿[Con quién] vas al cine?",
+   "de": "Mit wem gehst du ins Kino?"
+  },
+  {
+   "es": "Yo [tampoco] lo sé.",
+   "de": "Ich weiß es auch nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a1-10-01",
+   "t": "choice",
+   "q": "No como ___ por la mañana.",
+   "de": "Ich esse morgens nichts.",
+   "options": [
+    "nada",
+    "nadie",
+    "algo"
+   ],
+   "answer": 0,
+   "why": "*nada* heißt nichts, davor steht *no*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-02",
+   "t": "choice",
+   "q": "¿___ es tu número de teléfono?",
+   "de": "Wie ist deine Telefonnummer?",
+   "options": [
+    "Cuál",
+    "Qué",
+    "Cómo"
+   ],
+   "answer": 0,
+   "why": "Man fragt nach einer bestimmten aus vielen möglichen Nummern, also *cuál*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-03",
+   "t": "choice",
+   "q": "¿___ personas vienen?",
+   "de": "Wie viele Personen kommen?",
+   "options": [
+    "Cuántas",
+    "Cuántos",
+    "Cuánto"
+   ],
+   "answer": 0,
+   "why": "*personas* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-04",
+   "t": "choice",
+   "q": "___ viene a la fiesta.",
+   "de": "Niemand kommt zur Party.",
+   "options": [
+    "Nadie",
+    "No nadie",
+    "Nada"
+   ],
+   "answer": 0,
+   "why": "Steht *nadie* vor dem Verb, fällt *no* weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-05",
+   "t": "choice",
+   "q": "¿___ vives, sola o con amigos?",
+   "de": "Mit wem wohnst du, allein oder mit Freunden?",
+   "options": [
+    "Con quién",
+    "Quién con",
+    "Con qué"
+   ],
+   "answer": 0,
+   "why": "Die Präposition steht vor dem Fragewort.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-06",
+   "t": "gap",
+   "q": "¿___ está la estación?",
+   "de": "Wo ist der Bahnhof?",
+   "answers": [
+    "dónde"
+   ],
+   "why": "*dónde* fragt nach dem Ort.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-07",
+   "t": "gap",
+   "q": "¿___ no vienes con nosotros?",
+   "de": "Warum kommst du nicht mit uns?",
+   "answers": [
+    "por qué"
+   ],
+   "why": "*por qué* in zwei Wörtern und mit Akzent heißt warum.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-08",
+   "t": "gap",
+   "q": "No bebo café ___.",
+   "de": "Ich trinke nie Kaffee.",
+   "answers": [
+    "nunca",
+    "jamás"
+   ],
+   "why": "*nunca* hinter dem Verb braucht vorn *no*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-09",
+   "t": "gap",
+   "q": "No tengo ___ problema.",
+   "de": "Ich habe kein einziges Problem.",
+   "answers": [
+    "ningún"
+   ],
+   "why": "Vor einem männlichen Substantiv wird *ninguno* zu *ningún*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-10",
+   "t": "gap",
+   "q": "–No me gusta el té. –A mí ___.",
+   "de": "Ich mag keinen Tee. – Ich auch nicht.",
+   "answers": [
+    "tampoco"
+   ],
+   "why": "Zu einer verneinten Aussage passt *tampoco*, nicht *también*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-11",
+   "t": "gap",
+   "q": "¿___ empieza la clase?",
+   "de": "Wann fängt der Unterricht an?",
+   "answers": [
+    "cuándo"
+   ],
+   "why": "*cuándo* fragt nach der Zeit.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-12",
+   "t": "order",
+   "de": "Ich verstehe nichts.",
+   "answers": [
+    "No entiendo nada."
+   ],
+   "extra": [
+    "nadie"
+   ],
+   "why": "*nada* hinter dem Verb braucht vorn *no*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-13",
+   "t": "order",
+   "de": "Meine Mutter fährt nie Auto.",
+   "answers": [
+    "Mi madre nunca conduce.",
+    "Nunca conduce mi madre."
+   ],
+   "extra": [
+    "no"
+   ],
+   "why": "Steht *nunca* vor dem Verb, fällt *no* weg.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-14",
+   "t": "order",
+   "de": "Wo wohnt dein Bruder?",
+   "answers": [
+    "¿Dónde vive tu hermano?"
+   ],
+   "extra": [
+    "hace"
+   ],
+   "why": "Nach dem Fragewort kommt gleich das Verb.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-15",
+   "t": "order",
+   "de": "Wir haben heute keine Zeit.",
+   "answers": [
+    "Hoy no tenemos tiempo.",
+    "No tenemos tiempo hoy."
+   ],
+   "extra": [
+    "nada"
+   ],
+   "why": "„Kein“ wird mit *no* vor dem Verb ausgedrückt.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-16",
+   "t": "order",
+   "de": "Es ist niemand in der Küche.",
+   "answers": [
+    "No hay nadie en la cocina.",
+    "En la cocina no hay nadie."
+   ],
+   "extra": [
+    "nada"
+   ],
+   "why": "*nadie* hinter dem Verb braucht vorn *no*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-17",
+   "t": "translate",
+   "de": "Ich habe kein Auto.",
+   "answers": [
+    "No tengo coche.",
+    "Yo no tengo coche.",
+    "No tengo ningún coche.",
+    "Yo no tengo ningún coche."
+   ],
+   "why": "„Kein“ heißt meist einfach *no* vor dem Verb.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-18",
+   "t": "translate",
+   "de": "Was machst du?",
+   "answers": [
+    "¿Qué haces ({tú})?",
+    "¿Qué estás haciendo ({tú})?"
+   ],
+   "why": "*qué* mit Akzent heißt was.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-19",
+   "t": "translate",
+   "de": "Wer ist das?",
+   "answers": [
+    "¿Quién es?",
+    "¿Quién es ese?",
+    "¿Quién es esa?",
+    "¿Quién es este?",
+    "¿Quién es esta?"
+   ],
+   "why": "*quién* fragt nach einer Person.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-20",
+   "t": "translate",
+   "de": "Ich trinke nie Bier.",
+   "answers": [
+    "Nunca bebo cerveza.",
+    "Yo nunca bebo cerveza.",
+    "No bebo cerveza nunca.",
+    "Yo no bebo cerveza nunca.",
+    "No bebo nunca cerveza.",
+    "Yo no bebo nunca cerveza.",
+    "Nunca tomo cerveza.",
+    "Yo nunca tomo cerveza.",
+    "No tomo nunca cerveza.",
+    "Yo no tomo nunca cerveza."
+   ],
+   "why": "*nunca* vor dem Verb ohne *no*, dahinter mit *no*.",
+   "checked": false
+  },
+  {
+   "id": "a1-10-21",
+   "t": "translate",
+   "de": "Warum lernst du Spanisch?",
+   "answers": [
+    "¿Por qué estudias español?",
+    "¿Por qué estudias tú español?",
+    "¿Por qué aprendes español?",
+    "¿Por qué aprendes tú español?"
+   ],
+   "why": "*por qué* in zwei Wörtern.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Siempre como en casa.",
+   "task": "Sag das Gegenteil mit nunca.",
+   "to": "Nunca como en casa."
+  },
+  {
+   "from": "Hay alguien en la oficina.",
+   "task": "Verneine den Satz.",
+   "to": "No hay nadie en la oficina."
+  }
+ ],
+ "speak": {
+  "pattern": "Nunca … y tampoco … ¿Y tú, …?",
+  "de": "Sag, was du nie tust, und stell dann eine Frage dazu.",
+  "examples": [
+   "Nunca fumo y tampoco bebo alcohol. ¿Y tú, bebes vino?",
+   "Nunca como carne y tampoco pescado. ¿Y tú, qué comes?",
+   "Nunca veo la tele. ¿Y tú, qué haces por la noche?"
+  ]
+ },
+ "checked": false
+}
