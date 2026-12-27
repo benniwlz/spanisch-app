@@ -1,0 +1,381 @@
+{
+ "id": "a2-08",
+ "level": "A2",
+ "n": 8,
+ "title": "Indirekte Objektpronomen",
+ "short": "mir, dir, ihm",
+ "rule": [
+  "Das indirekte Objekt ist meist der Mensch, der etwas bekommt oder hört: *Le doy el libro*, ich gebe ihm oder ihr das Buch. Die Formen sind *me*, *te*, *le*, *nos*, *os*, *les*.",
+  "*le* und *les* unterscheiden nicht zwischen männlich und weiblich. *le* kann „ihm“, „ihr“ und „Ihnen“ heißen. Wird es unklar, ergänzt du *a él*, *a ella* oder *a usted*.",
+  "Nennst du die Person, steht *le* meist trotzdem zusätzlich: *Le escribo a mi madre*. Das klingt für uns doppelt, ist aber normales Spanisch.",
+  "Manche Verben haben ein anderes Objekt als im Deutschen. *preguntar* steht mit *le*: *Le pregunto*, ich frage ihn. *ayudar* und *escuchar* stehen dagegen mit direktem Objekt: *Lo ayudo*, ich helfe ihm.",
+  "Die Stellung ist dieselbe wie bei *lo* und *la*: vor dem gebeugten Verb oder am Infinitiv, Gerundio und bejahten Imperativ."
+ ],
+ "hero": {
+  "es": "[Le] escribo un mensaje a Marta.",
+  "de": "Ich schreibe Marta eine Nachricht."
+ },
+ "tables": [
+  {
+   "title": "Pronomen",
+   "head": [
+    "Person",
+    "Pronomen"
+   ],
+   "rows": [
+    [
+     "mir",
+     "*me*"
+    ],
+    [
+     "dir",
+     "*te*"
+    ],
+    [
+     "ihm, ihr, Ihnen",
+     "*le*"
+    ],
+    [
+     "uns",
+     "*nos*"
+    ],
+    [
+     "euch",
+     "*os*"
+    ],
+    [
+     "ihnen, Ihnen",
+     "*les*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Bei „Ich gebe ihr“ greift man gern zu *la*. Wer etwas bekommt, steht aber mit *le*.",
+  "wrong": "La doy un regalo a Ana.",
+  "right": "[Le] doy un regalo a Ana."
+ },
+ "examples": [
+  {
+   "es": "¿[Me] das tu número?",
+   "de": "Gibst du mir deine Nummer?"
+  },
+  {
+   "es": "[Les] contamos una historia a los niños.",
+   "de": "Wir erzählen den Kindern eine Geschichte."
+  },
+  {
+   "es": "¿Qué [le] vas a regalar a tu padre?",
+   "de": "Was schenkst du deinem Vater?"
+  },
+  {
+   "es": "Mis tíos [nos] mandan fotos.",
+   "de": "Mein Onkel und meine Tante schicken uns Fotos."
+  },
+  {
+   "es": "Voy a preguntar[le] a la profesora.",
+   "de": "Ich werde die Lehrerin fragen."
+  },
+  {
+   "es": "¿[Os] traigo algo de beber?",
+   "de": "Bringe ich euch etwas zu trinken?"
+  },
+  {
+   "es": "[Te] presto mi bici.",
+   "de": "Ich leihe dir mein Fahrrad."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-08-01",
+   "t": "choice",
+   "q": "___ doy las llaves a mi hermana.",
+   "de": "Ich gebe meiner Schwester die Schlüssel.",
+   "options": [
+    "Le",
+    "La",
+    "Se"
+   ],
+   "answer": 0,
+   "why": "Wer etwas bekommt, steht mit *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-02",
+   "t": "choice",
+   "q": "¿___ dices la verdad a tus padres?",
+   "de": "Sagst du deinen Eltern die Wahrheit?",
+   "options": [
+    "Les",
+    "Los",
+    "Le"
+   ],
+   "answer": 0,
+   "why": "*tus padres* ist Mehrzahl, also *les*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-03",
+   "t": "choice",
+   "q": "El camarero ___ trae la carta. (a nosotros)",
+   "de": "Der Kellner bringt uns die Karte.",
+   "options": [
+    "nos",
+    "os",
+    "les"
+   ],
+   "answer": 0,
+   "why": "Uns heißt *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-04",
+   "t": "choice",
+   "q": "Mi amiga está triste. Voy a ___.",
+   "de": "Meine Freundin ist traurig. Ich werde ihr schreiben.",
+   "options": [
+    "escribirle",
+    "escribirla",
+    "le escribir"
+   ],
+   "answer": 0,
+   "why": "Das Pronomen hängt am Infinitiv, „ihr“ heißt *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-05",
+   "t": "choice",
+   "q": "___ pregunto al profesor.",
+   "de": "Ich frage den Lehrer.",
+   "options": [
+    "Le",
+    "Lo",
+    "La"
+   ],
+   "answer": 0,
+   "why": "*preguntar* steht mit indirektem Objekt.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-06",
+   "t": "gap",
+   "q": "Mi abuela ___ cuenta historias. (a mí)",
+   "de": "Meine Oma erzählt mir Geschichten.",
+   "answers": [
+    "me"
+   ],
+   "why": "Mir heißt *me*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-07",
+   "t": "gap",
+   "q": "¿Qué ___ regaláis a Luis?",
+   "de": "Was schenkt ihr Luis?",
+   "answers": [
+    "le"
+   ],
+   "why": "Luis ist eine Person, also *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-08",
+   "t": "gap",
+   "q": "A los clientes ___ mando un correo.",
+   "de": "Den Kunden schicke ich eine Mail.",
+   "answers": [
+    "les"
+   ],
+   "why": "*los clientes* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-09",
+   "t": "gap",
+   "q": "Chicos, ¿___ puedo hacer una pregunta?",
+   "de": "Leute, kann ich euch eine Frage stellen?",
+   "answers": [
+    "os"
+   ],
+   "why": "Euch heißt *os*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-10",
+   "t": "gap",
+   "q": "Señor Gil, ¿___ traigo un café?",
+   "de": "Herr Gil, bringe ich Ihnen einen Kaffee?",
+   "answers": [
+    "le"
+   ],
+   "why": "Zu *usted* gehört *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-11",
+   "t": "gap",
+   "q": "¿___ prestas tu coche? Lo necesito hoy.",
+   "de": "Leihst du mir dein Auto? Ich brauche es heute.",
+   "answers": [
+    "me"
+   ],
+   "why": "Mir heißt *me*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-12",
+   "t": "order",
+   "de": "Ich schreibe meinem Bruder eine Mail.",
+   "answers": [
+    "Le escribo un correo a mi hermano.",
+    "Le escribo a mi hermano un correo.",
+    "A mi hermano le escribo un correo."
+   ],
+   "extra": [
+    "lo"
+   ],
+   "why": "*le* steht zusätzlich zur genannten Person.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-13",
+   "t": "order",
+   "de": "Was sagst du deiner Chefin?",
+   "answers": [
+    "¿Qué le dices a tu jefa?"
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "Wem man etwas sagt, steht mit *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-14",
+   "t": "order",
+   "de": "Sie erklärt uns die Regel.",
+   "answers": [
+    "Nos explica la regla."
+   ],
+   "extra": [
+    "les"
+   ],
+   "why": "Uns heißt *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-15",
+   "t": "order",
+   "de": "Kannst du mir das Salz geben?",
+   "answers": [
+    "¿Me puedes dar la sal?"
+   ],
+   "extra": [
+    "mi"
+   ],
+   "why": "Das Pronomen steht vor dem gebeugten Verb.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-16",
+   "t": "order",
+   "de": "Wir schenken den Kindern ein Buch.",
+   "answers": [
+    "Les regalamos un libro a los niños.",
+    "A los niños les regalamos un libro.",
+    "Les regalamos a los niños un libro."
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "*los niños* ist Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-17",
+   "t": "translate",
+   "de": "Ich gebe dir das Buch.",
+   "answers": [
+    "Te doy el libro.",
+    "Yo te doy el libro."
+   ],
+   "why": "Dir heißt *te*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-18",
+   "t": "translate",
+   "de": "Ich schreibe ihr einen Brief.",
+   "answers": [
+    "Le escribo una carta.",
+    "Le escribo una carta a ella.",
+    "Yo le escribo una carta.",
+    "Yo le escribo una carta a ella.",
+    "Le estoy escribiendo una carta.",
+    "Yo le estoy escribiendo una carta."
+   ],
+   "why": "Ihr heißt *le*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-19",
+   "t": "translate",
+   "de": "Er schickt uns eine Nachricht.",
+   "answers": [
+    "Nos manda un mensaje.",
+    "Él nos manda un mensaje.",
+    "Nos envía un mensaje.",
+    "Él nos envía un mensaje.",
+    "Nos escribe un mensaje.",
+    "Él nos escribe un mensaje."
+   ],
+   "why": "Uns heißt *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-20",
+   "t": "translate",
+   "de": "Was kaufst du deiner Mutter?",
+   "answers": [
+    "¿Qué le compras a tu madre?"
+   ],
+   "why": "*le* steht zusätzlich zur Person.",
+   "checked": false
+  },
+  {
+   "id": "a2-08-21",
+   "t": "translate",
+   "de": "Bringen Sie mir bitte die Rechnung?",
+   "answers": [
+    "¿Me trae la cuenta, por favor?",
+    "¿Me puede traer la cuenta, por favor?",
+    "¿Puede traerme la cuenta, por favor?",
+    "Por favor, ¿me trae la cuenta?"
+   ],
+   "why": "Mir heißt *me*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Escribo una carta.",
+   "task": "Sag, dass du sie deiner Oma schreibst: mi abuela.",
+   "to": "Le escribo una carta a mi abuela."
+  },
+  {
+   "from": "Le doy el libro.",
+   "task": "Sag es über mehrere Personen.",
+   "to": "Les doy el libro."
+  }
+ ],
+ "speak": {
+  "pattern": "A mi … le regalo … porque …",
+  "de": "Sag, was du drei Personen schenken würdest und warum.",
+  "examples": [
+   "A mi hermana le regalo un libro porque lee mucho.",
+   "A mis padres les regalo un viaje porque trabajan demasiado.",
+   "A mi amigo le regalo entradas porque le encanta la música."
+  ]
+ },
+ "checked": false
+}

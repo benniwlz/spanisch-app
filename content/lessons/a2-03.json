@@ -1,0 +1,400 @@
+{
+ "id": "a2-03",
+ "level": "A2",
+ "n": 3,
+ "title": "Indefinido der regelmäßigen Verben",
+ "short": "Indefinido",
+ "rule": [
+  "Das Indefinido erzählt, was zu einem abgeschlossenen Zeitpunkt passiert ist: *ayer*, *anoche*, *el lunes pasado*, *en 2010*, *hace dos años*.",
+  "*-ar*-Verben haben eigene Endungen, *-er* und *-ir* teilen sich ihre: *hablé*, aber *comí* und *viví*. Der Akzent bei ich und er ist wichtig: *hablo* heißt „ich spreche“, *habló* „er sprach“.",
+  "Die Wir-Form ist bei *-ar* und *-ir* gleich wie im Präsens: *hablamos*, *vivimos*. Der Zusammenhang klärt es.",
+  "Verben auf *-car*, *-gar* und *-zar* ändern nur in der Ich-Form die Schreibung, damit der Klang bleibt: *busqué*, *llegué*, *empecé*. Bei *leer* und *oír* wird i zwischen Vokalen zu y: *leyó*, *oyeron*.",
+  "Verben auf *-ar* und *-er* haben hier keinen Stammwechsel: *pensé*, *volví*. Verben auf *-ir* wechseln nur bei er und sie: *pidió*, *durmieron*."
+ ],
+ "hero": {
+  "es": "Ayer habl[é] con Ana y com[í] con Luis.",
+  "de": "Gestern sprach ich mit Ana und aß mit Luis."
+ },
+ "tables": [
+  {
+   "title": "Endungen",
+   "head": [
+    "",
+    "hablar",
+    "comer",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*habl[é]*",
+     "*com[í]*",
+     "*viv[í]*"
+    ],
+    [
+     "tú",
+     "*habl[aste]*",
+     "*com[iste]*",
+     "*viv[iste]*"
+    ],
+    [
+     "él, ella, usted",
+     "*habl[ó]*",
+     "*com[ió]*",
+     "*viv[ió]*"
+    ],
+    [
+     "nosotros",
+     "*habl[amos]*",
+     "*com[imos]*",
+     "*viv[imos]*"
+    ],
+    [
+     "vosotros",
+     "*habl[asteis]*",
+     "*com[isteis]*",
+     "*viv[isteis]*"
+    ],
+    [
+     "ellos, ustedes",
+     "*habl[aron]*",
+     "*com[ieron]*",
+     "*viv[ieron]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Im Deutschen sagt man auch bei „gestern“ meist „ich habe gegessen“. In Spanien steht bei *ayer* das Indefinido.",
+  "wrong": "Ayer he comido paella.",
+  "right": "Ayer com[í] paella."
+ },
+ "examples": [
+  {
+   "es": "Anoche cen[amos] en un restaurante chino.",
+   "de": "Gestern Abend aßen wir in einem chinesischen Restaurant."
+  },
+  {
+   "es": "¿A qué hora lleg[aste]?",
+   "de": "Um wie viel Uhr bist du angekommen?"
+  },
+  {
+   "es": "Mi abuelo nac[ió] en 1935.",
+   "de": "Mein Großvater wurde 1935 geboren."
+  },
+  {
+   "es": "Lleg[ué] tarde a clase.",
+   "de": "Ich kam zu spät zum Unterricht."
+  },
+  {
+   "es": "El verano pasado viaj[aron] a Italia.",
+   "de": "Letzten Sommer reisten sie nach Italien."
+  },
+  {
+   "es": "¿Escrib[isteis] a la abuela?",
+   "de": "Habt ihr der Oma geschrieben?"
+  },
+  {
+   "es": "Laura le[yó] el libro en dos días.",
+   "de": "Laura las das Buch in zwei Tagen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-03-01",
+   "t": "choice",
+   "q": "Ayer yo ___ con mi jefe.",
+   "de": "Gestern sprach ich mit meinem Chef.",
+   "options": [
+    "hablé",
+    "hablo",
+    "habló"
+   ],
+   "answer": 0,
+   "why": "Die Ich-Form endet bei *-ar* auf *-é*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-02",
+   "t": "choice",
+   "q": "Pedro ___ una casa en 2015.",
+   "de": "Pedro kaufte 2015 ein Haus.",
+   "options": [
+    "compró",
+    "compro",
+    "compré"
+   ],
+   "answer": 0,
+   "why": "Die Er-Form endet auf *-ó* mit Akzent, *compro* heißt ich kaufe.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-03",
+   "t": "choice",
+   "q": "Anoche nosotros ___ pizza.",
+   "de": "Gestern Abend haben wir Pizza gegessen.",
+   "options": [
+    "comimos",
+    "comemos",
+    "hemos comido"
+   ],
+   "answer": 0,
+   "why": "Bei *anoche* steht in Spanien das Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-04",
+   "t": "choice",
+   "q": "___ mis llaves por toda la casa.",
+   "de": "Ich suchte im ganzen Haus nach meinen Schlüsseln.",
+   "options": [
+    "Busqué",
+    "Buscé",
+    "Busque"
+   ],
+   "answer": 0,
+   "why": "Damit der k-Klang bleibt, schreibt man *qu*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-05",
+   "t": "choice",
+   "q": "Los turistas ___ paella.",
+   "de": "Die Touristen bestellten Paella.",
+   "options": [
+    "pidieron",
+    "pedieron",
+    "pideron"
+   ],
+   "answer": 0,
+   "why": "*-ir*-Verben mit Stammwechsel ändern bei er und sie den Vokal.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-06",
+   "t": "gap",
+   "q": "El sábado Marta y yo ___ al tenis. (jugar)",
+   "de": "Am Samstag spielten Marta und ich Tennis.",
+   "answers": [
+    "jugamos"
+   ],
+   "why": "Kein Stammwechsel, Endung *-amos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-07",
+   "t": "gap",
+   "q": "¿Dónde ___ tú el verano pasado? (trabajar)",
+   "de": "Wo hast du letzten Sommer gearbeitet?",
+   "answers": [
+    "trabajaste"
+   ],
+   "why": "Du-Form bei *-ar*: *-aste*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-08",
+   "t": "gap",
+   "q": "Yo ___ a las ocho ayer. (empezar)",
+   "de": "Ich fing gestern um acht an.",
+   "answers": [
+    "empecé"
+   ],
+   "why": "Vor e wird z zu c, einen Stammwechsel gibt es nicht.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-09",
+   "t": "gap",
+   "q": "Mis padres se ___ en 1990. (conocer)",
+   "de": "Meine Eltern lernten sich 1990 kennen.",
+   "answers": [
+    "conocieron"
+   ],
+   "why": "*conocer* ist im Indefinido regelmäßig.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-10",
+   "t": "gap",
+   "q": "¿Vosotros ___ del hotel a las diez? (salir)",
+   "de": "Seid ihr um zehn aus dem Hotel gegangen?",
+   "answers": [
+    "salisteis"
+   ],
+   "why": "Ihr-Form bei *-ir*: *-isteis*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-11",
+   "t": "gap",
+   "q": "Anoche el bebé ___ muy bien. (dormir)",
+   "de": "Letzte Nacht schlief das Baby sehr gut.",
+   "answers": [
+    "durmió"
+   ],
+   "why": "*dormir* wechselt bei er und sie von o zu u.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-12",
+   "t": "order",
+   "de": "Gestern bin ich spät nach Hause gekommen.",
+   "answers": [
+    "Ayer llegué tarde a casa.",
+    "Llegué tarde a casa ayer."
+   ],
+   "extra": [
+    "he"
+   ],
+   "why": "Bei *ayer* steht das Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-13",
+   "t": "order",
+   "de": "Meine Oma wurde in Granada geboren.",
+   "answers": [
+    "Mi abuela nació en Granada."
+   ],
+   "extra": [
+    "nacía"
+   ],
+   "why": "Ein einmaliges Ereignis steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-14",
+   "t": "order",
+   "de": "Am Montag habe ich nicht gearbeitet.",
+   "answers": [
+    "El lunes no trabajé.",
+    "No trabajé el lunes."
+   ],
+   "extra": [
+    "he"
+   ],
+   "why": "*trabajar*, Ich-Form *trabajé*.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-15",
+   "t": "order",
+   "de": "Letztes Jahr sind wir nach Peru gereist.",
+   "answers": [
+    "El año pasado viajamos a Perú.",
+    "Viajamos a Perú el año pasado."
+   ],
+   "extra": [
+    "hemos"
+   ],
+   "why": "Bei *el año pasado* steht das Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-16",
+   "t": "order",
+   "de": "Wem hast du geschrieben?",
+   "answers": [
+    "¿A quién escribiste?"
+   ],
+   "extra": [
+    "escribió"
+   ],
+   "why": "Die Präposition steht vor dem Fragewort.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-17",
+   "t": "translate",
+   "de": "Gestern habe ich ein Buch gekauft.",
+   "answers": [
+    "Ayer compré un libro.",
+    "Ayer yo compré un libro.",
+    "Compré un libro ayer.",
+    "Yo compré un libro ayer.",
+    "Compré ayer un libro.",
+    "Yo compré ayer un libro."
+   ],
+   "why": "Bei *ayer* steht in Spanien das Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-18",
+   "t": "translate",
+   "de": "Wir haben letzte Woche viel gearbeitet.",
+   "answers": [
+    "La semana pasada trabajamos mucho.",
+    "La semana pasada nosotros trabajamos mucho.",
+    "La semana pasada nosotras trabajamos mucho.",
+    "Trabajamos mucho la semana pasada.",
+    "Nosotros trabajamos mucho la semana pasada.",
+    "Nosotras trabajamos mucho la semana pasada."
+   ],
+   "why": "*la semana pasada* ist abgeschlossen.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-19",
+   "t": "translate",
+   "de": "Was hast du gestern gegessen?",
+   "answers": [
+    "¿Qué comiste ayer?",
+    "¿Qué comiste tú ayer?",
+    "Ayer, ¿qué comiste?"
+   ],
+   "why": "Bei *ayer* steht das Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-20",
+   "t": "translate",
+   "de": "Er wohnte drei Jahre in Berlin.",
+   "answers": [
+    "Vivió tres años en Berlín.",
+    "Vivió durante tres años en Berlín.",
+    "Él vivió tres años en Berlín.",
+    "Él vivió durante tres años en Berlín.",
+    "Vivió en Berlín tres años.",
+    "Vivió en Berlín durante tres años.",
+    "Él vivió en Berlín tres años.",
+    "Él vivió en Berlín durante tres años."
+   ],
+   "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-03-21",
+   "t": "translate",
+   "de": "Um wie viel Uhr seid ihr gestern angekommen?",
+   "answers": [
+    "¿A qué hora llegasteis ayer?",
+    "¿Ayer a qué hora llegasteis?"
+   ],
+   "why": "Ihr-Form bei *-ar*: *-asteis*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hoy he comido en casa.",
+   "task": "Erzähl es über gestern.",
+   "to": "Ayer comí en casa."
+  },
+  {
+   "from": "Hoy trabajo.",
+   "task": "Erzähl es über letzten Montag.",
+   "to": "El lunes pasado trabajé."
+  }
+ ],
+ "speak": {
+  "pattern": "Ayer …, después … y por la noche …",
+  "de": "Erzähl deinen gestrigen Tag mit drei Verben.",
+  "examples": [
+   "Ayer trabajé hasta las seis, después compré pan y por la noche cené con Ana.",
+   "Ayer desayuné tarde, después salí a correr y por la noche leí un libro.",
+   "El sábado pasado cociné, comimos juntos y después jugamos a las cartas."
+  ]
+ },
+ "checked": false
+}

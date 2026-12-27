@@ -8,7 +8,7 @@
   "Spanische Substantive sind männlich oder weiblich, ein „das“ gibt es nicht. Wörter auf *-o* sind meist männlich, Wörter auf *-a* meist weiblich.",
   "Weiblich sind fast immer auch Wörter auf *-ción*, *-sión*, *-dad* und *-tad*: *la estación*, *la ciudad*. Männlich sind Wörter auf *-aje* und die meisten auf *-or*: *el viaje*, *el color*.",
   "Ausnahmen lernst du am besten mit Artikel: *el día*, *el mapa*, *el problema*, *el tema*, *la mano*, *la foto*, *la moto*, *la flor*. Bei *-e* hilft nur Lernen: *el coche*, *la calle*.",
-  "Plural: Nach unbetontem Vokal kommt *-s*, nach Konsonant *-es*: *casas*, *hoteles*. Aus *z* wird *c*: *luz*, *luces*. Mehrsilbige Wörter mit unbetonter Endung auf *-s* ändern sich nicht: *el lunes*, *los lunes*.",
+  "Plural: Nach Vokal kommt *-s*, auch nach betontem *á*, *é* und *ó*: *casas*, *cafés*, *sofás*. Nach Konsonant kommt *-es*: *hoteles*. Aus *z* wird *c*: *luz*, *luces*. Mehrsilbige Wörter mit unbetonter Endung auf *-s* ändern sich nicht: *el lunes*, *los lunes*.",
   "Beim Plural kann der Akzent wegfallen oder dazukommen, damit die Betonung gleich bleibt: *la estación*, *las estaciones*, aber *el examen*, *los exámenes*."
  ],
  "hero": {
@@ -94,7 +94,7 @@
    ],
    "answer": 0,
    "why": "*mano* endet auf -o, ist aber weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-02",
@@ -107,7 +107,7 @@
    ],
    "answer": 0,
    "why": "*día* endet auf -a, ist aber männlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-03",
@@ -120,7 +120,7 @@
    ],
    "answer": 0,
    "why": "Wörter auf *-ción* sind weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-04",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "why": "Wörter auf *-aje* sind männlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-05",
@@ -147,7 +147,7 @@
    ],
    "answer": 0,
    "why": "Nach betontem é kommt nur *-s*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-06",
@@ -161,7 +161,7 @@
    ],
    "answer": 0,
    "why": "Vor e wird *z* zu *c*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-07",
@@ -172,7 +172,7 @@
     "hoteles"
    ],
    "why": "Nach Konsonant kommt *-es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-08",
@@ -183,7 +183,7 @@
     "canciones"
    ],
    "why": "Im Plural fällt der Akzent weg, weil die Betonung nun regelmäßig ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-09",
@@ -194,7 +194,7 @@
     "lunes"
    ],
    "why": "Mehrsilbige Wörter mit unbetonter Endung auf *-s* bleiben im Plural gleich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-10",
@@ -205,7 +205,7 @@
     "amigos"
    ],
    "why": "Nach Vokal kommt *-s*. Männliche Mehrzahl gilt auch für gemischte Gruppen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-11",
@@ -216,7 +216,7 @@
     "exámenes"
    ],
    "why": "Im Plural kommt ein Akzent dazu, damit die Betonung gleich bleibt.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-12",
@@ -227,7 +227,7 @@
     "ciudades"
    ],
    "why": "Nach Konsonant kommt *-es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-13",
@@ -240,20 +240,21 @@
     "los"
    ],
    "why": "*foto* ist weiblich, weil es die Kurzform von *fotografía* ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-14",
    "t": "order",
    "de": "Das Problem ist die Zeit.",
    "answers": [
-    "El problema es el tiempo."
+    "El problema es el tiempo.",
+    "El tiempo es el problema."
    ],
    "extra": [
     "la"
    ],
    "why": "*problema* ist männlich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-15",
@@ -266,7 +267,7 @@
     "los"
    ],
    "why": "*calle* ist weiblich, das Adjektiv auch.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-16",
@@ -279,7 +280,7 @@
     "las"
    ],
    "why": "*tren* endet auf Konsonant, also *trenes*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-17",
@@ -292,7 +293,7 @@
     "los"
    ],
    "why": "*flor* ist trotz der Endung *-or* weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-18",
@@ -302,7 +303,7 @@
     "los coches"
    ],
    "why": "*coche* ist männlich, der Plural endet auf *-s*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-19",
@@ -312,7 +313,7 @@
     "las ciudades"
    ],
    "why": "Wörter auf *-dad* sind weiblich, nach Konsonant kommt *-es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-20",
@@ -322,7 +323,7 @@
     "las manos"
    ],
    "why": "*mano* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-21",
@@ -332,7 +333,7 @@
     "dos relojes"
    ],
    "why": "Nach dem Konsonanten j kommt *-es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-02-22",
@@ -342,14 +343,14 @@
     "los problemas"
    ],
    "why": "*problema* ist männlich, also *los*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
   {
-   "from": "La luz está en la mesa.",
+   "from": "El hotel es grande.",
    "task": "Setz den Satz in die Mehrzahl.",
-   "to": "Las luces están en la mesa."
+   "to": "Los hoteles son grandes."
   }
  ],
  "speak": {
@@ -361,5 +362,5 @@
    "En mi casa hay flores, fotos y dos sofás."
   ]
  },
- "checked": false
+ "checked": true
 }

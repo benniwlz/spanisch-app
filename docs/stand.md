@@ -1,6 +1,6 @@
 # Stand
 
-**Aktuell:** Etappen 0 bis 2 fertig. Alle 200 Verben geprüft (Etappe 2 verlangt 80). Lektionen A1 geschrieben, sie werden gerade gegengelesen. Nächster Schritt: A1 übernehmen, A2 schreiben.
+**Aktuell:** Etappen 0 bis 2 fertig, dazu alle 14 Lektionen für A1. Die A2-Lektionen sind geschrieben und werden gegengelesen. Nächster Schritt: A2 übernehmen, Etappe 3 veröffentlichen, dann Pakete für Etappe 4.
 
 ## Etappen
 

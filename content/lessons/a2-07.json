@@ -1,0 +1,372 @@
+{
+ "id": "a2-07",
+ "level": "A2",
+ "n": 7,
+ "title": "Direkte Objektpronomen und das a vor Personen",
+ "short": "ihn, sie, es",
+ "rule": [
+  "*lo*, *la*, *los*, *las* ersetzen eine Sache oder Person, die schon bekannt ist: *¿El pan? Lo compro yo*. Dazu kommen *me*, *te*, *nos*, *os* für mich, dich, uns und euch.",
+  "Das Pronomen steht vor dem gebeugten Verb: *Lo veo*. Bei Infinitiv, Gerundio und bejahtem Imperativ wird es angehängt: *Quiero verlo*, *cómpralo*. Bei zwei Verben geht beides: *Lo quiero ver* und *Quiero verlo*.",
+  "Ist das Objekt eine bestimmte Person, steht *a* davor: *Veo a Marta*, aber *Veo la casa*. Auch bei Haustieren sagt man meist *a*. Nach *tener* fehlt es meist: *Tengo dos hijos*.",
+  "Für einen Mann hört man in Spanien auch *le* statt *lo*: *Le vi ayer*. Das ist anerkannt. In dieser App lernst du *lo*.",
+  "*lo* steht auch für einen ganzen Gedanken: *No lo sé*, das weiß ich nicht."
+ ],
+ "hero": {
+  "es": "¿Conoces [a] mi hermana? Sí, [la] conozco.",
+  "de": "Kennst du meine Schwester? Ja, ich kenne sie."
+ },
+ "tables": [
+  {
+   "title": "Pronomen",
+   "head": [
+    "Person",
+    "Pronomen"
+   ],
+   "rows": [
+    [
+     "mich, dich",
+     "*me*, *te*"
+    ],
+    [
+     "ihn, es, Sie",
+     "*lo*"
+    ],
+    [
+     "sie, Sie",
+     "*la*"
+    ],
+    [
+     "uns, euch",
+     "*nos*, *os*"
+    ],
+    [
+     "sie, Sie (mehrere)",
+     "*los*, *las*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Ich sehe Ana“ braucht im Spanischen ein *a*, weil Ana eine Person ist.",
+  "wrong": "Veo Ana todos los días.",
+  "right": "Veo [a] Ana todos los días."
+ },
+ "examples": [
+  {
+   "es": "¿Las llaves? No [las] encuentro.",
+   "de": "Die Schlüssel? Ich finde sie nicht."
+  },
+  {
+   "es": "[Te] quiero mucho.",
+   "de": "Ich habe dich sehr lieb."
+  },
+  {
+   "es": "Busco [a] mi hijo.",
+   "de": "Ich suche meinen Sohn."
+  },
+  {
+   "es": "El libro es muy bueno. Tienes que leer[lo].",
+   "de": "Das Buch ist sehr gut. Du musst es lesen."
+  },
+  {
+   "es": "¿[Nos] esperas un momento?",
+   "de": "Wartest du kurz auf uns?"
+  },
+  {
+   "es": "No [lo] sé.",
+   "de": "Ich weiß es nicht."
+  },
+  {
+   "es": "Tengo una amiga en Vigo. [La] visito mucho.",
+   "de": "Ich habe eine Freundin in Vigo. Ich besuche sie oft."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-07-01",
+   "t": "choice",
+   "q": "¿Los billetes? ___ tengo yo.",
+   "de": "Die Fahrkarten? Die habe ich.",
+   "options": [
+    "Los",
+    "Las",
+    "Les"
+   ],
+   "answer": 0,
+   "why": "*billetes* ist männlich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-02",
+   "t": "choice",
+   "q": "Llamo ___ mi madre todos los domingos.",
+   "de": "Ich rufe jeden Sonntag meine Mutter an.",
+   "options": [
+    "a",
+    "–",
+    "de"
+   ],
+   "answer": 0,
+   "why": "Vor einer bestimmten Person steht *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-03",
+   "t": "choice",
+   "q": "Busco ___ piso en el centro.",
+   "de": "Ich suche eine Wohnung im Zentrum.",
+   "options": [
+    "un",
+    "a un",
+    "al"
+   ],
+   "answer": 0,
+   "why": "Bei einer Sache steht kein *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-04",
+   "t": "choice",
+   "q": "La película es genial. Quiero ___ otra vez.",
+   "de": "Der Film ist toll. Ich will ihn noch einmal sehen.",
+   "options": [
+    "verla",
+    "la ver",
+    "verlo"
+   ],
+   "answer": 0,
+   "why": "*película* ist weiblich, das Pronomen hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-05",
+   "t": "choice",
+   "q": "¿Me ayudas? – Claro, ___ ayudo.",
+   "de": "Hilfst du mir? – Klar, ich helfe dir.",
+   "options": [
+    "te",
+    "me",
+    "se"
+   ],
+   "answer": 0,
+   "why": "Aus „mir“ wird in der Antwort „dir“.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-06",
+   "t": "gap",
+   "q": "¿El vino? ___ traigo yo.",
+   "de": "Den Wein? Den bringe ich mit.",
+   "answers": [
+    "lo"
+   ],
+   "why": "*vino* ist männlich und Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-07",
+   "t": "gap",
+   "q": "¿Ves ___ esos niños?",
+   "de": "Siehst du die Kinder da?",
+   "answers": [
+    "a"
+   ],
+   "why": "Vor bestimmten Personen steht *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-08",
+   "t": "gap",
+   "q": "Estas gafas son caras, pero ___ compro.",
+   "de": "Diese Brille ist teuer, aber ich kaufe sie.",
+   "answers": [
+    "las"
+   ],
+   "why": "*gafas* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-09",
+   "t": "gap",
+   "q": "Chicos, ___ llamo mañana.",
+   "de": "Leute, ich rufe euch morgen an.",
+   "answers": [
+    "os"
+   ],
+   "why": "Euch heißt *os*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-10",
+   "t": "gap",
+   "q": "¿Dónde está Marta? No ___ veo.",
+   "de": "Wo ist Marta? Ich sehe sie nicht.",
+   "answers": [
+    "la"
+   ],
+   "why": "Marta ist weiblich und Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-11",
+   "t": "gap",
+   "q": "Tenemos hambre. ¿___ invitas a cenar?",
+   "de": "Wir haben Hunger. Lädst du uns zum Essen ein?",
+   "answers": [
+    "nos"
+   ],
+   "why": "Uns heißt *nos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-12",
+   "t": "order",
+   "de": "Die Milch? Ich kaufe sie morgen.",
+   "answers": [
+    "¿La leche? La compro mañana.",
+    "¿La leche? Mañana la compro."
+   ],
+   "extra": [
+    "lo"
+   ],
+   "why": "*leche* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-13",
+   "t": "order",
+   "de": "Ich kenne deinen Bruder nicht.",
+   "answers": [
+    "No conozco a tu hermano."
+   ],
+   "extra": [
+    "al"
+   ],
+   "why": "Vor einer bestimmten Person steht *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-14",
+   "t": "order",
+   "de": "Ich kann ihn nicht finden.",
+   "answers": [
+    "No lo puedo encontrar."
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "Bei zwei Verben steht das Pronomen vorn oder hängt am Infinitiv: *No puedo encontrarlo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-15",
+   "t": "order",
+   "de": "Wir besuchen unsere Großeltern jeden Sommer.",
+   "answers": [
+    "Visitamos a nuestros abuelos todos los veranos.",
+    "Todos los veranos visitamos a nuestros abuelos."
+   ],
+   "extra": [
+    "los"
+   ],
+   "why": "Vor Personen steht *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-16",
+   "t": "order",
+   "de": "Sie hört mich nicht.",
+   "answers": [
+    "No me oye."
+   ],
+   "extra": [
+    "mi"
+   ],
+   "why": "Mich heißt *me*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-17",
+   "t": "translate",
+   "de": "Ich sehe dich.",
+   "answers": [
+    "Te veo.",
+    "Yo te veo."
+   ],
+   "why": "Dich heißt *te*, es steht vor dem Verb.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-18",
+   "t": "translate",
+   "de": "Kennst du Pablo?",
+   "answers": [
+    "¿Conoces a Pablo?",
+    "¿Tú conoces a Pablo?"
+   ],
+   "why": "Vor Personen steht *a*.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-19",
+   "t": "translate",
+   "de": "Das Brot? Ich habe es nicht.",
+   "answers": [
+    "¿El pan? No lo tengo.",
+    "¿El pan? Yo no lo tengo."
+   ],
+   "why": "*pan* ist männlich.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-20",
+   "t": "translate",
+   "de": "Ich will sie sehen. (die Fotos)",
+   "answers": [
+    "quiero verlas.",
+    "Yo quiero verlas.",
+    "las quiero ver.",
+    "Yo las quiero ver."
+   ],
+   "why": "*fotos* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a2-07-21",
+   "t": "translate",
+   "de": "Wir warten auf Ana.",
+   "answers": [
+    "Esperamos a Ana.",
+    "Nosotros esperamos a Ana.",
+    "Nosotras esperamos a Ana.",
+    "Estamos esperando a Ana.",
+    "Nosotros estamos esperando a Ana.",
+    "Nosotras estamos esperando a Ana."
+   ],
+   "why": "*esperar* steht ohne „auf“, vor der Person mit *a*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Compro las flores.",
+   "task": "Ersetz las flores durch ein Pronomen.",
+   "to": "Las compro."
+  },
+  {
+   "from": "Quiero ver la película.",
+   "task": "Ersetz la película durch ein Pronomen.",
+   "to": "Quiero verla."
+  }
+ ],
+ "speak": {
+  "pattern": "¿El …? Lo … ¿La …? No la …",
+  "de": "Nenn drei Dinge oder Personen und sag mit einem Pronomen, was du mit ihnen machst.",
+  "examples": [
+   "¿El café? Lo tomo sin azúcar.",
+   "¿A mis padres? Los veo todos los domingos.",
+   "¿La tele? No la veo mucho."
+  ]
+ },
+ "checked": false
+}

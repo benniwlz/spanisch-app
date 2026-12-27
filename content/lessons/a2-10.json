@@ -1,0 +1,370 @@
+{
+ "id": "a2-10",
+ "level": "A2",
+ "n": 10,
+ "title": "Vergleich und Superlativ",
+ "short": "Vergleichen",
+ "rule": [
+  "Vergleiche bildest du mit *más* oder *menos* und *que*: *Ana es más alta que yo*. Das Adjektiv bekommt keine eigene Endung für „-er“, es richtet sich nur nach dem Substantiv.",
+  "Gleichheit drückst du mit *tan … como* vor Adjektiven aus und mit *tanto … como* vor Substantiven. *tanto* wird angeglichen: *tantos libros como tú*. Nach einem Verb steht *tanto como*: *Trabajo tanto como tú*.",
+  "Vier Formen sind unregelmäßig: *mejor* (besser), *peor* (schlechter), *mayor* (älter, größer) und *menor* (jünger, kleiner). Bei der Körpergröße sagt man meist *más alto*.",
+  "Der Superlativ ist Artikel und Vergleichsform: *la más alta*, *el mejor restaurante*. „In“ oder „von“ heißt danach *de*: *el río más largo de España*.",
+  "Vor Zahlen steht *de* statt *que*: *más de cien personas*. Mit *-ísimo* sagst du „sehr, sehr“: *carísimo*, *buenísimo*."
+ ],
+ "hero": {
+  "es": "Madrid es [más] grande [que] Sevilla.",
+  "de": "Madrid ist größer als Sevilla."
+ },
+ "tables": [
+  {
+   "title": "Vergleichen",
+   "head": [
+    "Bedeutung",
+    "Form"
+   ],
+   "rows": [
+    [
+     "mehr als",
+     "*más caro que*"
+    ],
+    [
+     "weniger als",
+     "*menos caro que*"
+    ],
+    [
+     "so wie",
+     "*tan caro como*"
+    ],
+    [
+     "so viel wie",
+     "*tanto dinero como*"
+    ],
+    [
+     "am teuersten",
+     "*el más caro*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Besser“ ist ein eigenes Wort und braucht kein *más*.",
+  "wrong": "Este vino es más bueno que el otro.",
+  "right": "Este vino es [mejor] que el otro."
+ },
+ "examples": [
+  {
+   "es": "Mi hermana es [mayor] que yo.",
+   "de": "Meine Schwester ist älter als ich."
+  },
+  {
+   "es": "El tren es [menos] caro [que] el avión.",
+   "de": "Der Zug ist weniger teuer als das Flugzeug."
+  },
+  {
+   "es": "Este piso es [tan] pequeño [como] el tuyo.",
+   "de": "Diese Wohnung ist so klein wie deine."
+  },
+  {
+   "es": "No tengo [tantos] amigos [como] tú.",
+   "de": "Ich habe nicht so viele Freunde wie du."
+  },
+  {
+   "es": "Es [la] playa [más] bonita [de] la isla.",
+   "de": "Es ist der schönste Strand der Insel."
+  },
+  {
+   "es": "Hay [más de] veinte personas.",
+   "de": "Es sind mehr als zwanzig Leute da."
+  },
+  {
+   "es": "La sopa está buen[ísima].",
+   "de": "Die Suppe ist sehr, sehr gut."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-10-01",
+   "t": "choice",
+   "q": "Juan es ___ alto que su padre.",
+   "de": "Juan ist größer als sein Vater.",
+   "options": [
+    "más",
+    "tan",
+    "muy"
+   ],
+   "answer": 0,
+   "why": "Vor *que* steht im Vergleich *más* oder *menos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-02",
+   "t": "choice",
+   "q": "Mi móvil no es tan bueno ___ el tuyo.",
+   "de": "Mein Handy ist nicht so gut wie deins.",
+   "options": [
+    "como",
+    "que",
+    "de"
+   ],
+   "answer": 0,
+   "why": "Zu *tan* gehört *como*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-03",
+   "t": "choice",
+   "q": "Tengo ___ trabajo como tú.",
+   "de": "Ich habe so viel Arbeit wie du.",
+   "options": [
+    "tanto",
+    "tan",
+    "tantos"
+   ],
+   "answer": 0,
+   "why": "Vor einem Substantiv steht *tanto*, *trabajo* ist männlich und Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-04",
+   "t": "choice",
+   "q": "Es el mejor bar ___ la ciudad.",
+   "de": "Es ist die beste Bar der Stadt.",
+   "options": [
+    "de",
+    "en",
+    "que"
+   ],
+   "answer": 0,
+   "why": "Nach dem Superlativ steht *de*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-05",
+   "t": "choice",
+   "q": "Cuesta más ___ mil euros.",
+   "de": "Es kostet mehr als tausend Euro.",
+   "options": [
+    "de",
+    "que",
+    "como"
+   ],
+   "answer": 0,
+   "why": "Vor Zahlen steht *de*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-06",
+   "t": "gap",
+   "q": "Esta película es ___ que la otra. (buena)",
+   "de": "Dieser Film ist besser als der andere.",
+   "answers": [
+    "mejor"
+   ],
+   "why": "Die Vergleichsform von *bueno* ist *mejor*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-07",
+   "t": "gap",
+   "q": "Hoy hace ___ frío que ayer.",
+   "de": "Heute ist es kälter als gestern.",
+   "answers": [
+    "más"
+   ],
+   "why": "*frío* ist hier ein Substantiv, der Vergleich steht mit *más*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-08",
+   "t": "gap",
+   "q": "No hay ___ coches como ayer. (tanto)",
+   "de": "Es sind nicht so viele Autos da wie gestern.",
+   "answers": [
+    "tantos"
+   ],
+   "why": "*coches* ist männlich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-09",
+   "t": "gap",
+   "q": "Mi hermano ___ se llama Leo. Tiene seis años y yo, diez.",
+   "de": "Mein jüngerer Bruder heißt Leo. Er ist sechs und ich zehn.",
+   "answers": [
+    "menor",
+    "pequeño"
+   ],
+   "why": "Jünger heißt bei Geschwistern *menor* oder *pequeño*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-10",
+   "t": "gap",
+   "q": "Es la calle ___ larga del barrio.",
+   "de": "Das ist die längste Straße des Viertels.",
+   "answers": [
+    "más"
+   ],
+   "why": "Der Superlativ ist Artikel und *más*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-11",
+   "t": "gap",
+   "q": "El examen es ___ difícil como el otro.",
+   "de": "Die Prüfung ist so schwer wie die andere.",
+   "answers": [
+    "tan"
+   ],
+   "why": "Vor einem Adjektiv steht *tan*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-12",
+   "t": "order",
+   "de": "Mein Koffer ist schwerer als deiner.",
+   "answers": [
+    "Mi maleta es más pesada que la tuya."
+   ],
+   "extra": [
+    "como"
+   ],
+   "why": "Der Vergleich steht mit *más* und *que*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-13",
+   "t": "order",
+   "de": "Er ist der beste Spieler der Mannschaft.",
+   "answers": [
+    "Es el mejor jugador del equipo."
+   ],
+   "extra": [
+    "más"
+   ],
+   "why": "„Beste“ heißt *mejor*, danach steht *de*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-14",
+   "t": "order",
+   "de": "Ich esse so viel wie du.",
+   "answers": [
+    "Como tanto como tú."
+   ],
+   "extra": [
+    "tan"
+   ],
+   "why": "Nach einem Verb steht *tanto como*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-15",
+   "t": "order",
+   "de": "Dieses Hotel ist schlechter als das andere.",
+   "answers": [
+    "Este hotel es peor que el otro."
+   ],
+   "extra": [
+    "malo"
+   ],
+   "why": "Die Vergleichsform von *malo* ist *peor*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-16",
+   "t": "order",
+   "de": "Das ist das teuerste Restaurant der Stadt.",
+   "answers": [
+    "Es el restaurante más caro de la ciudad."
+   ],
+   "extra": [
+    "en"
+   ],
+   "why": "Nach dem Superlativ steht *de*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-17",
+   "t": "translate",
+   "de": "Ana ist größer als ich.",
+   "answers": [
+    "Ana es más alta que yo."
+   ],
+   "why": "Körpergröße steht mit *alto*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-18",
+   "t": "translate",
+   "de": "Mein Bruder ist älter als du.",
+   "answers": [
+    "Mi hermano es mayor que tú.",
+    "Mi hermano tiene más años que tú."
+   ],
+   "why": "„Älter“ heißt bei Personen *mayor*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-19",
+   "t": "translate",
+   "de": "Der Bus ist billiger als das Taxi.",
+   "answers": [
+    "El autobús es más barato que el taxi.",
+    "El autobús es más económico que el taxi.",
+    "El bus es más barato que el taxi.",
+    "El bus es más económico que el taxi.",
+    "El autobús es menos caro que el taxi.",
+    "El bus es menos caro que el taxi."
+   ],
+   "why": "Der Vergleich steht mit *más* und *que*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-20",
+   "t": "translate",
+   "de": "Ich bin so müde wie du. (ich: ein Mann)",
+   "answers": [
+    "estoy tan cansado como tú.",
+    "Yo estoy tan cansado como tú."
+   ],
+   "why": "Gleichheit vor Adjektiven: *tan … como*.",
+   "checked": false
+  },
+  {
+   "id": "a2-10-21",
+   "t": "translate",
+   "de": "das schönste Dorf Spaniens",
+   "answers": [
+    "el pueblo más bonito de España",
+    "el pueblo más lindo de España",
+    "el pueblo más hermoso de España",
+    "el pueblo más bello de España"
+   ],
+   "why": "Nach dem Superlativ steht *de*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Ana es alta. Luis es más alto.",
+   "task": "Vergleich beide in einem Satz mit que.",
+   "to": "Luis es más alto que Ana."
+  },
+  {
+   "from": "La casa es muy cara.",
+   "task": "Verstärk es mit -ísimo.",
+   "to": "La casa es carísima."
+  }
+ ],
+ "speak": {
+  "pattern": "… es más … que …, pero … es el … de …",
+  "de": "Vergleich drei Städte, Speisen oder Personen, die du kennst.",
+  "examples": [
+   "Berlín es más grande que Hamburgo, pero Múnich es la más cara de las tres.",
+   "Mi madre es más tranquila que mi padre, pero mi tía es la más divertida de la familia.",
+   "El pescado es más sano que la carne, pero la paella es el mejor plato de este bar."
+  ]
+ },
+ "checked": false
+}

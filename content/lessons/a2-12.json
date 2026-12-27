@@ -1,0 +1,375 @@
+{
+ "id": "a2-12",
+ "level": "A2",
+ "n": 12,
+ "title": "Bejahter Imperativ",
+ "short": "Imperativ",
+ "rule": [
+  "Mit dem Imperativ forderst du jemanden auf. Die Du-Form ist wie die Er-Form im Präsens: *habla*, *come*, *abre*. Stammwechsel bleiben: *cierra*, *duerme*.",
+  "Die Ihr-Form bildest du aus dem Infinitiv: Aus r wird d. *hablad*, *comed*, *abrid*. Das gilt für alle Verben.",
+  "Für *usted* und *ustedes* tauschst du den Vokal der Endung: *hable*, *hablen*, aber *coma*, *coman*. Grundlage ist die Ich-Form: *hago* wird zu *haga*, *vengo* zu *venga*.",
+  "Acht Du-Formen sind kurz: *di* (decir), *haz* (hacer), *ve* (ir), *pon* (poner), *sal* (salir), *sé* (ser), *ten* (tener), *ven* (venir).",
+  "Pronomen hängen hinten am bejahten Imperativ: *Dímelo*, *siéntate*. Oft kommt dabei ein Akzent dazu. Bei *os* fällt das d weg: *sentaos*. Nur *ir* behält es: *idos*."
+ ],
+ "hero": {
+  "es": "Abr[e] la ventana y sién[tate], por favor.",
+  "de": "Mach das Fenster auf und setz dich bitte."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "",
+    "hablar",
+    "comer",
+    "abrir"
+   ],
+   "rows": [
+    [
+     "tú",
+     "*habl[a]*",
+     "*com[e]*",
+     "*abr[e]*"
+    ],
+    [
+     "vosotros",
+     "*habl[ad]*",
+     "*com[ed]*",
+     "*abr[id]*"
+    ],
+    [
+     "usted",
+     "*habl[e]*",
+     "*com[a]*",
+     "*abr[a]*"
+    ],
+    [
+     "ustedes",
+     "*habl[en]*",
+     "*com[an]*",
+     "*abr[an]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Im Deutschen steht das Pronomen beim Befehl getrennt. Im Spanischen hängst du es an.",
+  "wrong": "Me da el libro.",
+  "right": "Da[me] el libro."
+ },
+ "examples": [
+  {
+   "es": "[Ven] aquí un momento.",
+   "de": "Komm kurz her."
+  },
+  {
+   "es": "Esper[ad] en la puerta.",
+   "de": "Wartet an der Tür."
+  },
+  {
+   "es": "Pas[e], señora Gil.",
+   "de": "Kommen Sie herein, Frau Gil."
+  },
+  {
+   "es": "[Haz] los deberes primero.",
+   "de": "Mach zuerst die Hausaufgaben."
+  },
+  {
+   "es": "Levant[aos], niños.",
+   "de": "Steht auf, Kinder."
+  },
+  {
+   "es": "D[ime] la verdad.",
+   "de": "Sag mir die Wahrheit."
+  },
+  {
+   "es": "Sig[a] todo recto.",
+   "de": "Gehen Sie immer geradeaus."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-12-01",
+   "t": "choice",
+   "q": "Ana, ___ la puerta, por favor.",
+   "de": "Ana, mach bitte die Tür zu.",
+   "options": [
+    "cierra",
+    "cerra",
+    "cierre"
+   ],
+   "answer": 0,
+   "why": "Die Du-Form behält den Stammwechsel, *cierre* wäre die Form für *usted*.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-02",
+   "t": "choice",
+   "q": "Chicos, ___ más despacio.",
+   "de": "Leute, sprecht langsamer.",
+   "options": [
+    "hablad",
+    "habláis",
+    "hablar"
+   ],
+   "answer": 0,
+   "why": "Für ihr wird aus r ein d.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-03",
+   "t": "choice",
+   "q": "Señor López, ___ aquí, por favor.",
+   "de": "Herr López, unterschreiben Sie bitte hier.",
+   "options": [
+    "firme",
+    "firma",
+    "firmad"
+   ],
+   "answer": 0,
+   "why": "Für *usted* wird aus a ein e.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-04",
+   "t": "choice",
+   "q": "Tu móvil está en la mesa. ___.",
+   "de": "Dein Handy liegt auf dem Tisch. Nimm es.",
+   "options": [
+    "Cógelo",
+    "Lo coge",
+    "Coge lo"
+   ],
+   "answer": 0,
+   "why": "Das Pronomen hängt am bejahten Imperativ.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-05",
+   "t": "choice",
+   "q": "Pablo, ___ cuidado.",
+   "de": "Pablo, sei vorsichtig.",
+   "options": [
+    "ten",
+    "tiene",
+    "tene"
+   ],
+   "answer": 0,
+   "why": "*tener* hat die kurze Du-Form *ten*.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-06",
+   "t": "gap",
+   "q": "Marta, ___ la verdad. (decir)",
+   "de": "Marta, sag die Wahrheit.",
+   "answers": [
+    "di"
+   ],
+   "why": "*decir* hat die kurze Du-Form *di*.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-07",
+   "t": "gap",
+   "q": "Niños, ___ la sopa. (comer)",
+   "de": "Kinder, esst die Suppe.",
+   "answers": [
+    "comed"
+   ],
+   "why": "Für ihr wird aus r ein d.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-08",
+   "t": "gap",
+   "q": "___ usted a la derecha. (girar)",
+   "de": "Biegen Sie rechts ab.",
+   "answers": [
+    "gire"
+   ],
+   "why": "Für *usted* wird aus a ein e.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-09",
+   "t": "gap",
+   "q": "Luis, ___ la mesa, por favor. (poner)",
+   "de": "Luis, deck bitte den Tisch.",
+   "answers": [
+    "pon"
+   ],
+   "why": "*poner* hat die kurze Du-Form *pon*.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-10",
+   "t": "gap",
+   "q": "Pablo, ___ una carta a la abuela. (escribir)",
+   "de": "Pablo, schreib der Oma einen Brief.",
+   "answers": [
+    "escribe",
+    "escríbele"
+   ],
+   "why": "Du-Form wie die Er-Form im Präsens.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-11",
+   "t": "gap",
+   "q": "___ ustedes aquí, por favor. (esperar)",
+   "de": "Warten Sie bitte hier.",
+   "answers": [
+    "esperen"
+   ],
+   "why": "Für *ustedes* wird aus a ein e, dazu n.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-12",
+   "t": "order",
+   "de": "Gib mir bitte das Salz.",
+   "answers": [
+    "Dame la sal, por favor.",
+    "Por favor, dame la sal."
+   ],
+   "extra": [
+    "me"
+   ],
+   "why": "Das Pronomen hängt am Imperativ.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-13",
+   "t": "order",
+   "de": "Komm mit uns.",
+   "answers": [
+    "Ven con nosotros."
+   ],
+   "extra": [
+    "viene"
+   ],
+   "why": "*venir* hat die kurze Du-Form *ven*.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-14",
+   "t": "order",
+   "de": "Setzt euch hierher, Kinder.",
+   "answers": [
+    "Sentaos aquí, niños.",
+    "Niños, sentaos aquí."
+   ],
+   "extra": [
+    "sentados"
+   ],
+   "why": "Vor *os* fällt das d weg.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-15",
+   "t": "order",
+   "de": "Lies den Text noch einmal.",
+   "answers": [
+    "Lee el texto otra vez.",
+    "Lee otra vez el texto."
+   ],
+   "extra": [
+    "leed"
+   ],
+   "why": "Du-Form wie die Er-Form im Präsens.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-16",
+   "t": "order",
+   "de": "Entschuldigen Sie, sprechen Sie bitte lauter.",
+   "answers": [
+    "Perdone, hable más alto, por favor."
+   ],
+   "extra": [
+    "habla"
+   ],
+   "why": "Für *usted* wird aus a ein e.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-17",
+   "t": "translate",
+   "de": "Iss das Obst. (zu einem Kind)",
+   "answers": [
+    "Come la fruta.",
+    "Cómete la fruta.",
+    "Tómate la fruta."
+   ],
+   "why": "Du-Form wie die Er-Form im Präsens.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-18",
+   "t": "translate",
+   "de": "Warte einen Moment. (zu einer Freundin)",
+   "answers": [
+    "Espera un momento.",
+    "Espera un momentito.",
+    "Espérate un momento.",
+    "Espérate un momentito."
+   ],
+   "why": "Du-Form wie die Er-Form im Präsens.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-19",
+   "t": "translate",
+   "de": "Macht die Fenster zu. (zu mehreren Freunden)",
+   "answers": [
+    "Cerrad las ventanas."
+   ],
+   "why": "Für ihr wird aus r ein d.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-20",
+   "t": "translate",
+   "de": "Hilf mir. (zu einem Freund)",
+   "answers": [
+    "Ayúdame."
+   ],
+   "why": "Das Pronomen hängt am Imperativ, dazu kommt ein Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a2-12-21",
+   "t": "translate",
+   "de": "Geh nach Hause. (zu einem Freund)",
+   "answers": [
+    "Ve a casa.",
+    "Vete a casa."
+   ],
+   "why": "*ir* hat die kurze Du-Form *ve*, oft als *vete*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "¿Puedes abrir la puerta?",
+   "task": "Sag es als Aufforderung an einen Freund.",
+   "to": "Abre la puerta."
+  },
+  {
+   "from": "Haz la cena.",
+   "task": "Sag es zu zwei Freunden.",
+   "to": "Haced la cena."
+  }
+ ],
+ "speak": {
+  "pattern": "Primero …, luego … y al final …",
+  "de": "Erklär einem Freund in drei Schritten einen Weg oder ein Rezept.",
+  "examples": [
+   "Primero sigue todo recto, luego gira a la izquierda y al final cruza la plaza.",
+   "Primero corta las patatas, luego pon aceite en la sartén y al final añade los huevos.",
+   "Primero coge el metro, luego sal en Sol y al final llámame."
+  ]
+ },
+ "checked": false
+}

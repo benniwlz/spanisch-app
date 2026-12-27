@@ -5,9 +5,9 @@
  "title": "Unregelmäßige Ich-Formen: tengo, hago, voy",
  "short": "Besondere Ich-Formen",
  "rule": [
-  "Viele häufige Verben sind nur in der Ich-Form unregelmäßig. Die anderen Personen folgen den bekannten Endungen: *hago*, aber *haces*, *hace*, *hacemos*.",
+  "Viele häufige Verben sind im Präsens nur in der Ich-Form unregelmäßig. Die anderen Personen folgen den bekannten Endungen: *hago*, aber *haces*, *hace*, *hacemos*.",
   "Eine große Gruppe hat *-go*: *hago*, *pongo*, *salgo*, *traigo*, *digo*, *tengo*, *vengo*, *oigo*. Verben auf *-cer* und *-cir* mit Vokal davor haben meist *-zco*: *conozco*, *conduzco*. *hacer* und *decir* gehören nicht dazu.",
-  "*tener*, *venir* und *decir* wechseln außerdem den Stamm: *tienes*, *vienes*, *dices*.",
+  "*tener*, *venir* und *decir* wechseln außerdem den Stamm: *tienes*, *vienes*, *dices*. *oír* bekommt ein *y*: *oyes*, *oye*, *oyen*, aber *oímos*, *oís*.",
   "Einzeln zu lernen sind *sé* (saber), *doy* (dar), *veo* (ver) und *voy* (ir). *ir* ist ganz unregelmäßig: *voy*, *vas*, *va*, *vamos*, *vais*, *van*."
  ],
  "hero": {
@@ -71,7 +71,7 @@
   }
  ],
  "error": {
-  "text": "*saber* und *conocer* heißen beide „kennen, wissen“. Personen und Orte stehen mit *conocer*, Wissen und Können mit *saber*.",
+  "text": "*conocer* heißt „kennen“ und steht mit Personen und Orten. *saber* heißt „wissen“ oder „können“ und steht mit Wissen und Gelerntem.",
   "wrong": "Sé Madrid muy bien.",
   "right": "Cono[zco] Madrid muy bien."
  },
@@ -118,7 +118,7 @@
    ],
    "answer": 0,
    "why": "*salir* hat in der Ich-Form *-go*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-02",
@@ -132,7 +132,7 @@
    ],
    "answer": 0,
    "why": "Personen kennt man mit *conocer*, die Ich-Form endet auf *-zco*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-03",
@@ -146,7 +146,7 @@
    ],
    "answer": 0,
    "why": "Die Ihr-Form von *ir* ist *vais*, ohne Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-04",
@@ -160,7 +160,7 @@
    ],
    "answer": 0,
    "why": "Wissen steht mit *saber*, die Ich-Form trägt einen Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-05",
@@ -174,7 +174,7 @@
    ],
    "answer": 0,
    "why": "*tener* wechselt den Stamm: *tienes*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-06",
@@ -185,7 +185,7 @@
     "tengo"
    ],
    "why": "Die Ich-Form von *tener* endet auf *-go*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-07",
@@ -195,8 +195,8 @@
    "answers": [
     "hacéis"
    ],
-   "why": "Nur die Ich-Form von *hacer* ist unregelmäßig.",
-   "checked": false
+   "why": "Im Präsens ist bei *hacer* nur die Ich-Form unregelmäßig.",
+   "checked": true
   },
   {
    "id": "a1-09-08",
@@ -207,7 +207,7 @@
     "pongo"
    ],
    "why": "Die Ich-Form von *poner* endet auf *-go*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-09",
@@ -218,7 +218,7 @@
     "doy"
    ],
    "why": "*dar* hat die Ich-Form *doy*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-10",
@@ -229,7 +229,7 @@
     "vienen"
    ],
    "why": "*venir* wechselt den Stamm: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-11",
@@ -240,7 +240,7 @@
     "veo"
    ],
    "why": "*ver* hat die Ich-Form *veo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-12",
@@ -248,13 +248,14 @@
    "de": "Ich gehe jeden Tag in den Park.",
    "answers": [
     "Voy al parque todos los días.",
-    "Todos los días voy al parque."
+    "Todos los días voy al parque.",
+    "Voy todos los días al parque."
    ],
    "extra": [
     "va"
    ],
    "why": "*ir* hat die Ich-Form *voy*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-13",
@@ -262,13 +263,14 @@
    "de": "Ich mache heute das Abendessen.",
    "answers": [
     "Hoy hago la cena.",
-    "Hago la cena hoy."
+    "Hago la cena hoy.",
+    "Hago hoy la cena."
    ],
    "extra": [
     "haco"
    ],
    "why": "*hacer* hat die Ich-Form *hago*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-14",
@@ -281,33 +283,34 @@
     "trao"
    ],
    "why": "*traer* hat die Ich-Form *traigo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-15",
    "t": "order",
    "de": "Was sagst du?",
    "answers": [
-    "¿Qué dices tú?"
+    "¿Qué dices tú?",
+    "¿Tú qué dices?"
    ],
    "extra": [
     "dizes"
    ],
    "why": "*decir*: e wird i.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-16",
    "t": "order",
    "de": "Ich komme mit meiner Freundin.",
    "answers": [
-    "Vengo con mi amiga."
+    "Vengo con mi novia."
    ],
    "extra": [
     "veno"
    ],
-   "why": "*venir* hat die Ich-Form *vengo*.",
-   "checked": false
+   "why": "*venir* hat die Ich-Form *vengo*. Die Partnerin heißt *novia*, eine Bekannte *amiga*.",
+   "checked": true
   },
   {
    "id": "a1-09-17",
@@ -318,7 +321,7 @@
     "Yo tengo un problema."
    ],
    "why": "*tener*, Ich-Form *tengo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-18",
@@ -327,10 +330,11 @@
    "answers": [
     "No lo sé.",
     "Yo no lo sé.",
-    "No sé."
+    "No sé.",
+    "Yo no sé."
    ],
    "why": "*saber*, Ich-Form *sé* mit Akzent.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-19",
@@ -343,7 +347,7 @@
     "Yo practico mucho deporte."
    ],
    "why": "*hacer*, Ich-Form *hago*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-20",
@@ -355,7 +359,7 @@
     "Nosotras vamos al centro."
    ],
    "why": "Die Wir-Form von *ir* ist *vamos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-09-21",
@@ -366,7 +370,7 @@
     "Yo conozco Sevilla."
    ],
    "why": "Orte kennt man mit *conocer*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -390,5 +394,5 @@
    "Por la mañana tengo prisa, después voy en metro y leo."
   ]
  },
- "checked": false
+ "checked": true
 }

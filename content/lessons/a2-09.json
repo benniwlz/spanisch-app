@@ -1,0 +1,371 @@
+{
+ "id": "a2-09",
+ "level": "A2",
+ "n": 9,
+ "title": "Beide Objektpronomen zusammen",
+ "short": "es mir, es dir",
+ "rule": [
+  "Stehen zwei Pronomen zusammen, kommt zuerst die Person, dann die Sache: *me lo*, *te la*, *nos los*. Im Deutschen ist es oft umgekehrt: „Ich gebe es dir“ heißt *Te lo doy*.",
+  "Vor *lo*, *la*, *los*, *las* werden *le* und *les* zu *se*: *Le doy el libro* wird zu *Se lo doy*. Dieses *se* hat nichts mit „sich“ zu tun.",
+  "*se* kann hier ihm, ihr, ihnen oder Ihnen heißen. Zur Klärung ergänzt du *a él*, *a ella* oder *a usted*.",
+  "Beide Pronomen bleiben zusammen, vor dem gebeugten Verb oder angehängt: *Te lo voy a dar* oder *Voy a dártelo*. Beim Anhängen von zwei Pronomen kommt immer ein Akzent dazu."
+ ],
+ "hero": {
+  "es": "¿El libro? [Se lo] doy a Marta.",
+  "de": "Das Buch? Ich gebe es Marta."
+ },
+ "tables": [
+  {
+   "title": "Reihenfolge",
+   "head": [
+    "Person",
+    "+ Sache",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "mir",
+     "*me lo*, *me la*",
+     "*Me lo compra.*"
+    ],
+    [
+     "dir",
+     "*te lo*, *te la*",
+     "*Te la mando.*"
+    ],
+    [
+     "ihm, ihr, Ihnen",
+     "*se lo*, *se la*",
+     "*Se lo digo.*"
+    ],
+    [
+     "uns",
+     "*nos lo*, *nos la*",
+     "*Nos la enseña.*"
+    ],
+    [
+     "euch",
+     "*os lo*, *os la*",
+     "*Os lo explico.*"
+    ],
+    [
+     "ihnen, Ihnen",
+     "*se lo*, *se la*",
+     "*Se la damos.*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Zwei Pronomen mit l stehen nie nebeneinander.",
+  "wrong": "Le lo digo mañana.",
+  "right": "[Se] lo digo mañana."
+ },
+ "examples": [
+  {
+   "es": "¿Las fotos? [Te las] mando esta tarde.",
+   "de": "Die Fotos? Ich schicke sie dir heute Nachmittag."
+  },
+  {
+   "es": "[Se lo] explico otra vez a Juan.",
+   "de": "Ich erkläre es Juan noch einmal."
+  },
+  {
+   "es": "Mi bici está rota. ¿[Me la] arreglas?",
+   "de": "Mein Fahrrad ist kaputt. Reparierst du es mir?"
+  },
+  {
+   "es": "Voy a decír[selo] a mis padres.",
+   "de": "Ich werde es meinen Eltern sagen."
+  },
+  {
+   "es": "El camarero [nos los] trae ahora.",
+   "de": "Der Kellner bringt sie uns gleich."
+  },
+  {
+   "es": "¿Quién [os lo] ha dicho?",
+   "de": "Wer hat es euch gesagt?"
+  },
+  {
+   "es": "No [se la] des todavía.",
+   "de": "Gib sie ihm noch nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-09-01",
+   "t": "choice",
+   "q": "¿El dinero? ___ doy mañana a Luis.",
+   "de": "Das Geld? Ich gebe es Luis morgen.",
+   "options": [
+    "Se lo",
+    "Le lo",
+    "Lo le"
+   ],
+   "answer": 0,
+   "why": "Vor *lo* wird *le* zu *se*.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-02",
+   "t": "choice",
+   "q": "¿Me prestas la chaqueta? – Sí, ___ presto.",
+   "de": "Leihst du mir die Jacke? – Ja, ich leihe sie dir.",
+   "options": [
+    "te la",
+    "la te",
+    "te lo"
+   ],
+   "answer": 0,
+   "why": "Zuerst die Person, dann die Sache. *chaqueta* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-03",
+   "t": "choice",
+   "q": "Quiero ___ a mi madre. (el regalo)",
+   "de": "Ich will es meiner Mutter geben.",
+   "options": [
+    "dárselo",
+    "darlelo",
+    "se lo dar"
+   ],
+   "answer": 0,
+   "why": "Beide Pronomen hängen am Infinitiv, dazu kommt ein Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-04",
+   "t": "choice",
+   "q": "¿Los billetes? Ana ___ ha comprado. (a nosotros)",
+   "de": "Die Fahrkarten? Ana hat sie uns gekauft.",
+   "options": [
+    "nos los",
+    "los nos",
+    "se los"
+   ],
+   "answer": 0,
+   "why": "Zuerst die Person, dann die Sache.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-05",
+   "t": "choice",
+   "q": "Was heißt „Se la enseño a ella“?",
+   "options": [
+    "Ich zeige sie ihr.",
+    "Sie zeigt sich mir.",
+    "Ich zeige es ihm."
+   ],
+   "answer": 0,
+   "why": "*se* steht hier für ihr, *la* für eine weibliche Sache.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-06",
+   "t": "gap",
+   "q": "¿El secreto? No ___ digo a nadie.",
+   "de": "Das Geheimnis? Ich sage es niemandem.",
+   "answers": [
+    "se lo"
+   ],
+   "why": "Aus *le* wird vor *lo* das Wort *se*.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-07",
+   "t": "gap",
+   "q": "¿Tienes las llaves? ¿___ das, por favor?",
+   "de": "Hast du die Schlüssel? Gibst du sie mir bitte?",
+   "answers": [
+    "me las"
+   ],
+   "why": "Zuerst mir, dann sie. *llaves* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-08",
+   "t": "gap",
+   "q": "Chicos, la regla es fácil. ___ explico.",
+   "de": "Leute, die Regel ist leicht. Ich erkläre sie euch.",
+   "answers": [
+    "os la"
+   ],
+   "why": "Zuerst euch, dann sie.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-09",
+   "t": "gap",
+   "q": "¿El vestido? ___ regalan mis padres. (a mí)",
+   "de": "Das Kleid? Meine Eltern schenken es mir.",
+   "answers": [
+    "me lo"
+   ],
+   "why": "Zuerst mir, dann es. *vestido* ist männlich.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-10",
+   "t": "gap",
+   "q": "¿La carta? ___ escribo a mis abuelos.",
+   "de": "Den Brief? Ich schreibe ihn meinen Großeltern.",
+   "answers": [
+    "se la"
+   ],
+   "why": "Auch *les* wird zu *se*. *carta* ist weiblich.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-11",
+   "t": "order",
+   "de": "Das Foto? Ich schicke es dir morgen.",
+   "answers": [
+    "¿La foto? Te la mando mañana.",
+    "¿La foto? Mañana te la mando."
+   ],
+   "extra": [
+    "lo"
+   ],
+   "why": "*foto* ist weiblich, die Person steht zuerst.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-12",
+   "t": "order",
+   "de": "Er sagt es ihr nicht.",
+   "answers": [
+    "No se lo dice."
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "Aus *le* wird vor *lo* das Wort *se*.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-13",
+   "t": "order",
+   "de": "Können Sie es mir erklären?",
+   "answers": [
+    "¿Me lo puede explicar?"
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "Beide Pronomen stehen vor dem gebeugten Verb.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-14",
+   "t": "order",
+   "de": "Wir bringen sie euch. (die Bücher)",
+   "answers": [
+    "Os los traemos."
+   ],
+   "extra": [
+    "las"
+   ],
+   "why": "*libros* ist männlich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-15",
+   "t": "order",
+   "de": "Wer hat es dir gesagt?",
+   "answers": [
+    "¿Quién te lo ha dicho?"
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "Die Pronomen stehen vor *haber*.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-16",
+   "t": "translate",
+   "de": "Ich gebe es dir. (das Buch)",
+   "answers": [
+    "te lo doy.",
+    "Yo te lo doy."
+   ],
+   "why": "Zuerst die Person, dann die Sache.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-17",
+   "t": "translate",
+   "de": "Ich sage es ihm.",
+   "answers": [
+    "Se lo digo.",
+    "Se lo digo a él.",
+    "Yo se lo digo.",
+    "Yo se lo digo a él."
+   ],
+   "why": "Aus *le* wird *se*.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-18",
+   "t": "translate",
+   "de": "Er erklärt es uns.",
+   "answers": [
+    "Nos lo explica.",
+    "Él nos lo explica."
+   ],
+   "why": "Zuerst uns, dann es.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-19",
+   "t": "translate",
+   "de": "Gibst du sie mir? (die Schlüssel, las llaves)",
+   "answers": [
+    "¿me las das?",
+    "¿Tú me las das?"
+   ],
+   "why": "*llaves* ist weiblich und Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-09-20",
+   "t": "translate",
+   "de": "Ich will es euch zeigen. (das Haus, la casa)",
+   "answers": [
+    "os la quiero enseñar.",
+    "Yo os la quiero enseñar.",
+    "os la quiero mostrar.",
+    "Yo os la quiero mostrar.",
+    "quiero enseñárosla.",
+    "Yo quiero enseñárosla.",
+    "quiero mostrárosla.",
+    "Yo quiero mostrárosla."
+   ],
+   "why": "*casa* ist weiblich.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Le doy el libro a Pablo.",
+   "task": "Ersetz el libro durch ein Pronomen.",
+   "to": "Se lo doy a Pablo."
+  },
+  {
+   "from": "Te mando la dirección.",
+   "task": "Ersetz la dirección durch ein Pronomen.",
+   "to": "Te la mando."
+  }
+ ],
+ "speak": {
+  "pattern": "¿Mi …? Se … a … porque …",
+  "de": "Du ziehst aus und verschenkst drei Dinge. Sag, wem du sie gibst.",
+  "examples": [
+   "¿Mi mesa? Se la doy a mi vecina porque la necesita.",
+   "¿Mis libros? Se los regalo a mi primo porque lee mucho.",
+   "¿El sofá? Te lo doy a ti porque te gusta."
+  ]
+ },
+ "checked": false
+}

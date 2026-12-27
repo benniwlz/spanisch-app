@@ -1,0 +1,401 @@
+{
+ "id": "a2-05",
+ "level": "A2",
+ "n": 5,
+ "title": "Imperfecto",
+ "short": "Imperfecto",
+ "rule": [
+  "Das Imperfecto beschreibt die Vergangenheit: wie etwas war, was man regelmäßig tat und was gerade lief. Es sagt nichts über Anfang oder Ende.",
+  "Typisch sind *antes*, *de niño*, *siempre*, *todos los veranos*, *mientras*. Auch Alter, Uhrzeit, Wetter und Gefühle stehen als Hintergrund im Imperfecto: *Tenía ocho años*, *Eran las tres*.",
+  "Die Bildung ist einfach. *-ar* bekommt *-aba*, *-er* und *-ir* bekommen *-ía*. Es gibt keinen Stammwechsel.",
+  "Nur drei Verben sind unregelmäßig: *ser* (*era*), *ir* (*iba*) und *ver* (*veía*).",
+  "Ich-Form und Er-Form sind gleich. Wenn nötig, sagst du das Pronomen dazu: *Yo trabajaba y ella estudiaba*. Aus *hay* wird *había*, auch bei mehreren Dingen."
+ ],
+ "hero": {
+  "es": "De niño viv[ía] en un pueblo y jug[aba] en la calle.",
+  "de": "Als Kind lebte ich in einem Dorf und spielte auf der Straße."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "",
+    "hablar",
+    "comer",
+    "ser",
+    "ir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*habl[aba]*",
+     "*com[ía]*",
+     "*era*",
+     "*iba*"
+    ],
+    [
+     "tú",
+     "*habl[abas]*",
+     "*com[ías]*",
+     "*eras*",
+     "*ibas*"
+    ],
+    [
+     "él, ella, usted",
+     "*habl[aba]*",
+     "*com[ía]*",
+     "*era*",
+     "*iba*"
+    ],
+    [
+     "nosotros",
+     "*habl[ábamos]*",
+     "*com[íamos]*",
+     "*éramos*",
+     "*íbamos*"
+    ],
+    [
+     "vosotros",
+     "*habl[abais]*",
+     "*com[íais]*",
+     "*erais*",
+     "*ibais*"
+    ],
+    [
+     "ellos, ustedes",
+     "*habl[aban]*",
+     "*com[ían]*",
+     "*eran*",
+     "*iban*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Es gab“ heißt *había* und bleibt immer in der Einzahl.",
+  "wrong": "Antes habían muchos árboles.",
+  "right": "Antes [había] muchos árboles."
+ },
+ "examples": [
+  {
+   "es": "Antes trabaj[aba] los sábados.",
+   "de": "Früher arbeitete ich samstags."
+  },
+  {
+   "es": "Mi abuela siempre cocin[aba] para todos.",
+   "de": "Meine Oma kochte immer für alle."
+  },
+  {
+   "es": "Cuando [éramos] niños, ten[íamos] un gato.",
+   "de": "Als wir Kinder waren, hatten wir eine Katze."
+  },
+  {
+   "es": "Hac[ía] mucho calor.",
+   "de": "Es war sehr heiß."
+  },
+  {
+   "es": "¿Dónde viv[íais] antes?",
+   "de": "Wo habt ihr früher gewohnt?"
+  },
+  {
+   "es": "Todos los veranos [íbamos] a la costa.",
+   "de": "Jeden Sommer fuhren wir an die Küste."
+  },
+  {
+   "es": "[Eran] las once y no hab[ía] nadie.",
+   "de": "Es war elf Uhr, und es war niemand da."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-05-01",
+   "t": "choice",
+   "q": "De pequeña, Ana ___ muy tímida.",
+   "de": "Als Kind war Ana sehr schüchtern.",
+   "options": [
+    "era",
+    "fue",
+    "estaba"
+   ],
+   "answer": 0,
+   "why": "Eine Beschreibung in der Vergangenheit steht im Imperfecto, eine Eigenschaft mit *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-02",
+   "t": "choice",
+   "q": "Antes ___ más tiendas en el pueblo.",
+   "de": "Früher gab es im Dorf mehr Läden.",
+   "options": [
+    "había",
+    "habían",
+    "hubieron"
+   ],
+   "answer": 0,
+   "why": "„Es gab“ bleibt in der Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-03",
+   "t": "choice",
+   "q": "Nosotros siempre ___ en la playa.",
+   "de": "Wir spielten immer am Strand.",
+   "options": [
+    "jugábamos",
+    "jugabamos",
+    "juguábamos"
+   ],
+   "answer": 0,
+   "why": "Die Wir-Form trägt einen Akzent, einen Stammwechsel gibt es nicht.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-04",
+   "t": "choice",
+   "q": "Cuando ___ diez años, tocaba el piano.",
+   "de": "Als ich zehn war, spielte ich Klavier.",
+   "options": [
+    "tenía",
+    "tuve",
+    "era"
+   ],
+   "answer": 0,
+   "why": "Das Alter steht mit *tener* im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-05",
+   "t": "choice",
+   "q": "Mis padres ___ al cine todos los viernes.",
+   "de": "Meine Eltern gingen jeden Freitag ins Kino.",
+   "options": [
+    "iban",
+    "fueron",
+    "van"
+   ],
+   "answer": 0,
+   "why": "Eine Gewohnheit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-06",
+   "t": "gap",
+   "q": "Antes yo ___ en una fábrica. (trabajar)",
+   "de": "Früher arbeitete ich in einer Fabrik.",
+   "answers": [
+    "trabajaba"
+   ],
+   "why": "*-ar*-Verben bekommen *-aba*.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-07",
+   "t": "gap",
+   "q": "¿Tú ___ de niño con tus abuelos? (vivir)",
+   "de": "Hast du als Kind bei deinen Großeltern gelebt?",
+   "answers": [
+    "vivías"
+   ],
+   "why": "*-ir*-Verben bekommen *-ía*.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-08",
+   "t": "gap",
+   "q": "___ las cuatro de la mañana. (ser)",
+   "de": "Es war vier Uhr morgens.",
+   "answers": [
+    "eran"
+   ],
+   "why": "Die Uhrzeit steht im Imperfecto, ab zwei Uhr in der Mehrzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-09",
+   "t": "gap",
+   "q": "Vosotros ___ mucho la tele. (ver)",
+   "de": "Ihr habt viel ferngesehen.",
+   "answers": [
+    "veíais"
+   ],
+   "why": "*ver* behält das e: *veía*.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-10",
+   "t": "gap",
+   "q": "La casa ___ un jardín enorme. (tener)",
+   "de": "Das Haus hatte einen riesigen Garten.",
+   "answers": [
+    "tenía"
+   ],
+   "why": "Eine Beschreibung steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-11",
+   "t": "gap",
+   "q": "En invierno ___ mucho. (nevar)",
+   "de": "Im Winter schneite es viel.",
+   "answers": [
+    "nevaba"
+   ],
+   "why": "Eine regelmäßige Sache steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-12",
+   "t": "order",
+   "de": "Früher trank ich viel Kaffee.",
+   "answers": [
+    "Antes bebía mucho café."
+   ],
+   "extra": [
+    "bebí"
+   ],
+   "why": "Eine frühere Gewohnheit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-13",
+   "t": "order",
+   "de": "Als Kind mochte ich keinen Fisch.",
+   "answers": [
+    "De niño no me gustaba el pescado.",
+    "No me gustaba el pescado de niño."
+   ],
+   "extra": [
+    "gustó"
+   ],
+   "why": "Ein Dauerzustand steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-14",
+   "t": "order",
+   "de": "Das Hotel war klein und sehr schön.",
+   "answers": [
+    "El hotel era pequeño y muy bonito.",
+    "El hotel era muy bonito y pequeño."
+   ],
+   "extra": [
+    "fue"
+   ],
+   "why": "Eine Beschreibung steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-15",
+   "t": "order",
+   "de": "Es war kalt, und es regnete.",
+   "answers": [
+    "Hacía frío y llovía.",
+    "Llovía y hacía frío."
+   ],
+   "extra": [
+    "era"
+   ],
+   "why": "Wetter als Hintergrund steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-16",
+   "t": "order",
+   "de": "Jeden Tag gingen wir zu Fuß zur Schule.",
+   "answers": [
+    "Todos los días íbamos andando al colegio.",
+    "Íbamos andando al colegio todos los días.",
+    "Todos los días íbamos al colegio andando.",
+    "Íbamos al colegio andando todos los días."
+   ],
+   "extra": [
+    "fuimos"
+   ],
+   "why": "Eine Gewohnheit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-17",
+   "t": "translate",
+   "de": "Früher wohnte ich in Hamburg.",
+   "answers": [
+    "Antes vivía en Hamburgo.",
+    "Antes yo vivía en Hamburgo."
+   ],
+   "why": "Ein früherer Dauerzustand steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-18",
+   "t": "translate",
+   "de": "Meine Großmutter war sehr freundlich.",
+   "answers": [
+    "Mi abuela era muy amable.",
+    "Mi abuela era muy simpática."
+   ],
+   "why": "Eine Beschreibung steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-19",
+   "t": "translate",
+   "de": "Es war zehn Uhr.",
+   "answers": [
+    "Eran las diez."
+   ],
+   "why": "Die Uhrzeit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-20",
+   "t": "translate",
+   "de": "Als Kinder spielten wir jeden Tag. (wir: Jungen oder gemischt)",
+   "answers": [
+    "De niños jugábamos todos los días.",
+    "De pequeños jugábamos todos los días.",
+    "De chicos jugábamos todos los días.",
+    "Cuando éramos niños, jugábamos todos los días.",
+    "Cuando éramos pequeños, jugábamos todos los días.",
+    "De niños jugábamos cada día.",
+    "De pequeños jugábamos cada día.",
+    "Cuando éramos niños, jugábamos cada día.",
+    "Cuando éramos pequeños, jugábamos cada día."
+   ],
+   "why": "Eine Gewohnheit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-05-21",
+   "t": "translate",
+   "de": "Es gab viele Leute.",
+   "answers": [
+    "Había mucha gente.",
+    "Había muchas personas."
+   ],
+   "why": "*había* bleibt in der Einzahl.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Vivo en un pueblo.",
+   "task": "Erzähl es über früher: antes.",
+   "to": "Antes vivía en un pueblo."
+  },
+  {
+   "from": "Vamos a la playa.",
+   "task": "Sag, dass es jeden Sommer so war.",
+   "to": "Todos los veranos íbamos a la playa."
+  }
+ ],
+ "speak": {
+  "pattern": "De niño …, siempre … y me gustaba …",
+  "de": "Erzähl, wie du als Kind warst und was du immer gemacht hast.",
+  "examples": [
+   "De niño vivía en Kiel, siempre jugaba en el parque y me gustaba dibujar.",
+   "De niña era muy tranquila, siempre leía y me gustaban los caballos.",
+   "De pequeños íbamos a casa de mis abuelos y nos gustaba bañarnos en el río."
+  ]
+ },
+ "checked": false
+}

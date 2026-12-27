@@ -1,0 +1,418 @@
+{
+ "id": "a2-04",
+ "level": "A2",
+ "n": 4,
+ "title": "Indefinido der unregelmäßigen Verben",
+ "short": "Indefinido unregelmäßig",
+ "rule": [
+  "Viele häufige Verben haben im Indefinido einen eigenen Stamm und gemeinsame Endungen ohne Akzent: *-e, -iste, -o, -imos, -isteis, -ieron*. So wird aus *tener* der Stamm *tuv-*: *tuve*, *tuvo*.",
+  "Bei Stämmen auf *-j* fällt das i in der Sie-Form weg: *dijeron*, *trajeron*, *condujeron*.",
+  "*ser* und *ir* haben dieselben Formen: *fui*, *fuiste*, *fue*. *Fue médico* heißt „Er war Arzt“, *fue al médico* „Er ging zum Arzt“.",
+  "*dar* und *ver* nehmen die Endungen von *-er* ohne Akzent: *di*, *dio*, *vi*, *vio*. Bei *hacer* schreibt man *hizo* mit z, damit der Klang bleibt.",
+  "Einige Verben übersetzt man im Indefinido anders: *supe* ich erfuhr, *conocí* ich lernte kennen, *no quise* ich weigerte mich."
+ ],
+ "hero": {
+  "es": "Ayer tuv[e] suerte y Ana hiz[o] una tarta.",
+  "de": "Gestern hatte ich Glück, und Ana hat einen Kuchen gemacht."
+ },
+ "tables": [
+  {
+   "title": "Eigene Stämme",
+   "head": [
+    "Verb",
+    "ich",
+    "er, sie",
+    "sie (Mehrzahl)"
+   ],
+   "rows": [
+    [
+     "*tener*",
+     "*tuv[e]*",
+     "*tuv[o]*",
+     "*tuv[ieron]*"
+    ],
+    [
+     "*estar*",
+     "*estuv[e]*",
+     "*estuv[o]*",
+     "*estuv[ieron]*"
+    ],
+    [
+     "*poder*",
+     "*pud[e]*",
+     "*pud[o]*",
+     "*pud[ieron]*"
+    ],
+    [
+     "*poner*",
+     "*pus[e]*",
+     "*pus[o]*",
+     "*pus[ieron]*"
+    ],
+    [
+     "*hacer*",
+     "*hic[e]*",
+     "*hiz[o]*",
+     "*hic[ieron]*"
+    ],
+    [
+     "*venir*",
+     "*vin[e]*",
+     "*vin[o]*",
+     "*vin[ieron]*"
+    ],
+    [
+     "*querer*",
+     "*quis[e]*",
+     "*quis[o]*",
+     "*quis[ieron]*"
+    ],
+    [
+     "*decir*",
+     "*dij[e]*",
+     "*dij[o]*",
+     "*dij[eron]*"
+    ],
+    [
+     "*traer*",
+     "*traj[e]*",
+     "*traj[o]*",
+     "*traj[eron]*"
+    ],
+    [
+     "*ser*, *ir*",
+     "*fu[i]*",
+     "*fu[e]*",
+     "*fu[eron]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Wer die regelmäßigen Endungen kennt, setzt leicht Akzente. Die eigenen Stämme haben keine.",
+  "wrong": "Ayer tuvé un problema.",
+  "right": "Ayer tuv[e] un problema."
+ },
+ "examples": [
+  {
+   "es": "¿Dónde estuv[iste] ayer?",
+   "de": "Wo warst du gestern?"
+  },
+  {
+   "es": "El domingo fu[imos] a la playa.",
+   "de": "Am Sonntag sind wir an den Strand gegangen."
+  },
+  {
+   "es": "Mis padres no pud[ieron] venir.",
+   "de": "Meine Eltern konnten nicht kommen."
+  },
+  {
+   "es": "¿Qué te dij[o] Laura?",
+   "de": "Was hat Laura dir gesagt?"
+  },
+  {
+   "es": "Mis tíos traj[eron] un regalo.",
+   "de": "Mein Onkel und meine Tante haben ein Geschenk mitgebracht."
+  },
+  {
+   "es": "Fu[e] un día perfecto.",
+   "de": "Es war ein perfekter Tag."
+  },
+  {
+   "es": "¿Qué hic[isteis] en Navidad?",
+   "de": "Was habt ihr an Weihnachten gemacht?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-04-01",
+   "t": "choice",
+   "q": "Ayer nosotros ___ en el museo.",
+   "de": "Gestern waren wir im Museum.",
+   "options": [
+    "estuvimos",
+    "estamos",
+    "estuvemos"
+   ],
+   "answer": 0,
+   "why": "*estar* hat den Stamm *estuv-*, die Endung ist *-imos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-02",
+   "t": "choice",
+   "q": "Ana ___ una tarta para todos.",
+   "de": "Ana hat einen Kuchen für alle gemacht.",
+   "options": [
+    "hizo",
+    "hició",
+    "hico"
+   ],
+   "answer": 0,
+   "why": "Vor o schreibt man z: *hizo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-03",
+   "t": "choice",
+   "q": "Mis amigos me ___ la verdad.",
+   "de": "Meine Freunde sagten mir die Wahrheit.",
+   "options": [
+    "dijeron",
+    "dijieron",
+    "decieron"
+   ],
+   "answer": 0,
+   "why": "Nach j fällt das i weg.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-04",
+   "t": "choice",
+   "q": "El año pasado yo ___ a Bilbao.",
+   "de": "Letztes Jahr bin ich nach Bilbao gefahren.",
+   "options": [
+    "fui",
+    "iba",
+    "voy"
+   ],
+   "answer": 0,
+   "why": "*ir* heißt im Indefinido *fui*, wie bei *ser*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-05",
+   "t": "choice",
+   "q": "Luis no ___ dormir.",
+   "de": "Luis konnte nicht schlafen.",
+   "options": [
+    "pudo",
+    "podió",
+    "puedo"
+   ],
+   "answer": 0,
+   "why": "*poder* hat den Stamm *pud-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-06",
+   "t": "gap",
+   "q": "¿Tú ___ ayer a la reunión? (venir)",
+   "de": "Bist du gestern zur Besprechung gekommen?",
+   "answers": [
+    "viniste"
+   ],
+   "why": "*venir* hat den Stamm *vin-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-07",
+   "t": "gap",
+   "q": "Ayer yo ___ mucho trabajo. (tener)",
+   "de": "Gestern hatte ich viel Arbeit.",
+   "answers": [
+    "tuve"
+   ],
+   "why": "*tener* hat den Stamm *tuv-*, ohne Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-08",
+   "t": "gap",
+   "q": "Mi marido ___ la mesa. (poner)",
+   "de": "Mein Mann hat den Tisch gedeckt.",
+   "answers": [
+    "puso"
+   ],
+   "why": "*poner* hat den Stamm *pus-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-09",
+   "t": "gap",
+   "q": "La fiesta ___ un éxito. (ser)",
+   "de": "Die Feier war ein Erfolg.",
+   "answers": [
+    "fue"
+   ],
+   "why": "*ser* heißt im Indefinido *fue*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-10",
+   "t": "gap",
+   "q": "Vosotros no ___ nada. (decir)",
+   "de": "Ihr habt nichts gesagt.",
+   "answers": [
+    "dijisteis"
+   ],
+   "why": "*decir* hat den Stamm *dij-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-11",
+   "t": "gap",
+   "q": "Mis abuelos me ___ dinero. (dar)",
+   "de": "Meine Großeltern haben mir Geld gegeben.",
+   "answers": [
+    "dieron"
+   ],
+   "why": "*dar* nimmt die Endungen von *-er*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-12",
+   "t": "order",
+   "de": "Gestern waren wir den ganzen Tag zu Hause.",
+   "answers": [
+    "Ayer estuvimos en casa todo el día.",
+    "Ayer estuvimos todo el día en casa."
+   ],
+   "extra": [
+    "estábamos"
+   ],
+   "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-13",
+   "t": "order",
+   "de": "Ich habe Marta auf der Straße gesehen.",
+   "answers": [
+    "Vi a Marta en la calle."
+   ],
+   "extra": [
+    "veí"
+   ],
+   "why": "*ver* heißt in der Ich-Form *vi*, ohne Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-14",
+   "t": "order",
+   "de": "Meine Schwester brachte den Nachtisch mit.",
+   "answers": [
+    "Mi hermana trajo el postre."
+   ],
+   "extra": [
+    "trayó"
+   ],
+   "why": "*traer* hat den Stamm *traj-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-15",
+   "t": "order",
+   "de": "Am Freitag gingen sie ins Kino.",
+   "answers": [
+    "El viernes fueron al cine.",
+    "Fueron al cine el viernes."
+   ],
+   "extra": [
+    "estuvieron"
+   ],
+   "why": "*ir* heißt im Indefinido *fueron*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-16",
+   "t": "order",
+   "de": "Warum wollte er nicht kommen?",
+   "answers": [
+    "¿Por qué no quiso venir?"
+   ],
+   "extra": [
+    "querió"
+   ],
+   "why": "*querer* hat den Stamm *quis-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-17",
+   "t": "translate",
+   "de": "Gestern war ich krank.",
+   "answers": [
+    "Ayer estuve enfermo.",
+    "Ayer yo estuve enfermo.",
+    "Ayer estuve enferma.",
+    "Ayer yo estuve enferma.",
+    "Estuve enfermo ayer.",
+    "Yo estuve enfermo ayer.",
+    "Estuve enferma ayer.",
+    "Yo estuve enferma ayer."
+   ],
+   "why": "*estar* hat den Stamm *estuv-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-18",
+   "t": "translate",
+   "de": "Was hast du am Samstag gemacht?",
+   "answers": [
+    "¿Qué hiciste el sábado?",
+    "El sábado, ¿qué hiciste?"
+   ],
+   "why": "*hacer* hat den Stamm *hic-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-19",
+   "t": "translate",
+   "de": "Wir gingen in ein Restaurant.",
+   "answers": [
+    "Fuimos a un restaurante.",
+    "Nosotros fuimos a un restaurante.",
+    "Nosotras fuimos a un restaurante."
+   ],
+   "why": "*ir* heißt im Indefinido *fuimos*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-20",
+   "t": "translate",
+   "de": "Er kam nicht.",
+   "answers": [
+    "No vino.",
+    "Él no vino."
+   ],
+   "why": "*venir* hat den Stamm *vin-*.",
+   "checked": false
+  },
+  {
+   "id": "a2-04-21",
+   "t": "translate",
+   "de": "Ich hatte keine Zeit. (gestern, abgeschlossen)",
+   "answers": [
+    "no tuve tiempo.",
+    "Yo no tuve tiempo.",
+    "Ayer no tuve tiempo.",
+    "no tuve tiempo ayer.",
+    "Yo no tuve tiempo ayer."
+   ],
+   "why": "*tener* hat den Stamm *tuv-*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hoy hago una paella.",
+   "task": "Erzähl es über gestern.",
+   "to": "Ayer hice una paella."
+  },
+  {
+   "from": "Van al parque.",
+   "task": "Erzähl es über letzten Sonntag.",
+   "to": "El domingo pasado fueron al parque."
+  }
+ ],
+ "speak": {
+  "pattern": "El fin de semana pasado fui a …, estuve con … e hice …",
+  "de": "Erzähl von deinem letzten Wochenende.",
+  "examples": [
+   "El fin de semana pasado fui a Toledo, estuve con mi primo e hicimos muchas fotos.",
+   "El sábado vinieron mis padres, trajeron vino y cenamos juntos.",
+   "El domingo no hice nada, estuve en casa y vi una serie."
+  ]
+ },
+ "checked": false
+}

@@ -1,0 +1,381 @@
+{
+ "id": "a2-13",
+ "level": "A2",
+ "n": 13,
+ "title": "desde, hace und desde hace",
+ "short": "seit und vor",
+ "rule": [
+  "*hace* mit einer Zeitspanne heißt „vor“ und steht mit der Vergangenheit: *Llegué hace dos días*, ich kam vor zwei Tagen an.",
+  "*desde* nennt den Startpunkt: *desde 2020*, *desde enero*, *desde ayer*. Mit Satz heißt es *desde que*: *desde que vivo aquí*.",
+  "*desde hace* nennt die Dauer bis jetzt: *Vivo aquí desde hace tres años*. Wie im Deutschen steht das Präsens, weil es noch andauert.",
+  "Dasselbe drückst du mit *hace … que* oder mit *llevar* aus: *Hace tres años que vivo aquí*, *Llevo tres años aquí*. Nach *llevar* steht das Verb im Gerundio: *Llevo tres años estudiando*.",
+  "Zur Frage „Seit wann?“ passt *¿Desde cuándo?*, zu „Wie lange schon?“ *¿Cuánto tiempo hace que…?*"
+ ],
+ "hero": {
+  "es": "Vivo aquí [desde hace] dos años.",
+  "de": "Ich wohne seit zwei Jahren hier."
+ },
+ "tables": [
+  {
+   "title": "Seit und vor",
+   "head": [
+    "Deutsch",
+    "Spanisch"
+   ],
+   "rows": [
+    [
+     "vor zwei Jahren",
+     "*hace dos años*"
+    ],
+    [
+     "seit 2020",
+     "*desde 2020*"
+    ],
+    [
+     "seit zwei Jahren",
+     "*desde hace dos años*"
+    ],
+    [
+     "seit ich hier wohne",
+     "*desde que vivo aquí*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Seit“ hat zwei Übersetzungen. Vor einer Dauer reicht *desde* allein nicht.",
+  "wrong": "Trabajo aquí desde dos años.",
+  "right": "Trabajo aquí [desde hace] dos años."
+ },
+ "examples": [
+  {
+   "es": "Terminé la carrera [hace] cinco años.",
+   "de": "Ich habe das Studium vor fünf Jahren abgeschlossen."
+  },
+  {
+   "es": "No como carne [desde] enero.",
+   "de": "Ich esse seit Januar kein Fleisch."
+  },
+  {
+   "es": "Nos conocemos [desde hace] mucho tiempo.",
+   "de": "Wir kennen uns seit langer Zeit."
+  },
+  {
+   "es": "[Hace] una hora [que] te espero.",
+   "de": "Ich warte seit einer Stunde auf dich."
+  },
+  {
+   "es": "[Llevo] seis meses buscando piso.",
+   "de": "Ich suche seit sechs Monaten eine Wohnung."
+  },
+  {
+   "es": "[Desde que] tengo perro, camino más.",
+   "de": "Seit ich einen Hund habe, laufe ich mehr."
+  },
+  {
+   "es": "¿[Desde cuándo] trabajas aquí?",
+   "de": "Seit wann arbeitest du hier?"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-13-01",
+   "t": "choice",
+   "q": "El tren salió ___ diez minutos.",
+   "de": "Der Zug ist vor zehn Minuten abgefahren.",
+   "options": [
+    "hace",
+    "desde",
+    "desde hace"
+   ],
+   "answer": 0,
+   "why": "„Vor“ mit einer Zeitspanne heißt *hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-02",
+   "t": "choice",
+   "q": "Estudio español ___ septiembre.",
+   "de": "Ich lerne seit September Spanisch.",
+   "options": [
+    "desde",
+    "desde hace",
+    "hace"
+   ],
+   "answer": 0,
+   "why": "September ist ein Startpunkt, also *desde*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-03",
+   "t": "choice",
+   "q": "Ana vive en Bilbao ___ diez años.",
+   "de": "Ana lebt seit zehn Jahren in Bilbao.",
+   "options": [
+    "desde hace",
+    "desde",
+    "hace"
+   ],
+   "answer": 0,
+   "why": "Zehn Jahre sind eine Dauer, also *desde hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-04",
+   "t": "choice",
+   "q": "___ vivo solo, cocino más.",
+   "de": "Seit ich allein wohne, koche ich mehr.",
+   "options": [
+    "Desde que",
+    "Desde",
+    "Hace"
+   ],
+   "answer": 0,
+   "why": "Vor einem ganzen Satz steht *desde que*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-05",
+   "t": "choice",
+   "q": "Llevo dos horas ___.",
+   "de": "Ich arbeite seit zwei Stunden.",
+   "options": [
+    "trabajando",
+    "trabajar",
+    "trabajo"
+   ],
+   "answer": 0,
+   "why": "Nach *llevar* steht das Gerundio.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-06",
+   "t": "gap",
+   "q": "Conocí a Marta ___ un mes.",
+   "de": "Ich habe Marta vor einem Monat kennengelernt.",
+   "answers": [
+    "hace"
+   ],
+   "why": "Die Handlung ist vorbei, „vor“ heißt *hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-07",
+   "t": "gap",
+   "q": "Estoy en casa ___ las cinco.",
+   "de": "Ich bin seit fünf Uhr zu Hause.",
+   "answers": [
+    "desde"
+   ],
+   "why": "Eine Uhrzeit ist ein Startpunkt.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-08",
+   "t": "gap",
+   "q": "No veo a mi primo ___ tres semanas.",
+   "de": "Ich habe meinen Cousin seit drei Wochen nicht gesehen.",
+   "answers": [
+    "desde hace"
+   ],
+   "why": "Drei Wochen sind eine Dauer.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-09",
+   "t": "gap",
+   "q": "¿___ cuándo tienes coche?",
+   "de": "Seit wann hast du ein Auto?",
+   "answers": [
+    "desde"
+   ],
+   "why": "„Seit wann“ heißt *desde cuándo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-10",
+   "t": "gap",
+   "q": "Hace dos años ___ no fumo.",
+   "de": "Ich rauche seit zwei Jahren nicht mehr.",
+   "answers": [
+    "que"
+   ],
+   "why": "*hace* mit Dauer und *que* heißt „seit“.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-11",
+   "t": "gap",
+   "q": "Mis padres ___ veinte años casados. (llevar)",
+   "de": "Meine Eltern sind seit zwanzig Jahren verheiratet.",
+   "answers": [
+    "llevan"
+   ],
+   "why": "*llevar* mit einer Dauer heißt „seit“.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-12",
+   "t": "order",
+   "de": "Wir sind vor einer Stunde angekommen.",
+   "answers": [
+    "Llegamos hace una hora.",
+    "Hace una hora llegamos."
+   ],
+   "extra": [
+    "desde"
+   ],
+   "why": "„Vor“ heißt *hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-13",
+   "t": "order",
+   "de": "Ich arbeite seit fünf Jahren hier.",
+   "answers": [
+    "Trabajo aquí desde hace cinco años.",
+    "Desde hace cinco años trabajo aquí."
+   ],
+   "extra": [
+    "que"
+   ],
+   "why": "Eine Dauer bis jetzt steht mit *desde hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-14",
+   "t": "order",
+   "de": "Er ist seit gestern krank.",
+   "answers": [
+    "Está enfermo desde ayer.",
+    "Desde ayer está enfermo."
+   ],
+   "extra": [
+    "hace"
+   ],
+   "why": "Gestern ist ein Startpunkt.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-15",
+   "t": "order",
+   "de": "Vor zwei Jahren war ich in Mexiko.",
+   "answers": [
+    "Hace dos años estuve en México.",
+    "Estuve en México hace dos años."
+   ],
+   "extra": [
+    "desde"
+   ],
+   "why": "„Vor“ heißt *hace* und steht mit der Vergangenheit.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-16",
+   "t": "order",
+   "de": "Ich lerne seit einem Jahr Deutsch.",
+   "answers": [
+    "Llevo un año estudiando alemán.",
+    "Llevo estudiando alemán un año."
+   ],
+   "extra": [
+    "desde"
+   ],
+   "why": "Nach *llevar* steht das Gerundio.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-17",
+   "t": "translate",
+   "de": "Ich wohne seit 2020 hier.",
+   "answers": [
+    "Vivo aquí desde 2020.",
+    "Yo vivo aquí desde 2020.",
+    "Desde 2020 vivo aquí.",
+    "Desde 2020 yo vivo aquí."
+   ],
+   "why": "Eine Jahreszahl ist ein Startpunkt.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-18",
+   "t": "translate",
+   "de": "Ich habe das Haus vor drei Jahren gekauft.",
+   "answers": [
+    "Compré la casa hace tres años.",
+    "Yo compré la casa hace tres años.",
+    "Hace tres años compré la casa.",
+    "Hace tres años yo compré la casa.",
+    "Hace tres años que compré la casa."
+   ],
+   "why": "„Vor“ heißt *hace*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-19",
+   "t": "translate",
+   "de": "Sie wohnt seit zwei Monaten in Madrid.",
+   "answers": [
+    "Vive en Madrid desde hace dos meses.",
+    "Ella vive en Madrid desde hace dos meses.",
+    "Desde hace dos meses vive en Madrid.",
+    "Desde hace dos meses ella vive en Madrid.",
+    "Hace dos meses que vive en Madrid.",
+    "Hace dos meses que ella vive en Madrid.",
+    "Lleva dos meses en Madrid.",
+    "Lleva dos meses viviendo en Madrid.",
+    "Ella lleva dos meses en Madrid.",
+    "Ella lleva dos meses viviendo en Madrid.",
+    "Lleva viviendo dos meses en Madrid.",
+    "Ella lleva viviendo dos meses en Madrid."
+   ],
+   "why": "Zwei Monate sind eine Dauer.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-20",
+   "t": "translate",
+   "de": "Seit wann lernst du Spanisch?",
+   "answers": [
+    "¿Desde cuándo estudias español?",
+    "¿Desde cuándo aprendes español?",
+    "¿Desde cuándo estás estudiando español?",
+    "¿Desde cuándo estás aprendiendo español?"
+   ],
+   "why": "„Seit wann“ heißt *desde cuándo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-13-21",
+   "t": "translate",
+   "de": "vor einer Woche",
+   "answers": [
+    "hace una semana"
+   ],
+   "why": "„Vor“ mit einer Zeitspanne heißt *hace*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Vivo aquí desde hace un año.",
+   "task": "Sag es mit llevar.",
+   "to": "Llevo un año viviendo aquí."
+  },
+  {
+   "from": "Trabajo en el banco desde hace dos años.",
+   "task": "Sag es mit hace … que.",
+   "to": "Hace dos años que trabajo en el banco."
+  }
+ ],
+ "speak": {
+  "pattern": "… desde …, … desde hace … y hace … que …",
+  "de": "Sag seit wann du wo wohnst, was du seit Längerem tust und was du lange nicht getan hast.",
+  "examples": [
+   "Vivo en Bonn desde 2019, estudio español desde hace un mes y hace dos años que no fumo.",
+   "Conozco a Ana desde enero, trabajo con ella desde hace medio año y hace mucho que no voy al cine.",
+   "Tengo perro desde mayo, juego al tenis desde hace años y hace una semana que no duermo bien."
+  ]
+ },
+ "checked": false
+}

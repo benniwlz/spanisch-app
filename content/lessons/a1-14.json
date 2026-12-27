@@ -9,7 +9,7 @@
   "*ir a* drückt Pläne und nahe Zukunft aus: *Voy a llamar a Ana*. Das *a* darf nicht fehlen. *Vamos a* kann auch „Lass uns“ heißen.",
   "*tener que* heißt „müssen“: *Tengo que trabajar*. Verneint bedeutet es meist „nicht müssen“: *No tienes que venir*. Allgemein sagt man *hay que*: *Hay que esperar*.",
   "*poder* ist „können“ als Möglichkeit und „dürfen“, *saber* ist gelerntes Können: *Sé nadar, pero hoy no puedo*.",
-  "Pronomen stehen vor dem gebeugten Verb oder am Infinitiv: *Lo voy a hacer* oder *Voy a hacerlo*, nie dazwischen."
+  "Pronomen stehen vor dem gebeugten Verb oder am Infinitiv: *Me voy a duchar* oder *Voy a ducharme*, nie dazwischen. Nur bei *hay que* stehen sie immer am Infinitiv: *Hay que levantarse*."
  ],
  "hero": {
   "es": "Mañana voy [a] cenar con Luis.",
@@ -95,7 +95,7 @@
    ],
    "answer": 0,
    "why": "Der Plan steht mit *ir a* und Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-02",
@@ -109,7 +109,7 @@
    ],
    "answer": 0,
    "why": "„Müssen“ heißt *tener que*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-03",
@@ -123,21 +123,21 @@
    ],
    "answer": 0,
    "why": "Gelerntes Können steht mit *saber*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-04",
    "t": "choice",
-   "q": "Aquí no se ___ fumar.",
-   "de": "Hier darf man nicht rauchen.",
+   "q": "Aquí no ___ fumar.",
+   "de": "Hier darfst du nicht rauchen.",
    "options": [
-    "puede",
-    "sabe",
-    "quiere"
+    "puedes",
+    "sabes",
+    "quieres"
    ],
    "answer": 0,
    "why": "„Dürfen“ heißt *poder*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-05",
@@ -151,7 +151,7 @@
    ],
    "answer": 0,
    "why": "Nach *querer* folgt direkt der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-06",
@@ -165,7 +165,7 @@
    ],
    "answer": 0,
    "why": "Allgemeines „man muss“ heißt *hay que*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-07",
@@ -176,7 +176,7 @@
     "vamos"
    ],
    "why": "*ir a* steht im Präsens der Person: *vamos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-08",
@@ -187,7 +187,7 @@
     "tenéis"
    ],
    "why": "*tener que*, Ihr-Form.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-09",
@@ -198,7 +198,7 @@
     "puedes"
    ],
    "why": "*poder*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-10",
@@ -209,7 +209,7 @@
     "quiere"
    ],
    "why": "*querer*: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-11",
@@ -220,7 +220,7 @@
     "a"
    ],
    "why": "Zu *ir a* gehört immer *a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-12",
@@ -231,7 +231,7 @@
     "que"
    ],
    "why": "Zu *tener que* gehört immer *que*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-13",
@@ -239,13 +239,14 @@
    "de": "Ich muss heute früh ins Bett gehen.",
    "answers": [
     "Hoy tengo que acostarme temprano.",
-    "Tengo que acostarme temprano hoy."
+    "Tengo que acostarme temprano hoy.",
+    "Tengo que acostarme hoy temprano."
    ],
    "extra": [
     "me"
    ],
    "why": "Das Pronomen hängt am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-14",
@@ -258,7 +259,7 @@
     "vivimos"
    ],
    "why": "Nach *vamos a* steht der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-15",
@@ -271,7 +272,7 @@
     "abres"
    ],
    "why": "Nach *poder* steht der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-16",
@@ -284,7 +285,7 @@
     "compran"
    ],
    "why": "Nach *querer* steht der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-17",
@@ -297,7 +298,7 @@
     "hay"
    ],
    "why": "Verneint heißt *tener que* „nicht müssen“.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-18",
@@ -305,10 +306,12 @@
    "de": "Ich muss arbeiten.",
    "answers": [
     "Tengo que trabajar.",
-    "Yo tengo que trabajar."
+    "Yo tengo que trabajar.",
+    "Debo trabajar.",
+    "Yo debo trabajar."
    ],
    "why": "„Müssen“ heißt *tener que*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-19",
@@ -318,7 +321,7 @@
     "¿Puedo pagar?"
    ],
    "why": "*poder* mit Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-20",
@@ -327,15 +330,19 @@
    "answers": [
     "Vamos a cocinar mañana.",
     "Nosotros vamos a cocinar mañana.",
+    "Cocinaremos mañana.",
+    "Nosotros cocinaremos mañana.",
     "Nosotras vamos a cocinar mañana.",
+    "Nosotras cocinaremos mañana.",
     "Mañana vamos a cocinar.",
     "Mañana nosotros vamos a cocinar.",
-    "Mañana nosotras vamos a cocinar.",
     "Mañana cocinaremos.",
-    "Cocinaremos mañana."
+    "Mañana nosotros cocinaremos.",
+    "Mañana nosotras vamos a cocinar.",
+    "Mañana nosotras cocinaremos."
    ],
    "why": "Pläne stehen mit *ir a* und Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-21",
@@ -344,11 +351,15 @@
    "answers": [
     "Quiero dormir.",
     "Yo quiero dormir.",
+    "Quisiera dormir.",
+    "Yo quisiera dormir.",
+    "Querría dormir.",
+    "Yo querría dormir.",
     "Me gustaría dormir.",
-    "Quisiera dormir."
+    "A mí me gustaría dormir."
    ],
    "why": "*querer* mit Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-14-22",
@@ -359,7 +370,7 @@
     "¿Tú sabes nadar?"
    ],
    "why": "Gelerntes Können steht mit *saber*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -370,7 +381,7 @@
   },
   {
    "from": "Estudias mucho.",
-   "task": "Sag, dass du es musst: tener que.",
+   "task": "Sag der Person, dass sie es muss: tener que.",
    "to": "Tienes que estudiar mucho."
   }
  ],
@@ -383,5 +394,5 @@
    "El sábado voy a cocinar y el domingo no voy a hacer nada."
   ]
  },
- "checked": false
+ "checked": true
 }

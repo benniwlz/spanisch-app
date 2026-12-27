@@ -7,7 +7,7 @@
  "rule": [
   "Der bestimmte Artikel heißt *el*, *la*, *los*, *las*, der unbestimmte *un*, *una*. *unos* und *unas* bedeuten „einige“ oder bei Zahlen „ungefähr“.",
   "*a* und *el* verschmelzen zu *al*, *de* und *el* zu *del*: *Voy al cine*, *Vengo del trabajo*. Mit *la*, *los* und *las* passiert nichts. Auch beim Pronomen *él* mit Akzent nicht: *Es de él*.",
-  "Anders als im Deutschen steht der Artikel bei allgemeinen Aussagen: *Los gatos duermen mucho* heißt „Katzen schlafen viel“. Auch vor *señor* und *señora* steht er, wenn man über jemanden spricht: *La señora Gil es amable*. In der Anrede fällt er weg.",
+  "Anders als im Deutschen steht der Artikel, wenn das Subjekt eine ganze Gruppe meint: *Los gatos duermen mucho* heißt „Katzen schlafen viel“. Bei unbestimmten Mengen nach dem Verb steht keiner: *Bebo leche*. Vor *señor* und *señora* steht er, wenn man über jemanden spricht: *La señora Gil es amable*. In der Anrede fällt er weg.",
   "Kein Artikel steht meist beim Beruf nach *ser*: *Soy médica*. Auch *otro* steht ohne *un*: *otro café* heißt „noch ein Kaffee“.",
   "Vor weiblichen Wörtern mit betontem a am Anfang steht in der Einzahl *el* und meist *un*: *el agua fría*. Das Wort bleibt weiblich: *las aguas*."
  ],
@@ -95,7 +95,7 @@
    ],
    "answer": 0,
    "why": "*a* und *el* verschmelzen zu *al*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-02",
@@ -109,7 +109,7 @@
    ],
    "answer": 0,
    "why": "*de* und *el* verschmelzen zu *del*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-03",
@@ -123,7 +123,7 @@
    ],
    "answer": 0,
    "why": "Vor betontem a am Anfang steht in der Einzahl *el*, obwohl *agua* weiblich ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-04",
@@ -137,7 +137,7 @@
    ],
    "answer": 0,
    "why": "Vor *otro* und *otra* steht kein *un* oder *una*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-05",
@@ -151,7 +151,7 @@
    ],
    "answer": 0,
    "why": "Beim bloßen Beruf nach *ser* steht kein Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-06",
@@ -162,7 +162,7 @@
     "a la"
    ],
    "why": "Nur *a* und *el* verschmelzen, *a la* bleibt getrennt.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-07",
@@ -173,7 +173,7 @@
     "del"
    ],
    "why": "*de* und *el* werden zu *del*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-08",
@@ -184,7 +184,7 @@
     "la"
    ],
    "why": "Spricht man über jemanden, steht vor *señora* der Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-09",
@@ -195,7 +195,7 @@
     "señor"
    ],
    "why": "In der Anrede steht *señor* ohne Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-10",
@@ -206,7 +206,7 @@
     "una"
    ],
    "why": "*silla* ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-11",
@@ -217,7 +217,7 @@
     "los"
    ],
    "why": "Bei allgemeinen Aussagen steht der bestimmte Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-12",
@@ -231,7 +231,7 @@
     "a"
    ],
    "why": "*a* und *el* verschmelzen zu *al*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-13",
@@ -244,7 +244,7 @@
     "de"
    ],
    "why": "*de* und *el* verschmelzen zu *del*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-14",
@@ -257,7 +257,7 @@
     "unos"
    ],
    "why": "Es geht um Kinder allgemein, also *los*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-15",
@@ -270,7 +270,7 @@
     "un"
    ],
    "why": "Vor *otro* steht kein *un*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-16",
@@ -283,7 +283,7 @@
     "la"
    ],
    "why": "*el* steht nur wegen des Klangs, das Adjektiv ist weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-17",
@@ -291,10 +291,12 @@
    "de": "Ich bin Lehrer.",
    "answers": [
     "Soy profesor.",
-    "Yo soy profesor."
+    "Yo soy profesor.",
+    "Soy maestro.",
+    "Yo soy maestro."
    ],
    "why": "Beim Beruf nach *ser* steht kein Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-18",
@@ -304,7 +306,7 @@
     "la puerta del hotel"
    ],
    "why": "*de* und *el* werden zu *del*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-19",
@@ -316,7 +318,7 @@
     "Nosotras vamos al restaurante."
    ],
    "why": "*a* und *el* werden zu *al*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-20",
@@ -326,17 +328,18 @@
     "una mesa y dos sillas"
    ],
    "why": "*mesa* ist im Spanischen weiblich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-03-21",
    "t": "translate",
    "de": "noch ein Bier",
    "answers": [
-    "otra cerveza"
+    "otra cerveza",
+    "una cerveza más"
    ],
    "why": "*otra* steht ohne *una*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -355,5 +358,5 @@
    "Los domingos voy al parque con mi hijo."
   ]
  },
- "checked": false
+ "checked": true
 }

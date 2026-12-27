@@ -7,7 +7,7 @@
  "rule": [
   "Die Verbform zeigt schon, wer gemeint ist. Deshalb lässt man *yo*, *tú* und die anderen Pronomen meist weg: *Vivo en Madrid*. Du brauchst sie für Betonung, Gegensatz oder wenn sonst unklar ist, wer gemeint ist.",
   "*tú* ist du, *vosotros* ist ihr. *usted* und *ustedes* sind das höfliche Sie und stehen mit der dritten Person: *¿Usted habla alemán?*, *¿Ustedes hablan alemán?*",
-  "In Spanien duzt man schnell, auch in Läden und Bars. Älteren Fremden, bei Ämtern und in förmlichen Situationen sagt man *usted*.",
+  "In Spanien duzt man schnell, auch in Läden und Bars. Zu älteren Fremden, auf Ämtern und in förmlichen Situationen sagt man *usted*.",
   "*nosotras*, *vosotras* und *ellas* stehen nur für reine Frauengruppen. Sobald ein Mann dabei ist, heißt es *nosotros*, *vosotros*, *ellos*. In Lateinamerika sagt man statt *vosotros* immer *ustedes*."
  ],
  "hero": {
@@ -89,7 +89,7 @@
    ],
    "answer": 0,
    "why": "In Spanien sagt man zu Freunden in der Mehrzahl *vosotros*, also *estáis*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-02",
@@ -103,7 +103,7 @@
    ],
    "answer": 0,
    "why": "*usted* ist die höfliche Anrede und steht mit *es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-03",
@@ -117,7 +117,7 @@
    ],
    "answer": 0,
    "why": "Für eine reine Frauengruppe steht *ellas*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-04",
@@ -131,7 +131,7 @@
    ],
    "answer": 0,
    "why": "„Luis, Ana und ich“ sind wir, also *nosotros*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-05",
@@ -144,7 +144,7 @@
    ],
    "answer": 0,
    "why": "Das Pronomen betont die Person oder drückt einen Gegensatz aus.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-06",
@@ -155,7 +155,7 @@
     "yo"
    ],
    "why": "Im Gegensatz steht das Pronomen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-07",
@@ -166,7 +166,7 @@
     "usted"
    ],
    "why": "Zur höflichen Anrede einer Person passt *usted* mit *es*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-08",
@@ -177,7 +177,7 @@
     "vosotros"
    ],
    "why": "Zu mehreren Freunden sagt man in Spanien *vosotros*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-09",
@@ -188,31 +188,31 @@
     "tú"
    ],
    "why": "*tú* mit Akzent heißt du.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-10",
    "t": "gap",
-   "q": "Mi mujer y yo vivimos aquí. ___ somos de Suiza.",
-   "de": "Meine Frau und ich wohnen hier. Wir sind aus der Schweiz.",
+   "q": "Mi hermano y yo vivimos aquí. ___ somos de Suiza.",
+   "de": "Mein Bruder und ich wohnen hier. Wir sind aus der Schweiz.",
    "answers": [
     "nosotros"
    ],
-   "why": "„Meine Frau und ich“ ist eine gemischte oder männliche Gruppe, also *nosotros*.",
-   "checked": false
+   "why": "Sobald ein Mann dabei ist, heißt es *nosotros*.",
+   "checked": true
   },
   {
    "id": "a1-05-11",
    "t": "order",
    "de": "Ich bin aus Köln, aber sie ist aus Wien.",
    "answers": [
-    "Yo soy de Colonia pero ella es de Viena."
+    "Yo soy de Colonia, pero ella es de Viena."
    ],
    "extra": [
     "él"
    ],
    "why": "Der Gegensatz macht die Pronomen nötig.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-12",
@@ -226,7 +226,7 @@
     "eres"
    ],
    "why": "*usted* steht mit der dritten Person.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-13",
@@ -239,18 +239,18 @@
     "son"
    ],
    "why": "Zu *vosotros* gehört *sois*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-14",
    "t": "order",
    "de": "Sie sind in Madrid, wir sind in Berlin.",
    "answers": [
-    "Ellos están en Madrid nosotros estamos en Berlín.",
-    "Nosotros estamos en Berlín ellos están en Madrid."
+    "Ellos están en Madrid, nosotros estamos en Berlín.",
+    "Nosotros estamos en Berlín, ellos están en Madrid."
    ],
    "why": "*están* gehört zu *ellos*, *estamos* zu *nosotros*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-15",
@@ -264,7 +264,7 @@
     "es"
    ],
    "why": "*eres* zeigt schon, dass du gemeint ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-16",
@@ -275,7 +275,7 @@
     "Yo soy de Berlín."
    ],
    "why": "Ohne Betonung lässt man *yo* weg.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-17",
@@ -283,29 +283,26 @@
    "de": "Seid ihr Freunde?",
    "answers": [
     "¿Sois amigos?",
-    "¿Vosotros sois amigos?",
     "¿Sois amigas?",
-    "¿Vosotros sois amigas?",
-    "¿Vosotras sois amigos?",
+    "¿Vosotros sois amigos?",
     "¿Vosotras sois amigas?",
     "¿Sois vosotros amigos?",
-    "¿Sois vosotros amigas?",
-    "¿Sois vosotras amigos?",
     "¿Sois vosotras amigas?"
    ],
    "why": "*sois* ist die Form für ihr.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-18",
    "t": "translate",
    "de": "Sind Sie Herr Gil?",
    "answers": [
-    "¿({Usted}) es el señor Gil?",
-    "¿Es usted el señor Gil?"
+    "¿Es usted el señor Gil?",
+    "¿Es el señor Gil?",
+    "¿Usted es el señor Gil?"
    ],
    "why": "Höflich mit *usted* und dritter Person, vor *señor* steht der Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-19",
@@ -316,7 +313,7 @@
     "Ellas están en casa."
    ],
    "why": "Für zwei Frauen steht *ellas*, meist lässt man es weg.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-05-20",
@@ -326,7 +323,7 @@
     "¿Y tú?"
    ],
    "why": "Allein stehend braucht man das Pronomen.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -350,5 +347,5 @@
    "Nosotros somos de Suiza. ¿Y vosotros?"
   ]
  },
- "checked": false
+ "checked": true
 }

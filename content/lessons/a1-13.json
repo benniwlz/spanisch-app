@@ -6,7 +6,7 @@
  "short": "Reflexive Verben",
  "rule": [
   "Reflexive Verben erkennst du am *-se*: *levantarse*, *ducharse*. Das Pronomen wechselt mit der Person: *me levanto*, *te levantas*, *se levanta*.",
-  "Das Pronomen steht vor dem gebeugten Verb. Beim Infinitiv kann es auch angehängt werden: *Me quiero duchar* und *Quiero ducharme* sind gleich richtig.",
+  "Im Aussagesatz steht das Pronomen vor dem gebeugten Verb. Beim Infinitiv kann es auch angehängt werden: *Me quiero duchar* und *Quiero ducharme* sind gleich richtig.",
   "Nicht jedes Verb ist in beiden Sprachen reflexiv. *levantarse* heißt „aufstehen“, *quedarse* „bleiben“, *llamarse* „heißen“. Umgekehrt ist „sich ausruhen“ einfach *descansar*.",
   "Manche Verben haben mit und ohne *se* eine andere Bedeutung: *ir* heißt „gehen“, *irse* „weggehen“. *dormir* heißt „schlafen“, *dormirse* „einschlafen“.",
   "Bei Körper und Kleidung steht der Artikel, nicht „mein“: *Me lavo las manos*."
@@ -98,7 +98,7 @@
    ],
    "answer": 0,
    "why": "Zu *nosotros* gehört *nos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-02",
@@ -112,7 +112,7 @@
    ],
    "answer": 0,
    "why": "*llamarse* ist reflexiv, der Hund ist dritte Person.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-03",
@@ -126,7 +126,7 @@
    ],
    "answer": 0,
    "why": "Bei Körperteilen steht der Artikel, *pelo* ist Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-04",
@@ -140,7 +140,7 @@
    ],
    "answer": 0,
    "why": "Am Infinitiv steht das Pronomen der Person: ich, also *-me*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-05",
@@ -154,7 +154,7 @@
    ],
    "answer": 0,
    "why": "„Bleiben“ heißt *quedarse*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-06",
@@ -165,7 +165,7 @@
     "os acostáis"
    ],
    "why": "Bei ihr steht *os*, der Stamm bleibt gleich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-07",
@@ -176,7 +176,7 @@
     "se afeita"
    ],
    "why": "Dritte Person mit *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-08",
@@ -187,7 +187,7 @@
     "me despierto"
    ],
    "why": "*despertarse* wechselt den Stamm: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-09",
@@ -198,7 +198,7 @@
     "se lavan"
    ],
    "why": "Dritte Person Mehrzahl mit *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-10",
@@ -209,7 +209,7 @@
     "te duchas"
    ],
    "why": "Bei du steht *te*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-11",
@@ -220,21 +220,20 @@
     "nos vamos"
    ],
    "why": "*irse* heißt weggehen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-12",
    "t": "order",
    "de": "Ich ziehe mich an und frühstücke.",
    "answers": [
-    "Me visto y desayuno.",
-    "Desayuno y me visto."
+    "Me visto y desayuno."
    ],
    "extra": [
     "se"
    ],
    "why": "*vestirse*: e wird i.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-13",
@@ -247,7 +246,7 @@
     "sus"
    ],
    "why": "Bei Körperteilen steht der Artikel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-14",
@@ -261,7 +260,7 @@
     "se"
    ],
    "why": "Zu wir gehört *nos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-15",
@@ -274,7 +273,7 @@
     "se"
    ],
    "why": "Das Pronomen steht getrennt vor dem gebeugten Verb.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-16",
@@ -288,7 +287,7 @@
     "ducharse"
    ],
    "why": "Bei ich hängt *-me* am Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-17",
@@ -300,7 +299,7 @@
     "Mi nombre es Luis."
    ],
    "why": "*llamarse* mit *me*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-18",
@@ -308,10 +307,11 @@
    "de": "Um wie viel Uhr stehst du auf?",
    "answers": [
     "¿A qué hora te levantas?",
-    "¿A qué hora te levantas tú?"
+    "¿A qué hora te levantas tú?",
+    "¿Tú a qué hora te levantas?"
    ],
    "why": "*levantarse* mit *te*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-19",
@@ -324,7 +324,7 @@
     "Aquí nos quedamos."
    ],
    "why": "*quedarse* mit *nos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-20",
@@ -333,10 +333,14 @@
    "answers": [
     "Ana se ducha todos los días.",
     "Ana se ducha cada día.",
-    "Todos los días Ana se ducha."
+    "Ana se ducha a diario.",
+    "Todos los días Ana se ducha.",
+    "Cada día Ana se ducha.",
+    "Todos los días se ducha Ana.",
+    "Cada día se ducha Ana."
    ],
    "why": "*ducharse* mit *se*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-13-21",
@@ -351,7 +355,7 @@
     "Yo estoy lavándome las manos."
    ],
    "why": "Bei Körperteilen steht der Artikel.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -367,8 +371,8 @@
   "examples": [
    "Primero me levanto, después me ducho y a las ocho me voy.",
    "Primero me lavo los dientes, después me acuesto y a las once me duermo.",
-   "Los domingos me despierto tarde, me quedo en la cama y leo."
+   "Los domingos me despierto tarde, me quedo en la cama y me levanto a las once."
   ]
  },
- "checked": false
+ "checked": true
 }

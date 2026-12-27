@@ -8,7 +8,7 @@
   "Spanische Verben enden auf *-ar*, *-er* oder *-ir*. Du nimmst den Stamm und hängst die Endung an: *hablar*, *hablo*. Jede Person hat ihre eigene Endung.",
   "*-er* und *-ir* unterscheiden sich nur bei wir und ihr: *comemos*, *coméis*, aber *vivimos*, *vivís*.",
   "Das Präsens steht für Gegenwart, Gewohnheiten und nahe Zukunft: *Mañana trabajo* heißt „Morgen arbeite ich“. Mit *desde hace* sagt es, wie lange etwas schon dauert.",
-  "Betont wird bei ich, du, er und sie der Stamm (*hablo*), bei wir und ihr die Endung (*hablamos*). Die vosotros-Form trägt immer einen Akzent."
+  "Betont wird bei ich, du, er und sie der Stamm (*hablo*), bei wir und ihr die Endung (*hablamos*). Bei regelmäßigen Verben trägt die vosotros-Form immer einen Akzent."
  ],
  "hero": {
   "es": "Yo habl[o] y vosotros escuch[áis].",
@@ -111,7 +111,7 @@
    ],
    "answer": 0,
    "why": "Bei *-ir*-Verben endet die Wir-Form auf *-imos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-02",
@@ -125,7 +125,7 @@
    ],
    "answer": 0,
    "why": "Bei *-er*-Verben endet die Ihr-Form auf *-éis*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-03",
@@ -139,7 +139,7 @@
    ],
    "answer": 0,
    "why": "*mis padres* sind sie in der Mehrzahl, also *-an*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-04",
@@ -153,7 +153,7 @@
    ],
    "answer": 0,
    "why": "*usted* steht mit der dritten Person Einzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-05",
@@ -167,7 +167,7 @@
    ],
    "answer": 0,
    "why": "Die Ich-Form endet auf *-o*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-06",
@@ -178,7 +178,7 @@
     "trabaja"
    ],
    "why": "Dritte Person Einzahl bei *-ar*: *-a*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-07",
@@ -189,7 +189,7 @@
     "leo"
    ],
    "why": "Der Stamm ist *le-*, dazu kommt *-o*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-08",
@@ -200,7 +200,7 @@
     "vivís"
    ],
    "why": "Bei *-ir* endet die Ihr-Form auf *-ís*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-09",
@@ -211,7 +211,7 @@
     "comemos"
    ],
    "why": "Wir-Form bei *-er*: *-emos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-10",
@@ -222,7 +222,7 @@
     "escuchas"
    ],
    "why": "Du-Form bei *-ar*: *-as*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-11",
@@ -233,7 +233,7 @@
     "sacan"
    ],
    "why": "Dritte Person Mehrzahl bei *-ar*: *-an*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-12",
@@ -246,7 +246,7 @@
     "hablan"
    ],
    "why": "*-amos* zeigt, dass wir gemeint ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-13",
@@ -259,7 +259,7 @@
     "vivo"
    ],
    "why": "Dritte Person Einzahl: *vive*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-14",
@@ -273,7 +273,7 @@
     "compran"
    ],
    "why": "Die Ihr-Form endet auf *-áis*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-15",
@@ -287,7 +287,7 @@
     "bebe"
    ],
    "why": "*no* steht direkt vor dem Verb.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-16",
@@ -300,7 +300,7 @@
     "estudia"
    ],
    "why": "Mehrzahl, also *-an*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-17",
@@ -311,19 +311,22 @@
     "Yo vivo en Colonia."
    ],
    "why": "Ich-Form: *vivo*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-18",
    "t": "translate",
    "de": "Sprichst du Spanisch?",
    "answers": [
-    "¿({Tú}) hablas español?",
     "¿Hablas español?",
-    "¿Hablas tú español?"
+    "¿Hablas tú español?",
+    "¿Hablas castellano?",
+    "¿Hablas tú castellano?",
+    "¿Tú hablas español?",
+    "¿Tú hablas castellano?"
    ],
    "why": "Du-Form: *hablas*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-19",
@@ -335,7 +338,7 @@
     "Nosotras comemos en casa."
    ],
    "why": "Wir-Form bei *-er*: *comemos*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-20",
@@ -351,7 +354,7 @@
     "Aquí trabajan ellas."
    ],
    "why": "Mehrzahl bei *-ar*: *-an*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-06-21",
@@ -359,10 +362,14 @@
    "de": "Was schreibst du?",
    "answers": [
     "¿Qué escribes?",
-    "¿Qué escribes tú?"
+    "¿Qué escribes tú?",
+    "¿Tú qué escribes?",
+    "¿Qué estás escribiendo?",
+    "¿Qué estás escribiendo tú?",
+    "¿Tú qué estás escribiendo?"
    ],
    "why": "Du-Form bei *-ir*: *-es*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -386,5 +393,5 @@
    "Los viernes ceno con mis amigos y hablamos mucho."
   ]
  },
- "checked": false
+ "checked": true
 }

@@ -111,7 +111,7 @@
    ],
    "answer": 0,
    "why": "*dormir* gehört zum Muster o wird ue, die Ich-Form endet auf *-o*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-02",
@@ -125,7 +125,7 @@
    ],
    "answer": 0,
    "why": "Bei wir bleibt der Stamm von *pedir* gleich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-03",
@@ -139,7 +139,7 @@
    ],
    "answer": 0,
    "why": "Bei ihr bleibt der Stamm gleich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-04",
@@ -153,7 +153,7 @@
    ],
    "answer": 0,
    "why": "*servir* gehört zum Muster e wird i.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-05",
@@ -167,7 +167,7 @@
    ],
    "answer": 0,
    "why": "Bei *jugar* wird *u* zu *ue*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-06",
@@ -178,7 +178,7 @@
     "piensas"
    ],
    "why": "*pensar*: e wird ie, dazu die Endung *-as*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-07",
@@ -189,7 +189,7 @@
     "entiende"
    ],
    "why": "*entender*: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-08",
@@ -200,7 +200,7 @@
     "vuelvo"
    ],
    "why": "*volver*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-09",
@@ -211,7 +211,7 @@
     "empezamos"
    ],
    "why": "Bei wir gibt es keinen Stammwechsel.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-10",
@@ -222,7 +222,7 @@
     "piden"
    ],
    "why": "*pedir*: e wird i.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-11",
@@ -233,7 +233,7 @@
     "cuestan"
    ],
    "why": "*costar*: o wird ue, *las entradas* ist Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-12",
@@ -247,7 +247,7 @@
     "podo"
    ],
    "why": "*poder* hat in der Ich-Form *ue*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-13",
@@ -260,7 +260,7 @@
     "quieremos"
    ],
    "why": "Bei wir bleibt der Stamm *quer-*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-14",
@@ -268,13 +268,14 @@
    "de": "Der Film fängt um zehn an.",
    "answers": [
     "La película empieza a las diez.",
-    "A las diez empieza la película."
+    "A las diez empieza la película.",
+    "Empieza la película a las diez."
    ],
    "extra": [
     "empeza"
    ],
    "why": "*empezar*: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-15",
@@ -287,7 +288,7 @@
     "dormen"
    ],
    "why": "*dormir*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-16",
@@ -300,7 +301,7 @@
     "repetes"
    ],
    "why": "*repetir* gehört zum Muster e wird i.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-17",
@@ -313,41 +314,43 @@
     "Yo no comprendo."
    ],
    "why": "*entender*: e wird ie.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-18",
    "t": "translate",
    "de": "Kannst du kommen?",
    "answers": [
-    "¿({Tú}) puedes venir?",
     "¿Puedes venir?",
-    "¿Puedes venir tú?"
+    "¿Puedes venir tú?",
+    "¿Tú puedes venir?"
    ],
    "why": "*poder*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-19",
    "t": "translate",
-   "de": "Wir möchten zahlen.",
+   "de": "Wir wollen zahlen.",
    "answers": [
     "Queremos pagar.",
     "Nosotros queremos pagar.",
     "Nosotras queremos pagar."
    ],
    "why": "Bei wir bleibt der Stamm gleich.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-20",
    "t": "translate",
    "de": "Wie viel kostet das Buch?",
    "answers": [
-    "¿Cuánto cuesta el libro?"
+    "¿Cuánto cuesta el libro?",
+    "¿Cuánto vale el libro?",
+    "¿Qué cuesta el libro?"
    ],
    "why": "*costar*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-07-21",
@@ -355,10 +358,11 @@
    "de": "Mein Bruder schläft.",
    "answers": [
     "Mi hermano duerme.",
-    "Mi hermano está durmiendo."
+    "Mi hermano está durmiendo.",
+    "Mi hermano está dormido."
    ],
    "why": "*dormir*: o wird ue.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -382,5 +386,5 @@
    "Quiero jugar al tenis, pero no puedo porque llueve."
   ]
  },
- "checked": false
+ "checked": true
 }

@@ -1,0 +1,350 @@
+{
+ "id": "a2-06",
+ "level": "A2",
+ "n": 6,
+ "title": "Indefinido oder Imperfecto?",
+ "short": "Zwei Vergangenheiten",
+ "rule": [
+  "Das Imperfecto beschreibt, was gerade lief oder früher üblich war. Das Indefinido nennt, was einmal passiert ist und abgeschlossen wurde.",
+  "Stell dir eine Szene vor. Das Imperfecto malt den Hintergrund: Wetter, Uhrzeit, Alter, Gefühle. Das Indefinido bringt die Handlung voran: Dann passierte dies, dann das.",
+  "Signalwörter helfen, entscheiden aber nicht allein. Zum Imperfecto passen *antes*, *siempre*, *mientras*. Zum Indefinido passen *ayer*, *de repente*, *una vez*, *en 2010*. Auch lange Zeiträume stehen im Indefinido, wenn du sie als abgeschlossen nennst: *Viví diez años en Roma*.",
+  "Bei einigen Verben ändert sich die Übersetzung: *sabía* ich wusste, *supe* ich erfuhr, *conocía* ich kannte, *conocí* ich lernte kennen."
+ ],
+ "hero": {
+  "es": "Est[aba] cenando cuando son[ó] el teléfono.",
+  "de": "Ich aß gerade zu Abend, als das Telefon klingelte."
+ },
+ "error": {
+  "text": "Im Deutschen passt „ich aß“ für beides. Frag dich, ob etwas lief (*comía*) oder ob es geschah (*comí*).",
+  "wrong": "Dormí cuando llamaste.",
+  "right": "Dorm[ía] cuando llamaste."
+ },
+ "examples": [
+  {
+   "es": "Llov[ía], así que nos qued[amos] en casa.",
+   "de": "Es regnete, deshalb blieben wir zu Hause."
+  },
+  {
+   "es": "Mientras cocin[aba], escuch[aba] la radio.",
+   "de": "Während ich kochte, hörte ich Radio."
+  },
+  {
+   "es": "Cuando ten[ía] seis años, me romp[í] el brazo.",
+   "de": "Als ich sechs war, brach ich mir den Arm."
+  },
+  {
+   "es": "Antes fum[aba], pero lo dej[é] en 2018.",
+   "de": "Früher rauchte ich, aber 2018 habe ich aufgehört."
+  },
+  {
+   "es": "La puerta est[aba] abierta y entr[é].",
+   "de": "Die Tür stand offen, und ich ging hinein."
+  },
+  {
+   "es": "Viv[imos] dos años en Lisboa.",
+   "de": "Wir lebten zwei Jahre in Lissabon."
+  },
+  {
+   "es": "No sab[ía] que estabas aquí.",
+   "de": "Ich wusste nicht, dass du hier bist."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-06-01",
+   "t": "choice",
+   "q": "___ cuando me llamaste.",
+   "de": "Ich schlief gerade, als du mich anriefst.",
+   "options": [
+    "Dormía",
+    "Dormí",
+    "He dormido"
+   ],
+   "answer": 0,
+   "why": "Das Schlafen lief schon, also Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-02",
+   "t": "choice",
+   "q": "Ayer ___ a Marta en el metro.",
+   "de": "Gestern habe ich Marta in der U-Bahn gesehen.",
+   "options": [
+    "vi",
+    "veía",
+    "he visto"
+   ],
+   "answer": 0,
+   "why": "Ein einmaliges Ereignis mit *ayer* steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-03",
+   "t": "choice",
+   "q": "Mi abuelo ___ alto y tenía barba.",
+   "de": "Mein Großvater war groß und hatte einen Bart.",
+   "options": [
+    "era",
+    "fue",
+    "estuvo"
+   ],
+   "answer": 0,
+   "why": "Eine Beschreibung steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-04",
+   "t": "choice",
+   "q": "De repente ___ la luz.",
+   "de": "Plötzlich ging das Licht aus.",
+   "options": [
+    "se fue",
+    "se iba",
+    "se ha ido"
+   ],
+   "answer": 0,
+   "why": "*de repente* leitet ein plötzliches Ereignis ein.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-05",
+   "t": "choice",
+   "q": "Vivió diez años en París. Was sagt der Satz?",
+   "options": [
+    "Die zehn Jahre sind vorbei.",
+    "Er lebt noch dort.",
+    "Er lebte immer wieder dort."
+   ],
+   "answer": 0,
+   "why": "Das Indefinido nennt einen abgeschlossenen Zeitraum.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-06",
+   "t": "gap",
+   "q": "___ mucho frío y volvimos a casa. (hacer)",
+   "de": "Es war sehr kalt, und wir gingen nach Hause.",
+   "answers": [
+    "hacía"
+   ],
+   "why": "Das Wetter ist der Hintergrund.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-07",
+   "t": "gap",
+   "q": "Cuando llegué, todos ya ___. (cenar)",
+   "de": "Als ich ankam, waren alle schon beim Abendessen.",
+   "answers": [
+    "cenaban",
+    "estaban cenando"
+   ],
+   "why": "Das Essen lief schon.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-08",
+   "t": "gap",
+   "q": "Mientras Ana leía, yo ___ la mesa. (poner)",
+   "de": "Während Ana las, deckte ich den Tisch.",
+   "answers": [
+    "ponía"
+   ],
+   "why": "Zwei Dinge laufen gleichzeitig: beide im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-09",
+   "t": "gap",
+   "q": "En 2012 mis padres ___ esta casa. (comprar)",
+   "de": "2012 kauften meine Eltern dieses Haus.",
+   "answers": [
+    "compraron"
+   ],
+   "why": "Ein Ereignis mit Jahreszahl steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-10",
+   "t": "gap",
+   "q": "Antes ___ al gimnasio, ahora no. (ir, yo)",
+   "de": "Früher ging ich ins Fitnessstudio, jetzt nicht mehr.",
+   "answers": [
+    "iba"
+   ],
+   "why": "Eine frühere Gewohnheit steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-11",
+   "t": "gap",
+   "q": "Estaba en la ducha y ___ el timbre. (sonar)",
+   "de": "Ich war unter der Dusche, und es klingelte an der Tür.",
+   "answers": [
+    "sonó"
+   ],
+   "why": "Das Klingeln passiert plötzlich.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-12",
+   "t": "order",
+   "de": "Ich war müde und ging früh ins Bett.",
+   "answers": [
+    "Estaba cansado y me acosté temprano."
+   ],
+   "extra": [
+    "estuve"
+   ],
+   "why": "Der Zustand ist Hintergrund, das Zubettgehen die Handlung.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-13",
+   "t": "order",
+   "de": "Als wir ankamen, regnete es.",
+   "answers": [
+    "Cuando llegamos llovía.",
+    "Llovía cuando llegamos."
+   ],
+   "extra": [
+    "llovió"
+   ],
+   "why": "Der Regen lief schon.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-14",
+   "t": "order",
+   "de": "Früher gab es hier ein Kino.",
+   "answers": [
+    "Antes había un cine aquí.",
+    "Antes aquí había un cine.",
+    "Aquí antes había un cine.",
+    "Aquí había un cine antes."
+   ],
+   "extra": [
+    "hubo"
+   ],
+   "why": "Ein früherer Zustand steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-15",
+   "t": "order",
+   "de": "Gestern gingen wir einkaufen und aßen in einer Bar.",
+   "answers": [
+    "Ayer fuimos de compras y comimos en un bar."
+   ],
+   "extra": [
+    "íbamos"
+   ],
+   "why": "Zwei Ereignisse nacheinander stehen im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-16",
+   "t": "order",
+   "de": "Während er schlief, klingelte das Telefon.",
+   "answers": [
+    "Mientras dormía sonó el teléfono.",
+    "Sonó el teléfono mientras dormía.",
+    "El teléfono sonó mientras dormía."
+   ],
+   "extra": [
+    "sonaba"
+   ],
+   "why": "Das Schlafen lief, das Klingeln passierte.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-17",
+   "t": "translate",
+   "de": "Ich war zwanzig, als ich Luis kennenlernte.",
+   "answers": [
+    "Tenía veinte años cuando conocí a Luis.",
+    "Yo tenía veinte años cuando conocí a Luis.",
+    "Cuando conocí a Luis, tenía veinte años.",
+    "Cuando conocí a Luis, yo tenía veinte años."
+   ],
+   "why": "Das Alter ist Hintergrund, das Kennenlernen ein Ereignis.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-18",
+   "t": "translate",
+   "de": "Es war elf Uhr, und wir waren müde. (wir: Männer oder gemischt)",
+   "answers": [
+    "Eran las once y estábamos cansados."
+   ],
+   "why": "Uhrzeit und Zustand sind Hintergrund.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-19",
+   "t": "translate",
+   "de": "Gestern habe ich zwei Stunden gelernt.",
+   "answers": [
+    "Ayer estudié dos horas.",
+    "Ayer yo estudié dos horas.",
+    "Ayer estudié durante dos horas.",
+    "Ayer yo estudié durante dos horas.",
+    "Estudié dos horas ayer.",
+    "Yo estudié dos horas ayer.",
+    "Ayer estuve estudiando dos horas."
+   ],
+   "why": "Ein abgeschlossener Zeitraum steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-20",
+   "t": "translate",
+   "de": "Als Kind hatte ich einen Hund.",
+   "answers": [
+    "De niño tenía un perro.",
+    "De niño yo tenía un perro.",
+    "De niña tenía un perro.",
+    "De niña yo tenía un perro.",
+    "De pequeño tenía un perro.",
+    "De pequeño yo tenía un perro.",
+    "De pequeña tenía un perro.",
+    "De pequeña yo tenía un perro.",
+    "Cuando era niño, tenía un perro.",
+    "Cuando era niña, tenía un perro.",
+    "Cuando era pequeño, tenía un perro.",
+    "Cuando era pequeña, tenía un perro."
+   ],
+   "why": "Ein Dauerzustand steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "a2-06-21",
+   "t": "translate",
+   "de": "Das Telefon klingelte, und ich wachte auf.",
+   "answers": [
+    "Sonó el teléfono y me desperté.",
+    "El teléfono sonó y me desperté."
+   ],
+   "why": "Zwei Ereignisse nacheinander stehen im Indefinido.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Llueve y nos quedamos en casa.",
+   "task": "Erzähl es über gestern.",
+   "to": "Ayer llovía y nos quedamos en casa."
+  }
+ ],
+ "speak": {
+  "pattern": "Era … y estaba … cuando de repente …",
+  "de": "Erzähl von einem Moment, in dem etwas Unerwartetes passierte.",
+  "examples": [
+   "Era de noche y estaba en casa cuando de repente se fue la luz.",
+   "Hacía sol y paseaba por el parque cuando de repente vi a mi antiguo profesor.",
+   "Tenía doce años y estaba en clase cuando de repente empezó a nevar."
+  ]
+ },
+ "checked": false,
+ "figure": "zeitlinie"
+}

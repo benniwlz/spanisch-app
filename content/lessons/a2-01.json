@@ -1,0 +1,370 @@
+{
+ "id": "a2-01",
+ "level": "A2",
+ "n": 1,
+ "title": "Verlaufsform: estar und Gerundio",
+ "short": "Verlaufsform",
+ "rule": [
+  "Mit *estar* und dem Gerundio sagst du, was gerade in diesem Moment läuft: *Estoy comiendo* heißt „Ich esse gerade“. Im Deutschen hilft dafür das Wort „gerade“.",
+  "Das Gerundio bildest du mit *-ando* bei *-ar* und *-iendo* bei *-er* und *-ir*: *hablando*, *comiendo*, *viviendo*. Es ändert sich nie.",
+  "Zwischen zwei Vokalen wird *-iendo* zu *-yendo*: *leyendo*, *oyendo*, *trayendo*. Bei *ir* heißt es *yendo*. Verben auf *-ir* mit Stammwechsel ändern den Vokal: *durmiendo*, *pidiendo*, *diciendo*, *vistiendo*, dazu *pudiendo* von *poder*.",
+  "Pronomen stehen vor *estar* oder hängen am Gerundio. Dann kommt ein Akzent dazu: *Me estoy duchando* oder *Estoy duchándome*.",
+  "Für Pläne nimmst du die Verlaufsform nicht. „Morgen esse ich mit Ana“ heißt *Mañana como con Ana* oder *Mañana voy a comer con Ana*. Auch *estar*, *ser*, *tener* als „haben“ und *saber* stehen normalerweise nicht darin."
+ ],
+ "hero": {
+  "es": "Ahora est[oy] cocin[ando].",
+  "de": "Ich koche gerade."
+ },
+ "tables": [
+  {
+   "title": "Gerundio",
+   "head": [
+    "Verb",
+    "Gerundio"
+   ],
+   "rows": [
+    [
+     "*hablar*",
+     "*habl[ando]*"
+    ],
+    [
+     "*comer*",
+     "*com[iendo]*"
+    ],
+    [
+     "*vivir*",
+     "*viv[iendo]*"
+    ],
+    [
+     "*leer*",
+     "*le[yendo]*"
+    ],
+    [
+     "*dormir*",
+     "*d[u]rm[iendo]*"
+    ],
+    [
+     "*pedir*",
+     "*p[i]d[iendo]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Anders als im Englischen steht die Verlaufsform nicht für Pläne.",
+  "wrong": "Mañana estoy trabajando en casa.",
+  "right": "Mañana [trabajo] en casa."
+ },
+ "examples": [
+  {
+   "es": "¿Qué est[ás] hac[iendo]?",
+   "de": "Was machst du gerade?"
+  },
+  {
+   "es": "Los niños est[án] durm[iendo].",
+   "de": "Die Kinder schlafen gerade."
+  },
+  {
+   "es": "Est[amos] buscando un piso.",
+   "de": "Wir suchen gerade eine Wohnung."
+  },
+  {
+   "es": "Mi hermana se est[á] duch[ando].",
+   "de": "Meine Schwester duscht gerade."
+  },
+  {
+   "es": "Est[oy] ley[endo] un libro muy bueno.",
+   "de": "Ich lese gerade ein sehr gutes Buch."
+  },
+  {
+   "es": "¿Est[áis] com[iendo] ya?",
+   "de": "Esst ihr schon?"
+  },
+  {
+   "es": "No está llov[iendo].",
+   "de": "Es regnet gerade nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-01-01",
+   "t": "choice",
+   "q": "Marta está ___ por teléfono.",
+   "de": "Marta telefoniert gerade.",
+   "options": [
+    "hablando",
+    "habla",
+    "hablar"
+   ],
+   "answer": 0,
+   "why": "Nach *estar* steht das Gerundio.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-02",
+   "t": "choice",
+   "q": "Los niños están ___.",
+   "de": "Die Kinder schlafen gerade.",
+   "options": [
+    "durmiendo",
+    "dormiendo",
+    "duermiendo"
+   ],
+   "answer": 0,
+   "why": "Bei *dormir* wird o im Gerundio zu u.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-03",
+   "t": "choice",
+   "q": "Mañana ___ con mis padres.",
+   "de": "Morgen esse ich mit meinen Eltern.",
+   "options": [
+    "como",
+    "estoy comiendo",
+    "comiendo"
+   ],
+   "answer": 0,
+   "why": "Für Pläne steht nicht die Verlaufsform.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-04",
+   "t": "choice",
+   "q": "Estoy ___ el periódico.",
+   "de": "Ich lese gerade die Zeitung.",
+   "options": [
+    "leyendo",
+    "leiendo",
+    "leendo"
+   ],
+   "answer": 0,
+   "why": "Zwischen zwei Vokalen wird *-iendo* zu *-yendo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-05",
+   "t": "choice",
+   "q": "¿Te estás ___?",
+   "de": "Ziehst du dich gerade an?",
+   "options": [
+    "vistiendo",
+    "vestiendo",
+    "viste"
+   ],
+   "answer": 0,
+   "why": "Bei *vestirse* wird e im Gerundio zu i.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-06",
+   "t": "gap",
+   "q": "Ana está ___ una carta. (escribir)",
+   "de": "Ana schreibt gerade einen Brief.",
+   "answers": [
+    "escribiendo"
+   ],
+   "why": "Verben auf *-ir* bilden *-iendo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-07",
+   "t": "gap",
+   "q": "¿Qué ___ haciendo vosotros?",
+   "de": "Was macht ihr gerade?",
+   "answers": [
+    "estáis"
+   ],
+   "why": "Zu ihr gehört *estáis*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-08",
+   "t": "gap",
+   "q": "El camarero está ___ la comida. (servir)",
+   "de": "Der Kellner serviert gerade das Essen.",
+   "answers": [
+    "sirviendo"
+   ],
+   "why": "Bei *servir* wird e zu i.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-09",
+   "t": "gap",
+   "q": "Estamos ___ la cena. (preparar)",
+   "de": "Wir bereiten gerade das Abendessen vor.",
+   "answers": [
+    "preparando"
+   ],
+   "why": "Verben auf *-ar* bilden *-ando*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-10",
+   "t": "gap",
+   "q": "¿Por qué estás ___? (llorar)",
+   "de": "Warum weinst du?",
+   "answers": [
+    "llorando"
+   ],
+   "why": "Verben auf *-ar* bilden *-ando*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-11",
+   "t": "gap",
+   "q": "Pablo no te oye, está ___ música. (oír)",
+   "de": "Pablo hört dich nicht, er hört gerade Musik.",
+   "answers": [
+    "oyendo"
+   ],
+   "why": "Zwischen zwei Vokalen steht *y*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-12",
+   "t": "order",
+   "de": "Ich dusche gerade.",
+   "answers": [
+    "Me estoy duchando."
+   ],
+   "extra": [
+    "ducho"
+   ],
+   "why": "Das Pronomen steht vor *estar*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-13",
+   "t": "order",
+   "de": "Meine Eltern sehen gerade fern.",
+   "answers": [
+    "Mis padres están viendo la televisión."
+   ],
+   "extra": [
+    "ven"
+   ],
+   "why": "*ver* bildet *viendo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-14",
+   "t": "order",
+   "de": "Es regnet gerade sehr stark.",
+   "answers": [
+    "Está lloviendo mucho."
+   ],
+   "extra": [
+    "llueve"
+   ],
+   "why": "*llover* bildet *lloviendo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-15",
+   "t": "order",
+   "de": "Wir warten gerade auf den Bus.",
+   "answers": [
+    "Estamos esperando el autobús."
+   ],
+   "extra": [
+    "esperamos"
+   ],
+   "why": "*estar* und Gerundio für das, was gerade läuft.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-16",
+   "t": "order",
+   "de": "Mit wem sprichst du gerade?",
+   "answers": [
+    "¿Con quién estás hablando?"
+   ],
+   "extra": [
+    "hablas"
+   ],
+   "why": "Die Präposition steht vor dem Fragewort.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-17",
+   "t": "translate",
+   "de": "Ich arbeite gerade.",
+   "answers": [
+    "Estoy trabajando.",
+    "Yo estoy trabajando."
+   ],
+   "why": "*estar* und Gerundio.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-18",
+   "t": "translate",
+   "de": "Was isst du gerade?",
+   "answers": [
+    "¿Qué estás comiendo?",
+    "¿Qué estás comiendo tú?"
+   ],
+   "why": "*comer* bildet *comiendo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-19",
+   "t": "translate",
+   "de": "Luis kocht gerade.",
+   "answers": [
+    "Luis está cocinando."
+   ],
+   "why": "*cocinar* bildet *cocinando*.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-20",
+   "t": "translate",
+   "de": "Die Kinder spielen gerade im Park.",
+   "answers": [
+    "Los niños están jugando en el parque."
+   ],
+   "why": "*jugar* bildet *jugando*, ohne Stammwechsel.",
+   "checked": false
+  },
+  {
+   "id": "a2-01-21",
+   "t": "translate",
+   "de": "Wir lernen gerade Spanisch. (in diesem Moment)",
+   "answers": [
+    "estamos estudiando español.",
+    "Nosotros estamos estudiando español.",
+    "estamos aprendiendo español.",
+    "Nosotros estamos aprendiendo español.",
+    "Nosotras estamos estudiando español.",
+    "Nosotras estamos aprendiendo español."
+   ],
+   "why": "*estar* und Gerundio.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Leo un libro.",
+   "task": "Sag, dass es gerade passiert.",
+   "to": "Estoy leyendo un libro."
+  },
+  {
+   "from": "¿Qué haces?",
+   "task": "Frag, was gerade läuft.",
+   "to": "¿Qué estás haciendo?"
+  }
+ ],
+ "speak": {
+  "pattern": "Ahora estoy …, y mi … está …",
+  "de": "Sag, was du gerade tust und was andere in diesem Moment wohl tun.",
+  "examples": [
+   "Ahora estoy estudiando español, y mi hermano está trabajando.",
+   "Ahora estoy sentado en el tren, y mi vecina está leyendo.",
+   "Ahora estamos cocinando, y los niños están jugando."
+  ]
+ },
+ "checked": false
+}

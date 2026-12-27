@@ -8,7 +8,7 @@
   "*Me gusta el café* heißt wörtlich „Der Kaffee gefällt mir“. Das Subjekt ist also das, was gefällt. Deshalb richtet sich das Verb danach: *me gusta* bei einer Sache, *me gustan* bei mehreren.",
   "Vor *gustar* steht, wem etwas gefällt: *me*, *te*, *le*, *nos*, *os*, *les*. Tust du etwas gern, folgt ein Infinitiv, und das Verb bleibt in der Einzahl: *Me gusta cocinar y leer*.",
   "Zur Betonung oder Klärung kommt *a* dazu: *A mí me gusta, a Ana no le gusta*. Das kurze *me* oder *le* bleibt trotzdem stehen.",
-  "Das Substantiv behält seinen Artikel: *Me gusta la música*. „Sehr“ heißt hier *mucho*: *Me gusta mucho*. Genauso funktionieren *encantar* (sehr gern mögen), *interesar* (interessieren) und *doler* (wehtun).",
+  "Das Substantiv behält seinen Artikel: *Me gusta la música*. „Sehr“ heißt hier *mucho*: *Me gusta mucho*. Genauso gebaut sind *encantar* (sehr gern mögen, immer ohne *mucho*), *interesar* (interessieren) und *doler* (wehtun).",
   "Zustimmen: *a mí también* (mir auch) und *a mí tampoco* (mir auch nicht)."
  ],
  "hero": {
@@ -98,7 +98,7 @@
    ],
    "answer": 0,
    "why": "*las flores* ist Mehrzahl, also *gustan*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-02",
@@ -112,7 +112,7 @@
    ],
    "answer": 0,
    "why": "Für eine dritte Person steht *le*, auch wenn der Name schon genannt ist.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-03",
@@ -126,7 +126,7 @@
    ],
    "answer": 0,
    "why": "Nach *gustar* folgt der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-04",
@@ -140,7 +140,7 @@
    ],
    "answer": 0,
    "why": "Weil es *me gusta* heißt, antwortest du mit *a mí*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-05",
@@ -154,7 +154,7 @@
    ],
    "answer": 0,
    "why": "Beim Verb steht *mucho*, *muy* nur vor Adjektiven und Adverbien.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-06",
@@ -165,7 +165,7 @@
     "os"
    ],
    "why": "Zu *a vosotros* gehört *os*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-07",
@@ -176,7 +176,7 @@
     "les"
    ],
    "why": "Zu *a mis padres* gehört *les*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-08",
@@ -187,7 +187,7 @@
     "gustan"
    ],
    "why": "*estos zapatos* ist Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-09",
@@ -198,7 +198,7 @@
     "duele"
    ],
    "why": "*la cabeza* ist Einzahl, *doler*: o wird ue.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-10",
@@ -209,7 +209,7 @@
     "encantan"
    ],
    "why": "*las películas* ist Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-11",
@@ -220,7 +220,7 @@
     "tampoco"
    ],
    "why": "Zu einem verneinten Satz passt *tampoco*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-12",
@@ -228,13 +228,15 @@
    "de": "Mein Bruder mag keinen Fisch.",
    "answers": [
     "A mi hermano no le gusta el pescado.",
-    "No le gusta el pescado a mi hermano."
+    "No le gusta el pescado a mi hermano.",
+    "El pescado no le gusta a mi hermano.",
+    "A mi hermano el pescado no le gusta."
    ],
    "extra": [
     "gustan"
    ],
    "why": "Mit *a mi hermano* steht zusätzlich *le*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-13",
@@ -247,7 +249,7 @@
     "gustamos"
    ],
    "why": "Nach *gustar* folgt der Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-14",
@@ -260,7 +262,7 @@
     "tú"
    ],
    "why": "Vor *música* bleibt der Artikel stehen.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-15",
@@ -273,20 +275,22 @@
     "duele"
    ],
    "why": "*los ojos* ist Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-16",
    "t": "order",
    "de": "Meine Kinder lieben Tiere.",
    "answers": [
-    "A mis hijos les encantan los animales."
+    "A mis hijos les encantan los animales.",
+    "Les encantan los animales a mis hijos.",
+    "Los animales les encantan a mis hijos."
    ],
    "extra": [
     "encanta"
    ],
    "why": "*los animales* ist Mehrzahl, also *encantan*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-17",
@@ -297,7 +301,7 @@
     "A mí me gusta el mar."
    ],
    "why": "*el mar* ist Einzahl, also *gusta*.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-18",
@@ -308,7 +312,7 @@
     "¿A ti te gustan los perros?"
    ],
    "why": "*los perros* ist Mehrzahl.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-19",
@@ -319,17 +323,19 @@
     "A mí me gusta leer."
    ],
    "why": "„Gern tun“ heißt *gustar* mit Infinitiv.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-20",
    "t": "translate",
    "de": "Ana mag keinen Käse.",
    "answers": [
-    "A Ana no le gusta el queso."
+    "A Ana no le gusta el queso.",
+    "No le gusta el queso a Ana.",
+    "El queso no le gusta a Ana."
    ],
    "why": "*no* steht vor *le gusta*, der Artikel bleibt.",
-   "checked": false
+   "checked": true
   },
   {
    "id": "a1-12-21",
@@ -339,10 +345,14 @@
     "Nos gusta mucho este hotel.",
     "A nosotros nos gusta mucho este hotel.",
     "A nosotras nos gusta mucho este hotel.",
-    "Este hotel nos gusta mucho."
+    "Este hotel nos gusta mucho.",
+    "Nos encanta este hotel.",
+    "A nosotros nos encanta este hotel.",
+    "A nosotras nos encanta este hotel.",
+    "Este hotel nos encanta."
    ],
    "why": "„Sehr“ heißt beim Verb *mucho*.",
-   "checked": false
+   "checked": true
   }
  ],
  "transform": [
@@ -366,5 +376,5 @@
    "Me gusta leer, me encantan los gatos y no me gusta correr."
   ]
  },
- "checked": false
+ "checked": true
 }

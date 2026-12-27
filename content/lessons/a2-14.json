@@ -1,0 +1,373 @@
+{
+ "id": "a2-14",
+ "level": "A2",
+ "n": 14,
+ "title": "muy und mucho, nada und nadie, Adverbien auf -mente",
+ "short": "muy oder mucho",
+ "rule": [
+  "*muy* steht vor Adjektiven und Adverbien: *muy caro*, *muy bien*. *mucho* steht bei Verben und Substantiven: *trabajo mucho*, *mucho trabajo*. Vor Substantiven wird es angeglichen: *muchas cosas*.",
+  "*mucho* steht auch allein als Antwort und vor Vergleichen: *¿Te gusta? Sí, mucho*, *mucho mejor*. „Sehr viel“ heißt *muchísimo*, nie *muy mucho*.",
+  "*algo* heißt etwas, *nada* nichts, *alguien* jemand, *nadie* niemand. *alguno* und *ninguno* werden vor männlichen Substantiven zu *algún* und *ningún*.",
+  "Nach dem Verb brauchen *nada*, *nadie* und *ninguno* vorn ein *no*: *No conozco a nadie*. Als Objekt haben *alguien* und *nadie* ein *a* davor.",
+  "Adverbien bildest du aus der weiblichen Form und *-mente*: *lenta*, *lentamente*. Der Akzent des Adjektivs bleibt: *fácilmente*. Eigene Formen sind *bien* und *mal*. Bei zwei Adverbien steht *-mente* nur am zweiten: *lenta y claramente*."
+ ],
+ "hero": {
+  "es": "Ana trabaja [mucho] y está [muy] cansada.",
+  "de": "Ana arbeitet viel und ist sehr müde."
+ },
+ "tables": [
+  {
+   "title": "Etwas und nichts",
+   "head": [
+    "Ja",
+    "Nein"
+   ],
+   "rows": [
+    [
+     "*algo* etwas",
+     "*nada* nichts"
+    ],
+    [
+     "*alguien* jemand",
+     "*nadie* niemand"
+    ],
+    [
+     "*algún libro* irgendein Buch",
+     "*ningún libro* kein Buch"
+    ],
+    [
+     "*siempre* immer",
+     "*nunca* nie"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das deutsche „sehr“ steht auch bei Verben. Im Spanischen heißt es dort *mucho*.",
+  "wrong": "Me gusta muy.",
+  "right": "Me gusta [mucho]."
+ },
+ "examples": [
+  {
+   "es": "Hace [mucho] calor.",
+   "de": "Es ist sehr heiß."
+  },
+  {
+   "es": "Hablas español [muy] bien.",
+   "de": "Du sprichst sehr gut Spanisch."
+  },
+  {
+   "es": "No hay [nadie] en casa.",
+   "de": "Es ist niemand zu Hause."
+  },
+  {
+   "es": "¿Quieres [algo] de beber?",
+   "de": "Möchtest du etwas zu trinken?"
+  },
+  {
+   "es": "No tengo [ningún] problema.",
+   "de": "Ich habe kein Problem."
+  },
+  {
+   "es": "Conduce muy lenta[mente].",
+   "de": "Er fährt sehr langsam."
+  },
+  {
+   "es": "Este libro es [mucho] mejor.",
+   "de": "Dieses Buch ist viel besser."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-14-01",
+   "t": "choice",
+   "q": "La sopa está ___ caliente.",
+   "de": "Die Suppe ist sehr heiß.",
+   "options": [
+    "muy",
+    "mucho",
+    "mucha"
+   ],
+   "answer": 0,
+   "why": "Vor Adjektiven steht *muy*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-02",
+   "t": "choice",
+   "q": "Mi hijo duerme ___.",
+   "de": "Mein Sohn schläft viel.",
+   "options": [
+    "mucho",
+    "muy",
+    "muchos"
+   ],
+   "answer": 0,
+   "why": "Bei Verben steht *mucho*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-03",
+   "t": "choice",
+   "q": "Tengo ___ hambre.",
+   "de": "Ich habe großen Hunger.",
+   "options": [
+    "mucha",
+    "muy",
+    "mucho"
+   ],
+   "answer": 0,
+   "why": "*hambre* ist ein weibliches Substantiv, deshalb *mucha*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-04",
+   "t": "choice",
+   "q": "No he visto ___.",
+   "de": "Ich habe niemanden gesehen.",
+   "options": [
+    "a nadie",
+    "nadie",
+    "a alguien"
+   ],
+   "answer": 0,
+   "why": "Als Objekt hat *nadie* ein *a* davor.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-05",
+   "t": "choice",
+   "q": "Habla ___.",
+   "de": "Er spricht deutlich.",
+   "options": [
+    "claramente",
+    "claromente",
+    "clarmente"
+   ],
+   "answer": 0,
+   "why": "Grundlage ist die weibliche Form *clara*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-06",
+   "t": "gap",
+   "q": "Hay ___ gente en la calle.",
+   "de": "Es sind viele Leute auf der Straße.",
+   "answers": [
+    "mucha"
+   ],
+   "why": "*gente* ist weiblich und Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-07",
+   "t": "gap",
+   "q": "Este hotel es ___ más barato.",
+   "de": "Dieses Hotel ist viel billiger.",
+   "answers": [
+    "mucho"
+   ],
+   "why": "Vor einem Vergleich steht *mucho*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-08",
+   "t": "gap",
+   "q": "No entiendo ___.",
+   "de": "Ich verstehe nichts.",
+   "answers": [
+    "nada"
+   ],
+   "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-09",
+   "t": "gap",
+   "q": "¿Hay ___ en el baño?",
+   "de": "Ist jemand im Bad?",
+   "answers": [
+    "alguien"
+   ],
+   "why": "Jemand heißt *alguien*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-10",
+   "t": "gap",
+   "q": "No tengo ___ libro de cocina.",
+   "de": "Ich habe kein einziges Kochbuch.",
+   "answers": [
+    "ningún"
+   ],
+   "why": "Vor männlichen Substantiven wird *ninguno* zu *ningún*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-11",
+   "t": "gap",
+   "q": "Podéis llegar ___ en metro. (fácil)",
+   "de": "Ihr könnt mit der U-Bahn leicht hinkommen.",
+   "answers": [
+    "fácilmente"
+   ],
+   "why": "Der Akzent des Adjektivs bleibt.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-12",
+   "t": "order",
+   "de": "Das Zimmer ist sehr klein.",
+   "answers": [
+    "La habitación es muy pequeña."
+   ],
+   "extra": [
+    "mucho"
+   ],
+   "why": "Vor Adjektiven steht *muy*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-13",
+   "t": "order",
+   "de": "Heute arbeite ich viel.",
+   "answers": [
+    "Hoy trabajo mucho.",
+    "Trabajo mucho hoy."
+   ],
+   "extra": [
+    "muy"
+   ],
+   "why": "Bei Verben steht *mucho*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-14",
+   "t": "order",
+   "de": "Ich will nichts essen.",
+   "answers": [
+    "No quiero comer nada."
+   ],
+   "extra": [
+    "algo"
+   ],
+   "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-15",
+   "t": "order",
+   "de": "Hast du etwas gekauft?",
+   "answers": [
+    "¿Has comprado algo?"
+   ],
+   "extra": [
+    "alguien"
+   ],
+   "why": "Etwas heißt *algo*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-16",
+   "t": "order",
+   "de": "Normalerweise frühstücke ich zu Hause.",
+   "answers": [
+    "Normalmente desayuno en casa.",
+    "Desayuno normalmente en casa.",
+    "Desayuno en casa normalmente."
+   ],
+   "extra": [
+    "normal"
+   ],
+   "why": "Das Adverb endet auf *-mente*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-17",
+   "t": "translate",
+   "de": "Ich bin sehr müde. (ich: eine Frau)",
+   "answers": [
+    "estoy muy cansada.",
+    "Yo estoy muy cansada."
+   ],
+   "why": "Vor Adjektiven steht *muy*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-18",
+   "t": "translate",
+   "de": "Danke, es gefällt mir sehr. (das Bild)",
+   "answers": [
+    "Gracias, me gusta mucho.",
+    "Gracias, me encanta."
+   ],
+   "why": "Bei Verben steht *mucho*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-19",
+   "t": "translate",
+   "de": "Niemand weiß es.",
+   "answers": [
+    "Nadie lo sabe.",
+    "No lo sabe nadie."
+   ],
+   "why": "Vor dem Verb steht *nadie* ohne *no*.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-20",
+   "t": "translate",
+   "de": "Wir haben viele Freunde in Spanien.",
+   "answers": [
+    "Tenemos muchos amigos en España.",
+    "Nosotros tenemos muchos amigos en España.",
+    "Tenemos muchas amigas en España.",
+    "Nosotros tenemos muchas amigas en España.",
+    "Nosotras tenemos muchos amigos en España.",
+    "Nosotras tenemos muchas amigas en España.",
+    "En España tenemos muchos amigos.",
+    "En España nosotros tenemos muchos amigos.",
+    "En España tenemos muchas amigas.",
+    "En España nosotros tenemos muchas amigas.",
+    "En España nosotras tenemos muchos amigos.",
+    "En España nosotras tenemos muchas amigas."
+   ],
+   "why": "Vor Substantiven wird *mucho* angeglichen.",
+   "checked": false
+  },
+  {
+   "id": "a2-14-21",
+   "t": "translate",
+   "de": "Ich sehe nichts.",
+   "answers": [
+    "No veo nada.",
+    "Yo no veo nada."
+   ],
+   "why": "Nach dem Verb steht *nada*, vorn steht *no*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Conozco a alguien aquí.",
+   "task": "Sag das Gegenteil.",
+   "to": "No conozco a nadie aquí."
+  },
+  {
+   "from": "El tren es lento.",
+   "task": "Sag es mit einem Adverb: El tren va …",
+   "to": "El tren va lentamente."
+  }
+ ],
+ "speak": {
+  "pattern": "… es muy …, me gusta mucho …, pero no … nada",
+  "de": "Beschreib einen Ort oder eine Stadt: Was ist sehr so, was magst du sehr, was gibt es gar nicht?",
+  "examples": [
+   "Mi barrio es muy tranquilo, me gusta mucho el parque, pero por la noche no hay nada abierto.",
+   "Granada es muy bonita, me gusta mucho su comida, pero no conozco a nadie allí.",
+   "Mi oficina es muy moderna, me gusta mucho mi mesa, pero no me gusta nada el café."
+  ]
+ },
+ "checked": false
+}

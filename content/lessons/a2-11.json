@@ -1,0 +1,373 @@
+{
+ "id": "a2-11",
+ "level": "A2",
+ "n": 11,
+ "title": "por und para",
+ "short": "por oder para",
+ "rule": [
+  "*para* blickt nach vorn: Ziel, Zweck, Empfänger, Frist. *Es para ti*, *estudio para aprender*, *para el lunes*.",
+  "*por* blickt zurück oder hindurch: Grund, Weg, Mittel, Tausch, Häufigkeit. *Por la lluvia*, *por el parque*, *por correo*, *por diez euros*, *dos veces por semana*.",
+  "„Um zu“ heißt *para* mit Infinitiv: *Ahorro para viajar*. Auf die Frage „Warum?“ antwortest du mit *porque* und einem Satz oder mit *por* und einem Substantiv.",
+  "Tageszeiten ohne Uhrzeit stehen mit *por*: *por la mañana*. Mit Uhrzeit steht *de*: *a las ocho de la mañana*.",
+  "Feste Wendungen lernst du am besten ganz: *por favor*, *por fin*, *por ejemplo*, *por eso*, *por supuesto*, *para siempre*."
+ ],
+ "hero": {
+  "es": "Este regalo es [para] ti, [por] tu ayuda.",
+  "de": "Dieses Geschenk ist für dich, als Dank für deine Hilfe."
+ },
+ "tables": [
+  {
+   "title": "Wann was steht",
+   "head": [
+    "para",
+    "por"
+   ],
+   "rows": [
+    [
+     "Ziel: *para Madrid*",
+     "Weg: *por Madrid*"
+    ],
+    [
+     "Empfänger: *para Ana*",
+     "Grund: *por Ana*"
+    ],
+    [
+     "Zweck: *para comer*",
+     "Tausch: *por dos euros*"
+    ],
+    [
+     "Frist: *para mañana*",
+     "Tageszeit: *por la tarde*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das deutsche „für“ ist nicht immer *para*. Bei Preisen und Tausch steht *por*.",
+  "wrong": "Lo compré para veinte euros.",
+  "right": "Lo compré [por] veinte euros."
+ },
+ "examples": [
+  {
+   "es": "Trabajo [para] ganar dinero.",
+   "de": "Ich arbeite, um Geld zu verdienen."
+  },
+  {
+   "es": "Paseamos [por] la playa.",
+   "de": "Wir spazieren den Strand entlang."
+  },
+  {
+   "es": "Necesito el informe [para] el viernes.",
+   "de": "Ich brauche den Bericht bis Freitag."
+  },
+  {
+   "es": "Voy al gimnasio dos veces [por] semana.",
+   "de": "Ich gehe zweimal pro Woche ins Fitnessstudio."
+  },
+  {
+   "es": "Gracias [por] todo.",
+   "de": "Danke für alles."
+  },
+  {
+   "es": "¿Hay algo [para] mí?",
+   "de": "Ist etwas für mich da?"
+  },
+  {
+   "es": "No salimos [por] el frío.",
+   "de": "Wir gehen wegen der Kälte nicht raus."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "a2-11-01",
+   "t": "choice",
+   "q": "Este café es ___ Marta.",
+   "de": "Dieser Kaffee ist für Marta.",
+   "options": [
+    "para",
+    "por",
+    "a"
+   ],
+   "answer": 0,
+   "why": "Marta bekommt den Kaffee, sie ist die Empfängerin.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-02",
+   "t": "choice",
+   "q": "Muchas gracias ___ tu mensaje.",
+   "de": "Vielen Dank für deine Nachricht.",
+   "options": [
+    "por",
+    "para",
+    "de"
+   ],
+   "answer": 0,
+   "why": "*gracias* steht immer mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-03",
+   "t": "choice",
+   "q": "Mañana salimos ___ Sevilla. Vamos a estar allí una semana.",
+   "de": "Morgen fahren wir nach Sevilla. Wir werden eine Woche dort sein.",
+   "options": [
+    "para",
+    "por",
+    "en"
+   ],
+   "answer": 0,
+   "why": "Sevilla ist das Ziel der Reise.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-04",
+   "t": "choice",
+   "q": "Te mando la foto ___ correo electrónico.",
+   "de": "Ich schicke dir das Foto per E-Mail.",
+   "options": [
+    "por",
+    "para",
+    "con"
+   ],
+   "answer": 0,
+   "why": "Das Mittel steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-05",
+   "t": "choice",
+   "q": "Los deberes son ___ el martes.",
+   "de": "Die Hausaufgaben sind für Dienstag.",
+   "options": [
+    "para",
+    "por",
+    "en"
+   ],
+   "answer": 0,
+   "why": "Eine Frist steht mit *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-06",
+   "t": "gap",
+   "q": "Estudio español ___ trabajar en España.",
+   "de": "Ich lerne Spanisch, um in Spanien zu arbeiten.",
+   "answers": [
+    "para"
+   ],
+   "why": "„Um zu“ heißt *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-07",
+   "t": "gap",
+   "q": "___ la tarde leo un poco.",
+   "de": "Am Nachmittag lese ich ein bisschen.",
+   "answers": [
+    "por"
+   ],
+   "why": "Tageszeiten ohne Uhrzeit stehen mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-08",
+   "t": "gap",
+   "q": "Pagué diez euros ___ la entrada.",
+   "de": "Ich habe zehn Euro für die Eintrittskarte bezahlt.",
+   "answers": [
+    "por"
+   ],
+   "why": "Bei Preisen und Tausch steht *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-09",
+   "t": "gap",
+   "q": "El tren pasa ___ Zaragoza.",
+   "de": "Der Zug fährt über Zaragoza.",
+   "answers": [
+    "por"
+   ],
+   "why": "Der Weg führt hindurch, also *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-10",
+   "t": "gap",
+   "q": "No fuimos a la playa ___ la lluvia.",
+   "de": "Wegen des Regens sind wir nicht an den Strand gegangen.",
+   "answers": [
+    "por"
+   ],
+   "why": "Ein Grund steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-11",
+   "t": "gap",
+   "q": "Necesito unas gafas ___ leer.",
+   "de": "Ich brauche eine Brille zum Lesen.",
+   "answers": [
+    "para"
+   ],
+   "why": "Der Zweck steht mit *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-12",
+   "t": "order",
+   "de": "Das ist ein Geschenk für meinen Vater.",
+   "answers": [
+    "Es un regalo para mi padre."
+   ],
+   "extra": [
+    "por"
+   ],
+   "why": "Der Empfänger steht mit *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-13",
+   "t": "order",
+   "de": "Wir gehen durch den Park.",
+   "answers": [
+    "Vamos por el parque."
+   ],
+   "extra": [
+    "para"
+   ],
+   "why": "Der Weg steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-14",
+   "t": "order",
+   "de": "Ich rufe an, um einen Tisch zu reservieren.",
+   "answers": [
+    "Llamo para reservar una mesa."
+   ],
+   "extra": [
+    "por"
+   ],
+   "why": "„Um zu“ heißt *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-15",
+   "t": "order",
+   "de": "Ich gehe einmal pro Woche schwimmen.",
+   "answers": [
+    "Voy a nadar una vez por semana.",
+    "Una vez por semana voy a nadar."
+   ],
+   "extra": [
+    "para"
+   ],
+   "why": "Häufigkeit steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-16",
+   "t": "order",
+   "de": "Danke für das Essen.",
+   "answers": [
+    "Gracias por la comida."
+   ],
+   "extra": [
+    "para"
+   ],
+   "why": "*gracias* steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-17",
+   "t": "translate",
+   "de": "Das ist für dich.",
+   "answers": [
+    "Es para ti.",
+    "Esto es para ti.",
+    "Eso es para ti."
+   ],
+   "why": "Nach *para* heißt es *ti*, ohne Akzent.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-18",
+   "t": "translate",
+   "de": "Ich brauche es bis morgen. (das Auto)",
+   "answers": [
+    "lo necesito para mañana.",
+    "Yo lo necesito para mañana."
+   ],
+   "why": "Eine Frist steht mit *para*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-19",
+   "t": "translate",
+   "de": "Danke für deine Hilfe.",
+   "answers": [
+    "Gracias por tu ayuda.",
+    "Muchas gracias por tu ayuda.",
+    "Gracias por ayudarme.",
+    "Muchas gracias por ayudarme."
+   ],
+   "why": "*gracias* steht mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-20",
+   "t": "translate",
+   "de": "Morgens trinke ich Kaffee.",
+   "answers": [
+    "Por la mañana bebo café.",
+    "Por la mañana yo bebo café.",
+    "Por la mañana tomo café.",
+    "Por la mañana yo tomo café.",
+    "Por las mañanas bebo café.",
+    "Por las mañanas yo bebo café.",
+    "Por las mañanas tomo café.",
+    "Por las mañanas yo tomo café.",
+    "Bebo café por la mañana.",
+    "Yo bebo café por la mañana.",
+    "Tomo café por la mañana.",
+    "Yo tomo café por la mañana.",
+    "Bebo café por las mañanas.",
+    "Yo bebo café por las mañanas.",
+    "Tomo café por las mañanas.",
+    "Yo tomo café por las mañanas."
+   ],
+   "why": "Tageszeiten stehen mit *por*.",
+   "checked": false
+  },
+  {
+   "id": "a2-11-21",
+   "t": "translate",
+   "de": "Ich lerne, um die Prüfung zu bestehen.",
+   "answers": [
+    "Estudio para aprobar el examen.",
+    "Yo estudio para aprobar el examen."
+   ],
+   "why": "„Um zu“ heißt *para*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Voy al mercado porque quiero comprar fruta.",
+   "task": "Sag es kürzer mit para.",
+   "to": "Voy al mercado para comprar fruta."
+  }
+ ],
+ "speak": {
+  "pattern": "Aprendo español para … y por …",
+  "de": "Sag, wozu du Spanisch lernst und aus welchem Grund du damit angefangen hast.",
+  "examples": [
+   "Aprendo español para hablar con la gente y por mis amigos de Valencia.",
+   "Ahorro para viajar a Cádiz y por la tarde trabajo en un bar.",
+   "Voy al gimnasio dos veces por semana para estar en forma."
+  ]
+ },
+ "checked": false
+}
