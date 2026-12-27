@@ -3,7 +3,8 @@ import { expect, test, type Page } from '@playwright/test'
 import { fact, home, learn, ready } from './hilfe.ts'
 
 const verbs = JSON.parse(fs.readFileSync('content/verbs.json', 'utf8')) as { id: string; checked: boolean }[]
-const has = { verbs: verbs.some((v) => v.checked), lessons: fs.readdirSync('content/lessons').length > 0 }
+const has = { verbs: verbs.some((v) => v.checked) }
+const lessonIds = fs.existsSync('content/lessons') ? fs.readdirSync('content/lessons').filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).filter((id) => (JSON.parse(fs.readFileSync(`content/lessons/${id}.json`, 'utf8')) as { checked: boolean }).checked) : []
 const watch = (page: Page) => { const e: string[] = []; page.on('pageerror', (x) => e.push(x.message)); page.on('console', (m) => { if (m.type() === 'error') e.push(m.text()) }); return e }
 
 test('Weiterlernen startet sofort, speichert und zeigt am Ende den Balken', async ({ page }) => {
@@ -27,7 +28,7 @@ for (const scheme of ['light', 'dark'] as const) test(`Alle Bildschirme passen i
   await page.goto('./'); await ready(page)
   const paths = ['/', '/vokabeln', '/vokabeln/saludos', '/eigene', '/fehlerheft', '/grammatik', '/verben', '/koennen', '/einstufung', '/gespraech', '/einstellungen', '/technik', '/quellen', '/gibtsnicht']
   if (has.verbs) paths.push('/verben/tener', '/verben/ueben')
-  for (const f of fs.readdirSync('content/lessons')) paths.push('/grammatik/' + f.replace('.json', ''))
+  for (const id of lessonIds) paths.push('/grammatik/' + id)
   for (const p of paths) {
     await page.evaluate((x) => { location.hash = '#' + x }, p)
     await page.waitForTimeout(60)
