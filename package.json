@@ -1,0 +1,38 @@
+{
+  "name": "spanisch-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check:content && tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:content": "node scripts/check-content.ts",
+    "check:verbs": "node scripts/check-verbs.ts",
+    "push": "./scripts/push.sh"
+  },
+  "dependencies": {
+    "dexie": "^4.4.7",
+    "dexie-cloud-addon": "^4.4.16",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@fontsource/fira-sans": "^6.0.1",
+    "@fontsource/ibarra-real-nova": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "dexie-cloud": "^3.0.7",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,362 @@
+{
+ "id": "restaurante",
+ "title": "Im Restaurant",
+ "topic": "Essen, Trinken, Restaurant",
+ "level": "A1",
+ "order": 2,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué pides en tu restaurante favorito?",
+  "de": "Erzähl, was du in deinem Lieblingsrestaurant bestellst.",
+  "words": [
+   "de primero",
+   "de segundo",
+   "de postre"
+  ],
+  "model": "Voy a un restaurante cerca de casa. De primero pido una ensalada y de segundo, pescado. De postre tomo un flan. Para beber, agua. No es caro.",
+  "modelDe": "Ich gehe in ein Restaurant in der Nähe. Als Vorspeise bestelle ich einen Salat und als Hauptgericht Fisch. Zum Nachtisch nehme ich einen Flan. Zu trinken Wasser. Es ist nicht teuer."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "restaurante-001",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cuenta",
+   "mark": "la",
+   "de": "die Rechnung im Restaurant",
+   "hint": "Nicht: la factura",
+   "forms": null,
+   "example": {
+    "es": "¿Nos trae la cuenta, por favor?",
+    "de": "Bringen Sie uns bitte die Rechnung?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-002",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el camarero",
+   "mark": "el",
+   "de": "der Kellner",
+   "hint": "Die Kellnerin: la camarera",
+   "forms": null,
+   "example": {
+    "es": "El camarero es muy amable.",
+    "de": "Der Kellner ist sehr freundlich."
+   },
+   "region": "In Lateinamerika oft: *el mesero*, *el mozo*",
+   "checked": true
+  },
+  {
+   "id": "restaurante-003",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la carta",
+   "mark": "la",
+   "de": "die Speisekarte",
+   "hint": "Heißt auch: der Brief",
+   "forms": null,
+   "example": {
+    "es": "¿Nos trae la carta, por favor?",
+    "de": "Bringen Sie uns bitte die Speisekarte?"
+   },
+   "region": "In Lateinamerika oft: *el menú*",
+   "checked": true
+  },
+  {
+   "id": "restaurante-004",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "verb",
+   "es": "pedir",
+   "mark": "ir",
+   "de": "bestellen, bitten um",
+   "hint": "Unregelmäßig: yo pido",
+   "forms": null,
+   "example": {
+    "es": "Yo siempre pido pescado.",
+    "de": "Ich bestelle immer Fisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-005",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "verb",
+   "es": "reservar",
+   "mark": "ar",
+   "de": "reservieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero reservar una mesa.",
+    "de": "Ich möchte einen Tisch reservieren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-006",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el primer plato",
+   "mark": "el",
+   "de": "der erste Gang, die Vorspeise",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De primer plato hay sopa.",
+    "de": "Als ersten Gang gibt es Suppe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-007",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el segundo plato",
+   "mark": "el",
+   "de": "der zweite Gang, das Hauptgericht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El segundo plato es carne.",
+    "de": "Das Hauptgericht ist Fleisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-008",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el postre",
+   "mark": "el",
+   "de": "der Nachtisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "De postre quiero fruta.",
+    "de": "Zum Nachtisch möchte ich Obst."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-009",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la propina",
+   "mark": "la",
+   "de": "das Trinkgeld",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La propina no es obligatoria.",
+    "de": "Trinkgeld ist nicht Pflicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-010",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la servilleta",
+   "mark": "la",
+   "de": "die Serviette",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito una servilleta.",
+    "de": "Ich brauche eine Serviette."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-011",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el tenedor",
+   "mark": "el",
+   "de": "die Gabel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No tengo tenedor.",
+    "de": "Ich habe keine Gabel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-012",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la cuchara",
+   "mark": "la",
+   "de": "der Löffel",
+   "hint": "Der kleine Löffel: la cucharilla",
+   "forms": null,
+   "example": {
+    "es": "Como la sopa con cuchara.",
+    "de": "Ich esse die Suppe mit dem Löffel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-013",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el cuchillo",
+   "mark": "el",
+   "de": "das Messer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El cuchillo está en la mesa.",
+    "de": "Das Messer liegt auf dem Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-014",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "adj",
+   "es": "picante",
+   "mark": null,
+   "de": "scharf",
+   "hint": "Nur beim Geschmack",
+   "forms": null,
+   "example": {
+    "es": "¿Este plato es picante?",
+    "de": "Ist dieses Gericht scharf?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-015",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la ración",
+   "mark": "la",
+   "de": "die Portion zum Teilen",
+   "hint": "Größer als eine tapa",
+   "forms": null,
+   "example": {
+    "es": "Queremos una ración de jamón.",
+    "de": "Wir möchten eine Portion Schinken."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-016",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la tapa",
+   "mark": "la",
+   "de": "die Tapa, das Häppchen",
+   "hint": "Heißt auch: der Deckel",
+   "forms": null,
+   "example": {
+    "es": "Tomamos unas tapas en el bar.",
+    "de": "Wir essen ein paar Tapas in der Bar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-017",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "el menú del día",
+   "mark": "el",
+   "de": "das Tagesmenü",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El menú del día cuesta doce euros.",
+    "de": "Das Tagesmenü kostet zwölf Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-018",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "noun",
+   "es": "la mesa",
+   "mark": "la",
+   "de": "der Tisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La mesa está libre.",
+    "de": "Der Tisch ist frei."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-019",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¡que aproveche!",
+   "mark": null,
+   "de": "guten Appetit!",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí tiene la paella. ¡Que aproveche!",
+    "de": "Hier ist Ihre Paella. Guten Appetit!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "restaurante-020",
+   "pack": "restaurante",
+   "level": "A1",
+   "type": "phrase",
+   "es": "para llevar",
+   "mark": null,
+   "de": "zum Mitnehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un café para llevar, por favor.",
+    "de": "Einen Kaffee zum Mitnehmen, bitte."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

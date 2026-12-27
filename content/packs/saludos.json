@@ -1,0 +1,362 @@
+{
+ "id": "saludos",
+ "title": "Begrüßen und vorstellen",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "A1",
+ "order": 1,
+ "version": 1,
+ "speak": {
+  "q": "¿Quién eres?",
+  "de": "Stell dich vor: Name, Herkunft, Wohnort.",
+  "words": [
+   "me llamo",
+   "soy de",
+   "vivo en"
+  ],
+  "model": "Hola, buenos días. Me llamo Anna y soy de Alemania. Vivo en Múnich y trabajo en una oficina. Mucho gusto.",
+  "modelDe": "Hallo, guten Tag. Ich heiße Anna und bin aus Deutschland. Ich wohne in München und arbeite in einem Büro. Freut mich."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "saludos-001",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hola",
+   "mark": null,
+   "de": "hallo",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hola, ¿qué tal?",
+    "de": "Hallo, wie geht’s?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-002",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "buenos días",
+   "mark": null,
+   "de": "guten Morgen, guten Tag",
+   "hint": "Bis zum Mittagessen",
+   "forms": null,
+   "example": {
+    "es": "Buenos días, señora Ruiz.",
+    "de": "Guten Morgen, Frau Ruiz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-003",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "buenas tardes",
+   "mark": null,
+   "de": "guten Tag, guten Abend",
+   "hint": "Vom Mittagessen bis es dunkel wird",
+   "forms": null,
+   "example": {
+    "es": "Buenas tardes, ¿está Pablo?",
+    "de": "Guten Tag, ist Pablo da?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-004",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "buenas noches",
+   "mark": null,
+   "de": "guten Abend, gute Nacht",
+   "hint": "Wenn es dunkel ist, auch zum Abschied",
+   "forms": null,
+   "example": {
+    "es": "Buenas noches, hasta mañana.",
+    "de": "Gute Nacht, bis morgen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-005",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "adiós",
+   "mark": null,
+   "de": "tschüss, auf Wiedersehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Adiós, Marta.",
+    "de": "Tschüss, Marta."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-006",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hasta luego",
+   "mark": null,
+   "de": "bis später",
+   "hint": "In Spanien der häufigste Abschied, auch ohne Verabredung",
+   "forms": null,
+   "example": {
+    "es": "Hasta luego, Juan.",
+    "de": "Bis später, Juan."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-007",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "hasta mañana",
+   "mark": null,
+   "de": "bis morgen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hasta mañana, chicos.",
+    "de": "Bis morgen, Leute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-008",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿qué tal?",
+   "mark": null,
+   "de": "wie geht’s?",
+   "hint": "Kurz und locker",
+   "forms": null,
+   "example": {
+    "es": "Hola, Ana, ¿qué tal?",
+    "de": "Hallo Ana, wie geht’s?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-009",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¿cómo estás?",
+   "mark": null,
+   "de": "wie geht es dir?",
+   "hint": "Ausführlicher als: ¿qué tal?",
+   "forms": null,
+   "example": {
+    "es": "Hola, Luis, ¿cómo estás?",
+    "de": "Hallo Luis, wie geht es dir?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-010",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "muy bien",
+   "mark": null,
+   "de": "sehr gut",
+   "hint": "Als Antwort auf „Wie geht’s?“",
+   "forms": null,
+   "example": {
+    "es": "Estoy muy bien, gracias.",
+    "de": "Mir geht es sehr gut, danke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-011",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "mucho gusto",
+   "mark": null,
+   "de": "freut mich",
+   "hint": "Beim Kennenlernen, eher höflich",
+   "forms": null,
+   "example": {
+    "es": "Mucho gusto, soy Carmen.",
+    "de": "Freut mich, ich bin Carmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-012",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "encantado",
+   "mark": "o",
+   "de": "sehr erfreut",
+   "hint": "Eine Frau sagt: encantada",
+   "forms": null,
+   "example": {
+    "es": "Encantado, me llamo Pedro.",
+    "de": "Sehr erfreut, ich heiße Pedro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-013",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "noun",
+   "es": "el nombre",
+   "mark": "el",
+   "de": "der Vorname, der Name",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es tu nombre?",
+    "de": "Wie ist dein Name?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-014",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "noun",
+   "es": "el apellido",
+   "mark": "el",
+   "de": "der Nachname",
+   "hint": "In Spanien haben die meisten zwei",
+   "forms": null,
+   "example": {
+    "es": "Mi primer apellido es García.",
+    "de": "Mein erster Nachname ist García."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-015",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "verb",
+   "es": "llamarse",
+   "mark": "arse",
+   "de": "heißen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me llamo Laura.",
+    "de": "Ich heiße Laura."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-016",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "ser de",
+   "mark": null,
+   "de": "kommen aus, stammen aus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Soy de Alemania.",
+    "de": "Ich komme aus Deutschland."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-017",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "noun",
+   "es": "el señor",
+   "mark": "el",
+   "de": "der Herr",
+   "hint": "In der Anrede ohne Artikel",
+   "forms": null,
+   "example": {
+    "es": "Buenos días, señor López.",
+    "de": "Guten Tag, Herr López."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-018",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "noun",
+   "es": "la señora",
+   "mark": "la",
+   "de": "die Frau, die Dame",
+   "hint": "In der Anrede ohne Artikel",
+   "forms": null,
+   "example": {
+    "es": "La señora Gil no está.",
+    "de": "Frau Gil ist nicht da."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-019",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "noun",
+   "es": "el amigo",
+   "mark": "el",
+   "de": "der Freund",
+   "hint": "Rein freundschaftlich, die Freundin: la amiga",
+   "forms": null,
+   "example": {
+    "es": "Pablo es mi amigo.",
+    "de": "Pablo ist mein Freund."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "saludos-020",
+   "pack": "saludos",
+   "level": "A1",
+   "type": "phrase",
+   "es": "¡bienvenido!",
+   "mark": "o",
+   "de": "willkommen!",
+   "hint": "Zu einer Frau: ¡bienvenida!",
+   "forms": null,
+   "example": {
+    "es": "¡Bienvenido a Madrid, Javier!",
+    "de": "Willkommen in Madrid, Javier!"
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

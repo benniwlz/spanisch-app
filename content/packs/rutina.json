@@ -1,0 +1,362 @@
+{
+ "id": "rutina",
+ "title": "Tagesablauf",
+ "topic": "Alltag und Zuhause",
+ "level": "A1",
+ "order": 5,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es un día normal para ti?",
+  "de": "Beschreib einen normalen Tag.",
+  "words": [
+   "me levanto",
+   "desayuno",
+   "me acuesto"
+  ],
+  "model": "Me levanto a las siete y me ducho. Después desayuno pan con tomate. Trabajo hasta las cinco. Por la noche ceno, veo una serie y me acuesto a las once.",
+  "modelDe": "Ich stehe um sieben auf und dusche. Danach frühstücke ich Brot mit Tomate. Ich arbeite bis fünf. Abends esse ich, sehe eine Serie und gehe um elf ins Bett."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "rutina-001",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "despertarse",
+   "mark": "arse",
+   "de": "aufwachen",
+   "hint": "Unregelmäßig: me despierto",
+   "forms": null,
+   "example": {
+    "es": "Me despierto a las seis.",
+    "de": "Ich wache um sechs auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-002",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "levantarse",
+   "mark": "arse",
+   "de": "aufstehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me levanto temprano.",
+    "de": "Ich stehe früh auf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-003",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "ducharse",
+   "mark": "arse",
+   "de": "duschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me ducho por la mañana.",
+    "de": "Ich dusche morgens."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-004",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "vestirse",
+   "mark": "irse",
+   "de": "sich anziehen",
+   "hint": "Unregelmäßig: me visto",
+   "forms": null,
+   "example": {
+    "es": "Los niños se visten solos.",
+    "de": "Die Kinder ziehen sich allein an."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-005",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "desayunar",
+   "mark": "ar",
+   "de": "frühstücken",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Desayuno en un bar.",
+    "de": "Ich frühstücke in einer Bar."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-006",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "comer",
+   "mark": "er",
+   "de": "essen, zu Mittag essen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En España comemos a las dos.",
+    "de": "In Spanien essen wir um zwei zu Mittag."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-007",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "cenar",
+   "mark": "ar",
+   "de": "zu Abend essen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cenamos a las nueve.",
+    "de": "Wir essen um neun zu Abend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-008",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "acostarse",
+   "mark": "arse",
+   "de": "ins Bett gehen",
+   "hint": "Unregelmäßig: me acuesto",
+   "forms": null,
+   "example": {
+    "es": "Me acuesto a las once.",
+    "de": "Ich gehe um elf ins Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-009",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "dormir",
+   "mark": "ir",
+   "de": "schlafen",
+   "hint": "Unregelmäßig: yo duermo",
+   "forms": null,
+   "example": {
+    "es": "Duermo ocho horas.",
+    "de": "Ich schlafe acht Stunden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-010",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "empezar",
+   "mark": "ar",
+   "de": "anfangen",
+   "hint": "Unregelmäßig: yo empiezo",
+   "forms": null,
+   "example": {
+    "es": "Empiezo a trabajar a las nueve.",
+    "de": "Ich fange um neun an zu arbeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-011",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "terminar",
+   "mark": "ar",
+   "de": "beenden, enden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La clase termina a la una.",
+    "de": "Der Unterricht endet um eins."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-012",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "volver",
+   "mark": "er",
+   "de": "zurückkommen, zurückkehren",
+   "hint": "Unregelmäßig: yo vuelvo",
+   "forms": null,
+   "example": {
+    "es": "Vuelvo a casa a las seis.",
+    "de": "Ich komme um sechs nach Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-013",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "salir",
+   "mark": "ir",
+   "de": "hinausgehen, ausgehen",
+   "hint": "Unregelmäßig: yo salgo",
+   "forms": null,
+   "example": {
+    "es": "Salgo de casa a las ocho.",
+    "de": "Ich gehe um acht aus dem Haus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-014",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "descansar",
+   "mark": "ar",
+   "de": "sich ausruhen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los domingos descanso.",
+    "de": "Sonntags ruhe ich mich aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-015",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "verb",
+   "es": "lavarse",
+   "mark": "arse",
+   "de": "sich waschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me lavo las manos.",
+    "de": "Ich wasche mir die Hände."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-016",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "phrase",
+   "es": "lavarse los dientes",
+   "mark": null,
+   "de": "sich die Zähne putzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me lavo los dientes después de comer.",
+    "de": "Ich putze mir nach dem Essen die Zähne."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-017",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "adv",
+   "es": "temprano",
+   "mark": null,
+   "de": "früh",
+   "hint": "In Spanien auch sehr üblich: pronto",
+   "forms": null,
+   "example": {
+    "es": "Hoy me acuesto temprano.",
+    "de": "Heute gehe ich früh ins Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-018",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "adv",
+   "es": "tarde",
+   "mark": null,
+   "de": "spät",
+   "hint": "la tarde heißt: der Nachmittag",
+   "forms": null,
+   "example": {
+    "es": "Es tarde, tengo sueño.",
+    "de": "Es ist spät, ich bin müde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-019",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "adv",
+   "es": "siempre",
+   "mark": null,
+   "de": "immer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Siempre como en casa.",
+    "de": "Ich esse immer zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "rutina-020",
+   "pack": "rutina",
+   "level": "A1",
+   "type": "phrase",
+   "es": "todos los días",
+   "mark": null,
+   "de": "jeden Tag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estudio español todos los días.",
+    "de": "Ich lerne jeden Tag Spanisch."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

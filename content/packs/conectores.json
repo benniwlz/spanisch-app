@@ -1,0 +1,362 @@
+{
+ "id": "conectores",
+ "title": "Kleine Wörter",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "A1",
+ "order": 4,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te gusta y por qué?",
+  "de": "Erzähl, was du magst und warum.",
+  "words": [
+   "porque",
+   "pero",
+   "también"
+  ],
+  "model": "Me gusta mucho Madrid porque tiene muchos parques. También me gusta la comida. Pero en verano hace demasiado calor. Entonces voy a la playa.",
+  "modelDe": "Ich mag Madrid sehr, weil es viele Parks hat. Ich mag auch das Essen. Aber im Sommer ist es zu heiß. Dann fahre ich ans Meer."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "conectores-001",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "y",
+   "mark": null,
+   "de": "und",
+   "hint": "Vor gesprochenem i wird es zu e: padre e hijo",
+   "forms": null,
+   "example": {
+    "es": "Ana y Luis son amigos.",
+    "de": "Ana und Luis sind Freunde."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-002",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "o",
+   "mark": null,
+   "de": "oder",
+   "hint": "Vor o- und ho- wird es zu u: siete u ocho",
+   "forms": null,
+   "example": {
+    "es": "¿Quieres té o café?",
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-003",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "pero",
+   "mark": null,
+   "de": "aber",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es caro, pero es bueno.",
+    "de": "Es ist teuer, aber gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-004",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "porque",
+   "mark": null,
+   "de": "weil",
+   "hint": "Als Frage in zwei Wörtern: ¿por qué?",
+   "forms": null,
+   "example": {
+    "es": "No voy porque estoy cansado.",
+    "de": "Ich gehe nicht hin, weil ich müde bin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-005",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "¿por qué?",
+   "mark": null,
+   "de": "warum?",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Por qué no comes?",
+    "de": "Warum isst du nicht?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-006",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "también",
+   "mark": null,
+   "de": "auch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Yo también tengo hambre.",
+    "de": "Ich habe auch Hunger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-007",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "tampoco",
+   "mark": null,
+   "de": "auch nicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Yo tampoco fumo.",
+    "de": "Ich rauche auch nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-008",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "con",
+   "mark": null,
+   "de": "mit",
+   "hint": "Mit mir: conmigo, mit dir: contigo",
+   "forms": null,
+   "example": {
+    "es": "Vivo con mi hermana.",
+    "de": "Ich wohne mit meiner Schwester zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-009",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "sin",
+   "mark": null,
+   "de": "ohne",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Un café sin azúcar, por favor.",
+    "de": "Einen Kaffee ohne Zucker, bitte."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-010",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "de",
+   "mark": null,
+   "de": "von, aus",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El libro es de Marta.",
+    "de": "Das Buch ist von Marta."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-011",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "en",
+   "mark": null,
+   "de": "in, auf, an",
+   "hint": "Für den Ort, nicht für das Ziel",
+   "forms": null,
+   "example": {
+    "es": "Las llaves están en la mesa.",
+    "de": "Die Schlüssel liegen auf dem Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-012",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "para",
+   "mark": null,
+   "de": "für, um zu",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un regalo para ti.",
+    "de": "Das ist ein Geschenk für dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-013",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "entonces",
+   "mark": null,
+   "de": "dann, also",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Entonces, ¿vienes o no?",
+    "de": "Also, kommst du oder nicht?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-014",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "después",
+   "mark": null,
+   "de": "danach, später",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Después vamos al cine.",
+    "de": "Danach gehen wir ins Kino."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-015",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "antes",
+   "mark": null,
+   "de": "vorher, früher",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Antes tengo que trabajar.",
+    "de": "Vorher muss ich arbeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-016",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "si",
+   "mark": null,
+   "de": "wenn, falls",
+   "hint": "Ohne Akzent. sí mit Akzent heißt: ja",
+   "forms": null,
+   "example": {
+    "es": "Si quieres, vamos juntos.",
+    "de": "Wenn du willst, gehen wir zusammen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-017",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "cuando",
+   "mark": null,
+   "de": "wenn, als",
+   "hint": "Zeitlich, nicht: si",
+   "forms": null,
+   "example": {
+    "es": "Cuando llueve, no salgo.",
+    "de": "Wenn es regnet, gehe ich nicht raus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-018",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "que",
+   "mark": null,
+   "de": "dass, der, die, das",
+   "hint": "Im Spanischen nie weglassen",
+   "forms": null,
+   "example": {
+    "es": "Creo que es verdad.",
+    "de": "Ich glaube, dass es stimmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-019",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "como",
+   "mark": null,
+   "de": "wie",
+   "hint": "Vergleich, die Frage hat einen Akzent: ¿cómo?",
+   "forms": null,
+   "example": {
+    "es": "Es alto como su padre.",
+    "de": "Er ist groß wie sein Vater."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "conectores-020",
+   "pack": "conectores",
+   "level": "A1",
+   "type": "other",
+   "es": "solo",
+   "mark": null,
+   "de": "nur, allein",
+   "hint": "Als „allein“ veränderlich: eine Frau sagt sola",
+   "forms": null,
+   "example": {
+    "es": "Solo tengo diez euros.",
+    "de": "Ich habe nur zehn Euro."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

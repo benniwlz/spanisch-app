@@ -1,0 +1,362 @@
+{
+ "id": "verbos-basicos",
+ "title": "Wichtige Verben 1",
+ "topic": "Verben, Konnektoren, Redewendungen",
+ "level": "A1",
+ "order": 3,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces los sábados?",
+  "de": "Erzähl, was du samstags machst.",
+  "words": [
+   "los sábados",
+   "leo",
+   "salgo"
+  ],
+  "model": "Los sábados no trabajo. Por la mañana leo un libro y escucho música. Después como con mi familia. Por la tarde salgo con mis amigos y hablamos mucho.",
+  "modelDe": "Samstags arbeite ich nicht. Morgens lese ich ein Buch und höre Musik. Danach esse ich mit meiner Familie. Nachmittags gehe ich mit meinen Freunden aus, und wir reden viel."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "verbos-basicos-001",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "ser",
+   "mark": "er",
+   "de": "sein (Wesen, Herkunft, Beruf)",
+   "hint": "Nicht für Ort und Befinden",
+   "forms": null,
+   "example": {
+    "es": "Soy profesora.",
+    "de": "Ich bin Lehrerin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-002",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "estar",
+   "mark": "ar",
+   "de": "sein (Ort, Befinden)",
+   "hint": "Nicht für Beruf und Herkunft",
+   "forms": null,
+   "example": {
+    "es": "Estoy en casa.",
+    "de": "Ich bin zu Hause."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-003",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "tener",
+   "mark": "er",
+   "de": "haben, besitzen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo dos hermanos.",
+    "de": "Ich habe zwei Geschwister."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-004",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "hacer",
+   "mark": "er",
+   "de": "machen, tun",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Qué haces hoy?",
+    "de": "Was machst du heute?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-005",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "ir",
+   "mark": "ir",
+   "de": "gehen, fahren",
+   "hint": "Vor dem Ziel steht a: ir a Madrid",
+   "forms": null,
+   "example": {
+    "es": "Voy a Madrid.",
+    "de": "Ich fahre nach Madrid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-006",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "venir",
+   "mark": "ir",
+   "de": "kommen",
+   "hint": "Zum Ort, an dem man selbst gerade ist",
+   "forms": null,
+   "example": {
+    "es": "¿Vienes a mi casa?",
+    "de": "Kommst du zu mir?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-007",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "querer",
+   "mark": "er",
+   "de": "wollen, lieben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Quiero un café.",
+    "de": "Ich möchte einen Kaffee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-008",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "poder",
+   "mark": "er",
+   "de": "können, dürfen",
+   "hint": "Gelerntes Können: saber",
+   "forms": null,
+   "example": {
+    "es": "No puedo dormir.",
+    "de": "Ich kann nicht schlafen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-009",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "saber",
+   "mark": "er",
+   "de": "wissen, können",
+   "hint": "Können, das man gelernt hat, nicht: poder",
+   "forms": null,
+   "example": {
+    "es": "No sé nadar.",
+    "de": "Ich kann nicht schwimmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-010",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "hablar",
+   "mark": "ar",
+   "de": "sprechen, reden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hablo un poco de español.",
+    "de": "Ich spreche ein bisschen Spanisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-011",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "decir",
+   "mark": "ir",
+   "de": "sagen",
+   "hint": "Unregelmäßig: yo digo",
+   "forms": null,
+   "example": {
+    "es": "Ana dice que sí.",
+    "de": "Ana sagt Ja."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-012",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "ver",
+   "mark": "er",
+   "de": "sehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No veo nada.",
+    "de": "Ich sehe nichts."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-013",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "escuchar",
+   "mark": "ar",
+   "de": "zuhören, anhören",
+   "hint": "Mit Absicht, nicht: oír",
+   "forms": null,
+   "example": {
+    "es": "Escucho música en el metro.",
+    "de": "Ich höre in der U-Bahn Musik."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-014",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "leer",
+   "mark": "er",
+   "de": "lesen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Leo un libro.",
+    "de": "Ich lese ein Buch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-015",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "escribir",
+   "mark": "ir",
+   "de": "schreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escribo un mensaje.",
+    "de": "Ich schreibe eine Nachricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-016",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "vivir",
+   "mark": "ir",
+   "de": "leben, wohnen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivo en Berlín.",
+    "de": "Ich wohne in Berlin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-017",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "trabajar",
+   "mark": "ar",
+   "de": "arbeiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajo en un hospital.",
+    "de": "Ich arbeite in einem Krankenhaus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-018",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "comprar",
+   "mark": "ar",
+   "de": "kaufen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compro pan todos los días.",
+    "de": "Ich kaufe jeden Tag Brot."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-019",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "buscar",
+   "mark": "ar",
+   "de": "suchen",
+   "hint": "Ohne Präposition: buscar algo",
+   "forms": null,
+   "example": {
+    "es": "Busco mis llaves.",
+    "de": "Ich suche meine Schlüssel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "verbos-basicos-020",
+   "pack": "verbos-basicos",
+   "level": "A1",
+   "type": "verb",
+   "es": "necesitar",
+   "mark": "ar",
+   "de": "brauchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito ayuda.",
+    "de": "Ich brauche Hilfe."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

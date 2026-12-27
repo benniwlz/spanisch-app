@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Verbtabelle</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500&family=Ibarra+Real+Nova:wght@500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#0E3B2C;text-decoration:none}a:hover{color:#0E3B2C}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 56px 24px 34px; background: #FFFFFF; color: #0E3B2C; font-family: 'Fira Sans', sans-serif; display: flex; flex-direction: column">
+<a href="Main.dc.html" style="display: flex; align-items: center; height: 44px; font-size: 17px">Zurück</a>
+<div style="display: flex; align-items: baseline; gap: 14px; margin-top: 12px">
+<h1 lang="es" style="margin: 0; font-family: 'Ibarra Real Nova', serif; font-weight: 600; font-size: 60px; line-height: 1; letter-spacing: -0.01em">tener</h1>
+<span style="font-size: 18px; color: #4A6B5F">haben</span>
+</div>
+<button style="display: flex; justify-content: space-between; align-items: center; height: 52px; margin-top: 20px; padding: 0 16px; border: 0; border-radius: 6px; background: #EEF3F0; color: #0E3B2C; font: 500 17px 'Fira Sans', sans-serif; cursor: pointer"><span>Indefinido</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10l5 5 5-5"></path></svg></button>
+<table lang="es" style="width: 100%; margin-top: 12px; border-collapse: collapse">
+<tbody>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="6">
+<tr style="border-bottom: 1px solid #C9D6CF">
+<th scope="row" style="width: 45%; height: 53px; padding: 0; text-align: left; font-weight: 400; font-size: 16px; color: #4A6B5F">{{ r.who }}</th>
+<td style="padding: 0; font-family: 'Ibarra Real Nova', serif; font-weight: 600; font-size: 28px; line-height: 1">tuv<span style="background: #F5C518; padding: 0 3px">{{ r.end }}</span></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.5">Der Stamm wird zu <span lang="es" style="font-family: 'Ibarra Real Nova', serif; font-weight: 600; font-size: 20px">tuv-</span>, die Endungen tragen keinen Akzent. Genauso gehen <span lang="es" style="font-family: 'Ibarra Real Nova', serif; font-weight: 600; font-size: 20px">estar</span> und <span lang="es" style="font-family: 'Ibarra Real Nova', serif; font-weight: 600; font-size: 20px">andar</span>.</p>
+<button style="height: 56px; margin-top: auto; border: 0; border-radius: 6px; background: #0E3B2C; color: #FFFFFF; font: 500 18px 'Fira Sans', sans-serif; cursor: pointer">Formen üben</button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { rows: [['yo', 'e'], ['tú', 'iste'], ['él, ella, usted', 'o'], ['nosotros', 'imos'], ['vosotros', 'isteis'], ['ellos, ustedes', 'ieron']].map((r) => ({ who: r[0], end: r[1] })) };
+}
+}
+</script>
+</body>
+</html>

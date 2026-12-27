@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+dexie-cloud.json
+dexie-cloud.key
+.vergleich/
+*.sicherung.json
+playwright-report/
+test-results/
+playwright/.cache/
+*.key
+.testdaten/
