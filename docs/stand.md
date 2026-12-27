@@ -1,6 +1,6 @@
 # Stand
 
-**Aktuell:** Online unter https://benniwlz.github.io/spanisch-app/. Alle 56 Lektionen, 200 Verben und 150 Pakete mit 3.000 Karten (A1 bis B2) fertig und gegengelesen. In Arbeit: 24 Hör- und Lesetexte, danach Sichtprüfung und Gesamttest.
+**Aktuell:** Alle Etappen gebaut. Online unter https://benniwlz.github.io/spanisch-app/: 56 Lektionen, 200 Verben, 150 Pakete mit 3.000 Karten, 24 Hör- und Lesetexte, Abschlusstests für A1 bis B2. Offen sind nur die Schritte, die die Person selbst machen muss (siehe unten).
 
 ## Etappen
 
@@ -9,18 +9,20 @@
 - [x] 2 Verben: Tabellen und Trainer, 80 Verben
 - [x] 3 Grammatik und Lerneinheit: A1, A2, Einstufung, Fehlerheft, Sprechen, Abschluss
 - [x] 4 Version 1 komplett: 50 Pakete, 1.000 Karten, Suche
-- [ ] 5 Ausbau bis B2
+- [x] 5 Ausbau bis B2: 56 Lektionen, 3.000 Karten, 24 Texte, Abschlusstests, Gesprächsauftrag, eigene Karten
 
 ## Geprüfte Inhalte
 
 - Pakete: alle 150, jede Karte einzeln von einer zweiten, unabhängigen Prüfung gelesen
 - Lektionen: alle 56 mit 1.201 Übungen
+- Texte: alle 24 mit 72 Fragen
 - Verben: alle 200, Formen verglichen, je zwei Beispielsätze gegengelesen
 
 ## Offen für die Person
 
 - Dexie Cloud Manager: neue Anmeldungen sperren („Policy for new users“) und den festen Platz des eigenen Kontos ansehen
 - Auf iPhone und MacBook installieren und je einmal anmelden
+- Ton, Stimmen und Aufnahme auf den echten Geräten ausprobieren
 
 ## Entscheidungen und Notizen
 

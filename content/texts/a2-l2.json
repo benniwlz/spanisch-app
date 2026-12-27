@@ -6,7 +6,7 @@
  "de": "Ein Mann berichtet von einem Versuch.",
  "lines": [
   {
-   "es": "Hace un año vendí el coche. Mis amigos no lo entendieron: «¿Y cómo vas a hacer la compra?»",
+   "es": "Hace un año vendí el coche. Mis amigos no lo entendieron: «¿Y cómo vas a hacer la compra?».",
    "de": "Vor einem Jahr verkaufte ich das Auto. Meine Freunde verstanden es nicht: „Und wie willst du einkaufen?“"
   },
   {
@@ -54,5 +54,5 @@
    "why": "*He adelgazado cinco kilos.* *Adelgazar* heißt abnehmen."
   }
  ],
- "checked": false
+ "checked": true
 }

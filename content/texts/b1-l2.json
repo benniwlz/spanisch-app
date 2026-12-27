@@ -7,14 +7,14 @@
  "lines": [
   {
    "es": "Vivo en el casco antiguo desde hace treinta años. Siempre me ha gustado el ambiente, pero desde que abrieron cuatro bares nuevos en mi calle, no duermo.",
-   "de": "Ich lebe seit dreißig Jahren in der Altstadt. Die Stimmung hat mir immer gefallen, aber seit in meiner Straße vier neue Bars geöffnet haben, schlafe ich nicht."
+   "de": "Ich lebe seit dreißig Jahren in der Altstadt. Die Stimmung hat mir immer gefallen, aber seit in meiner Straße vier neue Bars aufgemacht haben, kann ich nicht mehr schlafen."
   },
   {
    "es": "No estoy en contra de los turistas. Entiendo que traen trabajo. Lo que no entiendo es que las terrazas estén abiertas hasta las dos entre semana.",
    "de": "Ich bin nicht gegen Touristen. Ich verstehe, dass sie Arbeit bringen. Was ich nicht verstehe, ist, dass die Terrassen unter der Woche bis zwei Uhr geöffnet sind."
   },
   {
-   "es": "He hablado con los dueños y han sido amables, pero dicen que cumplen la ley. En el ayuntamiento me aconsejaron que cerrara las ventanas.",
+   "es": "He hablado con los dueños y han sido amables, pero dicen que cumplen la ley. En el ayuntamiento me aconsejaron cerrar las ventanas.",
    "de": "Ich habe mit den Besitzern gesprochen, und sie waren freundlich, sagen aber, dass sie sich ans Gesetz halten. Im Rathaus riet man mir, die Fenster zu schließen."
   },
   {
@@ -54,5 +54,5 @@
    "why": "Am Wochenende dürften die Bars nach diesem Vorschlag länger öffnen."
   }
  ],
- "checked": false
+ "checked": true
 }

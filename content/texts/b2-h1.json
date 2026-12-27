@@ -7,7 +7,7 @@
  "lines": [
   {
    "es": "Periodista: Su empresa trabaja cuatro días desde hace un año. ¿Volverían ustedes atrás?",
-   "de": "Ihre Firma arbeitet seit einem Jahr vier Tage. Würden Sie das rückgängig machen?"
+   "de": "In Ihrer Firma wird seit einem Jahr nur vier Tage pro Woche gearbeitet. Würden Sie das rückgängig machen?"
   },
   {
    "es": "Empresaria: De ninguna manera, aunque reconozco que los primeros meses fueron caóticos.",
@@ -64,11 +64,11 @@
    "options": [
     "Venden mucho más",
     "Pagan menos sueldo",
-    "La gente está menos veces de baja"
+    "Hay menos bajas por enfermedad"
    ],
    "answer": 2,
    "why": "Der Umsatz blieb gleich. *Hay muchas menos bajas* heißt: weniger Krankmeldungen."
   }
  ],
- "checked": false
+ "checked": true
 }

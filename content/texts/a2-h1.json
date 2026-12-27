@@ -38,7 +38,7 @@
   {
    "q": "¿Desde cuándo está enfermo?",
    "options": [
-    "Desde ayer",
+    "Desde el viernes",
     "Desde el domingo",
     "Desde el jueves"
    ],
@@ -66,5 +66,5 @@
    "why": "*Tiene que beber mucha agua y descansar tres días.*"
   }
  ],
- "checked": false
+ "checked": true
 }

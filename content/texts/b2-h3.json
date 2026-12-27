@@ -15,11 +15,11 @@
   },
   {
    "es": "Nadie le hizo caso. Tuvo que insistir tres años hasta que por fin lo analizaron.",
-   "de": "Niemand hörte auf sie. Sie musste drei Jahre lang darauf bestehen, bis man es endlich untersuchte."
+   "de": "Niemand hörte auf sie. Sie musste drei Jahre lang nachhaken, bis man es endlich untersuchte."
   },
   {
-   "es": "Resultó que las manos y la cara eran del maestro, mientras que el fondo lo había pintado algún alumno.",
-   "de": "Es stellte sich heraus, dass Hände und Gesicht vom Meister stammten, während den Hintergrund irgendein Schüler gemalt hatte."
+   "es": "Resultó que las manos eran del maestro, mientras que el resto lo había pintado algún alumno.",
+   "de": "Es stellte sich heraus, dass die Hände vom Meister stammten, während den Rest irgendein Schüler gemalt hatte."
   },
   {
    "es": "Hoy es el cuadro más visitado del museo. La restauradora, por cierto, ahora es la directora.",
@@ -55,8 +55,8 @@
     "El maestro y un alumno"
    ],
    "answer": 2,
-   "why": "Hände und Gesicht stammen vom Meister, *el fondo lo había pintado algún alumno*."
+   "why": "Die Hände stammen vom Meister, *el resto lo había pintado algún alumno*."
   }
  ],
- "checked": false
+ "checked": true
 }

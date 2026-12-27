@@ -3,7 +3,7 @@
  "level": "A1",
  "kind": "hoeren",
  "title": "En el bar",
- "de": "Zwei Freunde bestellen etwas zu trinken.",
+ "de": "Zwei Freunde bestellen in einer Bar.",
  "lines": [
   {
    "es": "Camarera: Hola, buenos días. ¿Qué queréis?",
@@ -66,5 +66,5 @@
    "why": "Pablo sagt: *Hoy pago yo.* Das *yo* betont, dass er es übernimmt."
   }
  ],
- "checked": false
+ "checked": true
 }

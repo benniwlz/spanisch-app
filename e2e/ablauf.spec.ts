@@ -89,6 +89,7 @@ test('Eine ganze Lektion richtig lösen, mit Sprechaufgabe und Abschluss', async
       await expect(page.getByText('Richtig', { exact: true })).toBeVisible(); solved++
       await btn('Weiter').click()
     } else {
+      if (!spoken) await page.screenshot({ path: `test-results/sprechen-${test.info().project.name}.png` })
       spoken = true
       const show = btn(/ufdecken$|ansehen$/)
       if (await show.isVisible()) await show.click()
@@ -98,4 +99,46 @@ test('Eine ganze Lektion richtig lösen, mit Sprechaufgabe und Abschluss', async
   }
   expect(solved).toBe(l.exercises.length); expect(spoken).toBe(true)
   await page.screenshot({ path: `test-results/abschluss-${test.info().project.name}.png` })
+})
+
+const texts = fs.readdirSync('content/texts').map((f) => JSON.parse(readFileSync('content/texts/' + f, 'utf8')) as { id: string; level: string; checked: boolean; questions: { options: string[]; answer: number }[] }).filter((t) => t.checked)
+
+test('Jeder Hör- und Lesetext lässt sich lösen und gilt danach als verstanden', async ({ page }) => {
+  const errors = watch(page)
+  await page.goto('./'); await ready(page)
+  for (const t of texts) {
+    await page.evaluate((x) => { location.hash = '#/text/' + x }, t.id)
+    const sections = page.locator('main .section:has(.options)')
+    await expect(sections).toHaveCount(t.questions.length)
+    for (const [i, q] of t.questions.entries()) await sections.nth(i).locator('.options button').nth(q.answer).click()
+    await expect(page.locator('.options .tag', { hasText: 'richtig' })).toHaveCount(t.questions.length)
+    await expect(page.locator('.options .tag', { hasText: 'deine Wahl' })).toHaveCount(0)
+  }
+  for (const lv of ['A1', 'A2', 'B1', 'B2']) {
+    await page.evaluate((x) => { location.hash = '#/texte/' + x }, lv)
+    await expect(page.getByText('verstanden', { exact: true })).toHaveCount(texts.filter((t) => t.level === lv).length)
+  }
+  expect(errors).toEqual([])
+})
+
+for (const lv of ['A1', 'A2', 'B1', 'B2']) test(`Abschlusstest ${lv} läuft bis zum Ergebnis`, async ({ page }) => {
+  const errors = watch(page)
+  await page.goto('./'); await ready(page)
+  await page.evaluate((x) => { location.hash = '#/niveautest/' + x }, lv)
+  let n = 0
+  for (let i = 0; i < 60; i++) {
+    const btn = (name: string) => page.getByRole('button', { name, exact: true })
+    await page.locator('.run .field, .run .chips, .run .options, .end').first().waitFor({ timeout: 8000 })
+    if (await btn('Fertig').isVisible()) break
+    const field = page.locator('.run .field')
+    if (await page.locator('.options button').first().isVisible()) await page.locator('.options button').first().click()
+    else { if (await field.isVisible()) await field.fill('xx'); else for (let k = await page.locator('.chips button:not([disabled])').count(); k > 0; k--) await page.locator('.chips button:not([disabled])').first().click(); await btn('Prüfen').click() }
+    await btn('Weiter').click(); n++
+    await page.waitForTimeout(150)
+  }
+  const all = 16 + 8 + Math.min(14, lessonIds.filter((id) => id.startsWith(lv.toLowerCase())).length)
+  expect(n).toBe(all)
+  await expect(page.getByText(`von ${all} richtig`, { exact: false })).toBeVisible()
+  await expect(page.getByText('Zum Bestehen brauchst du 80 Prozent.', { exact: false })).toBeVisible()
+  expect(errors).toEqual([])
 })

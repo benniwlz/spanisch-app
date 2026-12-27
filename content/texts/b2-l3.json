@@ -18,8 +18,8 @@
    "de": "Diesen Winter fiel er mir in einem Café der Stadt, in der er studiert hatte, auf den Boden. Der Besitzer, ein Mann von etwa achtzig Jahren, hob ihn auf und betrachtete ihn lange."
   },
   {
-   "es": "«Esta cerradura ya no existe», dijo. «Era la del piso que compartíamos. Cuando nos echaron, los cuatro nos quedamos con la llave, por si algún día volvíamos.» Y sacó la suya.",
-   "de": "„Dieses Schloss gibt es nicht mehr“, sagte er. „Es gehörte zu der Wohnung, die wir uns teilten. Als man uns hinauswarf, behielten wir alle vier den Schlüssel, falls wir eines Tages zurückkämen.“ Und er zog seinen eigenen hervor."
+   "es": "«La cerradura de esta llave ya no existe», dijo. «Era la del piso que compartíamos. Cuando nos echaron, los cuatro nos quedamos con la llave, por si algún día volvíamos». Y sacó la suya.",
+   "de": "„Das Schloss zu diesem Schlüssel gibt es nicht mehr“, sagte er. „Es gehörte zu der Wohnung, die wir uns teilten. Als man uns hinauswarf, behielten wir alle vier den Schlüssel, falls wir eines Tages zurückkämen.“ Und er zog seinen eigenen hervor."
   }
  ],
  "questions": [
@@ -54,5 +54,5 @@
    "why": "Er war einer der vier Mitbewohner und zieht am Ende seinen eigenen Schlüssel hervor."
   }
  ],
- "checked": false
+ "checked": true
 }

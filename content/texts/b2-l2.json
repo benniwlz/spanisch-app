@@ -44,15 +44,15 @@
    "why": "Es hat heute mehr Sprecher als früher: *el proceso no es inevitable*."
   },
   {
-   "q": "¿Qué hace falta además de enseñarla?",
+   "q": "¿Qué hace falta, además de enseñar la lengua?",
    "options": [
     "Más exámenes",
     "Más diccionarios",
     "Usarla en la vida diaria"
    ],
    "answer": 2,
-   "why": "Sie muss *servir para algo*, also im Alltag gebraucht werden."
+   "why": "*También hace falta que sirva para algo*: Sie muss also im Alltag gebraucht werden."
   }
  ],
- "checked": false
+ "checked": true
 }

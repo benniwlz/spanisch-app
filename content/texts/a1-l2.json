@@ -11,7 +11,7 @@
   },
   {
    "es": "Desayuna café y pan con tomate. Después va al mercado y compra pescado y verdura.",
-   "de": "Er frühstückt Kaffee und Brot mit Tomate. Danach geht er auf den Markt und kauft Fisch und Gemüse."
+   "de": "Zum Frühstück gibt es Kaffee und Brot mit Tomate. Danach geht er auf den Markt und kauft Fisch und Gemüse."
   },
   {
    "es": "Empieza a trabajar a las seis de la tarde. El restaurante es pequeño y tiene solo ocho mesas.",
@@ -41,7 +41,7 @@
     "Pan y tomate"
    ],
    "answer": 0,
-   "why": "Brot mit Tomate frühstückt er zu Hause."
+   "why": "*Va al mercado y compra pescado y verdura.* Brot mit Tomate isst er zum Frühstück."
   },
   {
    "q": "¿Qué día está libre?",
@@ -54,5 +54,5 @@
    "why": "*Los lunes* heißt jeden Montag."
   }
  ],
- "checked": false
+ "checked": true
 }

@@ -7,7 +7,7 @@
  "lines": [
   {
    "es": "Turista: Perdone, ¿hay una farmacia por aquí?",
-   "de": "Entschuldigen Sie, gibt es hier eine Apotheke?"
+   "de": "Entschuldigen Sie, gibt es hier in der Nähe eine Apotheke?"
   },
   {
    "es": "Señor: Sí, hay una en la calle Mayor.",
@@ -65,5 +65,5 @@
    "why": "*Enfrente de* heißt gegenüber, *al lado de* heißt neben."
   }
  ],
- "checked": false
+ "checked": true
 }

@@ -143,6 +143,7 @@ button.row { border-left: 0; border-right: 0; border-bottom: 0; background: none
 .safe li { font-size: 1.47rem; line-height: 1.2; min-height: 40px; display: flex; align-items: center; }
 .end h2 { margin-top: 26px; }
 .end h1 { margin-top: 20px; }
+.end .between h2 { margin-top: 0; }
 
 .login { position: fixed; inset: 0; z-index: 10; background: var(--papier); overflow: auto; }
 .form { display: flex; flex-direction: column; gap: 14px; margin-top: 20px; }

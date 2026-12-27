@@ -6,8 +6,8 @@
  "de": "Tim schreibt seiner Sprachlehrerin.",
  "lines": [
   {
-   "es": "Hola, Carmen: ¿Qué tal? Estoy en Valencia con mi hermana. Hace sol y mucho calor.",
-   "de": "Hallo, Carmen, wie geht es dir? Ich bin mit meiner Schwester in Valencia. Es ist sonnig und sehr heiß."
+   "es": "Hola, Carmen. ¿Qué tal? Estoy en Valencia con mi hermana. Hace sol y mucho calor.",
+   "de": "Hallo Carmen, wie geht es dir? Ich bin mit meiner Schwester in Valencia. Es ist sonnig und sehr heiß."
   },
   {
    "es": "El hotel es barato y está cerca de la playa. Por la mañana nadamos y por la tarde vamos al centro.",
@@ -54,5 +54,5 @@
    "why": "*No me gusta el pescado.* Über die Hitze beschwert er sich nicht."
   }
  ],
- "checked": false
+ "checked": true
 }

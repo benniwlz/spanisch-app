@@ -18,8 +18,8 @@
    "de": "Die Waschmaschine ist sehr laut. Stell sie bitte nicht nach zehn an."
   },
   {
-   "es": "Si usas la última leche, compra otra. Y si tienes un problema, dínoslo. Los domingos cenamos todos juntos.",
-   "de": "Wenn du die letzte Milch verbrauchst, kauf neue. Und wenn du ein Problem hast, sag es uns. Sonntags essen wir alle zusammen zu Abend."
+   "es": "Si terminas la leche, compra más. Y si tienes un problema, dínoslo. Los domingos cenamos todos juntos.",
+   "de": "Wenn du die Milch aufbrauchst, kauf neue. Und wenn du ein Problem hast, sag es uns. Sonntags essen wir alle zusammen zu Abend."
   }
  ],
  "questions": [
@@ -54,5 +54,5 @@
    "why": "*No la pongas después de las diez.* Das *la* steht für *la lavadora*."
   }
  ],
- "checked": false
+ "checked": true
 }

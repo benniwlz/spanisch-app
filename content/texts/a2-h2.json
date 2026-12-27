@@ -19,7 +19,7 @@
   },
   {
    "es": "Diego: Primero perdí el tren porque el metro no funcionaba. Cuando por fin llegué al hotel, no tenían mi reserva.",
-   "de": "Zuerst verpasste ich den Zug, weil die U-Bahn nicht fuhr. Als ich endlich im Hotel ankam, hatten sie meine Reservierung nicht."
+   "de": "Zuerst habe ich den Zug verpasst, weil die U-Bahn nicht fuhr. Als ich endlich im Hotel ankam, hatten sie meine Reservierung nicht."
   },
   {
    "es": "Nuria: ¡Qué mala suerte! ¿Y dónde dormiste?",
@@ -27,7 +27,7 @@
   },
   {
    "es": "Diego: En casa de una amiga de mi hermano. Era muy simpática y me enseñó la ciudad.",
-   "de": "Bei einer Freundin meines Bruders. Sie war sehr nett und zeigte mir die Stadt."
+   "de": "Bei einer Freundin meines Bruders. Sie war sehr nett und hat mir die Stadt gezeigt."
   },
   {
    "es": "Nuria: Entonces al final tuviste suerte.",
@@ -66,5 +66,5 @@
    "why": "Er schlief *en casa de una amiga de mi hermano*, nicht bei seinem Bruder."
   }
  ],
- "checked": false
+ "checked": true
 }

@@ -7,7 +7,7 @@
  "lines": [
   {
    "es": "Irene: Mira este piso. Tiene dos habitaciones y una terraza.",
-   "de": "Schau dir diese Wohnung an. Sie hat zwei Zimmer und eine Terrasse."
+   "de": "Schau dir diese Wohnung an. Sie hat zwei Schlafzimmer und eine Terrasse."
   },
   {
    "es": "Raúl: ¿En qué planta está?",
@@ -27,7 +27,7 @@
   },
   {
    "es": "Raúl: El otro era más pequeño, pero más cómodo.",
-   "de": "Die andere war kleiner, aber praktischer."
+   "de": "Die andere war kleiner, aber komfortabler."
   },
   {
    "es": "Irene: Podemos verlo mañana. Voy a llamar ahora.",
@@ -43,7 +43,7 @@
     "Es muy caro"
    ],
    "answer": 1,
-   "why": "Es liegt im fünften Stock, und *no hay ascensor*."
+   "why": "Die Wohnung liegt im fünften Stock, und *no hay ascensor*."
   },
   {
    "q": "¿Cómo es el otro piso?",
@@ -66,5 +66,5 @@
    "why": "*Voy a llamar ahora.*"
   }
  ],
- "checked": false
+ "checked": true
 }

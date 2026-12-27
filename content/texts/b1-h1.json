@@ -10,8 +10,8 @@
    "de": "Ich sehe, dass Sie drei Jahre an der Rezeption gearbeitet haben. Warum haben Sie dieses Hotel verlassen?"
   },
   {
-   "es": "Óscar: Porque cerraron en invierno y yo buscaba un trabajo para todo el año.",
-   "de": "Weil sie im Winter schlossen und ich eine Arbeit für das ganze Jahr suchte."
+   "es": "Óscar: Porque cerraba en invierno y yo buscaba un trabajo para todo el año.",
+   "de": "Weil es im Winter geschlossen war und ich eine Arbeit für das ganze Jahr suchte."
   },
   {
    "es": "Directora: Aquí tendría que trabajar dos fines de semana al mes. ¿Es un problema?",
@@ -22,8 +22,8 @@
    "de": "Nein, sofern ich es rechtzeitig weiß."
   },
   {
-   "es": "Directora: ¿Qué haría si un cliente se quejara del ruido a las tres de la mañana?",
-   "de": "Was würden Sie tun, wenn sich ein Gast um drei Uhr morgens über Lärm beschwert?"
+   "es": "Directora: Imagine que un cliente se queja del ruido a las tres de la mañana. ¿Qué haría?",
+   "de": "Stellen Sie sich vor, ein Gast beschwert sich um drei Uhr morgens über Lärm. Was würden Sie tun?"
   },
   {
    "es": "Óscar: Primero le pediría disculpas y le ofrecería otra habitación. Después hablaría con los que hacen ruido.",
@@ -43,7 +43,7 @@
     "No le gustaba el jefe"
    ],
    "answer": 1,
-   "why": "*Cerraron en invierno y yo buscaba un trabajo para todo el año.*"
+   "why": "*Cerraba en invierno y yo buscaba un trabajo para todo el año.*"
   },
   {
    "q": "¿Qué pide Óscar sobre los fines de semana?",
@@ -66,5 +66,5 @@
    "why": "*Primero le pediría disculpas.* Mit den Verursachern spricht er danach."
   }
  ],
- "checked": false
+ "checked": true
 }

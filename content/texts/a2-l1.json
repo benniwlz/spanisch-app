@@ -14,7 +14,7 @@
    "de": "Eines Tages ließ ich es vor der Bäckerei stehen, und als ich herauskam, war es weg. Ich weinte den ganzen Nachmittag."
   },
   {
-   "es": "El verano pasado, veinte años después, vi una bicicleta azul en un mercado. Era vieja, pero tenía mi nombre debajo del asiento.",
+   "es": "El verano pasado, veinte años después, vi una bicicleta azul en un mercado. Era vieja, pero tenía mi nombre debajo del sillín.",
    "de": "Letzten Sommer, zwanzig Jahre später, sah ich auf einem Markt ein blaues Fahrrad. Es war alt, aber unter dem Sattel stand mein Name."
   },
   {
@@ -41,7 +41,7 @@
     "Por su nombre"
    ],
    "answer": 2,
-   "why": "*Tenía mi nombre debajo del asiento.* Blaue Fahrräder gibt es viele."
+   "why": "*Tenía mi nombre debajo del sillín.* Blaue Fahrräder gibt es viele."
   },
   {
    "q": "¿Quién usa la bicicleta ahora?",
@@ -54,5 +54,5 @@
    "why": "*Ahora mi hija aprende a montar en ella.*"
   }
  ],
- "checked": false
+ "checked": true
 }

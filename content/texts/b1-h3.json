@@ -38,7 +38,7 @@
    "why": "*Han cancelado ese tren por la huelga.*"
   },
   {
-   "q": "¿Dónde se encuentran ahora?",
+   "q": "¿Dónde han quedado ahora?",
    "options": [
     "En la estación",
     "En casa de Bea",
@@ -58,5 +58,5 @@
    "why": "*Ropa de abrigo* ist warme Kleidung. Das Essen bringt Teresa mit."
   }
  ],
- "checked": false
+ "checked": true
 }

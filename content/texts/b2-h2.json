@@ -43,18 +43,18 @@
    "q": "¿Qué le molesta a Rosa?",
    "options": [
     "El precio de la casa",
-    "Que Andrés no le consultara",
+    "Que Andrés no se lo consultara",
     "Que haya goteras"
    ],
    "answer": 1,
    "why": "*Me habría gustado que me lo consultaras.*"
   },
   {
-   "q": "¿Por qué quiere vender Andrés?",
+   "q": "¿Qué argumento da Andrés a favor de vender?",
    "options": [
-    "Porque la casa vacía se estropea",
-    "Porque necesita dinero",
-    "Porque no le gusta el pueblo"
+    "Que la casa vacía se estropea",
+    "Que necesita dinero",
+    "Que no le gusta el pueblo"
    ],
    "answer": 0,
    "why": "*Vacía se estropea.* Von eigenen Geldsorgen sagt er nichts."
@@ -70,5 +70,5 @@
    "why": "*Trato hecho* heißt abgemacht. Rosa kümmert sich um die Mieter."
   }
  ],
- "checked": false
+ "checked": true
 }

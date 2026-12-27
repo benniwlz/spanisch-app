@@ -18,7 +18,7 @@
    "de": "Er bot ihr eine Tasse Tee an und erzählte ihr, wie der Bahnhof war, als hier dreißig Züge am Tag hielten. Clara vergaß die Kälte."
   },
   {
-   "es": "A medianoche, el hombre se levantó y sacó unas llaves. «Mi coche está fuera. ¿A dónde la llevo?»",
+   "es": "A medianoche, el hombre se levantó y sacó unas llaves. «Mi coche está fuera. ¿A dónde la llevo?».",
    "de": "Um Mitternacht stand der Mann auf und holte Schlüssel hervor. „Mein Auto steht draußen. Wohin darf ich Sie bringen?“"
   }
  ],
@@ -54,5 +54,5 @@
    "why": "*¿A dónde la llevo?* Das *la* ist die höfliche Anrede: Sie."
   }
  ],
- "checked": false
+ "checked": true
 }

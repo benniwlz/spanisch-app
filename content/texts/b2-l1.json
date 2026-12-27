@@ -6,8 +6,8 @@
  "de": "Eine Kolumne über das Warten.",
  "lines": [
   {
-   "es": "El otro día, en la cola del banco, conté a catorce personas. Trece miraban el móvil. La decimocuarta era yo, y si no lo miraba era porque me lo había dejado en casa.",
-   "de": "Neulich zählte ich in der Schlange bei der Bank vierzehn Personen. Dreizehn schauten aufs Handy. Die vierzehnte war ich, und ich schaute nur deshalb nicht, weil ich es zu Hause vergessen hatte."
+   "es": "El otro día, en la cola del banco, conté catorce personas. Casi todas miraban el móvil. Yo no, pero solo porque me lo había dejado en casa.",
+   "de": "Neulich zählte ich in der Schlange bei der Bank vierzehn Personen. Fast alle schauten aufs Handy. Ich nicht, aber nur, weil ich es zu Hause vergessen hatte."
   },
   {
    "es": "Los primeros cinco minutos fueron horribles. Después ocurrió algo curioso: empecé a fijarme en las cosas. Una niña contaba las baldosas. Un señor ensayaba en voz baja lo que iba a decir en la ventanilla.",
@@ -54,5 +54,5 @@
    "why": "Wer sich nie langweilt, verliert womöglich Ideen: *cuántas ideas habremos perdido por no aburrirnos nunca*."
   }
  ],
- "checked": false
+ "checked": true
 }

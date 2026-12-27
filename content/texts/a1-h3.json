@@ -11,7 +11,7 @@
   },
   {
    "es": "Sara: Por la mañana trabajo, pero por la tarde estoy libre.",
-   "de": "Morgens arbeite ich, aber nachmittags habe ich frei."
+   "de": "Am Vormittag arbeite ich, aber am Nachmittag habe ich frei."
   },
   {
    "es": "Marta: ¿Quieres ir al cine?",
@@ -62,5 +62,5 @@
    "why": "Sara schlägt vor: *Después podemos cenar algo.*"
   }
  ],
- "checked": false
+ "checked": true
 }

@@ -18,7 +18,7 @@
    "de": "Um Mitglied zu werden, zahlt man zwanzig Euro im Jahr oder hilft zwei Stunden im Monat. Fast alle wählen die zweite Möglichkeit."
   },
   {
-   "es": "«Mucha gente viene por un martillo y se queda a tomar café», dice Pilar. «Eso no lo habíamos previsto, pero es lo mejor del proyecto.»",
+   "es": "«Mucha gente viene por un martillo y se queda a tomar café», dice Pilar. «Eso no lo habíamos previsto, pero es lo mejor del proyecto».",
    "de": "„Viele kommen wegen eines Hammers und bleiben auf einen Kaffee“, sagt Pilar. „Das hatten wir nicht vorhergesehen, aber es ist das Beste an dem Projekt.“"
   }
  ],
@@ -54,5 +54,5 @@
    "why": "Viele kommen wegen eines Werkzeugs und bleiben *a tomar café*."
   }
  ],
- "checked": false
+ "checked": true
 }
