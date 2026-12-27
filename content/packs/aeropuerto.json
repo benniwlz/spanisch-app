@@ -16,7 +16,7 @@
   "model": "Mi vuelo a Hamburgo tiene dos horas de retraso y voy a perder el siguiente avión. Ya he facturado la maleta. ¿Hay otro vuelo esta noche?",
   "modelDe": "Mein Flug nach Hamburg hat zwei Stunden Verspätung, und ich werde den nächsten Flug verpassen. Ich habe den Koffer schon aufgegeben. Gibt es heute Abend noch einen anderen Flug?"
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "aeropuerto-001",
@@ -33,7 +33,7 @@
     "de": "Wir fahren mit dem Taxi zum Flughafen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-002",
@@ -50,7 +50,7 @@
     "de": "Der Flug dauert drei Stunden."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-003",
@@ -67,7 +67,7 @@
     "de": "Mein Koffer wiegt zwanzig Kilo."
    },
    "region": "In Teilen Lateinamerikas: *la valija*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-004",
@@ -84,7 +84,7 @@
     "de": "Ich habe nur Handgepäck dabei."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-005",
@@ -101,7 +101,7 @@
     "de": "Ich habe meinen Rucksack verloren."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-006",
@@ -118,7 +118,7 @@
     "de": "Geben Sie den Koffer auf?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-007",
@@ -135,7 +135,7 @@
     "de": "Hier ist meine Bordkarte."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-008",
@@ -152,7 +152,7 @@
     "de": "Ich habe den Reisepass zu Hause vergessen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-009",
@@ -169,7 +169,7 @@
     "de": "Zeigen Sie mir Ihren Personalausweis?"
    },
    "region": "In Lateinamerika oft: *la cédula*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-010",
@@ -186,7 +186,7 @@
     "de": "Der Ausgang ist rechts."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-011",
@@ -203,7 +203,7 @@
     "de": "Die Ankunft ist um neun."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-012",
@@ -220,7 +220,7 @@
     "de": "Der Zug hat eine Stunde Verspätung."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-013",
@@ -237,7 +237,7 @@
     "de": "Unser Flug wurde gestrichen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-014",
@@ -254,7 +254,7 @@
     "de": "Das Flugzeug startet in zehn Minuten."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-015",
@@ -271,7 +271,7 @@
     "de": "Wir sind in Málaga gelandet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-016",
@@ -288,7 +288,7 @@
     "de": "Ist dieser Platz frei?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-017",
@@ -297,7 +297,7 @@
    "type": "noun",
    "es": "la ventanilla",
    "mark": "la",
-   "de": "das Fenster im Zug, der Schalter",
+   "de": "das Fenster im Zug oder Flugzeug, der Schalter",
    "hint": "Im Fahrzeug und am Schalter",
    "forms": null,
    "example": {
@@ -305,7 +305,7 @@
     "de": "Ich nehme lieber einen Fensterplatz."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-018",
@@ -322,7 +322,7 @@
     "de": "Im Gang stehen Koffer."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-019",
@@ -339,7 +339,7 @@
     "de": "Bei der Kontrolle ist eine lange Schlange."
    },
    "region": "In Lateinamerika oft: *la fila*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "aeropuerto-020",
@@ -356,7 +356,7 @@
     "de": "Wir machen in Paris einen Zwischenstopp."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

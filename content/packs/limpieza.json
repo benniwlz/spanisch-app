@@ -16,7 +16,7 @@
   "model": "En casa hacemos las tareas entre todos. Yo limpio el baño y saco la basura. Mi pareja plancha, y los sábados me toca a mí cocinar.",
   "modelDe": "Zu Hause teilen wir uns die Hausarbeit. Ich putze das Bad und bringe den Müll raus. Mein Partner bügelt, und samstags bin ich mit Kochen dran."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "limpieza-001",
@@ -26,14 +26,14 @@
    "es": "las tareas de casa",
    "mark": "las",
    "de": "die Hausarbeit",
-   "hint": null,
+   "hint": "Im Spanischen Mehrzahl. Auch: las tareas domésticas",
    "forms": null,
    "example": {
     "es": "Odio las tareas de casa.",
     "de": "Ich hasse Hausarbeit."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-002",
@@ -50,7 +50,7 @@
     "de": "Freitags putze ich die Küche."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-003",
@@ -67,7 +67,7 @@
     "de": "Wer spült das Geschirr?"
    },
    "region": "In Lateinamerika meist: *lavar los platos*, *trapear*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-004",
@@ -84,7 +84,7 @@
     "de": "Ich habe die Terrasse gefegt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-005",
@@ -101,7 +101,7 @@
     "de": "Mein Vater bügelt seine Hemden."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-006",
@@ -118,7 +118,7 @@
     "de": "Ich stelle gleich die Waschmaschine an."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-007",
@@ -135,7 +135,7 @@
     "de": "Ich hänge die Wäsche auf dem Balkon auf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-008",
@@ -152,7 +152,7 @@
     "de": "Ich habe das Bett noch nicht gemacht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-009",
@@ -162,14 +162,14 @@
    "es": "ordenar",
    "mark": "ar",
    "de": "aufräumen, ordnen",
-   "hint": null,
+   "hint": "Auch: recoger",
    "forms": null,
    "example": {
     "es": "Ordena tu habitación, por favor.",
     "de": "Räum bitte dein Zimmer auf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-010",
@@ -178,7 +178,7 @@
    "type": "verb",
    "es": "recoger",
    "mark": "er",
-   "de": "aufräumen, abholen",
+   "de": "wegräumen, abholen",
    "hint": "Unregelmäßig: yo recojo",
    "forms": null,
    "example": {
@@ -186,7 +186,7 @@
     "de": "Nach dem Abendessen räumen wir den Tisch ab."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-011",
@@ -203,7 +203,7 @@
     "de": "Hast du den Müll rausgebracht?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-012",
@@ -220,7 +220,7 @@
     "de": "Der Eimer ist unter der Spüle."
    },
    "region": "In Lateinamerika oft: *el balde*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-013",
@@ -237,7 +237,7 @@
     "de": "Der Besen ist hinter der Tür."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-014",
@@ -247,14 +247,14 @@
    "es": "la aspiradora",
    "mark": "la",
    "de": "der Staubsauger",
-   "hint": null,
+   "hint": "Auch: el aspirador",
    "forms": null,
    "example": {
     "es": "La aspiradora hace mucho ruido.",
     "de": "Der Staubsauger macht viel Lärm."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-015",
@@ -264,14 +264,14 @@
    "es": "el polvo",
    "mark": "el",
    "de": "der Staub",
-   "hint": null,
+   "hint": "Vorsicht: *echar un polvo* ist vulgär für Sex haben",
    "forms": null,
    "example": {
     "es": "Hay polvo en la estantería.",
     "de": "Auf dem Regal liegt Staub."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-016",
@@ -288,7 +288,7 @@
     "de": "Im Bad ist keine Seife mehr."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-017",
@@ -305,7 +305,7 @@
     "de": "Wir müssen Waschmittel kaufen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-018",
@@ -322,7 +322,7 @@
     "de": "Die Spülmaschine ist voll."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-019",
@@ -332,14 +332,14 @@
    "es": "arreglar",
    "mark": "ar",
    "de": "reparieren, in Ordnung bringen",
-   "hint": null,
+   "hint": "Auch: reparar",
    "forms": null,
    "example": {
     "es": "Mi tío ha arreglado la lámpara.",
     "de": "Mein Onkel hat die Lampe repariert."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "limpieza-020",
@@ -356,7 +356,7 @@
     "de": "Heute bin ich mit Kochen dran."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

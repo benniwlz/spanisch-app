@@ -1,0 +1,362 @@
+{
+ "id": "tiendas",
+ "title": "Geschäfte und Umtausch",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "A2",
+ "order": 10,
+ "version": 1,
+ "speak": {
+  "q": "Buenos días, ¿puedo ayudarle?",
+  "de": "Du möchtest etwas umtauschen. Erklär das Problem.",
+  "words": [
+   "cambiar",
+   "el tique",
+   "roto"
+  ],
+  "model": "Buenos días. Compré este jersey el sábado, pero está roto. Aquí tiene el tique. ¿Puedo cambiarlo por otro o me devuelven el dinero?",
+  "modelDe": "Guten Tag. Ich habe diesen Pullover am Samstag gekauft, aber er ist kaputt. Hier ist der Kassenbon. Kann ich ihn gegen einen anderen umtauschen, oder bekomme ich das Geld zurück?"
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "tiendas-001",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cliente",
+   "mark": "el",
+   "de": "der Kunde, der Gast",
+   "hint": "Die Kundin: la clienta",
+   "forms": null,
+   "example": {
+    "es": "El cliente siempre tiene razón.",
+    "de": "Der Kunde hat immer recht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-002",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el tique",
+   "mark": "el",
+   "de": "der Kassenbon",
+   "hint": "Auch: el ticket. Mit Steuerangaben: la factura",
+   "forms": null,
+   "example": {
+    "es": "¿Tiene el tique de compra?",
+    "de": "Haben Sie den Kassenbon?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-003",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la caja",
+   "mark": "la",
+   "de": "die Kasse, die Schachtel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que pagar en la caja.",
+    "de": "Man muss an der Kasse bezahlen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-004",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el centro comercial",
+   "mark": "el",
+   "de": "das Einkaufszentrum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El centro comercial cierra a las diez.",
+    "de": "Das Einkaufszentrum schließt um zehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-005",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la librería",
+   "mark": "la",
+   "de": "die Buchhandlung",
+   "hint": "Falscher Freund. Bibliothek: la biblioteca",
+   "forms": null,
+   "example": {
+    "es": "Compré este diccionario en la librería.",
+    "de": "Ich habe dieses Wörterbuch in der Buchhandlung gekauft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-006",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la peluquería",
+   "mark": "la",
+   "de": "der Friseursalon",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo cita en la peluquería.",
+    "de": "Ich habe einen Termin beim Friseur."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-007",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la carnicería",
+   "mark": "la",
+   "de": "die Metzgerei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La carnicería está enfrente.",
+    "de": "Die Metzgerei ist gegenüber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-008",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pescadería",
+   "mark": "la",
+   "de": "das Fischgeschäft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En la pescadería hay gambas frescas.",
+    "de": "Im Fischgeschäft gibt es frische Garnelen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-009",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el estanco",
+   "mark": "el",
+   "de": "der Tabakladen",
+   "hint": "Verkauft in Spanien auch Briefmarken",
+   "forms": null,
+   "example": {
+    "es": "Compro sellos en el estanco.",
+    "de": "Ich kaufe Briefmarken im Tabakladen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-010",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el escaparate",
+   "mark": "el",
+   "de": "das Schaufenster",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me gusta el vestido del escaparate.",
+    "de": "Mir gefällt das Kleid im Schaufenster."
+   },
+   "region": "In Lateinamerika meist: *la vitrina*",
+   "checked": true
+  },
+  {
+   "id": "tiendas-011",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "phrase",
+   "es": "las rebajas",
+   "mark": "las",
+   "de": "der Schlussverkauf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En enero empiezan las rebajas.",
+    "de": "Im Januar beginnt der Schlussverkauf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-012",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el descuento",
+   "mark": "el",
+   "de": "der Rabatt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me han hecho un descuento.",
+    "de": "Sie haben mir einen Rabatt gegeben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-013",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "verb",
+   "es": "gastar",
+   "mark": "ar",
+   "de": "ausgeben, verbrauchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He gastado demasiado dinero.",
+    "de": "Ich habe zu viel Geld ausgegeben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-014",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "phrase",
+   "es": "quedar bien",
+   "mark": null,
+   "de": "gut stehen, passen",
+   "hint": "Wie gustar: me queda bien",
+   "forms": null,
+   "example": {
+    "es": "Esta chaqueta te queda muy bien.",
+    "de": "Diese Jacke steht dir sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-015",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "adj",
+   "es": "estrecho",
+   "mark": "o",
+   "de": "eng, schmal",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los pantalones me quedan estrechos.",
+    "de": "Die Hose ist mir zu eng."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-016",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "adj",
+   "es": "ancho",
+   "mark": "o",
+   "de": "weit, breit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La calle es muy ancha.",
+    "de": "Die Straße ist sehr breit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-017",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "adj",
+   "es": "roto",
+   "mark": "o",
+   "de": "kaputt, zerbrochen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cremallera está rota.",
+    "de": "Der Reißverschluss ist kaputt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-018",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el algodón",
+   "mark": "el",
+   "de": "die Baumwolle",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La camiseta es de algodón.",
+    "de": "Das T-Shirt ist aus Baumwolle."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-019",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cuero",
+   "mark": "el",
+   "de": "das Leder",
+   "hint": "Bei Schuhen und Taschen auch: la piel",
+   "forms": null,
+   "example": {
+    "es": "Llevo un cinturón de cuero.",
+    "de": "Ich trage einen Ledergürtel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "tiendas-020",
+   "pack": "tiendas",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer cola",
+   "mark": null,
+   "de": "Schlange stehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hicimos cola durante una hora.",
+    "de": "Wir haben eine Stunde Schlange gestanden."
+   },
+   "region": "In Lateinamerika oft: *hacer fila*",
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "id": "b1-01",
+ "level": "B1",
+ "n": 1,
+ "title": "Futur und Vorhersagen",
+ "short": "Futur",
+ "rule": [
+  "Das Futur hängt seine Endungen an den ganzen Infinitiv, bei allen Verben dieselben: *-é, -ás, -á, -emos, -éis, -án*. So wird aus *hablar* die Form *hablaré*, aus *vivir* die Form *viviremos*.",
+  "Einige häufige Verben haben einen verkürzten Stamm. Der Vokal fällt weg: *podré*, *sabré*, *habré*, *querré*. Oder es kommt ein d hinein: *tendré*, *vendré*, *pondré*, *saldré*. Ganz kurz sind *haré* und *diré*.",
+  "Das Futur steht für Vorhersagen, Versprechen und Dinge, die weiter weg oder unsicher sind: *Mañana lloverá*, *Te llamaré*.",
+  "Für feste Pläne ist im Alltag *ir a* mit Infinitiv üblicher: *Esta tarde voy a estudiar*. Oft geht beides. Im Deutschen reicht häufig das Präsens: „Morgen regnet es“.",
+  "Aus *hay* wird *habrá*, auch bei mehreren Dingen: *Habrá problemas*."
+ ],
+ "hero": {
+  "es": "El año que viene viajar[é] a Chile y tendr[é] más tiempo.",
+  "de": "Nächstes Jahr werde ich nach Chile reisen und mehr Zeit haben."
+ },
+ "tables": [
+  {
+   "title": "Endungen",
+   "head": [
+    "Person",
+    "hablar",
+    "tener"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*hablar[é]*",
+     "*tendr[é]*"
+    ],
+    [
+     "tú",
+     "*hablar[ás]*",
+     "*tendr[ás]*"
+    ],
+    [
+     "él, ella, usted",
+     "*hablar[á]*",
+     "*tendr[á]*"
+    ],
+    [
+     "nosotros",
+     "*hablar[emos]*",
+     "*tendr[emos]*"
+    ],
+    [
+     "vosotros",
+     "*hablar[éis]*",
+     "*tendr[éis]*"
+    ],
+    [
+     "ellos, ustedes",
+     "*hablar[án]*",
+     "*tendr[án]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das Futur braucht kein Hilfsverb. „Ich werde“ steckt schon in der Endung.",
+  "wrong": "Voy viajaré a Chile.",
+  "right": "Viajar[é] a Chile."
+ },
+ "examples": [
+  {
+   "es": "Mañana har[á] mucho frío.",
+   "de": "Morgen wird es sehr kalt."
+  },
+  {
+   "es": "Te llamar[é] esta noche.",
+   "de": "Ich rufe dich heute Abend an."
+  },
+  {
+   "es": "¿Vendr[éis] a la boda?",
+   "de": "Werdet ihr zur Hochzeit kommen?"
+  },
+  {
+   "es": "En 2050 habr[á] más coches eléctricos.",
+   "de": "2050 wird es mehr Elektroautos geben."
+  },
+  {
+   "es": "Algún día sabr[ás] la verdad.",
+   "de": "Eines Tages wirst du die Wahrheit erfahren."
+  },
+  {
+   "es": "No podr[emos] pagar el alquiler.",
+   "de": "Wir werden die Miete nicht bezahlen können."
+  },
+  {
+   "es": "Dicen que saldr[á] el sol.",
+   "de": "Es heißt, dass die Sonne herauskommt."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-01-01",
+   "t": "choice",
+   "q": "Mañana ___ en toda España.",
+   "de": "Morgen wird es in ganz Spanien regnen.",
+   "options": [
+    "lloverá",
+    "llovería",
+    "llovió"
+   ],
+   "answer": 0,
+   "why": "Eine Vorhersage steht im Futur.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-02",
+   "t": "choice",
+   "q": "¿Quién ___ la cena el sábado?",
+   "de": "Wer wird am Samstag das Abendessen machen?",
+   "options": [
+    "hará",
+    "hacerá",
+    "haré"
+   ],
+   "answer": 0,
+   "why": "*hacer* hat im Futur den kurzen Stamm *har-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-03",
+   "t": "choice",
+   "q": "El lunes no ___ clase.",
+   "de": "Am Montag wird kein Unterricht sein.",
+   "options": [
+    "habrá",
+    "habrán",
+    "haberá"
+   ],
+   "answer": 0,
+   "why": "*habrá* bleibt in der Einzahl und verliert das e.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-04",
+   "t": "choice",
+   "q": "Mis padres ___ el domingo.",
+   "de": "Meine Eltern werden am Sonntag kommen.",
+   "options": [
+    "vendrán",
+    "venirán",
+    "vendrás"
+   ],
+   "answer": 0,
+   "why": "*venir* hat den Stamm *vendr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-05",
+   "t": "choice",
+   "q": "Te lo ___ mañana, te lo prometo.",
+   "de": "Ich sage es dir morgen, versprochen.",
+   "options": [
+    "diré",
+    "deciré",
+    "dirá"
+   ],
+   "answer": 0,
+   "why": "*decir* hat den kurzen Stamm *dir-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-06",
+   "t": "gap",
+   "q": "Algún día yo ___ español muy bien. (hablar, Futur)",
+   "de": "Eines Tages werde ich sehr gut Spanisch sprechen.",
+   "answers": [
+    "hablaré"
+   ],
+   "why": "Die Endung *-é* hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-07",
+   "t": "gap",
+   "q": "¿Tú ___ tiempo la semana que viene? (tener, Futur)",
+   "de": "Wirst du nächste Woche Zeit haben?",
+   "answers": [
+    "tendrás"
+   ],
+   "why": "*tener* hat den Stamm *tendr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-08",
+   "t": "gap",
+   "q": "El tren ___ a las seis. (salir, Futur)",
+   "de": "Der Zug wird um sechs abfahren.",
+   "answers": [
+    "saldrá"
+   ],
+   "why": "*salir* hat den Stamm *saldr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-09",
+   "t": "gap",
+   "q": "Nosotros ___ en un hotel. (dormir, Futur)",
+   "de": "Wir werden in einem Hotel schlafen.",
+   "answers": [
+    "dormiremos"
+   ],
+   "why": "Im Futur gibt es keinen Stammwechsel.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-10",
+   "t": "gap",
+   "q": "¿Vosotros ___ venir a la fiesta? (poder, Futur)",
+   "de": "Werdet ihr zur Party kommen können?",
+   "answers": [
+    "podréis"
+   ],
+   "why": "*poder* verliert das e: *podr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-11",
+   "t": "gap",
+   "q": "Los niños ___ mucha hambre después del partido. (tener, Futur)",
+   "de": "Die Kinder werden nach dem Spiel großen Hunger haben.",
+   "answers": [
+    "tendrán"
+   ],
+   "why": "*tener* hat den Stamm *tendr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-12",
+   "t": "order",
+   "de": "Nächstes Jahr werden wir in Sevilla wohnen.",
+   "answers": [
+    "El año que viene viviremos en Sevilla.",
+    "Viviremos en Sevilla el año que viene."
+   ],
+   "extra": [
+    "vamos"
+   ],
+   "why": "Die Endung zeigt schon das Futur.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-13",
+   "t": "order",
+   "de": "Ich werde dich nie vergessen.",
+   "answers": [
+    "Nunca te olvidaré."
+   ],
+   "extra": [
+    "voy"
+   ],
+   "why": "Das Pronomen steht vor dem Verb.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-14",
+   "t": "order",
+   "de": "Morgen werden es dreißig Grad sein.",
+   "answers": [
+    "Mañana hará treinta grados.",
+    "Hará treinta grados mañana."
+   ],
+   "extra": [
+    "será"
+   ],
+   "why": "Beim Wetter steht *hacer*, im Futur *hará*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-15",
+   "t": "order",
+   "de": "Wann wirst du es ihm sagen?",
+   "answers": [
+    "¿Cuándo se lo dirás?"
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "*decir* hat im Futur den Stamm *dir-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-16",
+   "t": "order",
+   "de": "Es wird kein Problem geben.",
+   "answers": [
+    "No habrá ningún problema."
+   ],
+   "extra": [
+    "habrán"
+   ],
+   "why": "Aus *hay* wird im Futur *habrá*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-17",
+   "t": "translate",
+   "de": "Ich werde dir helfen. (Futur)",
+   "answers": [
+    "te ayudaré.",
+    "Yo te ayudaré."
+   ],
+   "why": "Die Endung *-é* hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-18",
+   "t": "translate",
+   "de": "Morgen wird die Sonne scheinen. (Futur, mit hacer)",
+   "answers": [
+    "Mañana hará sol.",
+    "Hará sol mañana."
+   ],
+   "why": "*hacer* hat den Stamm *har-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-19",
+   "t": "translate",
+   "de": "Wirst du kommen? (Futur)",
+   "answers": [
+    "¿vendrás?",
+    "¿Tú vendrás?",
+    "¿Vendrás tú?"
+   ],
+   "why": "*venir* hat den Stamm *vendr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-20",
+   "t": "translate",
+   "de": "Sie werden es nicht wissen. (mehrere Männer, Futur)",
+   "answers": [
+    "no lo sabrán.",
+    "Ellos no lo sabrán."
+   ],
+   "why": "*saber* verliert das e: *sabr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-01-21",
+   "t": "translate",
+   "de": "Wir werden ein Haus kaufen. (Futur)",
+   "answers": [
+    "compraremos una casa.",
+    "Nosotros compraremos una casa.",
+    "Nosotras compraremos una casa.",
+    "nos compraremos una casa.",
+    "Nosotros nos compraremos una casa.",
+    "Nosotras nos compraremos una casa."
+   ],
+   "why": "Die Endung *-emos* hängt am Infinitiv.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hoy hace calor.",
+   "task": "Sag es als Vorhersage für morgen, im Futur.",
+   "to": "Mañana hará calor."
+  },
+  {
+   "from": "Vamos a salir a las ocho.",
+   "task": "Sag es im Futur.",
+   "to": "Saldremos a las ocho."
+  }
+ ],
+ "speak": {
+  "pattern": "Dentro de … años …, y quizá …",
+  "de": "Sag voraus, wie dein Leben in ein paar Jahren aussehen wird.",
+  "examples": [
+   "Dentro de cinco años viviré en el campo, y quizá tendré un perro.",
+   "Dentro de diez años trabajaré menos, y quizá hablaré tres idiomas.",
+   "Dentro de dos años terminaré la carrera, y quizá haré un viaje largo."
+  ]
+ },
+ "checked": false
+}

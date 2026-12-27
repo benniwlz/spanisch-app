@@ -17,23 +17,21 @@ async function startWorker() {
   if (!('serviceWorker' in navigator) || !import.meta.env.PROD) return
   const url = import.meta.env.BASE_URL + 'sw.js'
   const reg = await navigator.serviceWorker.getRegistration(import.meta.env.BASE_URL)
-  const first = !sessionStorage.getItem('spanisch-app:update')
-  if (reg?.waiting && !sessionStorage.getItem('spanisch-app:update')) {
-    sessionStorage.setItem('spanisch-app:update', '1')
-    const changed = new Promise<boolean>((r) => { navigator.serviceWorker.addEventListener('controllerchange', () => r(true), { once: true }); setTimeout(() => r(false), 3000) })
-    // Ist der alte Stand gerade beschäftigt, geht die erste Bitte ins Leere. Deshalb mehrmals
-    const ask = () => reg.waiting?.postMessage({ type: 'SKIP_WAITING' })
-    ask()
-    const again = setInterval(ask, 400)
-    const ok = await changed
-    clearInterval(again)
-    if (ok) { location.reload(); await new Promise(() => undefined) }
-  }
-  // Manche Browser aktivieren den neuen Stand beim Neuladen selbst und zeigen trotzdem noch die alte Seite
   const own = document.querySelector<HTMLScriptElement>('script[src*="/assets/index"]')?.src.split('/').pop()
-  if (first && own && navigator.serviceWorker.controller) {
-    const html = await fetch(import.meta.env.BASE_URL + 'index.html').then((r) => (r.ok ? r.text() : '')).catch(() => '')
-    if (html.includes('/assets/index') && !html.includes(own)) { sessionStorage.setItem('spanisch-app:update', '1'); location.reload(); await new Promise(() => undefined) }
+  const tries = Number(sessionStorage.getItem('spanisch-app:update') ?? 0)
+  if (navigator.serviceWorker.controller && own && tries < 3) {
+    // Maßgeblich ist, welche Startseite der Service Worker ausliefert, nicht ein Ereignis des Browsers: Das kommt nicht überall zuverlässig
+    const outdated = async () => {
+      const html = await fetch(import.meta.env.BASE_URL + 'index.html').then((r) => (r.ok ? r.text() : '')).catch(() => '')
+      return html.includes('/assets/index') && !html.includes(own)
+    }
+    let reload = await outdated()
+    for (let i = 0; !reload && reg?.waiting && i < 12; i++) {
+      reg.waiting.postMessage({ type: 'SKIP_WAITING' })
+      await new Promise((r) => setTimeout(r, i ? 300 : 60))
+      reload = await outdated()
+    }
+    if (reload) { sessionStorage.setItem('spanisch-app:update', String(tries + 1)); location.reload(); await new Promise(() => undefined) }
   }
   sessionStorage.removeItem('spanisch-app:update')
   void navigator.serviceWorker.register(url, { scope: import.meta.env.BASE_URL }).catch(() => undefined)

@@ -1,0 +1,362 @@
+{
+ "id": "habitos",
+ "title": "Gesund leben",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "A2",
+ "order": 17,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces para estar sano?",
+  "de": "Erzähl von deinen Gewohnheiten, guten und schlechten.",
+  "words": [
+   "dejar de",
+   "la costumbre",
+   "sano"
+  ],
+  "model": "Hace un año dejé de fumar y ahora como más verdura. Tengo la costumbre de andar media hora cada día. Pero todavía duermo poco y bebo demasiado café.",
+  "modelDe": "Vor einem Jahr habe ich aufgehört zu rauchen, und jetzt esse ich mehr Gemüse. Ich habe die Gewohnheit, jeden Tag eine halbe Stunde zu gehen. Aber ich schlafe noch immer wenig und trinke zu viel Kaffee."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "habitos-001",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "la salud",
+   "mark": "la",
+   "de": "die Gesundheit",
+   "hint": "Beim Anstoßen: ¡Salud!",
+   "forms": null,
+   "example": {
+    "es": "Fumar es malo para la salud.",
+    "de": "Rauchen ist schlecht für die Gesundheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-002",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "adj",
+   "es": "sano",
+   "mark": "o",
+   "de": "gesund",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un desayuno muy sano.",
+    "de": "Das ist ein sehr gesundes Frühstück."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-003",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "cuidarse",
+   "mark": "arse",
+   "de": "auf sich achten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi madre se cuida mucho.",
+    "de": "Meine Mutter achtet sehr auf sich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-004",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "relajarse",
+   "mark": "arse",
+   "de": "sich entspannen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me relajo con la música.",
+    "de": "Bei Musik entspanne ich mich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-005",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "andar",
+   "mark": "ar",
+   "de": "gehen, laufen",
+   "hint": "Zu Fuß. Rennen: correr. Unregelmäßig im Indefinido: anduve",
+   "forms": null,
+   "example": {
+    "es": "Ando una hora cada día.",
+    "de": "Ich gehe jeden Tag eine Stunde."
+   },
+   "region": "In Lateinamerika meist: *caminar*",
+   "checked": true
+  },
+  {
+   "id": "habitos-006",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "phrase",
+   "es": "dejar de fumar",
+   "mark": null,
+   "de": "mit dem Rauchen aufhören",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dejé de fumar en enero.",
+    "de": "Im Januar habe ich mit dem Rauchen aufgehört."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-007",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "fumar",
+   "mark": "ar",
+   "de": "rauchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí no se puede fumar.",
+    "de": "Hier darf man nicht rauchen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-008",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar a dieta",
+   "mark": null,
+   "de": "auf Diät sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy a dieta desde el lunes.",
+    "de": "Ich bin seit Montag auf Diät."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-009",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "adelgazar",
+   "mark": "ar",
+   "de": "abnehmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He adelgazado tres kilos.",
+    "de": "Ich habe drei Kilo abgenommen."
+   },
+   "region": "In Lateinamerika meist: *bajar de peso*",
+   "checked": true
+  },
+  {
+   "id": "habitos-010",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "engordar",
+   "mark": "ar",
+   "de": "zunehmen, dick machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El chocolate engorda.",
+    "de": "Schokolade macht dick."
+   },
+   "region": "In Lateinamerika meist: *subir de peso*",
+   "checked": true
+  },
+  {
+   "id": "habitos-011",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "el peso",
+   "mark": "el",
+   "de": "das Gewicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido peso.",
+    "de": "Ich habe Gewicht verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-012",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "pesar",
+   "mark": "ar",
+   "de": "wiegen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El bebé pesa cinco kilos.",
+    "de": "Das Baby wiegt fünf Kilo."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-013",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "el estrés",
+   "mark": "el",
+   "de": "der Stress",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo mucho estrés en el trabajo.",
+    "de": "Ich habe viel Stress bei der Arbeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-014",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "el sueño",
+   "mark": "el",
+   "de": "der Schlaf, der Traum",
+   "hint": "Müde sein: tener sueño",
+   "forms": null,
+   "example": {
+    "es": "He tenido un sueño muy raro.",
+    "de": "Ich hatte einen sehr seltsamen Traum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-015",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "soñar",
+   "mark": "ar",
+   "de": "träumen",
+   "hint": "Träumen von: soñar con. Unregelmäßig: yo sueño",
+   "forms": null,
+   "example": {
+    "es": "He soñado contigo.",
+    "de": "Ich habe von dir geträumt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-016",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "la costumbre",
+   "mark": "la",
+   "de": "die Gewohnheit, der Brauch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una costumbre española.",
+    "de": "Das ist ein spanischer Brauch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-017",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "acostumbrarse a",
+   "mark": "arse",
+   "de": "sich gewöhnen an",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he acostumbrado al calor.",
+    "de": "Ich habe mich an die Hitze gewöhnt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-018",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "verb",
+   "es": "evitar",
+   "mark": "ar",
+   "de": "vermeiden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Evito el azúcar.",
+    "de": "Ich vermeide Zucker."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-019",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "noun",
+   "es": "la siesta",
+   "mark": "la",
+   "de": "der Mittagsschlaf",
+   "hint": "Einen halten: echar la siesta",
+   "forms": null,
+   "example": {
+    "es": "Mi padre duerme la siesta.",
+    "de": "Mein Vater hält Mittagsschlaf."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "habitos-020",
+   "pack": "habitos",
+   "level": "A2",
+   "type": "adj",
+   "es": "vegetariano",
+   "mark": "o",
+   "de": "vegetarisch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienen platos vegetarianos?",
+    "de": "Haben Sie vegetarische Gerichte?"
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

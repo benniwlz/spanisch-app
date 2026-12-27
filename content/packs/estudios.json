@@ -1,0 +1,362 @@
+{
+ "id": "estudios",
+ "title": "Studium und Abschluss",
+ "topic": "Schule, Studium, Lernen",
+ "level": "A2",
+ "order": 21,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué has estudiado?",
+  "de": "Erzähl von deiner Schulzeit, deiner Ausbildung oder deinem Studium.",
+  "words": [
+   "la carrera",
+   "aprobar",
+   "la asignatura"
+  ],
+  "model": "En el instituto mi asignatura favorita era Historia. Después hice una formación profesional y suspendí un examen, pero al final aprobé todo. Ahora estudio español por mi cuenta.",
+  "modelDe": "Im Gymnasium war mein Lieblingsfach Geschichte. Danach machte ich eine Berufsausbildung und fiel bei einer Prüfung durch, aber am Ende bestand ich alles. Jetzt lerne ich auf eigene Faust Spanisch."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "estudios-001",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el colegio",
+   "mark": "el",
+   "de": "die Schule für Kinder",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los niños van al colegio andando.",
+    "de": "Die Kinder gehen zu Fuß zur Schule."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-002",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el instituto",
+   "mark": "el",
+   "de": "die weiterführende Schule",
+   "hint": "Ab etwa zwölf Jahren",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana va al instituto.",
+    "de": "Meine Schwester geht aufs Gymnasium."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-003",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la universidad",
+   "mark": "la",
+   "de": "die Universität",
+   "hint": "Kurz: la uni",
+   "forms": null,
+   "example": {
+    "es": "La Universidad de Salamanca es muy antigua.",
+    "de": "Die Universität von Salamanca ist sehr alt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-004",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el estudiante",
+   "mark": null,
+   "de": "der Student",
+   "hint": "Die Studentin: la estudiante",
+   "forms": null,
+   "example": {
+    "es": "Los estudiantes viven en el centro.",
+    "de": "Die Studenten wohnen im Zentrum."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-005",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la asignatura",
+   "mark": "la",
+   "de": "das Schulfach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi asignatura favorita es Inglés.",
+    "de": "Mein Lieblingsfach ist Englisch."
+   },
+   "region": "In Lateinamerika meist: *la materia*",
+   "checked": true
+  },
+  {
+   "id": "estudios-006",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la nota",
+   "mark": "la",
+   "de": "die Note, die Notiz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He sacado muy buenas notas.",
+    "de": "Ich habe sehr gute Noten bekommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-007",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "verb",
+   "es": "aprobar",
+   "mark": "ar",
+   "de": "eine Prüfung bestehen",
+   "hint": "Unregelmäßig: yo apruebo",
+   "forms": null,
+   "example": {
+    "es": "He aprobado el examen.",
+    "de": "Ich habe die Prüfung bestanden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-008",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "verb",
+   "es": "suspender",
+   "mark": "er",
+   "de": "durchfallen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Suspendí el examen de conducir.",
+    "de": "Ich bin durch die Fahrprüfung gefallen."
+   },
+   "region": "In Lateinamerika meist: *reprobar*",
+   "checked": true
+  },
+  {
+   "id": "estudios-009",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la beca",
+   "mark": "la",
+   "de": "das Stipendium",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estudia en Italia con una beca.",
+    "de": "Sie studiert mit einem Stipendium in Italien."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-010",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la biblioteca",
+   "mark": "la",
+   "de": "die Bibliothek",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estudiamos en la biblioteca.",
+    "de": "Wir lernen in der Bibliothek."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-011",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el diccionario",
+   "mark": "el",
+   "de": "das Wörterbuch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Busca la palabra en el diccionario.",
+    "de": "Such das Wort im Wörterbuch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-012",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el ejercicio",
+   "mark": "el",
+   "de": "die Übung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos hecho cinco ejercicios.",
+    "de": "Wir haben fünf Übungen gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-013",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el error",
+   "mark": "el",
+   "de": "der Fehler",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Has cometido un error.",
+    "de": "Du hast einen Fehler gemacht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-014",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "verb",
+   "es": "corregir",
+   "mark": "ir",
+   "de": "korrigieren",
+   "hint": "Unregelmäßig: yo corrijo",
+   "forms": null,
+   "example": {
+    "es": "La profesora corrige los exámenes.",
+    "de": "Die Lehrerin korrigiert die Prüfungen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-015",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "verb",
+   "es": "traducir",
+   "mark": "ir",
+   "de": "übersetzen",
+   "hint": "Unregelmäßig: yo traduzco",
+   "forms": null,
+   "example": {
+    "es": "Traduce el texto al alemán.",
+    "de": "Übersetz den Text ins Deutsche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-016",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "verb",
+   "es": "matricularse",
+   "mark": "arse",
+   "de": "sich einschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he matriculado en un curso.",
+    "de": "Ich habe mich für einen Kurs eingeschrieben."
+   },
+   "region": "In Lateinamerika meist: *inscribirse*",
+   "checked": true
+  },
+  {
+   "id": "estudios-017",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "phrase",
+   "es": "de memoria",
+   "mark": null,
+   "de": "auswendig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Sé el poema de memoria.",
+    "de": "Ich kann das Gedicht auswendig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-018",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "la formación",
+   "mark": "la",
+   "de": "die Ausbildung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Para este trabajo necesitas una buena formación.",
+    "de": "Für diese Arbeit brauchst du eine gute Ausbildung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-019",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el título",
+   "mark": "el",
+   "de": "der Abschluss, der Titel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya tengo el título de abogada.",
+    "de": "Ich habe schon meinen Abschluss als Anwältin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "estudios-020",
+   "pack": "estudios",
+   "level": "A2",
+   "type": "noun",
+   "es": "el tema",
+   "mark": "el",
+   "de": "das Thema",
+   "hint": "Männlich trotz -a",
+   "forms": null,
+   "example": {
+    "es": "Hoy hablamos de otro tema.",
+    "de": "Heute sprechen wir über ein anderes Thema."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

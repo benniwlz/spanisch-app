@@ -1,0 +1,362 @@
+{
+ "id": "deporte",
+ "title": "Sport",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "A2",
+ "order": 13,
+ "version": 1,
+ "speak": {
+  "q": "¿Haces deporte?",
+  "de": "Erzähl, welchen Sport du machst oder früher gemacht hast.",
+  "words": [
+   "entrenar",
+   "el partido",
+   "antes"
+  ],
+  "model": "Antes jugaba al balonmano en un equipo y entrenaba tres veces por semana. Ahora corro y voy al gimnasio. El domingo fui a ver un partido con mi hermano.",
+  "modelDe": "Früher spielte ich Handball in einer Mannschaft und trainierte dreimal pro Woche. Jetzt laufe ich und gehe ins Fitnessstudio. Am Sonntag war ich mit meinem Bruder bei einem Spiel."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "deporte-001",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer deporte",
+   "mark": null,
+   "de": "Sport machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hago deporte tres veces por semana.",
+    "de": "Ich mache dreimal pro Woche Sport."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-002",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el fútbol",
+   "mark": "el",
+   "de": "der Fußball",
+   "hint": "Die Sportart. Der Ball: el balón",
+   "forms": null,
+   "example": {
+    "es": "Jugamos al fútbol en el parque.",
+    "de": "Wir spielen im Park Fußball."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-003",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el baloncesto",
+   "mark": "el",
+   "de": "der Basketball",
+   "hint": "Die Sportart",
+   "forms": null,
+   "example": {
+    "es": "Mi hija juega al baloncesto.",
+    "de": "Meine Tochter spielt Basketball."
+   },
+   "region": "In Lateinamerika meist: *el básquetbol*",
+   "checked": true
+  },
+  {
+   "id": "deporte-004",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "la natación",
+   "mark": "la",
+   "de": "das Schwimmen",
+   "hint": "Die Sportart",
+   "forms": null,
+   "example": {
+    "es": "Hago natación los lunes.",
+    "de": "Montags gehe ich schwimmen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-005",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el equipo",
+   "mark": "el",
+   "de": "die Mannschaft, das Team",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nuestro equipo ha perdido.",
+    "de": "Unsere Mannschaft hat verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-006",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el partido",
+   "mark": "el",
+   "de": "das Spiel im Sport, die Partei",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El partido empieza a las nueve.",
+    "de": "Das Spiel beginnt um neun."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-007",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el jugador",
+   "mark": "el",
+   "de": "der Spieler",
+   "hint": "Die Spielerin: la jugadora",
+   "forms": null,
+   "example": {
+    "es": "Es el mejor jugador del equipo.",
+    "de": "Er ist der beste Spieler der Mannschaft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-008",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el entrenador",
+   "mark": "el",
+   "de": "der Trainer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El entrenador está contento.",
+    "de": "Der Trainer ist zufrieden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-009",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "verb",
+   "es": "entrenar",
+   "mark": "ar",
+   "de": "trainieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Entrenamos dos veces por semana.",
+    "de": "Wir trainieren zweimal pro Woche."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-010",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el gimnasio",
+   "mark": "el",
+   "de": "das Fitnessstudio, die Turnhalle",
+   "hint": "Falscher Freund. Gymnasium: el instituto",
+   "forms": null,
+   "example": {
+    "es": "Voy al gimnasio después del trabajo.",
+    "de": "Ich gehe nach der Arbeit ins Fitnessstudio."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-011",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "la carrera",
+   "mark": "la",
+   "de": "das Rennen, das Studium",
+   "hint": "Heißt auch: die Karriere",
+   "forms": null,
+   "example": {
+    "es": "Participo en una carrera popular.",
+    "de": "Ich nehme an einem Volkslauf teil."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-012",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "verb",
+   "es": "correr",
+   "mark": "er",
+   "de": "laufen, rennen",
+   "hint": "Schnell. Zu Fuß gehen: andar",
+   "forms": null,
+   "example": {
+    "es": "Corro cinco kilómetros.",
+    "de": "Ich laufe fünf Kilometer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-013",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "verb",
+   "es": "saltar",
+   "mark": "ar",
+   "de": "springen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El gato saltó a la mesa.",
+    "de": "Die Katze sprang auf den Tisch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-014",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pelota",
+   "mark": "la",
+   "de": "der Ball",
+   "hint": "Fußball und Basketball: el balón",
+   "forms": null,
+   "example": {
+    "es": "Los niños han perdido la pelota.",
+    "de": "Die Kinder haben den Ball verloren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-015",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el campeón",
+   "mark": "el",
+   "de": "der Meister, der Champion",
+   "hint": "Die Meisterin: la campeona",
+   "forms": null,
+   "example": {
+    "es": "El campeón es de Valencia.",
+    "de": "Der Meister ist aus Valencia."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-016",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "la bici de montaña",
+   "mark": "la",
+   "de": "das Mountainbike",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Alquilamos bicis de montaña.",
+    "de": "Wir haben Mountainbikes gemietet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-017",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "verb",
+   "es": "esquiar",
+   "mark": "ar",
+   "de": "Ski fahren",
+   "hint": "Unregelmäßig: yo esquío",
+   "forms": null,
+   "example": {
+    "es": "Aprendí a esquiar de pequeño.",
+    "de": "Als Kind lernte ich Ski fahren."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-018",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "noun",
+   "es": "el senderismo",
+   "mark": "el",
+   "de": "das Wandern",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hacemos senderismo en los Pirineos.",
+    "de": "Wir wandern in den Pyrenäen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-019",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar en forma",
+   "mark": null,
+   "de": "fit sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi abuela está en forma.",
+    "de": "Meine Oma ist fit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "deporte-020",
+   "pack": "deporte",
+   "level": "A2",
+   "type": "verb",
+   "es": "empatar",
+   "mark": "ar",
+   "de": "unentschieden spielen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los dos equipos han empatado.",
+    "de": "Die beiden Mannschaften haben unentschieden gespielt."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

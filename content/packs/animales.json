@@ -1,0 +1,362 @@
+{
+ "id": "animales",
+ "title": "Tiere",
+ "topic": "Natur, Wetter, Tiere",
+ "level": "A2",
+ "order": 18,
+ "version": 1,
+ "speak": {
+  "q": "¿Te gustan los animales?",
+  "de": "Erzähl von einem Tier, das du hast, hattest oder gern hättest.",
+  "words": [
+   "la mascota",
+   "de niño",
+   "cuidar"
+  ],
+  "model": "De niña tenía un conejo blanco. Se llamaba Copo y comía zanahorias todo el día. Ahora no tengo mascota, pero a veces cuido al perro de mi vecina.",
+  "modelDe": "Als Kind hatte ich ein weißes Kaninchen. Es hieß Copo und fraß den ganzen Tag Karotten. Jetzt habe ich kein Haustier, aber manchmal passe ich auf den Hund meiner Nachbarin auf."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "animales-001",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el animal",
+   "mark": "el",
+   "de": "das Tier",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un animal muy inteligente.",
+    "de": "Das ist ein sehr kluges Tier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-002",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la mascota",
+   "mark": "la",
+   "de": "das Haustier, das Maskottchen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Tienes mascota?",
+    "de": "Hast du ein Haustier?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-003",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el perro",
+   "mark": "el",
+   "de": "der Hund",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Paseo al perro cada mañana.",
+    "de": "Ich gehe jeden Morgen mit dem Hund raus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-004",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el gato",
+   "mark": "el",
+   "de": "die Katze, der Kater",
+   "hint": "Als Tierart männlich. Das weibliche Tier: la gata",
+   "forms": null,
+   "example": {
+    "es": "El gato duerme en mi cama.",
+    "de": "Die Katze schläft in meinem Bett."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-005",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el pájaro",
+   "mark": "el",
+   "de": "der Vogel",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me despiertan los pájaros.",
+    "de": "Mich wecken die Vögel."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-006",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el caballo",
+   "mark": "el",
+   "de": "das Pferd",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi prima monta a caballo.",
+    "de": "Meine Cousine reitet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-007",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la vaca",
+   "mark": "la",
+   "de": "die Kuh",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Las vacas están en el campo.",
+    "de": "Die Kühe sind auf der Wiese."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-008",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cerdo",
+   "mark": "el",
+   "de": "das Schwein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En la granja hay cerdos.",
+    "de": "Auf dem Bauernhof gibt es Schweine."
+   },
+   "region": "In Teilen Lateinamerikas: *el chancho*, *el puerco*",
+   "checked": true
+  },
+  {
+   "id": "animales-009",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la oveja",
+   "mark": "la",
+   "de": "das Schaf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La oveja está en la montaña.",
+    "de": "Das Schaf ist in den Bergen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-010",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la gallina",
+   "mark": "la",
+   "de": "das Huhn",
+   "hint": "Zum Essen: el pollo",
+   "forms": null,
+   "example": {
+    "es": "Mi abuelo tenía gallinas.",
+    "de": "Mein Opa hatte Hühner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-011",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el conejo",
+   "mark": "el",
+   "de": "das Kaninchen",
+   "hint": "Als Tier harmlos, in Spanien aber auch vulgär für das weibliche Geschlechtsteil",
+   "forms": null,
+   "example": {
+    "es": "El conejo se ha escapado.",
+    "de": "Das Kaninchen ist weggelaufen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-012",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el pez",
+   "mark": "el",
+   "de": "der Fisch als Tier",
+   "hint": "Auf dem Teller: el pescado. Mehrzahl: peces",
+   "forms": null,
+   "example": {
+    "es": "En el lago hay muchos peces.",
+    "de": "Im See sind viele Fische."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-013",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el ratón",
+   "mark": "el",
+   "de": "die Maus",
+   "hint": "Auch am Computer",
+   "forms": null,
+   "example": {
+    "es": "El gato ha cazado un ratón.",
+    "de": "Die Katze hat eine Maus gefangen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-014",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el toro",
+   "mark": "el",
+   "de": "der Stier",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El toro es negro.",
+    "de": "Der Stier ist schwarz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-015",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el mosquito",
+   "mark": "el",
+   "de": "die Mücke",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me ha picado un mosquito.",
+    "de": "Mich hat eine Mücke gestochen."
+   },
+   "region": "In Teilen Lateinamerikas: *el zancudo*",
+   "checked": true
+  },
+  {
+   "id": "animales-016",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la abeja",
+   "mark": "la",
+   "de": "die Biene",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay abejas en las flores.",
+    "de": "An den Blumen sind Bienen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-017",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el bosque",
+   "mark": "el",
+   "de": "der Wald",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Paseamos por el bosque.",
+    "de": "Wir sind durch den Wald spaziert."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-018",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "el lago",
+   "mark": "el",
+   "de": "der See",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nos bañamos en el lago.",
+    "de": "Wir haben im See gebadet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "animales-019",
+   "pack": "animales",
+   "level": "A2",
+   "type": "noun",
+   "es": "la hierba",
+   "mark": "la",
+   "de": "das Gras, das Kraut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La hierba está muy alta.",
+    "de": "Das Gras ist sehr hoch."
+   },
+   "region": "In Lateinamerika oft: *el pasto*",
+   "checked": true
+  },
+  {
+   "id": "animales-020",
+   "pack": "animales",
+   "level": "A2",
+   "type": "adj",
+   "es": "salvaje",
+   "mark": null,
+   "de": "wild",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un animal salvaje.",
+    "de": "Das ist ein wildes Tier."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

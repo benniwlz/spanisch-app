@@ -1,0 +1,362 @@
+{
+ "id": "cultura",
+ "title": "Kultur und Ausgehen",
+ "topic": "Freizeit, Sport, Kultur",
+ "level": "A2",
+ "order": 14,
+ "version": 1,
+ "speak": {
+  "q": "¿Cuál es la última película que has visto?",
+  "de": "Erzähl von einem Film, einem Konzert oder einer Ausstellung.",
+  "words": [
+   "el actor",
+   "tratar de",
+   "gustar"
+  ],
+  "model": "He visto una comedia española muy divertida. Trata de tres hermanas que viven juntas en Bilbao. La actriz principal es muy buena. Me gustó mucho el final.",
+  "modelDe": "Ich habe eine sehr lustige spanische Komödie gesehen. Sie handelt von drei Schwestern, die zusammen in Bilbao leben. Die Hauptdarstellerin ist sehr gut. Das Ende hat mir sehr gefallen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "cultura-001",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el concierto",
+   "mark": "el",
+   "de": "das Konzert",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El concierto fue increíble.",
+    "de": "Das Konzert war unglaublich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-002",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el teatro",
+   "mark": "el",
+   "de": "das Theater",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos ido al teatro.",
+    "de": "Wir sind ins Theater gegangen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-003",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la obra",
+   "mark": "la",
+   "de": "das Werk, die Baustelle",
+   "hint": "Theaterstück: la obra de teatro",
+   "forms": null,
+   "example": {
+    "es": "Es una obra de Picasso.",
+    "de": "Es ist ein Werk von Picasso."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-004",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la entrada",
+   "mark": "la",
+   "de": "die Eintrittskarte, der Eingang",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ya tengo las entradas.",
+    "de": "Ich habe die Karten schon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-005",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el museo",
+   "mark": "el",
+   "de": "das Museum",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El museo cierra los lunes.",
+    "de": "Das Museum ist montags geschlossen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-006",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la exposición",
+   "mark": "la",
+   "de": "die Ausstellung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una exposición de fotos.",
+    "de": "Es gibt eine Fotoausstellung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-007",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cuadro",
+   "mark": "el",
+   "de": "das Bild, das Gemälde",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este cuadro es muy famoso.",
+    "de": "Dieses Gemälde ist sehr berühmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-008",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el pintor",
+   "mark": "el",
+   "de": "der Maler",
+   "hint": "Die Malerin: la pintora",
+   "forms": null,
+   "example": {
+    "es": "Velázquez fue un gran pintor.",
+    "de": "Velázquez war ein großer Maler."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-009",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el actor",
+   "mark": "el",
+   "de": "der Schauspieler",
+   "hint": "Die Schauspielerin: la actriz",
+   "forms": null,
+   "example": {
+    "es": "El actor habla muy rápido.",
+    "de": "Der Schauspieler spricht sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-010",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la canción",
+   "mark": "la",
+   "de": "das Lied",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Conoces esta canción?",
+    "de": "Kennst du dieses Lied?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-011",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cantante",
+   "mark": null,
+   "de": "der Sänger",
+   "hint": "Die Sängerin: la cantante",
+   "forms": null,
+   "example": {
+    "es": "El cantante es de Cádiz.",
+    "de": "Der Sänger ist aus Cádiz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-012",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el grupo",
+   "mark": "el",
+   "de": "die Gruppe, die Band",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi grupo favorito toca hoy.",
+    "de": "Meine Lieblingsband spielt heute."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-013",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el baile",
+   "mark": "el",
+   "de": "der Tanz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El flamenco es un baile difícil.",
+    "de": "Flamenco ist ein schwieriger Tanz."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-014",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la novela",
+   "mark": "la",
+   "de": "der Roman",
+   "hint": "Falscher Freund. Novelle: la novela corta",
+   "forms": null,
+   "example": {
+    "es": "Estoy leyendo una novela policíaca.",
+    "de": "Ich lese gerade einen Krimi."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-015",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "el escritor",
+   "mark": "el",
+   "de": "der Schriftsteller",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un escritor argentino.",
+    "de": "Er ist ein argentinischer Schriftsteller."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-016",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la historia",
+   "mark": "la",
+   "de": "die Geschichte",
+   "hint": "Erzählung und Fach",
+   "forms": null,
+   "example": {
+    "es": "Me gusta la historia de España.",
+    "de": "Ich mag die Geschichte Spaniens."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-017",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "noun",
+   "es": "la serie",
+   "mark": "la",
+   "de": "die Serie",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hemos visto toda la serie.",
+    "de": "Wir haben die ganze Serie gesehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-018",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "adj",
+   "es": "famoso",
+   "mark": "o",
+   "de": "berühmt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La iglesia es muy famosa.",
+    "de": "Die Kirche ist sehr berühmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-019",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "adj",
+   "es": "favorito",
+   "mark": "o",
+   "de": "Lieblings-",
+   "hint": "Steht hinter dem Substantiv",
+   "forms": null,
+   "example": {
+    "es": "¿Cuál es tu libro favorito?",
+    "de": "Was ist dein Lieblingsbuch?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "cultura-020",
+   "pack": "cultura",
+   "level": "A2",
+   "type": "phrase",
+   "es": "tratar de",
+   "mark": null,
+   "de": "handeln von",
+   "hint": "Mit Infinitiv: versuchen",
+   "forms": null,
+   "example": {
+    "es": "La película trata de la guerra.",
+    "de": "Der Film handelt vom Krieg."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "id": "b1-02",
+ "level": "B1",
+ "n": 2,
+ "title": "Condicional: Wünsche und Ratschläge",
+ "short": "Condicional",
+ "rule": [
+  "Das Condicional heißt auf Deutsch meist „würde“, „hätte“ oder „wäre“: *Viviría en el campo*, ich würde auf dem Land leben.",
+  "Du bildest es wie das Futur aus dem Infinitiv, mit den Endungen *-ía, -ías, -ía, -íamos, -íais, -ían*. Die verkürzten Stämme sind dieselben: *tendría*, *podría*, *haría*, *diría*.",
+  "Höfliche Wünsche und Bitten: *Me gustaría reservar una mesa*, *¿Podría ayudarme?* Das klingt freundlicher als *quiero* oder *¿puede?*",
+  "Ratschläge: *Deberías dormir más*, *Yo que tú hablaría con ella*. *yo que tú* heißt „ich an deiner Stelle“, ebenso *yo en tu lugar*.",
+  "Ich-Form und Er-Form sind gleich: *yo iría*, *él iría*. Die Endungen kennst du vom Imperfecto, aber sie stehen am ganzen Infinitiv: *comía* ich aß, *comería* ich würde essen."
+ ],
+ "hero": {
+  "es": "Me gustar[ía] vivir en España.",
+  "de": "Ich würde gern in Spanien leben."
+ },
+ "tables": [
+  {
+   "title": "Endungen",
+   "head": [
+    "Person",
+    "hablar",
+    "poder"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*hablar[ía]*",
+     "*podr[ía]*"
+    ],
+    [
+     "tú",
+     "*hablar[ías]*",
+     "*podr[ías]*"
+    ],
+    [
+     "él, ella, usted",
+     "*hablar[ía]*",
+     "*podr[ía]*"
+    ],
+    [
+     "nosotros",
+     "*hablar[íamos]*",
+     "*podr[íamos]*"
+    ],
+    [
+     "vosotros",
+     "*hablar[íais]*",
+     "*podr[íais]*"
+    ],
+    [
+     "ellos, ustedes",
+     "*hablar[ían]*",
+     "*podr[ían]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "„Ich an deiner Stelle“ heißt *yo que tú*. Nach *si* wäre eine andere Form nötig, die später kommt.",
+  "wrong": "Si yo sería tú, hablaría con ella.",
+  "right": "Yo que tú, hablar[ía] con ella."
+ },
+ "examples": [
+  {
+   "es": "¿Podr[ía] repetir la pregunta?",
+   "de": "Könnten Sie die Frage wiederholen?"
+  },
+  {
+   "es": "Deber[ías] ir al médico.",
+   "de": "Du solltest zum Arzt gehen."
+  },
+  {
+   "es": "Yo no comprar[ía] ese coche.",
+   "de": "Ich würde dieses Auto nicht kaufen."
+  },
+  {
+   "es": "¿Qué har[íais] en mi lugar?",
+   "de": "Was würdet ihr an meiner Stelle tun?"
+  },
+  {
+   "es": "Nos gustar[ía] cenar en la terraza.",
+   "de": "Wir würden gern auf der Terrasse essen."
+  },
+  {
+   "es": "Ser[ía] mejor esperar un poco.",
+   "de": "Es wäre besser, ein bisschen zu warten."
+  },
+  {
+   "es": "Con más dinero viajar[ían] más.",
+   "de": "Mit mehr Geld würden sie mehr reisen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-02-01",
+   "t": "choice",
+   "q": "¿___ abrir la ventana, por favor? (usted)",
+   "de": "Könnten Sie bitte das Fenster öffnen?",
+   "options": [
+    "Podría",
+    "Podía",
+    "Podrías"
+   ],
+   "answer": 0,
+   "why": "Höfliche Bitten stehen im Condicional.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-02",
+   "t": "choice",
+   "q": "Yo que tú, ___ la verdad.",
+   "de": "Ich an deiner Stelle würde die Wahrheit sagen.",
+   "options": [
+    "diría",
+    "decía",
+    "decería"
+   ],
+   "answer": 0,
+   "why": "*decir* hat den Stamm *dir-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-03",
+   "t": "choice",
+   "q": "Me ___ aprender a esquiar.",
+   "de": "Ich würde gern Ski fahren lernen.",
+   "options": [
+    "gustaría",
+    "gustaba",
+    "gustarían"
+   ],
+   "answer": 0,
+   "why": "Nach *gustar* steht ein Infinitiv, also Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-04",
+   "t": "choice",
+   "q": "Estás muy cansado. ___ descansar.",
+   "de": "Du bist sehr müde. Du solltest dich ausruhen.",
+   "options": [
+    "Deberías",
+    "Debías",
+    "Debería"
+   ],
+   "answer": 0,
+   "why": "*Deberías* mit Infinitiv ist ein Ratschlag an dich.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-05",
+   "t": "choice",
+   "q": "Welcher Satz heißt „Ich würde essen“?",
+   "options": [
+    "Comería.",
+    "Comía.",
+    "Comeré."
+   ],
+   "answer": 0,
+   "why": "Das Condicional hängt *-ía* an den ganzen Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-06",
+   "t": "gap",
+   "q": "En tu lugar, yo ___ con el jefe. (hablar)",
+   "de": "An deiner Stelle würde ich mit dem Chef reden.",
+   "answers": [
+    "hablaría"
+   ],
+   "why": "Ratschläge stehen im Condicional.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-07",
+   "t": "gap",
+   "q": "¿Tú qué ___ con un millón de euros? (hacer)",
+   "de": "Was würdest du mit einer Million Euro machen?",
+   "answers": [
+    "harías"
+   ],
+   "why": "*hacer* hat den Stamm *har-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-08",
+   "t": "gap",
+   "q": "Con un perro, nosotros ___ que salir todos los días. (tener)",
+   "de": "Mit einem Hund müssten wir jeden Tag rausgehen.",
+   "answers": [
+    "tendríamos"
+   ],
+   "why": "*tener* hat den Stamm *tendr-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-09",
+   "t": "gap",
+   "q": "___ más barato ir en tren. (ser)",
+   "de": "Es wäre billiger, mit dem Zug zu fahren.",
+   "answers": [
+    "sería"
+   ],
+   "why": "„Es wäre“ heißt *sería*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-10",
+   "t": "gap",
+   "q": "¿Os ___ venir con nosotros? (gustar)",
+   "de": "Würdet ihr gern mit uns kommen?",
+   "answers": [
+    "gustaría"
+   ],
+   "why": "Vor einem Infinitiv steht *gustaría* in der Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-11",
+   "t": "gap",
+   "q": "Ellos nunca ___ su casa. (vender)",
+   "de": "Sie würden ihr Haus nie verkaufen.",
+   "answers": [
+    "venderían"
+   ],
+   "why": "Die Endung *-ían* hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-12",
+   "t": "order",
+   "de": "Ich würde gern einen Tisch reservieren.",
+   "answers": [
+    "Me gustaría reservar una mesa."
+   ],
+   "extra": [
+    "gustaba"
+   ],
+   "why": "Höfliche Wünsche stehen im Condicional.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-13",
+   "t": "order",
+   "de": "Du solltest mehr Wasser trinken.",
+   "answers": [
+    "Deberías beber más agua."
+   ],
+   "extra": [
+    "debes"
+   ],
+   "why": "*Deberías* klingt weicher als *debes*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-14",
+   "t": "order",
+   "de": "Könntest du mir morgen helfen?",
+   "answers": [
+    "¿Podrías ayudarme mañana?",
+    "¿Mañana podrías ayudarme?"
+   ],
+   "extra": [
+    "puedes"
+   ],
+   "why": "Höfliche Bitten stehen im Condicional.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-15",
+   "t": "order",
+   "de": "Was würdest du an meiner Stelle machen?",
+   "answers": [
+    "¿Qué harías en mi lugar?",
+    "¿En mi lugar qué harías?"
+   ],
+   "extra": [
+    "harás"
+   ],
+   "why": "*en mi lugar* heißt an meiner Stelle.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-16",
+   "t": "order",
+   "de": "Wir würden nie so viel bezahlen.",
+   "answers": [
+    "Nunca pagaríamos tanto."
+   ],
+   "extra": [
+    "pagábamos"
+   ],
+   "why": "Die Endung *-íamos* hängt am Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-17",
+   "t": "translate",
+   "de": "Ich würde gern in Madrid wohnen.",
+   "answers": [
+    "Me gustaría vivir en Madrid.",
+    "A mí me gustaría vivir en Madrid."
+   ],
+   "why": "„Ich würde gern“ heißt *me gustaría*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-18",
+   "t": "translate",
+   "de": "Du solltest mit ihr reden.",
+   "answers": [
+    "Deberías hablar con ella.",
+    "Tú deberías hablar con ella.",
+    "Tendrías que hablar con ella.",
+    "Tú tendrías que hablar con ella."
+   ],
+   "why": "Ratschläge stehen mit *deberías*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-19",
+   "t": "translate",
+   "de": "Könnten Sie mir das Salz geben?",
+   "answers": [
+    "¿Me podría dar la sal?",
+    "¿Me podría dar usted la sal?",
+    "¿Me podría pasar la sal?",
+    "¿Me podría pasar usted la sal?",
+    "¿Podría darme la sal?",
+    "¿Podría usted darme la sal?",
+    "¿Podría pasarme la sal?",
+    "¿Podría usted pasarme la sal?"
+   ],
+   "why": "Höfliche Bitten stehen im Condicional.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-20",
+   "t": "translate",
+   "de": "Es wäre besser. (als allgemeine Aussage)",
+   "answers": [
+    "sería mejor.",
+    "Eso sería mejor."
+   ],
+   "why": "„Es wäre“ heißt *sería*.",
+   "checked": false
+  },
+  {
+   "id": "b1-02-21",
+   "t": "translate",
+   "de": "Ich würde es nicht tun.",
+   "answers": [
+    "No lo haría.",
+    "Yo no lo haría."
+   ],
+   "why": "*hacer* hat den Stamm *har-*.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Quiero un café.",
+   "task": "Sag es höflicher mit gustar.",
+   "to": "Me gustaría un café."
+  },
+  {
+   "from": "Duerme más.",
+   "task": "Mach daraus einen Ratschlag mit deber.",
+   "to": "Deberías dormir más."
+  }
+ ],
+ "speak": {
+  "pattern": "Yo que tú, … y no … Deberías …",
+  "de": "Eine Freundin ist mit ihrer Arbeit unzufrieden. Gib ihr Ratschläge.",
+  "examples": [
+   "Yo que tú, buscaría otro trabajo y no esperaría más. Deberías escribir ya tu currículum.",
+   "Yo que tú, hablaría con la jefa y no diría nada a los compañeros. Deberías pedir más sueldo.",
+   "Yo que tú, haría un curso y no dejaría el trabajo todavía. Deberías pensarlo bien."
+  ]
+ },
+ "checked": false
+}

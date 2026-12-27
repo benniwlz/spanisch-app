@@ -1,0 +1,362 @@
+{
+ "id": "lugares",
+ "title": "Orte und Lage",
+ "topic": "Zeit, Zahlen, Mengen, Orte",
+ "level": "A2",
+ "order": 15,
+ "version": 1,
+ "speak": {
+  "q": "¿Dónde está tu pueblo o tu ciudad?",
+  "de": "Beschreib, wo dein Ort liegt und was in der Umgebung ist.",
+  "words": [
+   "el norte",
+   "alrededor de",
+   "a … kilómetros"
+  ],
+  "model": "Mi ciudad está en el sur de Alemania, a cincuenta kilómetros de la frontera. Alrededor hay bosques y lagos. En las afueras hay una zona industrial.",
+  "modelDe": "Meine Stadt liegt im Süden Deutschlands, fünfzig Kilometer von der Grenze entfernt. Ringsherum gibt es Wälder und Seen. Am Stadtrand gibt es ein Industriegebiet."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "lugares-001",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el lugar",
+   "mark": "el",
+   "de": "der Ort, der Platz",
+   "hint": "Auch: el sitio. Platz in der Stadt: la plaza",
+   "forms": null,
+   "example": {
+    "es": "Es un lugar muy tranquilo.",
+    "de": "Es ist ein sehr ruhiger Ort."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-002",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el norte",
+   "mark": "el",
+   "de": "der Norden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Santander está en el norte.",
+    "de": "Santander liegt im Norden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-003",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el sur",
+   "mark": "el",
+   "de": "der Süden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pasamos el invierno en el sur.",
+    "de": "Wir verbringen den Winter im Süden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-004",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el este",
+   "mark": "el",
+   "de": "der Osten",
+   "hint": "Gleich geschrieben: este, dieser",
+   "forms": null,
+   "example": {
+    "es": "Valencia está en el este.",
+    "de": "Valencia liegt im Osten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-005",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el oeste",
+   "mark": "el",
+   "de": "der Westen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El sol se pone por el oeste.",
+    "de": "Die Sonne geht im Westen unter."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-006",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el país",
+   "mark": "el",
+   "de": "das Land, der Staat",
+   "hint": "Im Gegensatz zur Stadt: el campo",
+   "forms": null,
+   "example": {
+    "es": "¿De qué país eres?",
+    "de": "Aus welchem Land kommst du?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-007",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "la frontera",
+   "mark": "la",
+   "de": "die Grenze",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Vivimos cerca de la frontera.",
+    "de": "Wir wohnen in der Nähe der Grenze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-008",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el mundo",
+   "mark": "el",
+   "de": "die Welt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha viajado por todo el mundo.",
+    "de": "Er ist durch die ganze Welt gereist."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-009",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "las afueras",
+   "mark": "las",
+   "de": "der Stadtrand",
+   "hint": "Immer Mehrzahl",
+   "forms": null,
+   "example": {
+    "es": "Vivo en las afueras de Madrid.",
+    "de": "Ich wohne am Stadtrand von Madrid."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-010",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "la zona",
+   "mark": "la",
+   "de": "die Gegend, das Gebiet",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una zona muy cara.",
+    "de": "Das ist eine sehr teure Gegend."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-011",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "adv",
+   "es": "dentro",
+   "mark": null,
+   "de": "drinnen",
+   "hint": "Mit Substantiv: dentro de la caja. Zeitlich: in",
+   "forms": null,
+   "example": {
+    "es": "Hace frío, vamos dentro.",
+    "de": "Es ist kalt, gehen wir rein."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-012",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "adv",
+   "es": "fuera",
+   "mark": null,
+   "de": "draußen",
+   "hint": "Mit Substantiv: fuera de la ciudad",
+   "forms": null,
+   "example": {
+    "es": "Los niños están jugando fuera.",
+    "de": "Die Kinder spielen draußen."
+   },
+   "region": "In Lateinamerika meist: *afuera*",
+   "checked": true
+  },
+  {
+   "id": "lugares-013",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "adv",
+   "es": "arriba",
+   "mark": null,
+   "de": "oben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El dormitorio está arriba.",
+    "de": "Das Schlafzimmer ist oben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-014",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "adv",
+   "es": "abajo",
+   "mark": null,
+   "de": "unten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te espero abajo.",
+    "de": "Ich warte unten auf dich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-015",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "phrase",
+   "es": "al fondo",
+   "mark": null,
+   "de": "hinten, am Ende",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los baños están al fondo.",
+    "de": "Die Toiletten sind hinten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-016",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "phrase",
+   "es": "en medio de",
+   "mark": null,
+   "de": "mitten in",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay una fuente en medio de la plaza.",
+    "de": "Mitten auf dem Platz steht ein Brunnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-017",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "phrase",
+   "es": "alrededor de",
+   "mark": null,
+   "de": "um … herum, ungefähr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay árboles alrededor de la casa.",
+    "de": "Um das Haus herum stehen Bäume."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-018",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "phrase",
+   "es": "por todas partes",
+   "mark": null,
+   "de": "überall",
+   "hint": "Auch: en todas partes",
+   "forms": null,
+   "example": {
+    "es": "He buscado por todas partes.",
+    "de": "Ich habe überall gesucht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-019",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "phrase",
+   "es": "en ninguna parte",
+   "mark": null,
+   "de": "nirgends",
+   "hint": "Nach dem Verb mit *no* davor",
+   "forms": null,
+   "example": {
+    "es": "No lo encuentro en ninguna parte.",
+    "de": "Ich finde es nirgends."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "lugares-020",
+   "pack": "lugares",
+   "level": "A2",
+   "type": "noun",
+   "es": "el rincón",
+   "mark": "el",
+   "de": "die Ecke in einem Raum",
+   "hint": "Außen, an der Straße: la esquina",
+   "forms": null,
+   "example": {
+    "es": "La planta está en el rincón.",
+    "de": "Die Pflanze steht in der Ecke."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

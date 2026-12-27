@@ -38,13 +38,11 @@ test('Flugmodus: startet, speichert, übersteht Neustart und Update', async ({},
   const t = await serve(neu, port)
   const script = () => p.evaluate(() => document.querySelector<HTMLScriptElement>('script[src*=index]')!.src)
   await p.goto(s.url + '#/'); await p.reload(); await started(p)
-  await p.waitForFunction(() => navigator.serviceWorker.getRegistration().then((r) => !!r?.waiting), undefined, { timeout: 15000 })
+  // evaluate wartet wirklich auf die Antwort, waitForFunction nimmt schon das Versprechen als Ja
+  await expect.poll(() => p.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())?.waiting), { timeout: 15000 }).toBe(true)
   expect(await script(), 'mitten in der Sitzung bleibt der alte Stand').not.toContain('NEU')
   await p.reload(); await started(p)
-  const sw = await p.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return JSON.stringify({ aktiv: r?.active?.state, wartet: r?.waiting?.state, gleich: r?.active === navigator.serviceWorker.controller, merker: sessionStorage.getItem('spanisch-app:update'), html: (await (await fetch('/spanisch-app/index.html')).text()).match(/index[^"]*\.js/)?.[0] }) })
-  // Der Linux-Bau von WebKit übernimmt wartende Service Worker nicht zuverlässig. Zielgeräte sind iPhone und Mac, dort ist der Punkt Pflicht.
-  if (process.platform === 'linux') console.log('UPDATE unter Linux:', (await script()).includes('NEU') ? 'übernommen' : 'nicht übernommen ' + sw)
-  else expect(await script(), 'nach dem nächsten Start gilt der neue Stand ' + sw).toContain('NEU')
+  expect(await script(), 'nach dem nächsten Start gilt der neue Stand').toContain('NEU')
   expect(await fact(p, 'Antworten')).toBe(String(n))
   await t.stop()
   await p.reload(); await started(p)

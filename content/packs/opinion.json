@@ -1,0 +1,362 @@
+{
+ "id": "opinion",
+ "title": "Seine Meinung sagen",
+ "topic": "Gefühle, Charakter, Meinung",
+ "level": "A2",
+ "order": 8,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué te parece vivir en una ciudad grande?",
+  "de": "Sag deine Meinung und nenn zwei Gründe.",
+  "words": [
+   "en mi opinión",
+   "preferir",
+   "por un lado"
+  ],
+  "model": "En mi opinión, vivir en una ciudad grande es interesante. Por un lado, hay muchos cines y bares. Por otro lado, los pisos son muy caros. Yo prefiero una ciudad pequeña.",
+  "modelDe": "Meiner Meinung nach ist das Leben in einer großen Stadt interessant. Einerseits gibt es viele Kinos und Bars. Andererseits sind die Wohnungen sehr teuer. Ich bevorzuge eine kleine Stadt."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "opinion-001",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "en mi opinión",
+   "mark": null,
+   "de": "meiner Meinung nach",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "En mi opinión, es demasiado caro.",
+    "de": "Meiner Meinung nach ist es zu teuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-002",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "creo que sí",
+   "mark": null,
+   "de": "ich glaube schon",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Viene Ana? – Creo que sí.",
+    "de": "Kommt Ana? – Ich glaube schon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-003",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "creo que no",
+   "mark": null,
+   "de": "ich glaube nicht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Está abierto? – Creo que no.",
+    "de": "Ist es offen? – Ich glaube nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-004",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar de acuerdo",
+   "mark": null,
+   "de": "einverstanden sein, zustimmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estoy de acuerdo contigo.",
+    "de": "Ich bin deiner Meinung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-005",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "me parece bien",
+   "mark": null,
+   "de": "das finde ich gut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quedamos a las seis? – Me parece bien.",
+    "de": "Treffen wir uns um sechs? – Finde ich gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-006",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "verb",
+   "es": "preferir",
+   "mark": "ir",
+   "de": "lieber mögen, bevorzugen",
+   "hint": "Unregelmäßig: yo prefiero",
+   "forms": null,
+   "example": {
+    "es": "Prefiero el té al café.",
+    "de": "Ich mag Tee lieber als Kaffee."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-007",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "verb",
+   "es": "encantar",
+   "mark": "ar",
+   "de": "sehr gern mögen, lieben",
+   "hint": "Wie gustar: me encanta. Menschen lieben: querer",
+   "forms": null,
+   "example": {
+    "es": "Me encanta esta canción.",
+    "de": "Ich liebe dieses Lied."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-008",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "verb",
+   "es": "odiar",
+   "mark": "ar",
+   "de": "hassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Odio levantarme temprano.",
+    "de": "Ich hasse es, früh aufzustehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-009",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "dar igual",
+   "mark": null,
+   "de": "egal sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me da igual, elige tú.",
+    "de": "Mir ist es egal, such du aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-010",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "tener ganas de",
+   "mark": null,
+   "de": "Lust haben auf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo ganas de salir hoy.",
+    "de": "Ich habe heute Lust auszugehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-011",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "merece la pena",
+   "mark": null,
+   "de": "es lohnt sich",
+   "hint": "Auch: vale la pena",
+   "forms": null,
+   "example": {
+    "es": "El museo merece la pena.",
+    "de": "Das Museum lohnt sich."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-012",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "noun",
+   "es": "la ventaja",
+   "mark": "la",
+   "de": "der Vorteil",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La ventaja es el precio.",
+    "de": "Der Vorteil ist der Preis."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-013",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "noun",
+   "es": "la desventaja",
+   "mark": "la",
+   "de": "der Nachteil",
+   "hint": "Auch: el inconveniente",
+   "forms": null,
+   "example": {
+    "es": "El ruido es una desventaja.",
+    "de": "Der Lärm ist ein Nachteil."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-014",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "noun",
+   "es": "la razón",
+   "mark": "la",
+   "de": "der Grund, die Vernunft",
+   "hint": "Recht haben: tener razón",
+   "forms": null,
+   "example": {
+    "es": "Tengo dos razones para ir.",
+    "de": "Ich habe zwei Gründe hinzugehen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-015",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "noun",
+   "es": "la verdad",
+   "mark": "la",
+   "de": "die Wahrheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No me ha dicho la verdad.",
+    "de": "Er hat mir nicht die Wahrheit gesagt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-016",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "noun",
+   "es": "la mentira",
+   "mark": "la",
+   "de": "die Lüge",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Eso es una mentira.",
+    "de": "Das ist eine Lüge."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-017",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "phrase",
+   "es": "es verdad",
+   "mark": null,
+   "de": "das stimmt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es verdad, hace mucho frío.",
+    "de": "Das stimmt, es ist sehr kalt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-018",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "adj",
+   "es": "importante",
+   "mark": null,
+   "de": "wichtig",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es un mensaje importante.",
+    "de": "Das ist eine wichtige Nachricht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-019",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "adj",
+   "es": "interesante",
+   "mark": null,
+   "de": "interessant",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El libro es muy interesante.",
+    "de": "Das Buch ist sehr interessant."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "opinion-020",
+   "pack": "opinion",
+   "level": "A2",
+   "type": "adj",
+   "es": "horrible",
+   "mark": null,
+   "de": "schrecklich, furchtbar",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La comida del hotel era horrible.",
+    "de": "Das Essen war furchtbar."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

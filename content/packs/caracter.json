@@ -16,7 +16,7 @@
   "model": "Creo que soy una persona abierta y trabajadora. Con los niños soy muy paciente. A veces soy un poco desordenado y llego tarde.",
   "modelDe": "Ich glaube, ich bin ein offener und fleißiger Mensch. Mit Kindern bin ich sehr geduldig. Manchmal bin ich ein bisschen unordentlich und komme zu spät."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "caracter-001",
@@ -30,10 +30,10 @@
    "forms": null,
    "example": {
     "es": "Mi abuela tiene mucho carácter.",
-    "de": "Meine Oma hat viel Charakter."
+    "de": "Meine Oma hat einen starken Charakter."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-002",
@@ -43,14 +43,14 @@
    "es": "amable",
    "mark": null,
    "de": "freundlich, nett",
-   "hint": null,
+   "hint": "Freundlich zu anderen; sympathisch heißt simpático",
    "forms": null,
    "example": {
     "es": "El conductor fue muy amable.",
     "de": "Der Fahrer war sehr freundlich."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-003",
@@ -67,7 +67,7 @@
     "de": "Als Kind war ich sehr schüchtern."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-004",
@@ -84,7 +84,7 @@
     "de": "Meine Schwester ist sehr fleißig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-005",
@@ -101,7 +101,7 @@
     "de": "Sonntags bin ich ein bisschen faul."
    },
    "region": "In Lateinamerika meist: *flojo*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-006",
@@ -118,7 +118,7 @@
     "de": "Dein Vater ist sehr großzügig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-007",
@@ -135,7 +135,7 @@
     "de": "Mein Cousin ist ein bisschen egoistisch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-008",
@@ -152,7 +152,7 @@
     "de": "Er ist ein sehr aufrichtiger Mensch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-009",
@@ -169,7 +169,7 @@
     "de": "Deine Tochter ist sehr intelligent."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-010",
@@ -186,7 +186,7 @@
     "de": "Er ist nicht dumm, er ist schüchtern."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-011",
@@ -203,7 +203,7 @@
     "de": "Meine Chefin ist ziemlich ernst."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-012",
@@ -220,7 +220,7 @@
     "de": "Er ist ein sehr fröhliches Kind."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-013",
@@ -237,7 +237,7 @@
     "de": "Dein Cousin ist sehr witzig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-014",
@@ -254,7 +254,7 @@
     "de": "Man muss geduldig sein."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-015",
@@ -271,7 +271,7 @@
     "de": "Die Schüler sind sehr höflich."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-016",
@@ -288,7 +288,7 @@
     "de": "Wie seltsam! Er geht nicht ran."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-017",
@@ -305,7 +305,7 @@
     "de": "Du warst sehr mutig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-018",
@@ -322,7 +322,7 @@
     "de": "Mein Mitbewohner ist ordentlich."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-019",
@@ -339,7 +339,7 @@
     "de": "Mein Opa ist sehr stur."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "caracter-020",
@@ -356,7 +356,7 @@
     "de": "Ich verstehe mich gut mit meinen Nachbarn."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

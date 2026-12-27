@@ -1,0 +1,362 @@
+{
+ "id": "oficina",
+ "title": "Im Büro",
+ "topic": "Arbeit, Büro, Bewerbung",
+ "level": "A2",
+ "order": 12,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo es un día normal en tu trabajo?",
+  "de": "Beschreib einen normalen Arbeitstag.",
+  "words": [
+   "la reunión",
+   "el correo electrónico",
+   "terminar"
+  ],
+  "model": "Empiezo a las ocho y primero leo mis correos. A las diez tenemos una reunión. Por la tarde preparo informes y hablo con clientes. Normalmente termino a las cinco.",
+  "modelDe": "Ich fange um acht an und lese zuerst meine E-Mails. Um zehn haben wir eine Besprechung. Nachmittags bereite ich Berichte vor und spreche mit Kunden. Normalerweise mache ich um fünf Schluss."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "oficina-001",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la reunión",
+   "mark": "la",
+   "de": "die Besprechung, das Treffen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La reunión empieza a las diez.",
+    "de": "Die Besprechung beginnt um zehn."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-002",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el correo electrónico",
+   "mark": "el",
+   "de": "die E-Mail",
+   "hint": "Kurz: el correo",
+   "forms": null,
+   "example": {
+    "es": "Te mando un correo electrónico.",
+    "de": "Ich schicke dir eine E-Mail."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-003",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el informe",
+   "mark": "el",
+   "de": "der Bericht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He terminado el informe.",
+    "de": "Ich habe den Bericht fertig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-004",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el documento",
+   "mark": "el",
+   "de": "das Dokument",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Firma este documento, por favor.",
+    "de": "Unterschreib bitte dieses Dokument."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-005",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la impresora",
+   "mark": "la",
+   "de": "der Drucker",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La impresora no tiene papel.",
+    "de": "Der Drucker hat kein Papier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-006",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el papel",
+   "mark": "el",
+   "de": "das Papier, die Rolle",
+   "hint": "Rolle im Film oder Theater. Papierrolle: el rollo",
+   "forms": null,
+   "example": {
+    "es": "Necesito una hoja de papel.",
+    "de": "Ich brauche ein Blatt Papier."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-007",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la carpeta",
+   "mark": "la",
+   "de": "der Ordner, die Mappe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los contratos están en esta carpeta.",
+    "de": "Die Verträge sind in diesem Ordner."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-008",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la cita",
+   "mark": "la",
+   "de": "der Termin, die Verabredung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo una cita a las once.",
+    "de": "Ich habe um elf einen Termin."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-009",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el contrato",
+   "mark": "el",
+   "de": "der Vertrag",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He firmado un contrato nuevo.",
+    "de": "Ich habe einen neuen Vertrag unterschrieben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-010",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el horario",
+   "mark": "el",
+   "de": "der Zeitplan, die Arbeitszeiten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo un horario muy bueno.",
+    "de": "Ich habe sehr gute Arbeitszeiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-011",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el puesto",
+   "mark": "el",
+   "de": "die Stelle, der Stand",
+   "hint": "Auf dem Markt: der Stand",
+   "forms": null,
+   "example": {
+    "es": "Busco un puesto de trabajo en Barcelona.",
+    "de": "Ich suche eine Stelle in Barcelona."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-012",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la entrevista",
+   "mark": "la",
+   "de": "das Interview, das Gespräch",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mañana tengo una entrevista de trabajo.",
+    "de": "Morgen habe ich ein Vorstellungsgespräch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-013",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "la experiencia",
+   "mark": "la",
+   "de": "die Erfahrung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tiene mucha experiencia.",
+    "de": "Sie hat viel Erfahrung."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-014",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "noun",
+   "es": "el curso",
+   "mark": "el",
+   "de": "der Kurs, das Schuljahr",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hago un curso de informática.",
+    "de": "Ich mache einen Computerkurs."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-015",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "verb",
+   "es": "organizar",
+   "mark": "ar",
+   "de": "organisieren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Marta organiza la fiesta.",
+    "de": "Marta organisiert das Fest."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-016",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "verb",
+   "es": "firmar",
+   "mark": "ar",
+   "de": "unterschreiben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde tengo que firmar?",
+    "de": "Wo muss ich unterschreiben?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-017",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "verb",
+   "es": "jubilarse",
+   "mark": "arse",
+   "de": "in Rente gehen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi padre se jubiló en mayo.",
+    "de": "Mein Vater ging im Mai in Rente."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-018",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "phrase",
+   "es": "a tiempo completo",
+   "mark": null,
+   "de": "in Vollzeit",
+   "hint": "Teilzeit: a tiempo parcial",
+   "forms": null,
+   "example": {
+    "es": "Trabajo a tiempo completo.",
+    "de": "Ich arbeite in Vollzeit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-019",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar de baja",
+   "mark": null,
+   "de": "krankgeschrieben sein",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi compañera está de baja.",
+    "de": "Meine Kollegin ist krankgeschrieben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "oficina-020",
+   "pack": "oficina",
+   "level": "A2",
+   "type": "phrase",
+   "es": "hacer una pausa",
+   "mark": null,
+   "de": "eine Pause machen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hacemos una pausa a las once.",
+    "de": "Wir machen um elf eine Pause."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

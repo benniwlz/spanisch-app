@@ -16,7 +16,7 @@
   "model": "Primero corto las patatas y la cebolla. Las frío en la sartén con aceite. Después añado los huevos y un poco de sal, y ya está la tortilla.",
   "modelDe": "Zuerst schneide ich die Kartoffeln und die Zwiebel. Ich brate sie in der Pfanne mit Öl. Danach gebe ich die Eier und ein bisschen Salz dazu, und schon ist die Tortilla fertig."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "cocinar-001",
@@ -33,7 +33,7 @@
     "de": "Dieses Rezept ist von meiner Oma."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-002",
@@ -50,7 +50,7 @@
     "de": "Hast du alle Zutaten?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-003",
@@ -67,7 +67,7 @@
     "de": "Schneid bitte das Brot."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-004",
@@ -84,7 +84,7 @@
     "de": "Ich schäle gerade die Kartoffeln."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-005",
@@ -101,7 +101,7 @@
     "de": "Gib ein bisschen Salz dazu."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-006",
@@ -118,7 +118,7 @@
     "de": "Verrühr das Mehl mit der Milch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-007",
@@ -135,7 +135,7 @@
     "de": "Ich brate den Fisch in Öl."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-008",
@@ -145,14 +145,14 @@
    "es": "hervir",
    "mark": "ir",
    "de": "kochen, sieden",
-   "hint": "Nur Flüssigkeit. Unregelmäßig: hierve",
+   "hint": "Vom Wasser und von Speisen in Wasser. Essen zubereiten: cocinar. Unregelmäßig: hierve",
    "forms": null,
    "example": {
     "es": "El agua ya hierve.",
     "de": "Das Wasser kocht schon."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-009",
@@ -169,7 +169,7 @@
     "de": "Soll ich dir die Suppe aufwärmen?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-010",
@@ -186,7 +186,7 @@
     "de": "Probier diese Soße."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-011",
@@ -203,7 +203,7 @@
     "de": "Die Pfanne ist sehr heiß."
    },
    "region": "In Teilen Lateinamerikas männlich: *el sartén*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-012",
@@ -220,7 +220,7 @@
     "de": "Gib Wasser in den Topf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-013",
@@ -237,7 +237,7 @@
     "de": "Stell bitte die Hitze runter."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-014",
@@ -254,7 +254,7 @@
     "de": "Ich brauche ein halbes Kilo Mehl."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-015",
@@ -271,7 +271,7 @@
     "de": "Gibst du Pfeffer dazu?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-016",
@@ -288,7 +288,7 @@
     "de": "Die Soße ist sehr scharf."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-017",
@@ -305,7 +305,7 @@
     "de": "Mein Bruder hat einen Kuchen gebacken."
    },
    "region": "In Lateinamerika meist: *la torta*, *el pastel*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-018",
@@ -322,7 +322,7 @@
     "de": "Das Hähnchen ist noch roh."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-019",
@@ -339,7 +339,7 @@
     "de": "Diese Suppe ist sehr lecker."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "cocinar-020",
@@ -356,7 +356,7 @@
     "de": "Die Kartoffeln sind sehr salzig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

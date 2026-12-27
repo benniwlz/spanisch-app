@@ -1,0 +1,413 @@
+{
+ "id": "b1-05",
+ "level": "B1",
+ "n": 5,
+ "title": "Subjuntivo Präsens: Bildung",
+ "short": "Subjuntivo",
+ "rule": [
+  "Der Subjuntivo ist keine Zeit, sondern ein Modus: Er steht, wenn etwas gewünscht, bezweifelt oder gewertet wird, statt einfach festgestellt. Das Deutsche hat dafür meist den normalen Indikativ.",
+  "Die Endungen tauschen ihren Vokal. Verben auf *-ar* bekommen e: *hable*. Verben auf *-er* und *-ir* bekommen a: *coma*, *viva*.",
+  "Ausgangspunkt ist die Ich-Form im Präsens ohne o. So erbst du die Unregelmäßigkeit: *tengo* wird *tenga*, *hago* wird *haga*, *conozco* wird *conozca*.",
+  "Der Stammwechsel e zu ie und o zu ue bleibt wie im Präsens: *quiera*, *pueda*, aber *queramos*, *podamos*. Verben auf *-ir* wechseln auch bei *nosotros* und *vosotros*: *pidamos*, *durmamos*.",
+  "Sechs Verben musst du lernen: *sea* (ser), *esté* (estar), *vaya* (ir), *haya* (haber), *sepa* (saber), *dé* (dar). Die Schreibung passt sich an: *busque*, *llegue*, *empiece*.",
+  "Hier steht immer *Quiero que* oder *Espero que* davor. Wann genau der Subjuntivo nötig ist, kommt in den nächsten Lektionen."
+ ],
+ "hero": {
+  "es": "Quiero que habl[es] con ella y que com[as] algo.",
+  "de": "Ich möchte, dass du mit ihr sprichst und etwas isst."
+ },
+ "tables": [
+  {
+   "title": "Regelmäßige Formen",
+   "head": [
+    "Person",
+    "hablar",
+    "comer",
+    "vivir"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*habl[e]*",
+     "*com[a]*",
+     "*viv[a]*"
+    ],
+    [
+     "tú",
+     "*habl[es]*",
+     "*com[as]*",
+     "*viv[as]*"
+    ],
+    [
+     "él, ella, usted",
+     "*habl[e]*",
+     "*com[a]*",
+     "*viv[a]*"
+    ],
+    [
+     "nosotros",
+     "*habl[emos]*",
+     "*com[amos]*",
+     "*viv[amos]*"
+    ],
+    [
+     "vosotros",
+     "*habl[éis]*",
+     "*com[áis]*",
+     "*viv[áis]*"
+    ],
+    [
+     "ellos, ustedes",
+     "*habl[en]*",
+     "*com[an]*",
+     "*viv[an]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *quiero que* wechselt der Vokal der Endung.",
+  "wrong": "Quiero que hablas más despacio.",
+  "right": "Quiero que habl[es] más despacio."
+ },
+ "examples": [
+  {
+   "es": "Espero que est[és] bien.",
+   "de": "Ich hoffe, dass es dir gut geht."
+  },
+  {
+   "es": "Quiero que veng[áis] a mi casa.",
+   "de": "Ich möchte, dass ihr zu mir kommt."
+  },
+  {
+   "es": "Espero que no llu[eva].",
+   "de": "Ich hoffe, dass es nicht regnet."
+  },
+  {
+   "es": "Queremos que se[a] una sorpresa.",
+   "de": "Wir möchten, dass es eine Überraschung ist."
+  },
+  {
+   "es": "Espero que todo salg[a] bien.",
+   "de": "Ich hoffe, dass alles gut geht."
+  },
+  {
+   "es": "Quiero que lo sep[as].",
+   "de": "Ich möchte, dass du es weißt."
+  },
+  {
+   "es": "Espera que hay[a] sitio.",
+   "de": "Er hofft, dass Platz ist."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-05-01",
+   "t": "choice",
+   "q": "Quiero que tú me ___ la verdad.",
+   "de": "Ich möchte, dass du mir die Wahrheit sagst.",
+   "options": [
+    "digas",
+    "dices",
+    "decías"
+   ],
+   "answer": 0,
+   "why": "Aus *digo* wird *diga, digas*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-02",
+   "t": "choice",
+   "q": "Espero que Ana ___ hoy.",
+   "de": "Ich hoffe, dass Ana heute kommt.",
+   "options": [
+    "venga",
+    "viene",
+    "viena"
+   ],
+   "answer": 0,
+   "why": "Aus *vengo* wird *venga*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-03",
+   "t": "choice",
+   "q": "Wie heißt die Form von *ir* für *nosotros*?",
+   "options": [
+    "vayamos",
+    "vamos",
+    "vayáis"
+   ],
+   "answer": 0,
+   "why": "*ir* bildet den Subjuntivo mit *vay-*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-04",
+   "t": "choice",
+   "q": "Queremos que vosotros ___ felices.",
+   "de": "Wir möchten, dass ihr glücklich seid.",
+   "options": [
+    "seáis",
+    "estéis",
+    "sois"
+   ],
+   "answer": 0,
+   "why": "*ser* bildet *sea, seas, sea, seamos, seáis, sean*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-05",
+   "t": "choice",
+   "q": "Espero que no ___ problemas.",
+   "de": "Ich hoffe, dass es keine Probleme gibt.",
+   "options": [
+    "haya",
+    "hay",
+    "hayan"
+   ],
+   "answer": 0,
+   "why": "Aus *hay* wird *haya*, immer in der Einzahl.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-06",
+   "t": "choice",
+   "q": "Wie schreibt man die Ich-Form von *buscar* im Subjuntivo?",
+   "options": [
+    "busque",
+    "busce",
+    "busca"
+   ],
+   "answer": 0,
+   "why": "Vor e wird c zu qu, damit der Laut bleibt.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-07",
+   "t": "gap",
+   "q": "Quiero que tú ___ más verdura. (comer)",
+   "de": "Ich möchte, dass du mehr Gemüse isst.",
+   "answers": [
+    "comas"
+   ],
+   "why": "Verben auf *-er* bekommen a.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-08",
+   "t": "gap",
+   "q": "Espero que ellos nos ___ pronto. (llamar)",
+   "de": "Ich hoffe, dass sie uns bald anrufen.",
+   "answers": [
+    "llamen"
+   ],
+   "why": "Verben auf *-ar* bekommen e.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-09",
+   "t": "gap",
+   "q": "Quiero que mi hijo ___ los deberes ahora. (hacer)",
+   "de": "Ich möchte, dass mein Sohn jetzt die Hausaufgaben macht.",
+   "answers": [
+    "haga"
+   ],
+   "why": "Aus *hago* wird *haga*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-10",
+   "t": "gap",
+   "q": "Esperamos que vosotros ___ venir. (poder)",
+   "de": "Wir hoffen, dass ihr kommen könnt.",
+   "answers": [
+    "podáis"
+   ],
+   "why": "Bei *vosotros* gibt es keinen Wechsel zu ue.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-11",
+   "t": "gap",
+   "q": "Espero que la tienda ___ abierta. (estar)",
+   "de": "Ich hoffe, dass der Laden offen ist.",
+   "answers": [
+    "esté"
+   ],
+   "why": "*estar* bildet *esté* mit Akzent.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-12",
+   "t": "gap",
+   "q": "Quiero que nosotros ___ bien esta noche. (dormir)",
+   "de": "Ich möchte, dass wir heute Nacht gut schlafen.",
+   "answers": [
+    "durmamos"
+   ],
+   "why": "Verben auf *-ir* wechseln bei *nosotros* von o zu u.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-13",
+   "t": "order",
+   "de": "Ich möchte, dass du mir hilfst.",
+   "answers": [
+    "Quiero que me ayudes."
+   ],
+   "extra": [
+    "ayudas"
+   ],
+   "why": "Verben auf *-ar* bekommen e.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-14",
+   "t": "order",
+   "de": "Ich hoffe, dass sie Zeit haben.",
+   "answers": [
+    "Espero que tengan tiempo."
+   ],
+   "extra": [
+    "tienen"
+   ],
+   "why": "Aus *tengo* wird *tengan*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-15",
+   "t": "order",
+   "de": "Sie möchte, dass wir früher losgehen.",
+   "answers": [
+    "Quiere que salgamos antes."
+   ],
+   "extra": [
+    "salimos"
+   ],
+   "why": "Aus *salgo* wird *salgamos*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-16",
+   "t": "order",
+   "de": "Wir hoffen, dass es euch gefällt.",
+   "answers": [
+    "Esperamos que os guste."
+   ],
+   "extra": [
+    "gusta"
+   ],
+   "why": "*gustar* bekommt e: *guste*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-17",
+   "t": "order",
+   "de": "Ich möchte, dass du es weißt.",
+   "answers": [
+    "Quiero que lo sepas."
+   ],
+   "extra": [
+    "sabes"
+   ],
+   "why": "*saber* bildet *sepa*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-18",
+   "t": "translate",
+   "de": "Ich möchte, dass du mit mir sprichst.",
+   "answers": [
+    "Quiero que hables conmigo.",
+    "Quiero que tú hables conmigo.",
+    "Yo quiero que hables conmigo.",
+    "Yo quiero que tú hables conmigo."
+   ],
+   "why": "Verben auf *-ar* bekommen e.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-19",
+   "t": "translate",
+   "de": "Ich hoffe, dass du kommst.",
+   "answers": [
+    "Espero que vengas.",
+    "Espero que tú vengas.",
+    "Yo espero que vengas.",
+    "Yo espero que tú vengas.",
+    "Espero que vayas.",
+    "Espero que tú vayas.",
+    "Yo espero que vayas.",
+    "Yo espero que tú vayas."
+   ],
+   "why": "Aus *vengo* wird *venga*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-20",
+   "t": "translate",
+   "de": "Wir möchten, dass ihr glücklich seid.",
+   "answers": [
+    "Queremos que seáis felices.",
+    "Queremos que vosotros seáis felices.",
+    "Nosotros queremos que seáis felices.",
+    "Nosotros queremos que vosotros seáis felices.",
+    "Queremos que vosotras seáis felices.",
+    "Nosotros queremos que vosotras seáis felices.",
+    "Nosotras queremos que seáis felices.",
+    "Nosotras queremos que vosotros seáis felices.",
+    "Nosotras queremos que vosotras seáis felices."
+   ],
+   "why": "*ser* bildet *sea*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-21",
+   "t": "translate",
+   "de": "Ich hoffe, dass es nicht regnet.",
+   "answers": [
+    "Espero que no llueva.",
+    "Yo espero que no llueva.",
+    "Espero que no esté lloviendo."
+   ],
+   "why": "Der Wechsel zu ue bleibt: *llueva*.",
+   "checked": false
+  },
+  {
+   "id": "b1-05-22",
+   "t": "translate",
+   "de": "Sie möchte, dass ich das Fenster öffne.",
+   "answers": [
+    "Quiere que abra la ventana.",
+    "Quiere que yo abra la ventana.",
+    "Ella quiere que abra la ventana.",
+    "Ella quiere que yo abra la ventana."
+   ],
+   "why": "Verben auf *-ir* bekommen a.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Hablas con Marta.",
+   "task": "Beginne mit: Quiero que …",
+   "to": "Quiero que hables con Marta."
+  },
+  {
+   "from": "Vamos juntos.",
+   "task": "Beginne mit: Quiero que …",
+   "to": "Quiero que vayamos juntos."
+  }
+ ],
+ "speak": {
+  "pattern": "Espero que … y que … Quiero que …",
+  "de": "Sprich über das nächste Wochenende: Was hoffst du, was sollen andere tun?",
+  "examples": [
+   "Espero que haga sol y que podamos ir a la playa. Quiero que vengan mis amigos.",
+   "Espero que no llueva y que esté abierta la piscina. Quiero que mi hermano traiga la comida.",
+   "Espero que todos tengan tiempo y que la casa sea bonita. Quiero que durmamos allí."
+  ]
+ },
+ "checked": false
+}

@@ -16,7 +16,7 @@
   "model": "Buenas tardes. Tengo una reserva a nombre de Weber, una habitación doble para tres noches. ¿Está incluido el desayuno? ¿Y a qué hora hay que dejar la habitación?",
   "modelDe": "Guten Tag. Ich habe eine Reservierung auf den Namen Weber, ein Doppelzimmer für drei Nächte. Ist das Frühstück inbegriffen? Und um wie viel Uhr muss man das Zimmer verlassen?"
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "hotel-001",
@@ -33,7 +33,7 @@
     "de": "Das Hotel ist direkt am Strand."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-002",
@@ -50,7 +50,7 @@
     "de": "Die Rezeption ist die ganze Nacht geöffnet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-003",
@@ -67,7 +67,7 @@
     "de": "Ich habe im Internet eine Reservierung gemacht."
    },
    "region": "In Lateinamerika auch: *la reservación*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-004",
@@ -84,7 +84,7 @@
     "de": "Ich möchte ein Einzelzimmer."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-005",
@@ -101,7 +101,7 @@
     "de": "Es gibt nur noch Doppelzimmer."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-006",
@@ -118,7 +118,7 @@
     "de": "Wir bleiben zwei Nächte."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-007",
@@ -135,7 +135,7 @@
     "de": "Das Frühstück ist inbegriffen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-008",
@@ -152,7 +152,7 @@
     "de": "Wir haben Halbpension gebucht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-009",
@@ -169,7 +169,7 @@
     "de": "Ihr Zimmer ist im zweiten Stock."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-010",
@@ -186,7 +186,7 @@
     "de": "Der Speisesaal ist im Erdgeschoss."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-011",
@@ -203,7 +203,7 @@
     "de": "Die Gäste frühstücken auf der Terrasse."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-012",
@@ -220,7 +220,7 @@
     "de": "Das Zimmer hat Meerblick."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-013",
@@ -237,7 +237,7 @@
     "de": "Die Klimaanlage funktioniert nicht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-014",
@@ -254,7 +254,7 @@
     "de": "Können Sie die Heizung anmachen?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-015",
@@ -271,7 +271,7 @@
     "de": "Können Sie uns die Bettwäsche wechseln?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-016",
@@ -288,7 +288,7 @@
     "de": "Ich habe eine Beschwerde zum Zimmer."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-017",
@@ -305,7 +305,7 @@
     "de": "Wir haben uns über den Lärm beschwert."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-018",
@@ -322,7 +322,7 @@
     "de": "Die Dusche funktioniert nicht richtig."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-019",
@@ -330,7 +330,7 @@
    "level": "A2",
    "type": "phrase",
    "es": "estar completo",
-   "mark": "completo",
+   "mark": null,
    "de": "ausgebucht sein",
    "hint": null,
    "forms": null,
@@ -339,7 +339,7 @@
     "de": "Tut mir leid, das Hotel ist ausgebucht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "hotel-020",
@@ -349,14 +349,14 @@
    "es": "el albergue",
    "mark": "el",
    "de": "die Herberge, das Hostel",
-   "hint": null,
+   "hint": "Falscher Freund: el hostal ist eine einfache Pension",
    "forms": null,
    "example": {
     "es": "Hemos dormido en un albergue.",
     "de": "Wir haben in einer Herberge übernachtet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

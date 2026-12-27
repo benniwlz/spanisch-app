@@ -1,0 +1,362 @@
+{
+ "id": "relaciones",
+ "title": "Freundschaft und Liebe",
+ "topic": "Menschen, Familie, Beziehungen",
+ "level": "A2",
+ "order": 9,
+ "version": 1,
+ "speak": {
+  "q": "¿Cómo conociste a tu mejor amigo o a tu pareja?",
+  "de": "Erzähl, wie ihr euch kennengelernt habt.",
+  "words": [
+   "conocerse",
+   "enamorarse",
+   "desde entonces"
+  ],
+  "model": "Nos conocimos en una fiesta hace cinco años. Hablamos toda la noche y al día siguiente me escribió un mensaje. Nos enamoramos muy rápido y desde entonces estamos juntos.",
+  "modelDe": "Wir haben uns vor fünf Jahren auf einer Party kennengelernt. Wir haben die ganze Nacht geredet, und am nächsten Tag schrieb er mir eine Nachricht. Wir haben uns sehr schnell verliebt, und seitdem sind wir zusammen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "relaciones-001",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la amistad",
+   "mark": "la",
+   "de": "die Freundschaft",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Nuestra amistad es muy importante.",
+    "de": "Unsere Freundschaft ist sehr wichtig."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-002",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pareja",
+   "mark": "la",
+   "de": "das Paar, der Partner",
+   "hint": "Immer weiblich, auch wenn der Partner ein Mann ist",
+   "forms": null,
+   "example": {
+    "es": "Mi pareja es de Chile.",
+    "de": "Mein Partner ist aus Chile."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-003",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el amor",
+   "mark": "el",
+   "de": "die Liebe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una canción de amor.",
+    "de": "Das ist ein Liebeslied."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-004",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "enamorarse",
+   "mark": "arse",
+   "de": "sich verlieben",
+   "hint": "Verliebt in: enamorado de",
+   "forms": null,
+   "example": {
+    "es": "Se ha enamorado de su vecina.",
+    "de": "Er hat sich in seine Nachbarin verliebt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-005",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "casarse",
+   "mark": "arse",
+   "de": "heiraten",
+   "hint": "Jemanden heiraten: casarse con",
+   "forms": null,
+   "example": {
+    "es": "Se casaron en 2015.",
+    "de": "Sie haben 2015 geheiratet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-006",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "la boda",
+   "mark": "la",
+   "de": "die Hochzeit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La boda es en septiembre.",
+    "de": "Die Hochzeit ist im September."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-007",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "separarse",
+   "mark": "arse",
+   "de": "sich trennen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mis padres se separaron hace años.",
+    "de": "Meine Eltern haben sich vor Jahren getrennt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-008",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "divorciarse",
+   "mark": "arse",
+   "de": "sich scheiden lassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se divorciaron el año pasado.",
+    "de": "Sie haben sich letztes Jahr scheiden lassen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-009",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el beso",
+   "mark": "el",
+   "de": "der Kuss",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Dale un beso a la abuela.",
+    "de": "Gib der Oma einen Kuss."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-010",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el abrazo",
+   "mark": "el",
+   "de": "die Umarmung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me dio un abrazo muy fuerte.",
+    "de": "Er hat mich fest umarmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-011",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "abrazar",
+   "mark": "ar",
+   "de": "umarmen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Los dos hermanos se abrazaron.",
+    "de": "Die beiden Brüder haben sich umarmt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-012",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cariño",
+   "mark": "el",
+   "de": "die Zuneigung, der Schatz",
+   "hint": "Als Anrede: cariño",
+   "forms": null,
+   "example": {
+    "es": "Le tengo mucho cariño a mi tía.",
+    "de": "Ich habe meine Tante sehr gern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-013",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "discutir",
+   "mark": "ir",
+   "de": "streiten, diskutieren",
+   "hint": "Meist im Sinn von streiten",
+   "forms": null,
+   "example": {
+    "es": "No quiero discutir contigo.",
+    "de": "Ich will nicht mit dir streiten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-014",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "enfadarse",
+   "mark": "arse",
+   "de": "sich ärgern, wütend werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Se enfadó con su hermano.",
+    "de": "Er wurde wütend auf seinen Bruder."
+   },
+   "region": "In Lateinamerika: *enojarse*",
+   "checked": true
+  },
+  {
+   "id": "relaciones-015",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "pedir perdón",
+   "mark": null,
+   "de": "um Entschuldigung bitten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me ha pedido perdón.",
+    "de": "Er hat mich um Entschuldigung gebeten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-016",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "phrase",
+   "es": "echar de menos",
+   "mark": null,
+   "de": "vermissen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Echo de menos a mi familia.",
+    "de": "Ich vermisse meine Familie."
+   },
+   "region": "In Lateinamerika meist: *extrañar*",
+   "checked": true
+  },
+  {
+   "id": "relaciones-017",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "verb",
+   "es": "confiar",
+   "mark": "ar",
+   "de": "vertrauen",
+   "hint": "Jemandem vertrauen: confiar en",
+   "forms": null,
+   "example": {
+    "es": "Confío en ti.",
+    "de": "Ich vertraue dir."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-018",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "noun",
+   "es": "el secreto",
+   "mark": "el",
+   "de": "das Geheimnis",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Puedes guardar un secreto?",
+    "de": "Kannst du ein Geheimnis bewahren?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-019",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "adj",
+   "es": "soltero",
+   "mark": "o",
+   "de": "ledig, Single",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi primo todavía está soltero.",
+    "de": "Mein Cousin ist noch Single."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "relaciones-020",
+   "pack": "relaciones",
+   "level": "A2",
+   "type": "adj",
+   "es": "juntos",
+   "mark": null,
+   "de": "zusammen",
+   "hint": "Mehrzahl, weiblich: juntas",
+   "forms": null,
+   "example": {
+    "es": "Vivimos juntos desde enero.",
+    "de": "Wir wohnen seit Januar zusammen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "b1-06",
+ "level": "B1",
+ "n": 6,
+ "title": "Subjuntivo nach Wunsch und Gefühl",
+ "short": "Wunsch und Gefühl",
+ "rule": [
+  "Nach Verben des Wünschens und Fühlens steht *que* mit Subjuntivo, wenn im Nebensatz jemand anderes handelt: *Quiero que vengas*, *Me alegro de que estés aquí*.",
+  "Handelt dieselbe Person, nimmst du den Infinitiv ohne *que*: *Quiero venir*, ich will kommen. Das ist wie im Deutschen: „Ich will, dass du kommst“, aber „Ich will kommen“.",
+  "Wunsch und Bitte: *querer, preferir, esperar, pedir, necesitar*. Bitten heißt *Te pido que me ayudes*.",
+  "Gefühl und Wertung: *me gusta que, me molesta que, me da pena que, me alegro de que, tengo miedo de que*.",
+  "Auch *ojalá* und *que* am Satzanfang: *Ojalá venga*, hoffentlich kommt er. *Que te mejores*, gute Besserung. *Que tengas un buen día*, hab einen schönen Tag."
+ ],
+ "hero": {
+  "es": "Me alegro de que est[és] aquí.",
+  "de": "Ich freue mich, dass du hier bist."
+ },
+ "tables": [
+  {
+   "title": "Eine Person oder zwei",
+   "head": [
+    "Dieselbe Person",
+    "Zwei Personen"
+   ],
+   "rows": [
+    [
+     "*Quiero sal[ir]*",
+     "*Quiero que salg[as]*"
+    ],
+    [
+     "*Me gusta cocin[ar]*",
+     "*Me gusta que cocin[es]*"
+    ],
+    [
+     "*Espero lleg[ar] pronto*",
+     "*Espero que llegu[es] pronto*"
+    ],
+    [
+     "*Prefiero esper[ar]*",
+     "*Prefiero que esper[emos]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "*Quiero que* braucht zwei verschiedene Personen und danach den Subjuntivo.",
+  "wrong": "Quiero que tú vienes conmigo.",
+  "right": "Quiero que veng[as] conmigo."
+ },
+ "examples": [
+  {
+   "es": "Me gusta que me escrib[as].",
+   "de": "Ich mag es, wenn du mir schreibst."
+  },
+  {
+   "es": "Te pido que no se lo dig[as].",
+   "de": "Ich bitte dich, es ihm nicht zu sagen."
+  },
+  {
+   "es": "Ojalá teng[amos] suerte.",
+   "de": "Hoffentlich haben wir Glück."
+  },
+  {
+   "es": "Me molesta que habl[en] tan alto.",
+   "de": "Mich stört, dass sie so laut reden."
+  },
+  {
+   "es": "Tengo miedo de que se pierd[a].",
+   "de": "Ich habe Angst, dass er sich verläuft."
+  },
+  {
+   "es": "Que teng[áis] un buen viaje.",
+   "de": "Gute Reise euch."
+  },
+  {
+   "es": "Necesito que me escuch[es].",
+   "de": "Du musst mir zuhören, ich brauche das."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-06-01",
+   "t": "choice",
+   "q": "Prefiero ___ en casa esta noche.",
+   "de": "Ich bleibe heute Abend lieber zu Hause.",
+   "options": [
+    "quedarme",
+    "que me quede",
+    "que me quedo"
+   ],
+   "answer": 0,
+   "why": "Es handelt dieselbe Person, also Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-02",
+   "t": "choice",
+   "q": "Me molesta que la gente ___ aquí.",
+   "de": "Mich stört, dass die Leute hier rauchen.",
+   "options": [
+    "fume",
+    "fuma",
+    "fumar"
+   ],
+   "answer": 0,
+   "why": "Nach *me molesta que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-03",
+   "t": "choice",
+   "q": "Ojalá mañana ___ sol.",
+   "de": "Hoffentlich scheint morgen die Sonne.",
+   "options": [
+    "haga",
+    "hace",
+    "hará"
+   ],
+   "answer": 0,
+   "why": "Nach *ojalá* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-04",
+   "t": "choice",
+   "q": "Mi jefa quiere que yo ___ el informe hoy.",
+   "de": "Meine Chefin möchte, dass ich den Bericht heute fertig mache.",
+   "options": [
+    "termine",
+    "termino",
+    "terminar"
+   ],
+   "answer": 0,
+   "why": "Zwei Personen: die Chefin will, ich handle.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-05",
+   "t": "choice",
+   "q": "¡Que ___ bien! (tú)",
+   "de": "Schlaf gut.",
+   "options": [
+    "duermas",
+    "duermes",
+    "dormir"
+   ],
+   "answer": 0,
+   "why": "Wünsche beginnen mit *que* und Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-06",
+   "t": "choice",
+   "q": "Nos alegramos de que ya ___ mejor. (usted)",
+   "de": "Wir freuen uns, dass es Ihnen schon besser geht.",
+   "options": [
+    "esté",
+    "está",
+    "estar"
+   ],
+   "answer": 0,
+   "why": "Nach einem Gefühl steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-07",
+   "t": "gap",
+   "q": "Quiero que vosotros ___ felices aquí. (ser)",
+   "de": "Ich möchte, dass ihr hier glücklich seid.",
+   "answers": [
+    "seáis"
+   ],
+   "why": "Wunsch mit anderer Person: Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-08",
+   "t": "gap",
+   "q": "Me da pena que tu hermana no ___ venir. (poder)",
+   "de": "Es ist schade, dass deine Schwester nicht kommen kann.",
+   "answers": [
+    "pueda"
+   ],
+   "why": "Nach *me da pena que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-09",
+   "t": "gap",
+   "q": "Te pido que me ___ la verdad. (decir)",
+   "de": "Ich bitte dich, mir die Wahrheit zu sagen.",
+   "answers": [
+    "digas"
+   ],
+   "why": "Eine Bitte an jemand anderen: Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-10",
+   "t": "gap",
+   "q": "Espero ___ el examen, he estudiado mucho. (aprobar)",
+   "de": "Ich hoffe, die Prüfung zu bestehen, ich habe viel gelernt.",
+   "answers": [
+    "aprobar"
+   ],
+   "why": "Dieselbe Person hofft und besteht, also Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-11",
+   "t": "gap",
+   "q": "Tengo miedo de que el perro ___ a la calle. (salir)",
+   "de": "Ich habe Angst, dass der Hund auf die Straße läuft.",
+   "answers": [
+    "salga"
+   ],
+   "why": "Aus *salgo* wird *salga*.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-12",
+   "t": "gap",
+   "q": "¡Que ___ un buen fin de semana! (tener, tú)",
+   "de": "Hab ein schönes Wochenende.",
+   "answers": [
+    "tengas"
+   ],
+   "why": "Aus *tengo* wird *tengas*.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-13",
+   "t": "order",
+   "de": "Ich freue mich, dass es dir gefällt.",
+   "answers": [
+    "Me alegro de que te guste."
+   ],
+   "extra": [
+    "gusta"
+   ],
+   "why": "Nach einem Gefühl steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-14",
+   "t": "order",
+   "de": "Hoffentlich finden sie eine Wohnung.",
+   "answers": [
+    "Ojalá encuentren un piso."
+   ],
+   "extra": [
+    "encuentran"
+   ],
+   "why": "Nach *ojalá* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-15",
+   "t": "order",
+   "de": "Ich brauche es, dass du mit mir kommst.",
+   "answers": [
+    "Necesito que vengas conmigo."
+   ],
+   "extra": [
+    "vienes"
+   ],
+   "why": "Nach *necesito que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-16",
+   "t": "order",
+   "de": "Sie möchte allein reisen.",
+   "answers": [
+    "Quiere viajar sola."
+   ],
+   "extra": [
+    "viaje"
+   ],
+   "why": "Dieselbe Person, also Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-17",
+   "t": "order",
+   "de": "Meine Eltern möchten, dass ich studiere.",
+   "answers": [
+    "Mis padres quieren que estudie."
+   ],
+   "extra": [
+    "estudio"
+   ],
+   "why": "Zwei verschiedene Personen, also Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-18",
+   "t": "translate",
+   "de": "Ich möchte, dass du hier bleibst.",
+   "answers": [
+    "Quiero que te quedes aquí.",
+    "Quiero que tú te quedes aquí.",
+    "Yo quiero que te quedes aquí.",
+    "Yo quiero que tú te quedes aquí."
+   ],
+   "why": "Wunsch mit anderer Person: Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-19",
+   "t": "translate",
+   "de": "Hoffentlich kommt sie bald.",
+   "answers": [
+    "Ojalá venga pronto.",
+    "Ojalá venga ella pronto.",
+    "Ojalá que venga pronto.",
+    "Ojalá que venga ella pronto.",
+    "Ojalá llegue pronto.",
+    "Ojalá llegue ella pronto.",
+    "Ojalá que llegue pronto.",
+    "Ojalá que llegue ella pronto.",
+    "Ojalá ella venga pronto.",
+    "Ojalá que ella venga pronto.",
+    "Ojalá ella llegue pronto.",
+    "Ojalá que ella llegue pronto."
+   ],
+   "why": "Nach *ojalá* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-20",
+   "t": "translate",
+   "de": "Ich möchte bleiben.",
+   "answers": [
+    "Quiero quedarme.",
+    "Yo quiero quedarme.",
+    "Me quiero quedar.",
+    "Yo me quiero quedar.",
+    "Me gustaría quedarme.",
+    "A mí me gustaría quedarme.",
+    "Querría quedarme.",
+    "Yo querría quedarme."
+   ],
+   "why": "Dieselbe Person, also Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-21",
+   "t": "translate",
+   "de": "Mich stört, dass du nie anrufst.",
+   "answers": [
+    "Me molesta que nunca llames.",
+    "Me molesta que tú nunca llames.",
+    "A mí me molesta que nunca llames.",
+    "A mí me molesta que tú nunca llames.",
+    "Me molesta que nunca me llames.",
+    "Me molesta que tú nunca me llames.",
+    "A mí me molesta que nunca me llames.",
+    "A mí me molesta que tú nunca me llames.",
+    "Me molesta que no llames nunca.",
+    "Me molesta que tú no llames nunca.",
+    "A mí me molesta que no llames nunca.",
+    "A mí me molesta que tú no llames nunca.",
+    "Me molesta que no me llames nunca.",
+    "Me molesta que tú no me llames nunca.",
+    "A mí me molesta que no me llames nunca.",
+    "A mí me molesta que tú no me llames nunca."
+   ],
+   "why": "Nach *me molesta que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-06-22",
+   "t": "translate",
+   "de": "Gute Besserung. (zu einem Freund, mit que)",
+   "answers": [
+    "¡Que te mejores!",
+    "¡Que te mejores pronto!"
+   ],
+   "why": "Wünsche beginnen mit *que* und Subjuntivo.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Quiero ir al médico.",
+   "task": "Dein Freund soll gehen. Beginne mit: Quiero que tú …",
+   "to": "Quiero que tú vayas al médico."
+  },
+  {
+   "from": "Es una lástima. No vienes.",
+   "task": "Verbinde es mit: Me da pena que …",
+   "to": "Me da pena que no vengas."
+  }
+ ],
+ "speak": {
+  "pattern": "Me gusta que …, pero me molesta que … Ojalá …",
+  "de": "Sprich über deine Stadt oder deine Arbeit: was dir gefällt, was dich stört, was du dir wünschst.",
+  "examples": [
+   "Me gusta que haya muchos parques, pero me molesta que los pisos sean tan caros. Ojalá construyan más viviendas.",
+   "Me gusta que mis compañeros sean simpáticos, pero me molesta que las reuniones duren tanto. Ojalá cambien los horarios.",
+   "Me gusta que todo esté cerca, pero me molesta que haya tanto ruido. Ojalá cierren esta calle a los coches."
+  ]
+ },
+ "checked": false
+}

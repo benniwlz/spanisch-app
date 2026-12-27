@@ -16,7 +16,7 @@
   "model": "Esta semana he conseguido dos entradas para el teatro. He intentado llamar a mi abuela, pero no contesta. Y he olvidado el cumpleaños de Luis.",
   "modelDe": "Diese Woche habe ich zwei Karten fürs Theater bekommen. Ich habe versucht, meine Oma anzurufen, aber sie geht nicht ran. Und ich habe Luis’ Geburtstag vergessen."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "verbos3-001",
@@ -26,14 +26,14 @@
    "es": "olvidar",
    "mark": "ar",
    "de": "vergessen",
-   "hint": null,
+   "hint": "Auch: olvidarse de",
    "forms": null,
    "example": {
     "es": "He olvidado las llaves.",
     "de": "Ich habe die Schlüssel vergessen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-002",
@@ -43,14 +43,14 @@
    "es": "recordar",
    "mark": "ar",
    "de": "sich erinnern an, erinnern",
-   "hint": "Unregelmäßig: yo recuerdo",
+   "hint": "Auch: acordarse de. Unregelmäßig: yo recuerdo",
    "forms": null,
    "example": {
     "es": "No recuerdo su nombre.",
     "de": "Ich erinnere mich nicht an seinen Namen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-003",
@@ -67,7 +67,7 @@
     "de": "Ich versuche, mehr zu schlafen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-004",
@@ -84,7 +84,7 @@
     "de": "Ich habe die Stelle bekommen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-005",
@@ -101,7 +101,7 @@
     "de": "Leihst du mir deinen Kugelschreiber?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-006",
@@ -118,7 +118,7 @@
     "de": "Ich arbeite immer noch bei der Bank."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-007",
@@ -135,7 +135,7 @@
     "de": "Ich habe den Zug verpasst."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-008",
@@ -152,7 +152,7 @@
     "de": "Meine Mannschaft hat gewonnen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-009",
@@ -162,14 +162,14 @@
    "es": "elegir",
    "mark": "ir",
    "de": "wählen, aussuchen",
-   "hint": "Unregelmäßig: yo elijo",
+   "hint": "Auch: escoger. Unregelmäßig: yo elijo",
    "forms": null,
    "example": {
     "es": "¿Has elegido ya el postre?",
     "de": "Hast du den Nachtisch schon ausgesucht?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-010",
@@ -186,7 +186,7 @@
     "de": "Wir haben entschieden, das Auto zu verkaufen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-011",
@@ -203,7 +203,7 @@
     "de": "Die Lehrerin erklärt die Regel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-012",
@@ -220,7 +220,7 @@
     "de": "Erzähl mir, was passiert ist."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-013",
@@ -237,7 +237,7 @@
     "de": "Zeigst du mir die Fotos?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-014",
@@ -247,14 +247,14 @@
    "es": "prestar",
    "mark": "ar",
    "de": "leihen, verleihen",
-   "hint": "Sich etwas leihen: pedir prestado",
+   "hint": "In Spanien im Alltag auch: dejar. Sich etwas leihen: pedir prestado",
    "forms": null,
    "example": {
     "es": "Te presto mi paraguas.",
     "de": "Ich leihe dir meinen Schirm."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-015",
@@ -271,7 +271,7 @@
     "de": "Morgen gebe ich dir das Buch zurück."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-016",
@@ -281,14 +281,14 @@
    "es": "recibir",
    "mark": "ir",
    "de": "bekommen, empfangen",
-   "hint": null,
+   "hint": "Zum Beispiel Post oder Besuch. Mit Mühe bekommen: conseguir",
    "forms": null,
    "example": {
     "es": "He recibido tu mensaje.",
     "de": "Ich habe deine Nachricht bekommen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-017",
@@ -305,7 +305,7 @@
     "de": "Ich schicke dir die Adresse."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-018",
@@ -314,15 +314,15 @@
    "type": "verb",
    "es": "parecer",
    "mark": "er",
-   "de": "scheinen, aussehen wie",
-   "hint": "Unregelmäßig: yo parezco",
+   "de": "scheinen, aussehen",
+   "hint": "Jemandem ähnlich sehen: parecerse a. Unregelmäßig: yo parezco",
    "forms": null,
    "example": {
     "es": "Pareces cansada.",
     "de": "Du siehst müde aus."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-019",
@@ -339,7 +339,7 @@
     "de": "Ich bin auf der Straße hingefallen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "verbos3-020",
@@ -356,7 +356,7 @@
     "de": "Das Kind hat ein Glas zerbrochen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

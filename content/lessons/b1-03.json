@@ -1,0 +1,390 @@
+{
+ "id": "b1-03",
+ "level": "B1",
+ "n": 3,
+ "title": "Pluscuamperfecto",
+ "short": "Pluscuamperfecto",
+ "rule": [
+  "Das Pluscuamperfecto nennt, was vor einem anderen Moment der Vergangenheit schon passiert war: *Cuando llegué, el tren ya había salido*.",
+  "Du bildest es mit dem Imperfecto von *haber* und dem Partizip: *había comido*, ich hatte gegessen. Das Partizip ändert sich nie.",
+  "Es entspricht dem deutschen Plusquamperfekt. Auch hier ist *haber* immer das Hilfsverb: *Había ido* heißt „Ich war gegangen“.",
+  "Typische Begleiter sind *ya*, *todavía no*, *nunca*, *antes* und *cuando*. *Nunca había visto el mar* heißt „Ich hatte noch nie das Meer gesehen“.",
+  "Nichts steht zwischen *haber* und Partizip. Pronomen und *no* kommen davor: *No lo había visto*."
+ ],
+ "hero": {
+  "es": "Cuando llegué, el tren ya hab[ía] sal[ido].",
+  "de": "Als ich ankam, war der Zug schon abgefahren."
+ },
+ "tables": [
+  {
+   "title": "Formen",
+   "head": [
+    "Person",
+    "haber",
+    "Partizip"
+   ],
+   "rows": [
+    [
+     "yo",
+     "*había*",
+     "*habl[ado]*"
+    ],
+    [
+     "tú",
+     "*habías*",
+     "*com[ido]*"
+    ],
+    [
+     "él, ella, usted",
+     "*había*",
+     "*sal[ido]*"
+    ],
+    [
+     "nosotros",
+     "*habíamos*",
+     "*visto*"
+    ],
+    [
+     "vosotros",
+     "*habíais*",
+     "*hecho*"
+    ],
+    [
+     "ellos, ustedes",
+     "*habían*",
+     "*vuelto*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Bei Bewegung steht im Deutschen „war“. Im Spanischen bleibt es *había*.",
+  "wrong": "Ana ya era ido a casa.",
+  "right": "Ana ya [había] ido a casa."
+ },
+ "examples": [
+  {
+   "es": "Ya habíamos cen[ado] cuando llamaste.",
+   "de": "Wir hatten schon zu Abend gegessen, als du anriefst."
+  },
+  {
+   "es": "Nunca había prob[ado] el gazpacho.",
+   "de": "Ich hatte noch nie Gazpacho probiert."
+  },
+  {
+   "es": "Me dijo que había perd[ido] el tren.",
+   "de": "Er sagte mir, dass er den Zug verpasst hatte."
+  },
+  {
+   "es": "Los niños no habían hech[o] los deberes.",
+   "de": "Die Kinder hatten die Hausaufgaben nicht gemacht."
+  },
+  {
+   "es": "¿Habías est[ado] antes en Lugo?",
+   "de": "Warst du vorher schon einmal in Lugo gewesen?"
+  },
+  {
+   "es": "La casa estaba vacía. Todos se habían i[do].",
+   "de": "Das Haus war leer. Alle waren gegangen."
+  },
+  {
+   "es": "No tenía hambre porque ya había com[ido].",
+   "de": "Ich hatte keinen Hunger, weil ich schon gegessen hatte."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-03-01",
+   "t": "choice",
+   "q": "Cuando llegamos al cine, la película ya ___.",
+   "de": "Als wir ins Kino kamen, hatte der Film schon angefangen.",
+   "options": [
+    "había empezado",
+    "ha empezado",
+    "empezaba"
+   ],
+   "answer": 0,
+   "why": "Der Film fing vor unserer Ankunft an.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-02",
+   "t": "choice",
+   "q": "Estaba triste porque ___ su móvil.",
+   "de": "Sie war traurig, weil sie ihr Handy verloren hatte.",
+   "options": [
+    "había perdido",
+    "era perdido",
+    "había perdida"
+   ],
+   "answer": 0,
+   "why": "Hilfsverb ist *haber*, das Partizip ändert sich nie.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-03",
+   "t": "choice",
+   "q": "Nunca ___ en avión antes de ese viaje.",
+   "de": "Vor dieser Reise war ich noch nie geflogen.",
+   "options": [
+    "había volado",
+    "estaba volado",
+    "he volado"
+   ],
+   "answer": 0,
+   "why": "Es geht um die Zeit vor einem vergangenen Moment.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-04",
+   "t": "choice",
+   "q": "Welcher Satz ist richtig?",
+   "de": "Ich hatte es noch nicht gelesen.",
+   "options": [
+    "Todavía no lo había leído.",
+    "Todavía no había lo leído.",
+    "Todavía lo no había leído."
+   ],
+   "answer": 0,
+   "why": "Pronomen stehen direkt vor *haber*, *no* davor.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-05",
+   "t": "choice",
+   "q": "Por la mañana todo estaba blanco. ___ toda la noche.",
+   "de": "Am Morgen war alles weiß. Es hatte die ganze Nacht geschneit.",
+   "options": [
+    "Había nevado",
+    "Ha nevado",
+    "Nevará"
+   ],
+   "answer": 0,
+   "why": "Der Schnee war vorher gefallen.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-06",
+   "t": "gap",
+   "q": "Cuando llamé, Ana ya ___. (salir)",
+   "de": "Als ich anrief, war Ana schon ausgegangen.",
+   "answers": [
+    "había salido"
+   ],
+   "why": "Es passierte vor dem Anruf.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-07",
+   "t": "gap",
+   "q": "Teníamos hambre porque no ___ nada en todo el día. (comer)",
+   "de": "Wir hatten Hunger, weil wir den ganzen Tag nichts gegessen hatten.",
+   "answers": [
+    "habíamos comido"
+   ],
+   "why": "Wir-Form von *había* und Partizip.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-08",
+   "t": "gap",
+   "q": "¿Tú ya ___ la película antes del domingo? (ver)",
+   "de": "Hattest du den Film vor Sonntag schon gesehen?",
+   "answers": [
+    "habías visto"
+   ],
+   "why": "*ver* hat das Partizip *visto*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-09",
+   "t": "gap",
+   "q": "Los vecinos nos contaron que ___ un perro. (encontrar)",
+   "de": "Die Nachbarn erzählten uns, dass sie einen Hund gefunden hatten.",
+   "answers": [
+    "habían encontrado"
+   ],
+   "why": "Das Finden war vor dem Erzählen.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-10",
+   "t": "gap",
+   "q": "Mi abuelo nunca ___ el mar hasta los treinta años. (ver)",
+   "de": "Mein Opa hatte bis dreißig noch nie das Meer gesehen.",
+   "answers": [
+    "había visto"
+   ],
+   "why": "*ver* hat das Partizip *visto*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-11",
+   "t": "gap",
+   "q": "Cuando llegó la policía, el ladrón ya se ___. (escapar)",
+   "de": "Als die Polizei kam, war der Dieb schon entkommen.",
+   "answers": [
+    "había escapado"
+   ],
+   "why": "Das Pronomen steht vor *haber*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-12",
+   "t": "order",
+   "de": "Ich hatte das Buch schon gelesen.",
+   "answers": [
+    "Ya había leído el libro.",
+    "Había leído ya el libro.",
+    "Había leído el libro ya."
+   ],
+   "extra": [
+    "he"
+   ],
+   "why": "*ya* steht oft vor *haber*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-13",
+   "t": "order",
+   "de": "Sie waren noch nicht angekommen.",
+   "answers": [
+    "Todavía no habían llegado.",
+    "No habían llegado todavía."
+   ],
+   "extra": [
+    "eran"
+   ],
+   "why": "Hilfsverb ist immer *haber*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-14",
+   "t": "order",
+   "de": "Wir hatten uns vorher noch nie gesehen.",
+   "answers": [
+    "Nunca nos habíamos visto antes.",
+    "Antes nunca nos habíamos visto.",
+    "Nunca antes nos habíamos visto."
+   ],
+   "extra": [
+    "hemos"
+   ],
+   "why": "Das Pronomen steht vor *haber*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-15",
+   "t": "order",
+   "de": "Als ich aufwachte, war er schon gegangen.",
+   "answers": [
+    "Cuando me desperté ya se había ido.",
+    "Ya se había ido cuando me desperté."
+   ],
+   "extra": [
+    "era"
+   ],
+   "why": "Das Gehen war vor dem Aufwachen.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-16",
+   "t": "order",
+   "de": "Warum hattest du mir nichts gesagt?",
+   "answers": [
+    "¿Por qué no me habías dicho nada?"
+   ],
+   "extra": [
+    "dijiste"
+   ],
+   "why": "*decir* hat das Partizip *dicho*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-17",
+   "t": "translate",
+   "de": "Ich hatte schon gegessen.",
+   "answers": [
+    "Ya había comido.",
+    "Yo ya había comido.",
+    "Había comido ya.",
+    "Yo había comido ya."
+   ],
+   "why": "Imperfecto von *haber* und Partizip.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-18",
+   "t": "translate",
+   "de": "Wir hatten den Schlüssel vergessen.",
+   "answers": [
+    "Habíamos olvidado la llave.",
+    "Nosotros habíamos olvidado la llave.",
+    "Nosotras habíamos olvidado la llave.",
+    "Se nos había olvidado la llave.",
+    "A nosotros se nos había olvidado la llave.",
+    "A nosotras se nos había olvidado la llave.",
+    "Nos habíamos olvidado la llave.",
+    "Nos habíamos olvidado de la llave."
+   ],
+   "why": "Imperfecto von *haber* und Partizip.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-19",
+   "t": "translate",
+   "de": "Er war noch nie in Spanien gewesen.",
+   "answers": [
+    "Nunca había estado en España.",
+    "Él nunca había estado en España.",
+    "No había estado nunca en España.",
+    "Él no había estado nunca en España.",
+    "Nunca antes había estado en España."
+   ],
+   "why": "*estar* hat das Partizip *estado*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-20",
+   "t": "translate",
+   "de": "Hattest du sie schon angerufen? (deine Mutter)",
+   "answers": [
+    "¿ya la habías llamado?",
+    "¿Tú ya la habías llamado?",
+    "¿La habías llamado ya?"
+   ],
+   "why": "Das Pronomen steht vor *haber*.",
+   "checked": false
+  },
+  {
+   "id": "b1-03-21",
+   "t": "translate",
+   "de": "Sie sagte, dass sie die Tür geschlossen hatte.",
+   "answers": [
+    "Dijo que había cerrado la puerta.",
+    "Dijo que ella había cerrado la puerta.",
+    "Ella dijo que había cerrado la puerta.",
+    "Ella dijo que ella había cerrado la puerta."
+   ],
+   "why": "Das Schließen war vor dem Sagen.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Llegué tarde y la tienda cerró antes.",
+   "task": "Sag es in einem Satz: Cuando llegué, …",
+   "to": "Cuando llegué, la tienda ya había cerrado."
+  }
+ ],
+ "speak": {
+  "pattern": "Cuando …, ya … Nunca antes …",
+  "de": "Erzähl von einem Moment, in dem du zu spät kamst oder etwas zum ersten Mal erlebt hast.",
+  "examples": [
+   "Cuando llegué a la estación, el tren ya había salido. Nunca antes había perdido un tren.",
+   "Cuando volvimos a casa, los niños ya se habían dormido. Nunca antes se habían acostado solos.",
+   "Cuando empezó el concierto, ya había anochecido. Nunca antes había oído una voz así."
+  ]
+ },
+ "checked": false
+}

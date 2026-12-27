@@ -1,0 +1,362 @@
+{
+ "id": "movil",
+ "title": "Telefon und Nachrichten",
+ "topic": "Technik, Internet, Medien",
+ "level": "A2",
+ "order": 19,
+ "version": 1,
+ "speak": {
+  "q": "¿Para qué usas el móvil?",
+  "de": "Erzähl, wofür du dein Handy benutzt und was dich daran stört.",
+  "words": [
+   "el mensaje",
+   "la llamada",
+   "la aplicación"
+  ],
+  "model": "Uso el móvil para todo: mando mensajes, hago fotos y busco información. Casi nunca hago llamadas. Lo peor es que la batería dura muy poco.",
+  "modelDe": "Ich benutze das Handy für alles: Ich schicke Nachrichten, mache Fotos und suche Informationen. Anrufe mache ich fast nie. Das Schlimmste ist, dass der Akku sehr kurz hält."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "movil-001",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "el móvil",
+   "mark": "el",
+   "de": "das Handy",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Dónde está mi móvil?",
+    "de": "Wo ist mein Handy?"
+   },
+   "region": "In Lateinamerika: *el celular*",
+   "checked": true
+  },
+  {
+   "id": "movil-002",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "el teléfono",
+   "mark": "el",
+   "de": "das Telefon",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Está sonando el teléfono.",
+    "de": "Das Telefon klingelt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-003",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "el mensaje",
+   "mark": "el",
+   "de": "die Nachricht",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te he mandado un mensaje.",
+    "de": "Ich habe dir eine Nachricht geschickt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-004",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "la llamada",
+   "mark": "la",
+   "de": "der Anruf",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo tres llamadas perdidas.",
+    "de": "Ich habe drei verpasste Anrufe."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-005",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "la batería",
+   "mark": "la",
+   "de": "der Akku, die Batterie",
+   "hint": "Kleine Batterie: la pila. Heißt auch: das Schlagzeug",
+   "forms": null,
+   "example": {
+    "es": "No me queda batería.",
+    "de": "Mein Akku ist leer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-006",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cargador",
+   "mark": "el",
+   "de": "das Ladegerät",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Me dejas tu cargador?",
+    "de": "Leihst du mir dein Ladegerät?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-007",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "cargar",
+   "mark": "ar",
+   "de": "laden, aufladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo que cargar el móvil.",
+    "de": "Ich muss das Handy laden."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-008",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pantalla",
+   "mark": "la",
+   "de": "der Bildschirm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La pantalla está rota.",
+    "de": "Der Bildschirm ist kaputt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-009",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "la aplicación",
+   "mark": "la",
+   "de": "die App, die Anwendung",
+   "hint": "Kurz: la app",
+   "forms": null,
+   "example": {
+    "es": "Uso una aplicación para aprender español.",
+    "de": "Ich benutze eine App, um Spanisch zu lernen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-010",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "descargar",
+   "mark": "ar",
+   "de": "herunterladen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He descargado una película.",
+    "de": "Ich habe einen Film heruntergeladen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-011",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "contestar",
+   "mark": "ar",
+   "de": "antworten, rangehen",
+   "hint": "Antworten heißt auch: responder",
+   "forms": null,
+   "example": {
+    "es": "No contesta al teléfono.",
+    "de": "Er geht nicht ans Telefon."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-012",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "colgar",
+   "mark": "ar",
+   "de": "auflegen, aufhängen",
+   "hint": "Unregelmäßig: yo cuelgo",
+   "forms": null,
+   "example": {
+    "es": "Ha colgado sin decir nada.",
+    "de": "Er hat aufgelegt, ohne etwas zu sagen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-013",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "encender",
+   "mark": "er",
+   "de": "einschalten, anzünden",
+   "hint": "Unregelmäßig: yo enciendo",
+   "forms": null,
+   "example": {
+    "es": "Enciende la luz, por favor.",
+    "de": "Mach bitte das Licht an."
+   },
+   "region": "In Lateinamerika oft: *prender*",
+   "checked": true
+  },
+  {
+   "id": "movil-014",
+   "pack": "movil",
+   "level": "A2",
+   "type": "verb",
+   "es": "apagar",
+   "mark": "ar",
+   "de": "ausschalten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Apaga el móvil en el cine.",
+    "de": "Mach im Kino das Handy aus."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-015",
+   "pack": "movil",
+   "level": "A2",
+   "type": "phrase",
+   "es": "dejar un mensaje",
+   "mark": null,
+   "de": "eine Nachricht hinterlassen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Quiere dejar un mensaje?",
+    "de": "Möchten Sie eine Nachricht hinterlassen?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-016",
+   "pack": "movil",
+   "level": "A2",
+   "type": "phrase",
+   "es": "¿de parte de quién?",
+   "mark": null,
+   "de": "wer ist am Apparat?",
+   "hint": "Wenn jemand verbunden werden will",
+   "forms": null,
+   "example": {
+    "es": "Un momento, ¿de parte de quién?",
+    "de": "Einen Moment, wer ist am Apparat?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-017",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "la cámara",
+   "mark": "la",
+   "de": "die Kamera",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La cámara es muy buena.",
+    "de": "Die Kamera ist sehr gut."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-018",
+   "pack": "movil",
+   "level": "A2",
+   "type": "noun",
+   "es": "los auriculares",
+   "mark": "los",
+   "de": "die Kopfhörer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He perdido mis auriculares.",
+    "de": "Ich habe meine Kopfhörer verloren."
+   },
+   "region": "In Lateinamerika meist: *los audífonos*",
+   "checked": true
+  },
+  {
+   "id": "movil-019",
+   "pack": "movil",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar ocupado",
+   "mark": "o",
+   "de": "besetzt sein",
+   "hint": "Telefon auch: está comunicando",
+   "forms": null,
+   "example": {
+    "es": "El baño está ocupado.",
+    "de": "Die Toilette ist besetzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "movil-020",
+   "pack": "movil",
+   "level": "A2",
+   "type": "phrase",
+   "es": "quedarse sin batería",
+   "mark": null,
+   "de": "keinen Akku mehr haben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me he quedado sin batería.",
+    "de": "Mein Akku ist leer."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

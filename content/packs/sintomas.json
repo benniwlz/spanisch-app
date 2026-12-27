@@ -1,0 +1,362 @@
+{
+ "id": "sintomas",
+ "title": "Krankheit und Arztbesuch",
+ "topic": "Körper, Gesundheit, Arzt",
+ "level": "A2",
+ "order": 16,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué le pasa?",
+  "de": "Beschreib beim Arzt deine Beschwerden und seit wann du sie hast.",
+  "words": [
+   "la fiebre",
+   "desde hace",
+   "la receta"
+  ],
+  "model": "Tengo fiebre y tos desde hace tres días. También me duele la garganta y no puedo dormir. He tomado una pastilla, pero no me ha ayudado.",
+  "modelDe": "Ich habe seit drei Tagen Fieber und Husten. Außerdem tut mir der Hals weh, und ich kann nicht schlafen. Ich habe eine Tablette genommen, aber sie hat mir nicht geholfen."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "sintomas-001",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el dolor",
+   "mark": "el",
+   "de": "der Schmerz",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo dolor de espalda.",
+    "de": "Ich habe Rückenschmerzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-002",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la fiebre",
+   "mark": "la",
+   "de": "das Fieber",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El niño tiene mucha fiebre.",
+    "de": "Das Kind hat hohes Fieber."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-003",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la tos",
+   "mark": "la",
+   "de": "der Husten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo tos desde el lunes.",
+    "de": "Ich habe seit Montag Husten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-004",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "verb",
+   "es": "toser",
+   "mark": "er",
+   "de": "husten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha tosido toda la noche.",
+    "de": "Er hat die ganze Nacht gehustet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-005",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el resfriado",
+   "mark": "el",
+   "de": "die Erkältung",
+   "hint": "Auch: el catarro",
+   "forms": null,
+   "example": {
+    "es": "Tengo un resfriado muy fuerte.",
+    "de": "Ich habe eine sehr starke Erkältung."
+   },
+   "region": "In Lateinamerika oft: *el resfrío*",
+   "checked": true
+  },
+  {
+   "id": "sintomas-006",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "phrase",
+   "es": "estar constipado",
+   "mark": null,
+   "de": "erkältet sein",
+   "hint": "Falscher Freund. Verstopft sein: estar estreñido",
+   "forms": null,
+   "example": {
+    "es": "Estoy un poco constipado.",
+    "de": "Ich bin ein bisschen erkältet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-007",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la gripe",
+   "mark": "la",
+   "de": "die Grippe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Estuve una semana con gripe.",
+    "de": "Ich hatte eine Woche lang Grippe."
+   },
+   "region": "In Teilen Lateinamerikas: *la gripa*",
+   "checked": true
+  },
+  {
+   "id": "sintomas-008",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la garganta",
+   "mark": "la",
+   "de": "der Hals innen, die Kehle",
+   "hint": "Außen: el cuello",
+   "forms": null,
+   "example": {
+    "es": "Me duele la garganta.",
+    "de": "Ich habe Halsschmerzen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-009",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la herida",
+   "mark": "la",
+   "de": "die Wunde, die Verletzung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Hay que limpiar la herida.",
+    "de": "Man muss die Wunde reinigen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-010",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la sangre",
+   "mark": "la",
+   "de": "das Blut",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me han sacado sangre.",
+    "de": "Mir wurde Blut abgenommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-011",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la pastilla",
+   "mark": "la",
+   "de": "die Tablette",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tome una pastilla cada ocho horas.",
+    "de": "Nehmen Sie alle acht Stunden eine Tablette."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-012",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el medicamento",
+   "mark": "el",
+   "de": "das Medikament",
+   "hint": "Auch: la medicina",
+   "forms": null,
+   "example": {
+    "es": "Este medicamento es muy caro.",
+    "de": "Dieses Medikament ist sehr teuer."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-013",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "phrase",
+   "es": "ponerse enfermo",
+   "mark": null,
+   "de": "krank werden",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Me puse enfermo en el viaje.",
+    "de": "Auf der Reise wurde ich krank."
+   },
+   "region": "In Lateinamerika meist: *enfermarse*",
+   "checked": true
+  },
+  {
+   "id": "sintomas-014",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "verb",
+   "es": "mejorarse",
+   "mark": "arse",
+   "de": "gesund werden, sich erholen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¡Que te mejores!",
+    "de": "Gute Besserung!"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-015",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "verb",
+   "es": "sentirse",
+   "mark": "irse",
+   "de": "sich fühlen",
+   "hint": "Unregelmäßig: me siento",
+   "forms": null,
+   "example": {
+    "es": "Hoy me siento mejor.",
+    "de": "Heute fühle ich mich besser."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-016",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la alergia",
+   "mark": "la",
+   "de": "die Allergie",
+   "hint": "Allergie gegen: alergia a",
+   "forms": null,
+   "example": {
+    "es": "Tengo alergia a los gatos.",
+    "de": "Ich habe eine Katzenallergie."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-017",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "adj",
+   "es": "embarazada",
+   "mark": null,
+   "de": "schwanger",
+   "hint": "Nicht verwechseln mit Englisch: embarrassed. Peinlich: vergonzoso",
+   "forms": null,
+   "example": {
+    "es": "Mi hermana está embarazada.",
+    "de": "Meine Schwester ist schwanger."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-018",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "el dentista",
+   "mark": null,
+   "de": "der Zahnarzt",
+   "hint": "Die Zahnärztin: la dentista",
+   "forms": null,
+   "example": {
+    "es": "Tengo cita con el dentista.",
+    "de": "Ich habe einen Termin beim Zahnarzt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-019",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "la enfermedad",
+   "mark": "la",
+   "de": "die Krankheit",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Es una enfermedad muy rara.",
+    "de": "Es ist eine sehr seltene Krankheit."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "sintomas-020",
+   "pack": "sintomas",
+   "level": "A2",
+   "type": "noun",
+   "es": "las urgencias",
+   "mark": "las",
+   "de": "die Notaufnahme",
+   "hint": "Nach *a* und *en* meist ohne Artikel: ir a urgencias",
+   "forms": null,
+   "example": {
+    "es": "Lo llevamos a urgencias.",
+    "de": "Wir haben ihn in die Notaufnahme gebracht."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

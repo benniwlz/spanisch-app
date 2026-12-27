@@ -1,0 +1,362 @@
+{
+ "id": "dinero",
+ "title": "Geld und Bank",
+ "topic": "Stadt, Einkaufen, Geld",
+ "level": "A2",
+ "order": 11,
+ "version": 1,
+ "speak": {
+  "q": "¿Ahorras dinero?",
+  "de": "Erzähl, wofür du Geld ausgibst und worauf du sparst.",
+  "words": [
+   "ahorrar",
+   "gastar",
+   "la cuenta bancaria"
+  ],
+  "model": "Gasto mucho en el alquiler y en comida. Cada mes ahorro un poco, porque quiero comprar una bici nueva. Casi siempre pago con el móvil.",
+  "modelDe": "Ich gebe viel für Miete und Essen aus. Jeden Monat spare ich ein bisschen, weil ich ein neues Fahrrad kaufen möchte. Ich bezahle fast immer mit dem Handy."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "dinero-001",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el dinero",
+   "mark": "el",
+   "de": "das Geld",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No llevo dinero.",
+    "de": "Ich habe kein Geld dabei."
+   },
+   "region": "In Lateinamerika oft: *la plata*",
+   "checked": true
+  },
+  {
+   "id": "dinero-002",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la moneda",
+   "mark": "la",
+   "de": "die Münze, die Währung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito una moneda de un euro.",
+    "de": "Ich brauche eine Ein-Euro-Münze."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-003",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cambio",
+   "mark": "el",
+   "de": "das Wechselgeld, die Änderung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Aquí tiene el cambio.",
+    "de": "Hier ist Ihr Wechselgeld."
+   },
+   "region": "In Lateinamerika oft: *el vuelto*",
+   "checked": true
+  },
+  {
+   "id": "dinero-004",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el cajero",
+   "mark": "el",
+   "de": "der Geldautomat, der Kassierer",
+   "hint": "Ganz: el cajero automático",
+   "forms": null,
+   "example": {
+    "es": "¿Hay un cajero por aquí?",
+    "de": "Gibt es hier einen Geldautomaten?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-005",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "phrase",
+   "es": "sacar dinero",
+   "mark": null,
+   "de": "Geld abheben",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Tengo que sacar dinero.",
+    "de": "Ich muss Geld abheben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-006",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "phrase",
+   "es": "la cuenta bancaria",
+   "mark": "la",
+   "de": "das Bankkonto",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He abierto una cuenta bancaria.",
+    "de": "Ich habe ein Bankkonto eröffnet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-007",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "verb",
+   "es": "ahorrar",
+   "mark": "ar",
+   "de": "sparen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ahorro para las vacaciones.",
+    "de": "Ich spare für den Urlaub."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-008",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "verb",
+   "es": "deber",
+   "mark": "er",
+   "de": "schulden, sollen",
+   "hint": "Mit Infinitiv: sollen, müssen",
+   "forms": null,
+   "example": {
+    "es": "Me debes diez euros.",
+    "de": "Du schuldest mir zehn Euro."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-009",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la deuda",
+   "mark": "la",
+   "de": "die Schulden",
+   "hint": "Oft Mehrzahl: tener deudas",
+   "forms": null,
+   "example": {
+    "es": "Ya he pagado mis deudas.",
+    "de": "Ich habe meine Schulden schon bezahlt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-010",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el sueldo",
+   "mark": "el",
+   "de": "das Gehalt",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi sueldo no es muy alto.",
+    "de": "Mein Gehalt ist nicht sehr hoch."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-011",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "verb",
+   "es": "cobrar",
+   "mark": "ar",
+   "de": "kassieren, Lohn bekommen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Cobro a final de mes.",
+    "de": "Ich bekomme mein Gehalt am Monatsende."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-012",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el gasto",
+   "mark": "el",
+   "de": "die Ausgabe",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Este mes tengo muchos gastos.",
+    "de": "Diesen Monat habe ich viele Ausgaben."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-013",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la factura",
+   "mark": "la",
+   "de": "die Rechnung für Strom, Ware",
+   "hint": "Im Restaurant: la cuenta",
+   "forms": null,
+   "example": {
+    "es": "Ha llegado la factura de la luz.",
+    "de": "Die Stromrechnung ist gekommen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-014",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "el impuesto",
+   "mark": "el",
+   "de": "die Steuer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Pagamos muchos impuestos.",
+    "de": "Wir zahlen viele Steuern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-015",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "adj",
+   "es": "gratis",
+   "mark": null,
+   "de": "kostenlos",
+   "hint": "Unveränderlich",
+   "forms": null,
+   "example": {
+    "es": "La entrada es gratis los domingos.",
+    "de": "Der Eintritt ist sonntags kostenlos."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-016",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "adj",
+   "es": "pobre",
+   "mark": null,
+   "de": "arm",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Mi familia era muy pobre.",
+    "de": "Meine Familie war sehr arm."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-017",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la contraseña",
+   "mark": "la",
+   "de": "das Passwort",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He olvidado mi contraseña.",
+    "de": "Ich habe mein Passwort vergessen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-018",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la firma",
+   "mark": "la",
+   "de": "die Unterschrift",
+   "hint": "Falscher Freund. Firma: la empresa",
+   "forms": null,
+   "example": {
+    "es": "Falta su firma.",
+    "de": "Ihre Unterschrift fehlt."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "dinero-019",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "noun",
+   "es": "la cartera",
+   "mark": "la",
+   "de": "die Brieftasche, der Geldbeutel",
+   "hint": "Für Münzen: el monedero",
+   "forms": null,
+   "example": {
+    "es": "Me han robado la cartera.",
+    "de": "Mir wurde die Brieftasche gestohlen."
+   },
+   "region": "In Lateinamerika meist: *la billetera*",
+   "checked": true
+  },
+  {
+   "id": "dinero-020",
+   "pack": "dinero",
+   "level": "A2",
+   "type": "verb",
+   "es": "robar",
+   "mark": "ar",
+   "de": "stehlen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Le robaron el móvil en el metro.",
+    "de": "In der U-Bahn wurde ihm das Handy gestohlen."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

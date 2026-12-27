@@ -16,7 +16,7 @@
   "model": "El verano pasado fui a Asturias con mi hermana. Nos alojamos en una casa en el campo. Hicimos excursiones y disfrutamos mucho del paisaje. Fue un viaje perfecto.",
   "modelDe": "Letzten Sommer war ich mit meiner Schwester in Asturien. Wir wohnten in einem Haus auf dem Land. Wir machten Ausflüge und genossen die Landschaft sehr. Es war eine perfekte Reise."
  },
- "speakChecked": false,
+ "speakChecked": true,
  "cards": [
   {
    "id": "vacaciones-001",
@@ -33,7 +33,7 @@
     "de": "Wir sind im Urlaub in Cádiz."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-002",
@@ -50,7 +50,7 @@
     "de": "Die Reise war sehr lang."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-003",
@@ -67,7 +67,7 @@
     "de": "Im August sind viele Touristen da."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-004",
@@ -84,7 +84,7 @@
     "de": "Wir haben einen Ausflug in die Berge gemacht."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-005",
@@ -101,7 +101,7 @@
     "de": "Die Landschaft ist wunderschön."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-006",
@@ -118,7 +118,7 @@
     "de": "Mallorca ist eine große Insel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-007",
@@ -135,7 +135,7 @@
     "de": "Wir sind an der Küste entlanggereist."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-008",
@@ -152,7 +152,7 @@
     "de": "Ich habe Sand in den Schuhen."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-009",
@@ -169,7 +169,7 @@
     "de": "Heute sind die Wellen sehr hoch."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-010",
@@ -186,7 +186,7 @@
     "de": "Ich sonne mich gern."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-011",
@@ -203,7 +203,7 @@
     "de": "Wir haben im Fluss gebadet."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-012",
@@ -220,7 +220,7 @@
     "de": "Ich finde meine Badehose nicht."
    },
    "region": "In Lateinamerika meist: *el traje de baño*",
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-013",
@@ -237,7 +237,7 @@
     "de": "Hast du die Sonnencreme mitgebracht?"
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-014",
@@ -254,7 +254,7 @@
     "de": "Ich habe nie im Ausland gelebt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-015",
@@ -267,11 +267,11 @@
    "hint": null,
    "forms": null,
    "example": {
-    "es": "Visitamos el museo del Prado.",
+    "es": "Visitamos el Museo del Prado.",
     "de": "Wir haben den Prado besichtigt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-016",
@@ -288,7 +288,7 @@
     "de": "Wir übernachten in einem kleinen Hotel."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-017",
@@ -305,7 +305,7 @@
     "de": "Genieß deinen Urlaub."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-018",
@@ -322,7 +322,7 @@
     "de": "Ich habe sehr schöne Erinnerungen an Peru."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-019",
@@ -339,7 +339,7 @@
     "de": "Ich habe den Koffer noch nicht gepackt."
    },
    "region": null,
-   "checked": false
+   "checked": true
   },
   {
    "id": "vacaciones-020",
@@ -356,7 +356,7 @@
     "de": "Gute Reise, Elena!"
    },
    "region": null,
-   "checked": false
+   "checked": true
   }
  ]
 }

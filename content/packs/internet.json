@@ -1,0 +1,362 @@
+{
+ "id": "internet",
+ "title": "Computer und Internet",
+ "topic": "Technik, Internet, Medien",
+ "level": "A2",
+ "order": 20,
+ "version": 1,
+ "speak": {
+  "q": "¿Qué haces en internet?",
+  "de": "Erzähl, was du online machst und welche Medien du benutzt.",
+  "words": [
+   "la red social",
+   "las noticias",
+   "buscar"
+  ],
+  "model": "Leo las noticias en internet y veo vídeos en español. En las redes sociales no publico casi nada. Busco recetas y a veces compro ropa por internet.",
+  "modelDe": "Ich lese die Nachrichten im Internet und sehe Videos auf Spanisch. In den sozialen Netzwerken poste ich fast nichts. Ich suche Rezepte, und manchmal kaufe ich Kleidung im Internet."
+ },
+ "speakChecked": true,
+ "cards": [
+  {
+   "id": "internet-001",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el ordenador",
+   "mark": "el",
+   "de": "der Computer",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El ordenador es muy lento.",
+    "de": "Der Computer ist sehr langsam."
+   },
+   "region": "In Lateinamerika: *la computadora*",
+   "checked": true
+  },
+  {
+   "id": "internet-002",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el portátil",
+   "mark": "el",
+   "de": "der Laptop",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Trabajo con el portátil en el tren.",
+    "de": "Ich arbeite im Zug am Laptop."
+   },
+   "region": "In Lateinamerika meist: *la laptop*",
+   "checked": true
+  },
+  {
+   "id": "internet-003",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el teclado",
+   "mark": "el",
+   "de": "die Tastatur",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El teclado español tiene la ñ.",
+    "de": "Die spanische Tastatur hat das ñ."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-004",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el internet",
+   "mark": "el",
+   "de": "das Internet",
+   "hint": "Meist ohne Artikel: en internet",
+   "forms": null,
+   "example": {
+    "es": "No tenemos internet en casa.",
+    "de": "Wir haben zu Hause kein Internet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-005",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "la página web",
+   "mark": "la",
+   "de": "die Webseite",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La página web no funciona.",
+    "de": "Die Webseite funktioniert nicht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-006",
+   "pack": "internet",
+   "level": "A2",
+   "type": "phrase",
+   "es": "las redes sociales",
+   "mark": null,
+   "de": "die sozialen Netzwerke",
+   "hint": "Mit Einzahl: la red social",
+   "forms": null,
+   "example": {
+    "es": "No uso las redes sociales.",
+    "de": "Ich benutze keine sozialen Netzwerke."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-007",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "la información",
+   "mark": "la",
+   "de": "die Information",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Necesito más información.",
+    "de": "Ich brauche mehr Informationen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-008",
+   "pack": "internet",
+   "level": "A2",
+   "type": "verb",
+   "es": "publicar",
+   "mark": "ar",
+   "de": "veröffentlichen, posten",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Ha publicado una foto nueva.",
+    "de": "Er hat ein neues Foto gepostet."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-009",
+   "pack": "internet",
+   "level": "A2",
+   "type": "verb",
+   "es": "compartir",
+   "mark": "ir",
+   "de": "teilen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Comparto piso con dos estudiantes.",
+    "de": "Ich teile mir eine Wohnung mit zwei Studenten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-010",
+   "pack": "internet",
+   "level": "A2",
+   "type": "verb",
+   "es": "guardar",
+   "mark": "ar",
+   "de": "speichern, aufbewahren",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "¿Has guardado el documento?",
+    "de": "Hast du das Dokument gespeichert?"
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-011",
+   "pack": "internet",
+   "level": "A2",
+   "type": "verb",
+   "es": "borrar",
+   "mark": "ar",
+   "de": "löschen",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He borrado el mensaje.",
+    "de": "Ich habe die Nachricht gelöscht."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-012",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el archivo",
+   "mark": "el",
+   "de": "die Datei, das Archiv",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "No puedo abrir el archivo.",
+    "de": "Ich kann die Datei nicht öffnen."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-013",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el enlace",
+   "mark": "el",
+   "de": "der Link",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Te mando el enlace.",
+    "de": "Ich schicke dir den Link."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-014",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "la televisión",
+   "mark": "la",
+   "de": "das Fernsehen, der Fernseher",
+   "hint": "Kurz: la tele",
+   "forms": null,
+   "example": {
+    "es": "Vemos poco la televisión.",
+    "de": "Wir sehen wenig fern."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-015",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "la radio",
+   "mark": "la",
+   "de": "das Radio",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Escucho la radio en el coche.",
+    "de": "Ich höre im Auto Radio."
+   },
+   "region": "In Teilen Lateinamerikas männlich: *el radio*",
+   "checked": true
+  },
+  {
+   "id": "internet-016",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "el periódico",
+   "mark": "el",
+   "de": "die Zeitung",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "He leído el periódico.",
+    "de": "Ich habe die Zeitung gelesen."
+   },
+   "region": "In Lateinamerika oft: *el diario*",
+   "checked": true
+  },
+  {
+   "id": "internet-017",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "las noticias",
+   "mark": "las",
+   "de": "die Nachrichten im Fernsehen, die Neuigkeiten",
+   "hint": "Nachricht auf dem Handy: el mensaje",
+   "forms": null,
+   "example": {
+    "es": "Vemos las noticias a las nueve.",
+    "de": "Um neun sehen wir die Nachrichten."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-018",
+   "pack": "internet",
+   "level": "A2",
+   "type": "noun",
+   "es": "la revista",
+   "mark": "la",
+   "de": "die Zeitschrift",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "Compré una revista de cocina.",
+    "de": "Ich habe eine Kochzeitschrift gekauft."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-019",
+   "pack": "internet",
+   "level": "A2",
+   "type": "adj",
+   "es": "rápido",
+   "mark": "o",
+   "de": "schnell",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "El tren es muy rápido.",
+    "de": "Der Zug ist sehr schnell."
+   },
+   "region": null,
+   "checked": true
+  },
+  {
+   "id": "internet-020",
+   "pack": "internet",
+   "level": "A2",
+   "type": "adj",
+   "es": "lento",
+   "mark": "o",
+   "de": "langsam",
+   "hint": null,
+   "forms": null,
+   "example": {
+    "es": "La conexión es muy lenta.",
+    "de": "Die Verbindung ist sehr langsam."
+   },
+   "region": null,
+   "checked": true
+  }
+ ]
+}

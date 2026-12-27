@@ -1,0 +1,430 @@
+{
+ "id": "b1-04",
+ "level": "B1",
+ "n": 4,
+ "title": "Alle Vergangenheiten in einer Erzählung",
+ "short": "Erzählzeiten",
+ "rule": [
+  "Eine Erzählung mischt vier Zeiten. Jede hat ihre eigene Aufgabe, deshalb entscheidest du bei jedem Verb neu.",
+  "Indefinido: die Handlungskette, die Geschichte geht weiter. *Entré, vi la carta y la abrí.*",
+  "Imperfecto: der Hintergrund. Wie war es, was lief gerade, was war üblich? *Llovía, estaba cansado, siempre cenábamos allí.*",
+  "Pluscuamperfecto: der Rückblick auf etwas, das vorher schon passiert war. *Alguien había dejado la puerta abierta.*",
+  "Perfecto: die Brücke zu heute, mit *hoy, esta semana, alguna vez, todavía no*. In einer Geschichte von früher kommt es kaum vor."
+ ],
+ "hero": {
+  "es": "Llov[ía] cuando sal[í]. Había olvid[ado] el paraguas.",
+  "de": "Es regnete, als ich rausging. Ich hatte den Schirm vergessen."
+ },
+ "tables": [
+  {
+   "title": "Wer macht was?",
+   "head": [
+    "Zeit",
+    "Aufgabe",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Indefinido",
+     "Handlung",
+     "*llegu[é]*"
+    ],
+    [
+     "Imperfecto",
+     "Hintergrund",
+     "*er[a] tarde*"
+    ],
+    [
+     "Pluscuamperfecto",
+     "Rückblick",
+     "*había cen[ado]*"
+    ],
+    [
+     "Perfecto",
+     "Bezug zu heute",
+     "*he lleg[ado]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Das Deutsche erzählt fast alles im Präteritum. Für das Wetter im Hintergrund braucht das Spanische das Imperfecto.",
+  "wrong": "Cuando salí, llovió.",
+  "right": "Cuando salí, llov[ía]."
+ },
+ "examples": [
+  {
+   "es": "Er[a] de noche y no hab[ía] nadie en la calle.",
+   "de": "Es war Nacht, und niemand war auf der Straße."
+  },
+  {
+   "es": "De repente o[í] un ruido.",
+   "de": "Plötzlich hörte ich ein Geräusch."
+  },
+  {
+   "es": "Mientras cocin[aba], son[ó] el teléfono.",
+   "de": "Während ich kochte, klingelte das Telefon."
+  },
+  {
+   "es": "Me acord[é] de que no había cerr[ado] la puerta.",
+   "de": "Mir fiel ein, dass ich die Tür nicht abgeschlossen hatte."
+  },
+  {
+   "es": "Volv[í] a casa corriendo.",
+   "de": "Ich rannte nach Hause zurück."
+  },
+  {
+   "es": "La puerta est[aba] abierta.",
+   "de": "Die Tür stand offen."
+  },
+  {
+   "es": "Desde entonces siempre he ten[ido] cuidado.",
+   "de": "Seitdem bin ich immer vorsichtig gewesen."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-04-01",
+   "t": "choice",
+   "q": "Cuando ___ al hotel, eran las once de la noche.",
+   "de": "Als wir im Hotel ankamen, war es elf Uhr abends.",
+   "options": [
+    "llegamos",
+    "llegábamos",
+    "hemos llegado"
+   ],
+   "answer": 0,
+   "why": "Das Ankommen ist eine einzelne Handlung.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-02",
+   "t": "choice",
+   "q": "Ayer ___ mucho calor, así que fuimos a la piscina.",
+   "de": "Gestern war es sehr heiß, also gingen wir ins Schwimmbad.",
+   "options": [
+    "hacía",
+    "ha hecho",
+    "había hecho"
+   ],
+   "answer": 0,
+   "why": "Das Wetter ist der Hintergrund, die Handlung ist *fuimos*.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-03",
+   "t": "choice",
+   "q": "No abrió la puerta porque ___ las llaves en la oficina.",
+   "de": "Er schloss die Tür nicht auf, weil er die Schlüssel im Büro vergessen hatte.",
+   "options": [
+    "había olvidado",
+    "olvidaba",
+    "ha olvidado"
+   ],
+   "answer": 0,
+   "why": "Das Vergessen war vorher passiert.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-04",
+   "t": "choice",
+   "q": "Todavía no ___ Granada, pero quiero ir pronto.",
+   "de": "Ich habe Granada noch nicht besucht, möchte aber bald hin.",
+   "options": [
+    "he visitado",
+    "visitaba",
+    "había visitado"
+   ],
+   "answer": 0,
+   "why": "*todavía no* reicht bis heute, also Perfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-05",
+   "t": "choice",
+   "q": "De niña, Julia ___ todos los veranos en casa de sus abuelos.",
+   "de": "Als Kind verbrachte Julia jeden Sommer bei ihren Großeltern.",
+   "options": [
+    "pasaba",
+    "ha pasado",
+    "había pasado"
+   ],
+   "answer": 0,
+   "why": "Eine Gewohnheit von früher steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-06",
+   "t": "choice",
+   "q": "Entró, ___ el abrigo y se sentó.",
+   "de": "Er kam herein, zog den Mantel aus und setzte sich.",
+   "options": [
+    "se quitó",
+    "se quitaba",
+    "se había quitado"
+   ],
+   "answer": 0,
+   "why": "Drei Handlungen folgen aufeinander.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-07",
+   "t": "gap",
+   "q": "Yo ___ cuando llamaste. (dormir, Imperfecto oder Indefinido)",
+   "de": "Ich schlief gerade, als du anriefst.",
+   "answers": [
+    "dormía"
+   ],
+   "why": "Was gerade lief, steht im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-08",
+   "t": "gap",
+   "q": "El lunes pasado Marta ___ su primer coche. (comprar)",
+   "de": "Letzten Montag kaufte Marta ihr erstes Auto.",
+   "answers": [
+    "compró"
+   ],
+   "why": "*El lunes pasado* ist abgeschlossen, also Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-09",
+   "t": "gap",
+   "q": "Cuando llegamos, el concierto ya ___. (terminar)",
+   "de": "Als wir ankamen, war das Konzert schon zu Ende.",
+   "answers": [
+    "había terminado"
+   ],
+   "why": "Das Konzert war vorher zu Ende gegangen.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-10",
+   "t": "gap",
+   "q": "De pequeño, Luis ___ muy tímido. (ser)",
+   "de": "Als Kind war Luis sehr schüchtern.",
+   "answers": [
+    "era"
+   ],
+   "why": "Beschreibungen von früher stehen im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-11",
+   "t": "gap",
+   "q": "Esta semana nosotros ___ mucho. (trabajar)",
+   "de": "Diese Woche haben wir viel gearbeitet.",
+   "answers": [
+    "hemos trabajado"
+   ],
+   "why": "*Esta semana* gehört zur Gegenwart, in Spanien also Perfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-12",
+   "t": "gap",
+   "q": "De repente ___ la luz. (apagarse)",
+   "de": "Plötzlich ging das Licht aus.",
+   "answers": [
+    "se apagó"
+   ],
+   "why": "*De repente* leitet eine einzelne Handlung ein.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-13",
+   "t": "order",
+   "de": "Als wir rausgingen, schneite es.",
+   "answers": [
+    "Cuando salimos nevaba.",
+    "Nevaba cuando salimos."
+   ],
+   "extra": [
+    "nevó"
+   ],
+   "why": "Das Wetter ist Hintergrund, also Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-14",
+   "t": "order",
+   "de": "Ich war müde, weil ich schlecht geschlafen hatte.",
+   "answers": [
+    "Estaba cansado porque había dormido mal."
+   ],
+   "extra": [
+    "estuve"
+   ],
+   "why": "Zustand im Imperfecto, Rückblick im Pluscuamperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-15",
+   "t": "order",
+   "de": "Es war spät, und niemand sprach.",
+   "answers": [
+    "Era tarde y nadie hablaba.",
+    "Nadie hablaba y era tarde."
+   ],
+   "extra": [
+    "fue"
+   ],
+   "why": "Uhrzeit und Umstände stehen im Imperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-16",
+   "t": "order",
+   "de": "Plötzlich öffnete jemand das Fenster.",
+   "answers": [
+    "De repente alguien abrió la ventana.",
+    "Alguien abrió de repente la ventana.",
+    "Alguien abrió la ventana de repente.",
+    "De repente abrió alguien la ventana."
+   ],
+   "extra": [
+    "abría"
+   ],
+   "why": "Eine plötzliche Handlung steht im Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-17",
+   "t": "order",
+   "de": "Wir hatten das Haus schon verkauft, als du anriefst.",
+   "answers": [
+    "Ya habíamos vendido la casa cuando llamaste.",
+    "Cuando llamaste ya habíamos vendido la casa.",
+    "Habíamos vendido ya la casa cuando llamaste.",
+    "Cuando llamaste habíamos vendido ya la casa."
+   ],
+   "extra": [
+    "hemos"
+   ],
+   "why": "Der Verkauf lag vor dem Anruf.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-18",
+   "t": "translate",
+   "de": "Als ich aufstand, war es kalt.",
+   "answers": [
+    "Cuando me levanté, hacía frío.",
+    "Hacía frío cuando me levanté."
+   ],
+   "why": "Das Aufstehen ist die Handlung, die Kälte der Hintergrund.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-19",
+   "t": "translate",
+   "de": "Gestern kam ich um acht nach Hause.",
+   "answers": [
+    "Ayer llegué a casa a las ocho.",
+    "Ayer volví a casa a las ocho.",
+    "Ayer a las ocho llegué a casa.",
+    "Ayer a las ocho volví a casa.",
+    "Llegué a casa ayer a las ocho.",
+    "Volví a casa ayer a las ocho.",
+    "Llegué ayer a casa a las ocho.",
+    "Volví ayer a casa a las ocho.",
+    "Yo ayer llegué a casa a las ocho.",
+    "Yo ayer volví a casa a las ocho."
+   ],
+   "why": "*Ayer* ist abgeschlossen, also Indefinido.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-20",
+   "t": "translate",
+   "de": "Früher wohnten wir auf dem Land.",
+   "answers": [
+    "Antes vivíamos en el campo.",
+    "Antes nosotros vivíamos en el campo.",
+    "Antes nosotras vivíamos en el campo.",
+    "Nosotros antes vivíamos en el campo.",
+    "Nosotras antes vivíamos en el campo.",
+    "Vivíamos antes en el campo.",
+    "Nosotros vivíamos antes en el campo.",
+    "Nosotras vivíamos antes en el campo.",
+    "Vivíamos en el campo antes.",
+    "Nosotros vivíamos en el campo antes.",
+    "Nosotras vivíamos en el campo antes."
+   ],
+   "why": "*Antes* beschreibt einen früheren Zustand.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-21",
+   "t": "translate",
+   "de": "Der Zug war schon abgefahren.",
+   "answers": [
+    "El tren ya había salido.",
+    "El tren ya se había ido.",
+    "El tren había salido ya.",
+    "Ya había salido el tren.",
+    "Ya se había ido el tren.",
+    "Había salido ya el tren."
+   ],
+   "why": "Rückblick heißt Pluscuamperfecto.",
+   "checked": false
+  },
+  {
+   "id": "b1-04-22",
+   "t": "translate",
+   "de": "Während wir aßen, klingelte das Telefon.",
+   "answers": [
+    "Mientras comíamos, sonó el teléfono.",
+    "Mientras nosotros comíamos, sonó el teléfono.",
+    "Mientras cenábamos, sonó el teléfono.",
+    "Mientras nosotros cenábamos, sonó el teléfono.",
+    "Mientras estábamos comiendo, sonó el teléfono.",
+    "Mientras nosotros estábamos comiendo, sonó el teléfono.",
+    "Mientras estábamos cenando, sonó el teléfono.",
+    "Mientras nosotros estábamos cenando, sonó el teléfono.",
+    "Mientras nosotras comíamos, sonó el teléfono.",
+    "Mientras nosotras cenábamos, sonó el teléfono.",
+    "Mientras nosotras estábamos comiendo, sonó el teléfono.",
+    "Mientras nosotras estábamos cenando, sonó el teléfono.",
+    "Sonó el teléfono mientras comíamos.",
+    "Sonó el teléfono mientras cenábamos.",
+    "Sonó el teléfono mientras estábamos comiendo.",
+    "Sonó el teléfono mientras estábamos cenando.",
+    "El teléfono sonó mientras comíamos.",
+    "El teléfono sonó mientras cenábamos.",
+    "El teléfono sonó mientras estábamos comiendo.",
+    "El teléfono sonó mientras estábamos cenando.",
+    "Mientras comíamos, el teléfono sonó.",
+    "Mientras cenábamos, el teléfono sonó.",
+    "Mientras estábamos comiendo, el teléfono sonó.",
+    "Mientras estábamos cenando, el teléfono sonó."
+   ],
+   "why": "Was lief, steht im Imperfecto, das Klingeln im Indefinido.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Llueve cuando salgo.",
+   "task": "Erzähl es als Geschichte von gestern.",
+   "to": "Llovía cuando salí."
+  },
+  {
+   "from": "Estoy cansado porque he dormido mal.",
+   "task": "Erzähl es als Geschichte von früher.",
+   "to": "Estaba cansado porque había dormido mal."
+  }
+ ],
+ "speak": {
+  "pattern": "Era … y … De repente … Yo ya había …",
+  "de": "Erzähl von einem Tag, an dem etwas Unerwartetes passiert ist.",
+  "examples": [
+   "Era de noche y llovía mucho. De repente se fue la luz. Yo ya había cenado, así que me acosté.",
+   "Era domingo y estábamos en la playa. De repente vimos un delfín. Yo ya había guardado la cámara.",
+   "Era tarde y no había nadie en la oficina. De repente sonó la alarma. Yo ya había cerrado la puerta."
+  ]
+ },
+ "checked": false
+}

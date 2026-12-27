@@ -1,0 +1,414 @@
+{
+ "id": "b1-07",
+ "level": "B1",
+ "n": 7,
+ "title": "Subjuntivo nach Zweifel und verneinter Meinung",
+ "short": "Zweifel und Meinung",
+ "rule": [
+  "Was du für wahr hältst, steht im Indikativ: *Creo que tiene razón*, *Es verdad que llueve*. Sobald du verneinst oder zweifelst, kommt der Subjuntivo: *No creo que tenga razón*.",
+  "Zweifel und Möglichkeit: *dudo que, puede que, es posible que, es probable que* stehen mit Subjuntivo.",
+  "Wertungen mit *es* und Adjektiv ebenso: *Es importante que duermas*, *Es normal que estés nervioso*. Ausnahme sind Feststellungen: *es verdad, es cierto, es evidente, está claro que* mit Indikativ, solange sie nicht verneint sind.",
+  "Ohne *que* und ohne bestimmte Person steht der Infinitiv: *Es importante dormir*.",
+  "*Quizá(s)* und *tal vez* lassen beides zu. Mit Subjuntivo klingt es unsicherer. *A lo mejor* steht immer mit Indikativ.",
+  "Im Deutschen merkst du keinen Unterschied: „Ich glaube, er hat“ und „Ich glaube nicht, dass er hat“. Achte deshalb auf *no* vor *creo*."
+ ],
+ "hero": {
+  "es": "No creo que teng[a] razón.",
+  "de": "Ich glaube nicht, dass er recht hat."
+ },
+ "tables": [
+  {
+   "title": "Sicher oder nicht",
+   "head": [
+    "Indikativ",
+    "Subjuntivo"
+   ],
+   "rows": [
+    [
+     "*Creo que es caro*",
+     "*No creo que se[a] caro*"
+    ],
+    [
+     "*Pienso que vien[e]*",
+     "*Dudo que veng[a]*"
+    ],
+    [
+     "*Es verdad que hay tiempo*",
+     "*No es verdad que hay[a] tiempo*"
+    ],
+    [
+     "*A lo mejor llueve*",
+     "*Puede que lluev[a]*"
+    ]
+   ]
+  }
+ ],
+ "error": {
+  "text": "Nach *no creo que* folgt der Subjuntivo, nach *creo que* nicht.",
+  "wrong": "No creo que es buena idea.",
+  "right": "No creo que se[a] buena idea."
+ },
+ "examples": [
+  {
+   "es": "Creo que est[á] en casa.",
+   "de": "Ich glaube, sie ist zu Hause."
+  },
+  {
+   "es": "Dudo que llegu[en] a tiempo.",
+   "de": "Ich bezweifle, dass sie rechtzeitig kommen."
+  },
+  {
+   "es": "Puede que mañana niev[e].",
+   "de": "Vielleicht schneit es morgen."
+  },
+  {
+   "es": "Es posible que ya lo sep[a].",
+   "de": "Es ist möglich, dass er es schon weiß."
+  },
+  {
+   "es": "Es normal que est[és] nerviosa.",
+   "de": "Es ist normal, dass du nervös bist."
+  },
+  {
+   "es": "Está claro que no quier[e] hablar.",
+   "de": "Es ist klar, dass sie nicht reden will."
+  },
+  {
+   "es": "No me parece que se[a] difícil.",
+   "de": "Ich finde nicht, dass es schwierig ist."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "b1-07-01",
+   "t": "choice",
+   "q": "No creo que Pablo ___ hoy.",
+   "de": "Ich glaube nicht, dass Pablo heute kommt.",
+   "options": [
+    "venga",
+    "viene",
+    "vendrá"
+   ],
+   "answer": 0,
+   "why": "Nach *no creo que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-02",
+   "t": "choice",
+   "q": "Creo que ___ demasiado azúcar en este postre.",
+   "de": "Ich glaube, in diesem Nachtisch ist zu viel Zucker.",
+   "options": [
+    "hay",
+    "haya",
+    "sea"
+   ],
+   "answer": 0,
+   "why": "Nach *creo que* steht der Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-03",
+   "t": "choice",
+   "q": "Es importante que los niños ___ bien.",
+   "de": "Es ist wichtig, dass die Kinder gut schlafen.",
+   "options": [
+    "duerman",
+    "duermen",
+    "dormir"
+   ],
+   "answer": 0,
+   "why": "Nach *es importante que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-04",
+   "t": "choice",
+   "q": "A lo mejor ___ en casa.",
+   "de": "Vielleicht sind sie zu Hause.",
+   "options": [
+    "están",
+    "estén",
+    "estar"
+   ],
+   "answer": 0,
+   "why": "*A lo mejor* steht immer mit Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-05",
+   "t": "choice",
+   "q": "Es verdad que ___ mucho.",
+   "de": "Es stimmt, dass er viel arbeitet.",
+   "options": [
+    "trabaja",
+    "trabaje",
+    "trabajar"
+   ],
+   "answer": 0,
+   "why": "Eine Feststellung steht im Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-06",
+   "t": "choice",
+   "q": "Es mejor ___ temprano. (allgemein gesagt)",
+   "de": "Es ist besser, früh loszufahren.",
+   "options": [
+    "salir",
+    "que salir",
+    "salga"
+   ],
+   "answer": 0,
+   "why": "Ohne bestimmte Person steht der Infinitiv.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-07",
+   "t": "gap",
+   "q": "Dudo que ellos ___ la respuesta. (saber)",
+   "de": "Ich bezweifle, dass sie die Antwort wissen.",
+   "answers": [
+    "sepan"
+   ],
+   "why": "Nach *dudo que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-08",
+   "t": "gap",
+   "q": "Es probable que mi vuelo ___ tarde. (llegar)",
+   "de": "Wahrscheinlich kommt mein Flug zu spät.",
+   "answers": [
+    "llegue"
+   ],
+   "why": "Vor e wird g zu gu.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-09",
+   "t": "gap",
+   "q": "Creo que tú ___ razón. (tener)",
+   "de": "Ich glaube, du hast recht.",
+   "answers": [
+    "tienes"
+   ],
+   "why": "Nach *creo que* steht der Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-10",
+   "t": "gap",
+   "q": "No es verdad que yo ___ siempre tarde. (llegar)",
+   "de": "Es stimmt nicht, dass ich immer zu spät komme.",
+   "answers": [
+    "llegue"
+   ],
+   "why": "Die Verneinung verlangt den Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-11",
+   "t": "gap",
+   "q": "Puede que esta tarde nosotros ___ al cine. (ir)",
+   "de": "Vielleicht gehen wir heute Nachmittag ins Kino.",
+   "answers": [
+    "vayamos"
+   ],
+   "why": "Nach *puede que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-12",
+   "t": "gap",
+   "q": "Está claro que esta casa ___ muy vieja. (ser)",
+   "de": "Es ist klar, dass dieses Haus sehr alt ist.",
+   "answers": [
+    "es"
+   ],
+   "why": "*Está claro que* stellt fest, also Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-13",
+   "t": "order",
+   "de": "Ich glaube nicht, dass es wichtig ist.",
+   "answers": [
+    "No creo que sea importante."
+   ],
+   "extra": [
+    "es"
+   ],
+   "why": "Nach *no creo que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-14",
+   "t": "order",
+   "de": "Es ist möglich, dass sie recht haben.",
+   "answers": [
+    "Es posible que tengan razón."
+   ],
+   "extra": [
+    "tienen"
+   ],
+   "why": "Nach *es posible que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-15",
+   "t": "order",
+   "de": "Ich glaube, der Laden ist geschlossen.",
+   "answers": [
+    "Creo que la tienda está cerrada."
+   ],
+   "extra": [
+    "esté"
+   ],
+   "why": "Nach *creo que* steht der Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-16",
+   "t": "order",
+   "de": "Es ist besser, dass du mit ihm sprichst.",
+   "answers": [
+    "Es mejor que hables con él."
+   ],
+   "extra": [
+    "hablas"
+   ],
+   "why": "Eine Wertung steht mit Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-17",
+   "t": "order",
+   "de": "Es kann sein, dass er uns nicht hilft.",
+   "answers": [
+    "Puede que no nos ayude."
+   ],
+   "extra": [
+    "ayuda"
+   ],
+   "why": "Nach *puede que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-18",
+   "t": "translate",
+   "de": "Ich glaube nicht, dass er krank ist.",
+   "answers": [
+    "No creo que esté enfermo.",
+    "No creo que él esté enfermo.",
+    "Yo no creo que esté enfermo.",
+    "Yo no creo que él esté enfermo.",
+    "No creo que esté malo.",
+    "No creo que él esté malo.",
+    "Yo no creo que esté malo.",
+    "Yo no creo que él esté malo."
+   ],
+   "why": "Nach *no creo que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-19",
+   "t": "translate",
+   "de": "Ich glaube, dass er krank ist.",
+   "answers": [
+    "Creo que está enfermo.",
+    "Creo que él está enfermo.",
+    "Yo creo que está enfermo.",
+    "Yo creo que él está enfermo.",
+    "Creo que está malo.",
+    "Creo que él está malo.",
+    "Yo creo que está malo.",
+    "Yo creo que él está malo."
+   ],
+   "why": "Nach *creo que* steht der Indikativ.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-20",
+   "t": "translate",
+   "de": "Es ist wichtig, dass du kommst.",
+   "answers": [
+    "Es importante que vengas.",
+    "Es importante que tú vengas.",
+    "Es importante que vayas.",
+    "Es importante que tú vayas."
+   ],
+   "why": "Nach *es importante que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-21",
+   "t": "translate",
+   "de": "Ich bezweifle, dass sie es wissen.",
+   "answers": [
+    "Dudo que lo sepan.",
+    "Dudo que ellos lo sepan.",
+    "Dudo de que lo sepan.",
+    "Dudo de que ellos lo sepan.",
+    "Yo dudo que lo sepan.",
+    "Yo dudo que ellos lo sepan.",
+    "Yo dudo de que lo sepan.",
+    "Yo dudo de que ellos lo sepan.",
+    "Dudo que ellas lo sepan.",
+    "Dudo de que ellas lo sepan.",
+    "Yo dudo que ellas lo sepan.",
+    "Yo dudo de que ellas lo sepan.",
+    "Dudo que lo sepan ellos.",
+    "Dudo de que lo sepan ellos.",
+    "Yo dudo que lo sepan ellos.",
+    "Yo dudo de que lo sepan ellos.",
+    "Dudo que lo sepan ellas.",
+    "Dudo de que lo sepan ellas.",
+    "Yo dudo que lo sepan ellas.",
+    "Yo dudo de que lo sepan ellas."
+   ],
+   "why": "Nach *dudo que* steht der Subjuntivo.",
+   "checked": false
+  },
+  {
+   "id": "b1-07-22",
+   "t": "translate",
+   "de": "Es ist normal, dass wir müde sind.",
+   "answers": [
+    "Es normal que estemos cansados.",
+    "Es normal que nosotros estemos cansados.",
+    "Es normal que estemos cansadas.",
+    "Es normal que nosotros estemos cansadas.",
+    "Es normal que nosotras estemos cansados.",
+    "Es normal que nosotras estemos cansadas.",
+    "Es normal que tengamos sueño.",
+    "Es normal que nosotros tengamos sueño.",
+    "Es normal que nosotras tengamos sueño."
+   ],
+   "why": "Eine Wertung steht mit Subjuntivo.",
+   "checked": false
+  }
+ ],
+ "transform": [
+  {
+   "from": "Creo que es caro.",
+   "task": "Sag das Gegenteil. Beginne mit: No creo que …",
+   "to": "No creo que sea caro."
+  },
+  {
+   "from": "A lo mejor vienen.",
+   "task": "Sag es mit: Puede que …",
+   "to": "Puede que vengan."
+  }
+ ],
+ "speak": {
+  "pattern": "Creo que …, pero no creo que … Es posible que …",
+  "de": "Sag, wie sich die Arbeit in den nächsten Jahren verändern wird.",
+  "examples": [
+   "Creo que vamos a trabajar más desde casa, pero no creo que desaparezcan las oficinas. Es posible que tengamos más tiempo libre.",
+   "Creo que las máquinas van a hacer muchas tareas, pero no creo que puedan hacerlo todo. Es posible que haya trabajos nuevos.",
+   "Creo que aprender idiomas va a ser importante, pero no creo que sea fácil para todos. Es posible que las clases cambien mucho."
+  ]
+ },
+ "checked": false
+}
